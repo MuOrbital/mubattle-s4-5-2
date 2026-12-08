@@ -139,7 +139,7 @@ DrainLifeConstA = 10
 DrainLifeConstB = 23
 
 ;==================================================
-; Reflect Damage技能设置
+; 伤害反射技能设置
 ;==================================================
 ReflectDamageConstA = 30		
 ReflectDamageConstB = 42
@@ -216,7 +216,7 @@ ShieldRecoverConstA = 2
 ShieldRecoverConstB = 6
 
 ;==================================================
-; Dragon Slayer技能设置
+; 屠龙技能设置
 ;==================================================
 DragonSlayerConstA = 10
 DragonSlayerConstB = 100
@@ -225,7 +225,7 @@ DragonSlayerConstD = 30
 DragonSlayerMaxRate = 50
 
 ;==================================================
-; Greater Ignore Defense Rate技能设置
+; 提高无视防御概率技能设置
 ;==================================================
 GreaterIgnoreDefenseRateConstA = 0
 GreaterIgnoreDefenseRateConstB = 100
@@ -233,7 +233,7 @@ GreaterIgnoreDefenseRateTimeConstA = 60
 GreaterIgnoreDefenseRateTimeConstB = 10
 
 ;==================================================
-; Fitness技能设置
+; 强身技能设置
 ;==================================================
 FitnessConstA = 16
 FitnessConstB = 10
@@ -241,7 +241,7 @@ FitnessTimeConstA = 60
 FitnessTimeConstB = 10
 
 ;==================================================
-; Greater Defense Success Rate技能设置
+; 提高防御成功率技能设置
 ;==================================================
 GreaterDefenseSuccessRateConstA = 2
 GreaterDefenseSuccessRateConstB = 10

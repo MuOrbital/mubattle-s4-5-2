@@ -1,0 +1,36 @@
+目录,优先级,核查文件,原位文件,原位行,伴读行,保留行,待核行,代表内容
+Cliente,P3,2,0,0,0,0,0,客户端设置和登录器配置
+Cliente/Data,P2,12,0,0,97,7,0,怪物表韩文说明、Text.txt 表头
+Cliente/Resolutions,P3,14,0,0,0,0,0,注册表分辨率预设
+Launcher/Gerador de Update,P3,1,0,0,0,0,0,更新生成器配置
+MuServer/ConnectServer,P2,2,1,1,0,0,0,服务器列表地址、端口表头
+MuServer/Data/*,P2,8,7,84,132,0,0,命令、地图、商店与掉落包管理器
+MuServer/Data/CashShop,P2,2,2,2,0,0,0,商品、币种和期限表头
+MuServer/Data/Character,P2,1,1,1,0,0,0,角色初始属性表
+MuServer/Data/Custom,P2,10,9,94,0,0,0,自定义宝石、活动和辅助 NPC
+MuServer/Data/Event,P2,14,14,133,0,0,0,血色城堡、入侵和攻城时间表
+MuServer/Data/EventItemBag,P2,131,131,377,0,0,0,奖励包分组和掉落率
+MuServer/Data/Hack,P2,4,2,3,0,0,0,封包及技能检查表头
+MuServer/Data/Item,P2,16,16,1234,0,0,0,掉落、交易、宝石与装备属性
+MuServer/Data/Monster,P2,72,71,5825,0,0,0,刷怪点、怪物 AI 和 NPC 备注
+MuServer/Data/Move,P2,3,3,3,0,0,0,地图、坐标和传送条件
+MuServer/Data/Quest,P2,3,3,3,0,0,0,任务条件与奖励表头
+MuServer/Data/QuestWorld,P2,3,3,46,0,0,0,家族任务、目标和奖励类型
+MuServer/Data/Scripts,P1,92,57,549,30,97,0,转账、采矿、GM 命令、活动回调
+MuServer/Data/Shop,P2,21,21,278,0,0,1,商店商品行备注，含缩写 Ag
+MuServer/Data/Skill,P2,3,3,3,0,0,0,技能关联与伤害倍率
+MuServer/Data/Util,P2,5,5,5,0,0,0,GM 权限、公告和转生限制
+MuServer/DataServer,P2,3,1,1,0,0,0,禁用语法表头
+MuServer/Database,P3,1,0,0,0,0,0,数据库注册表设置
+MuServer/GameServer,P1,7,7,150,0,0,0,普通服开关、命令和职业倍率
+MuServer/GameServerCS,P1,7,7,150,0,0,0,攻城服开关、命令和职业倍率
+MuServer/JoinServer,P3,2,0,0,0,0,0,接入设置与 IP 列表
+MuServer/MHPServer,P2,2,0,0,1,0,0,MemoryAddress8 的字面值
+MuServer/Query SQL,P1,4,2,7,0,0,0,角色名排序规则与排行榜编号
+MuServer/StartUp,P3,1,0,0,0,0,0,进程配置 XML
+MuServer/Tools,P1,2,2,100,0,1,0,更新界面配色和 cPanel 更新地址
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted,P1,45,0,0,181,67,0,界面、物品显示和客户端 Lua 配置
+README.md,P1,1,0,0,0,0,0,项目目录和运行组件（已为中文）
+Source/Launcher C# - WPF,P3,3,0,0,0,0,0,应用配置和软件包清单
+Source/MHP-Server - VS 2010,P2,4,0,0,106,20,0,四份项目 README 的生成项目、资源和构建说明
+docs,P2,25,0,0,3,42,0,已有中文报告、核验脚本与证据
