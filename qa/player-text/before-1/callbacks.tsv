@@ -1,0 +1,134 @@
+frame	0	Eng	0	800	600
+reply	0	1	0	0
+text	0	355	12	80	8	Guardião dos Brindes
+text	0	355	190	150	8	Olá, eu sou o Guardião de Brindes!
+text	0	355	220	150	8	Sempre que você receber um brinde
+text	0	355	230	150	8	ou prêmio via código, eu os guardarei
+text	0	355	240	150	8	até que você possa retirá-los comigo.
+text	0	355	260	150	8	Para retirar, basta que você me
+text	0	355	270	150	8	informe seu Código de Acesso:
+text	0	355	337	80	8	Acessar Código
+text	0	355	375	80	8	Meus Brindes
+frame	1	Eng	0	800	600
+text	1	355	12	80	8	Guardião dos Brindes
+text	1	355	190	150	8	Olá, eu sou o Guardião de Brindes!
+text	1	355	220	150	8	Sempre que você receber um brinde
+text	1	355	230	150	8	ou prêmio via código, eu os guardarei
+text	1	355	240	150	8	até que você possa retirá-los comigo.
+text	1	355	260	150	8	Para retirar, basta que você me
+text	1	355	270	150	8	informe seu Código de Acesso:
+text	1	355	337	80	8	Acessar Código
+text	1	355	375	80	8	Meus Brindes
+frame	2	Eng	0	800	600
+click	2	3-QA-1
+reply	2	4	1	0
+text	2	355	12	80	8	Guardião dos Brindes
+text	2	355	153	150	8	Acessar
+text	2	355	188	150	8	Selecione um brinde na lista abaixo
+text	2	300	212	150	1	测试礼包
+frame	3	Eng	0	800	600
+text	3	355	12	80	8	Guardião dos Brindes
+text	3	355	153	150	8	Acessar
+text	3	355	60	150	8	测试礼包
+text	3	355	79	150	8	Código de Acesso
+text	3	355	109	150	8	Validade do Código
+text	3	355	89	150	8	QA00000000000001
+text	3	355	119	150	8	09/12/2026 4:00:00 PM
+text	3	355	188	150	8	Selecione um brinde na lista abaixo
+text	3	300	212	150	1	测试礼包
+frame	4	Eng	0	800	600
+click	4	5-QA-1	16	QA00000000000001
+reply	4	6	2	0
+text	4	355	12	80	8	Guardião dos Brindes
+text	4	355	182	150	8	Retirar
+text	4	355	217	150	8	Selecione um item na lista abaixo
+text	4	300	244	150	1	波刃剑
+frame	5	Eng	0	800	600
+click	5	7-QA-1	16	QA00000000000001	42
+reply	5	10	2	3
+text	5	355	12	80	8	Guardião dos Brindes
+text	5	355	182	150	8	Retirar
+text	5	355	217	150	8	Selecione um item na lista abaixo
+text	5	300	244	150	1	波刃剑
+text	5	302	100	200	8	Não há espaço para o item no iventário
+frame	6	Eng	0	800	600
+reply	6	6	2	2
+text	6	355	12	80	8	Guardião dos Brindes
+text	6	355	182	150	8	Retirar
+text	6	355	217	150	8	Selecione um item na lista abaixo
+text	6	300	244	150	1	波刃剑
+text	6	302	100	200	8	Esse item não está mais disponível
+frame	7	Eng	0	800	600
+reply	7	6	2	1
+text	7	355	12	80	8	Guardião dos Brindes
+text	7	355	182	150	8	Retirar
+text	7	355	217	150	8	Selecione um item na lista abaixo
+text	7	302	100	200	8	Seu item foi retirado com sucesso!
+frame	8	Eng	0	800	600
+reply	8	1	0	0
+text	8	355	12	80	8	Guardião dos Brindes
+text	8	355	190	150	8	Olá, eu sou o Guardião de Brindes!
+text	8	355	220	150	8	Sempre que você receber um brinde
+text	8	355	230	150	8	ou prêmio via código, eu os guardarei
+text	8	355	240	150	8	até que você possa retirá-los comigo.
+text	8	355	260	150	8	Para retirar, basta que você me
+text	8	355	270	150	8	informe seu Código de Acesso:
+text	8	355	337	80	8	Acessar Código
+text	8	355	375	80	8	Meus Brindes
+click	8	3-QA-1
+reply	8	9	0	1
+text	8	355	12	80	8	Guardião dos Brindes
+text	8	355	190	150	8	Olá, eu sou o Guardião de Brindes!
+text	8	355	220	150	8	Sempre que você receber um brinde
+text	8	355	230	150	8	ou prêmio via código, eu os guardarei
+text	8	355	240	150	8	até que você possa retirá-los comigo.
+text	8	355	260	150	8	Para retirar, basta que você me
+text	8	355	270	150	8	informe seu Código de Acesso:
+text	8	355	337	80	8	Acessar Código
+text	8	355	375	80	8	Meus Brindes
+text	8	302	100	200	8	Você não possuí brindes a serem retirados
+frame	9	Eng	0	800	600
+click	9	5-QA-1	16	QA00000000000001
+reply	9	8	0	0
+text	9	355	12	80	8	Guardião dos Brindes
+text	9	355	190	150	8	Olá, eu sou o Guardião de Brindes!
+text	9	355	220	150	8	Sempre que você receber um brinde
+text	9	355	230	150	8	ou prêmio via código, eu os guardarei
+text	9	355	240	150	8	até que você possa retirá-los comigo.
+text	9	355	260	150	8	Para retirar, basta que você me
+text	9	355	270	150	8	informe seu Código de Acesso:
+text	9	312	296	90	1	QA00000000000001|
+text	9	355	337	80	8	Acessar Código
+text	9	355	375	80	8	Meus Brindes
+text	9	302	90	200	8	Nenhum item disponível para
+text	9	302	100	200	8	o código de acesso informado
+frame	10	Eng	0	800	600
+reply	10	1	0	0
+reply	10	6	2	0
+reply	10	8	2	0
+text	10	355	12	80	8	Guardião dos Brindes
+text	10	355	182	150	8	Retirar
+text	10	355	217	150	8	Selecione um item na lista abaixo
+text	10	300	244	150	1	波刃剑
+text	10	302	100	200	8	Seu item foi retirado com sucesso!
+frame	11	Eng	0	800	600
+reply	11	1	0	0
+text	11	355	12	80	8	Guardião dos Brindes
+text	11	355	190	150	8	Olá, eu sou o Guardião de Brindes!
+text	11	355	220	150	8	Sempre que você receber um brinde
+text	11	355	230	150	8	ou prêmio via código, eu os guardarei
+text	11	355	240	150	8	até que você possa retirá-los comigo.
+text	11	355	260	150	8	Para retirar, basta que você me
+text	11	355	270	150	8	informe seu Código de Acesso:
+text	11	355	337	80	8	Acessar Código
+text	11	355	375	80	8	Meus Brindes
+text	11	355	12	80	8	Guardião dos Brindes
+text	11	355	190	150	8	Olá, eu sou o Guardião de Brindes!
+text	11	355	220	150	8	Sempre que você receber um brinde
+text	11	355	230	150	8	ou prêmio via código, eu os guardarei
+text	11	355	240	150	8	até que você possa retirá-los comigo.
+text	11	355	260	150	8	Para retirar, basta que você me
+text	11	355	270	150	8	informe seu Código de Acesso:
+text	11	312	296	90	1	|
+text	11	355	337	80	8	Acessar Código
+text	11	355	375	80	8	Meus Brindes
