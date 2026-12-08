@@ -39,6 +39,8 @@ public:
 public:
     void GCNewHealthBarRecv(PMSG_NEW_HEALTH_BAR_RECV* lpMsg);
     void ClearNewHealthBar();
+    void ForgetMonster(WORD index);
+    void UpdateMonsterHitLife(WORD index, DWORD life);
     void InsertNewHealthBar(WORD index, BYTE type, BYTE rate, DWORD life, DWORD maxLife, WORD* topIndex, DWORD* topDamage);
     NEW_HEALTH_BAR* GetNewHealthBar(WORD index, BYTE type);
     void RenderHPBar();

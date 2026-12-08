@@ -15,6 +15,7 @@
 #include "ZzzInfomation.h"
 #include "ZzzObject.h"
 #include "ZzzCharacter.h"
+#include "MonsterHPBar.h"
 #include "ZzzLodTerrain.h"
 #include "ZzzTexture.h"
 #include "ZzzAI.h"
@@ -13315,6 +13316,8 @@ void Setting_Monster(CHARACTER* c, int Type, int PositionX, int PositionY)
 
 CHARACTER* CreateMonster(int Type, int PositionX, int PositionY, int Key)
 {
+	// A viewport creation may reuse a key before a render pass sees its removal.
+	gMonsterBar->ForgetMonster(Key);
 	CHARACTER* c = NULL;
 	OBJECT* o;
 	int Level;

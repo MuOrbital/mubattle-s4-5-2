@@ -41,9 +41,9 @@ static bool IsHealthBarOwnerLive(WORD index, BYTE type)
     for (int i = 0; i < MAX_CHARACTERS_CLIENT; i++)
     {
         CHARACTER* c = &CharactersClient[i];
-        if (c->Key == index && c->Object.Kind == type)
+        if (c->Object.Live && c->Key == index && c->Object.Kind == type)
         {
-            return c->Object.Live && !c->SafeZone;
+            return !c->SafeZone && (type != KIND_MONSTER || !c->Dead);
         }
     }
 
@@ -67,6 +67,13 @@ void CMonsterBar::ClearNewHealthBar()
         ResetNewHealthBarSlot(gNewHealthBar[n]);
     }
 }
+void CMonsterBar::ForgetMonster(WORD index)
+{
+    NEW_HEALTH_BAR* bar = GetNewHealthBar(index, KIND_MONSTER);
+    if (bar)
+        ResetNewHealthBarSlot(*bar);
+}
+
 void CMonsterBar::InsertNewHealthBar(WORD index, BYTE type, BYTE rate, DWORD life, DWORD maxLife, WORD* topIndex, DWORD* topDamage)
 {
     int slot = -1;
@@ -153,6 +160,18 @@ static bool IsSpecialMonster(int monsterIndex)
     default:
         return false;
     }
+}
+
+void CMonsterBar::UpdateMonsterHitLife(WORD index, DWORD life)
+{
+    const int slot = FindCharacterIndex(index);
+    if (slot == MAX_CHARACTERS_CLIENT) return;
+    const CHARACTER& c = CharactersClient[slot];
+    if (c.Dead || c.Object.Kind != KIND_MONSTER || IsSpecialMonster(c.MonsterIndex)) return;
+
+    NEW_HEALTH_BAR* bar = GetNewHealthBar(index, KIND_MONSTER);
+    if (bar)
+        bar->life = life;
 }
 
 void CMonsterBar::RenderHPBar()
@@ -343,28 +362,34 @@ void CMonsterBar::RenderHPBar()
                o->Position[2] + o->BoundingBoxMax[2] + 100.0f, Angle);
         Projection(Angle, &PosX, &PosY);
 
-        float w = 55.0f;
-        float h = 14.0f;
-        float x = (float)PosX - (w / 2.0f);
-        float y = (float)PosY;
-
-        EnableAlphaTest(true);
-        RenderBitmap(BITMAP_HP_BAR_BG, x + 3, y + 1, w + 2, h - 8, 0.f, 0.f, 1.0f, 1.0f);
-
-        float currentFillWidth = (w * lpHealthBar->rate) / 100.0f;
-        if (currentFillWidth > 0)
-        {
-            float fillU = currentFillWidth / w;
-            RenderBitmap(BITMAP_HP_BAR_FILL, x + 3.f, y + 1.2f,
-                         currentFillWidth + 2.5f, h - 7.98f,
-                         0.f, 0.f, fillU, 1.0f);
-        }
+        if (lpHealthBar->maxLife == 0) continue;
 
         g_pRenderText->SetFont(g_hFont);
         g_pRenderText->SetBgColor(0, 0, 0, 0);
+
+        // Reserve the width at full health so the frame stays still as digits change.
+        char fullText[32];
+        sprintf_s(fullText, "%lu / %lu", lpHealthBar->maxLife, lpHealthBar->maxLife);
+        SIZE extent = {};
+        g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), fullText, lstrlen(fullText), &extent);
+        const float width = max(57.0f, ceilf(extent.cx / g_fScreenRate_x) + 8.0f);
+        const int lineHeight = (int)ceilf(extent.cy / g_fScreenRate_y);
+        const float height = (float)lineHeight + 3.0f;
+        const float left = PosX - width * 0.5f;
+        const float fraction = min(1.0, (double)lpHealthBar->life / lpHealthBar->maxLife);
+
+        EnableAlphaTest(true);
+        RenderBitmap(BITMAP_HP_BAR_BG, left, (float)PosY, width, height, 0.f, 0.f, 1.f, 1.f);
+        if (fraction > 0.f)
+            RenderBitmap(BITMAP_HP_BAR_FILL, left, (float)PosY, width * fraction, height,
+                         0.f, 0.f, fraction, 1.f);
+
+        sprintf_s(Text, "%lu / %lu", lpHealthBar->life, lpHealthBar->maxLife);
+        g_pRenderText->SetTextColor(0, 0, 0, 255);
+        g_pRenderText->RenderText(PosX + 1, PosY + 2, Text, 0, 0, RT3_WRITE_CENTER);
         g_pRenderText->SetTextColor(255, 255, 255, 255);
-        sprintf(Text, "%s", c->ID);
-        g_pRenderText->RenderText(PosX - 24, PosY - 6, Text, 0, 0, RT3_SORT_CENTER, 0);
+        g_pRenderText->RenderText(PosX, PosY + 1, Text, 0, 0, RT3_WRITE_CENTER);
+        g_pRenderText->RenderText(PosX, PosY - lineHeight - 1, c->ID, 0, 0, RT3_WRITE_CENTER);
 
         DisableAlphaBlend();
     }
