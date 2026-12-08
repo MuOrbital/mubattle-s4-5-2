@@ -8805,7 +8805,7 @@ void RenderTimes()
 		g_pRenderText->SetFont(g_hFont);
 		g_pRenderText->SetTextColor(255, 255, 255, 255);
 		g_pRenderText->SetBgColor(0, 0, 0, 160);
-		g_pRenderText->RenderText((int)x, (int)y - 4, u8"助手计时", (int)Width, 0, RT3_SORT_CENTER);
+		g_pRenderText->RenderText((int)x, (int)y - 4, u8"\u52a9\u624b\u8ba1\u65f6", (int)Width, 0, RT3_SORT_CENTER);
 		RenderBar(x, y + 16, Width, Height, (float)Time);
 	}
 	glColor3f(1.f, 1.f, 1.f);

@@ -2325,7 +2325,7 @@ void MoveMainScene()
 	if (iCurrentHour > iLastSentHour && iCurrentHour > 0)
 	{
 		char szMessage[128];
-		sprintf(szMessage, "Você está jogando a %d horas. Por favor, tome um descanso!", iCurrentHour);
+		sprintf_s(szMessage, GlobalText[2036], iCurrentHour);
 		g_pChatListBox->AddText("", szMessage, SEASON3B::TYPE_UNION_MESSAGE);
 
 		iLastSentHour = iCurrentHour;
