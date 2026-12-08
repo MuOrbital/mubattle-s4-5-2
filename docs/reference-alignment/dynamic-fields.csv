@@ -1,0 +1,546 @@
+﻿目标文件,行,轮盘或活动,槽,本版物品或事件,原值,核验后,同端来源/保留原因,处置,UTF8,参考GBK,当前12盘可达
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,157,1,1,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,158,1,2,0/27,杀戮之剑,杀戮之剑,MuOnline/Data/lang/kor/item(Kor).txt L71,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,159,1,3,0/28,双子之剑,双子之剑,MuOnline/Data/lang/kor/item(Kor).txt L72,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,160,1,4,2/17,独裁权杖,独裁权杖,MuOnline/Data/lang/kor/item(Kor).txt L211,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,161,1,5,4/23,神羽之弓,神羽之弓,MuOnline/Data/lang/kor/item(Kor).txt L331,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,162,1,6,5/30,致命魔杖,致命魔杖,MuOnline/Data/lang/kor/item(Kor).txt L398,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,163,1,7,5/31,魔狱之杖,魔狱之杖,MuOnline/Data/lang/kor/item(Kor).txt L399,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,164,1,8,5/32,圣灵之杖,圣灵之杖,MuOnline/Data/lang/kor/item(Kor).txt L400,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,165,1,9,6/18,火蛇之盾,火蛇之盾,MuOnline/Data/lang/kor/item(Kor).txt L478,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,166,1,10,6/20,亡魂之盾,亡魂之盾,MuOnline/Data/lang/kor/item(Kor).txt L480,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,167,1,11,5/32,圣灵之杖,圣灵之杖,MuOnline/Data/lang/kor/item(Kor).txt L400,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,168,1,12,6/18,火蛇之盾,火蛇之盾,MuOnline/Data/lang/kor/item(Kor).txt L478,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,172,2,1,7/45,泰坦之盔,泰坦之盔,MuOnline/Data/lang/kor/item(Kor).txt L593,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,173,2,2,7/46,勇气之盔,勇气之盔,MuOnline/Data/lang/kor/item(Kor).txt L594,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,174,2,3,7/49,恐惧之盔,恐惧之盔,MuOnline/Data/lang/kor/item(Kor).txt L595,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,175,2,4,7/50,灵光之盔,灵光之盔,MuOnline/Data/lang/kor/item(Kor).txt L596,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,176,2,5,7/51,霸王之盔,霸王之盔,MuOnline/Data/lang/kor/item(Kor).txt L597,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,177,2,6,7/52,冥王之盔,冥王之盔,MuOnline/Data/lang/kor/item(Kor).txt L598,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,178,2,7,7/53,女妖之盔,女妖之盔,MuOnline/Data/lang/kor/item(Kor).txt L600,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,179,2,8,7/46,勇气之盔,勇气之盔,MuOnline/Data/lang/kor/item(Kor).txt L594,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,180,2,9,7/50,灵光之盔,灵光之盔,MuOnline/Data/lang/kor/item(Kor).txt L596,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,181,2,10,7/51,霸王之盔,霸王之盔,MuOnline/Data/lang/kor/item(Kor).txt L597,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,182,2,11,7/52,冥王之盔,冥王之盔,MuOnline/Data/lang/kor/item(Kor).txt L598,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,183,2,12,7/53,女妖之盔,女妖之盔,MuOnline/Data/lang/kor/item(Kor).txt L600,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,187,3,1,8/45,泰坦之铠,泰坦之铠,MuOnline/Data/lang/kor/item(Kor).txt L766,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,188,3,2,8/46,勇气之铠,勇气之铠,MuOnline/Data/lang/kor/item(Kor).txt L767,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,189,3,3,8/47,巨石之铠,巨石之铠,MuOnline/Data/lang/kor/item(Kor).txt L768,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,190,3,4,8/48,破灭之铠,破灭之铠,MuOnline/Data/lang/kor/item(Kor).txt L769,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,191,3,5,8/49,恐惧之铠,恐惧之铠,MuOnline/Data/lang/kor/item(Kor).txt L770,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,192,3,6,8/50,灵光之铠,灵光之铠,MuOnline/Data/lang/kor/item(Kor).txt L771,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,193,3,7,8/51,霸王之铠,霸王之铠,MuOnline/Data/lang/kor/item(Kor).txt L772,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,194,3,8,8/52,冥王之铠,冥王之铠,MuOnline/Data/lang/kor/item(Kor).txt L773,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,195,3,9,8/53,女妖之铠,女妖之铠,MuOnline/Data/lang/kor/item(Kor).txt L775,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,196,3,10,8/48,破灭之铠,破灭之铠,MuOnline/Data/lang/kor/item(Kor).txt L769,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,197,3,11,8/50,灵光之铠,灵光之铠,MuOnline/Data/lang/kor/item(Kor).txt L771,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,198,3,12,8/53,女妖之铠,女妖之铠,MuOnline/Data/lang/kor/item(Kor).txt L775,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,202,4,1,9/45,泰坦之护腿,泰坦之护腿,MuOnline/Data/lang/kor/item(Kor).txt L953,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,203,4,2,9/46,勇气之护腿,勇气之护腿,MuOnline/Data/lang/kor/item(Kor).txt L954,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,204,4,3,9/47,巨石之护腿,巨石之护腿,MuOnline/Data/lang/kor/item(Kor).txt L955,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,205,4,4,9/48,破灭之护腿,破灭之护腿,MuOnline/Data/lang/kor/item(Kor).txt L956,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,206,4,5,9/49,恐惧之护腿,恐惧之护腿,MuOnline/Data/lang/kor/item(Kor).txt L957,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,207,4,6,9/50,灵光之护腿,灵光之护腿,MuOnline/Data/lang/kor/item(Kor).txt L958,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,208,4,7,9/51,霸王之护腿,霸王之护腿,MuOnline/Data/lang/kor/item(Kor).txt L959,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,209,4,8,9/52,冥王之护腿,冥王之护腿,MuOnline/Data/lang/kor/item(Kor).txt L960,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,210,4,9,9/53,女妖之护腿,女妖之护腿,MuOnline/Data/lang/kor/item(Kor).txt L962,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,211,4,10,9/48,破灭之护腿,破灭之护腿,MuOnline/Data/lang/kor/item(Kor).txt L956,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,212,4,11,9/50,灵光之护腿,灵光之护腿,MuOnline/Data/lang/kor/item(Kor).txt L958,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,213,4,12,9/53,女妖之护腿,女妖之护腿,MuOnline/Data/lang/kor/item(Kor).txt L962,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,217,5,1,10/45,泰坦之护手,泰坦之护手,MuOnline/Data/lang/kor/item(Kor).txt L1139,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,218,5,2,10/46,勇气之护手,勇气之护手,MuOnline/Data/lang/kor/item(Kor).txt L1140,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,219,5,3,10/47,巨石之护手,巨石之护手,MuOnline/Data/lang/kor/item(Kor).txt L1141,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,220,5,4,10/48,破灭之护手,破灭之护手,MuOnline/Data/lang/kor/item(Kor).txt L1142,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,221,5,5,10/49,恐惧之护手,恐惧之护手,MuOnline/Data/lang/kor/item(Kor).txt L1143,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,222,5,6,10/50,灵光之护手,灵光之护手,MuOnline/Data/lang/kor/item(Kor).txt L1144,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,223,5,7,10/51,霸王之护手,霸王之护手,MuOnline/Data/lang/kor/item(Kor).txt L1145,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,224,5,8,10/52,冥王之护手,冥王之护手,MuOnline/Data/lang/kor/item(Kor).txt L1146,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,225,5,9,10/53,女妖之护手,女妖之护手,MuOnline/Data/lang/kor/item(Kor).txt L1148,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,226,5,10,10/48,破灭之护手,破灭之护手,MuOnline/Data/lang/kor/item(Kor).txt L1142,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,227,5,11,10/50,灵光之护手,灵光之护手,MuOnline/Data/lang/kor/item(Kor).txt L1144,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,228,5,12,10/53,女妖之护手,女妖之护手,MuOnline/Data/lang/kor/item(Kor).txt L1148,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,232,6,1,11/45,泰坦之靴,泰坦之靴,MuOnline/Data/lang/kor/item(Kor).txt L1312,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,233,6,2,11/46,勇气之靴,勇气之靴,MuOnline/Data/lang/kor/item(Kor).txt L1313,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,234,6,3,11/47,巨石之靴,巨石之靴,MuOnline/Data/lang/kor/item(Kor).txt L1314,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,235,6,4,11/48,破灭之靴,破灭之靴,MuOnline/Data/lang/kor/item(Kor).txt L1315,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,236,6,5,11/49,恐惧之靴,恐惧之靴,MuOnline/Data/lang/kor/item(Kor).txt L1316,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,237,6,6,11/50,灵光之靴,灵光之靴,MuOnline/Data/lang/kor/item(Kor).txt L1317,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,238,6,7,11/51,霸王之靴,霸王之靴,MuOnline/Data/lang/kor/item(Kor).txt L1318,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,239,6,8,11/52,冥王之靴,冥王之靴,MuOnline/Data/lang/kor/item(Kor).txt L1319,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,240,6,9,11/53,女妖之靴,女妖之靴,MuOnline/Data/lang/kor/item(Kor).txt L1321,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,241,6,10,11/48,破灭之靴,破灭之靴,MuOnline/Data/lang/kor/item(Kor).txt L1315,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,242,6,11,11/50,灵光之靴,灵光之靴,MuOnline/Data/lang/kor/item(Kor).txt L1317,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,243,6,12,11/53,女妖之靴,女妖之靴,MuOnline/Data/lang/kor/item(Kor).txt L1321,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,247,7,1,13/8,冰之指环,冰之指环,MuOnline/Data/lang/kor/item(Kor).txt L1461,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,248,7,2,13/9,毒之指环,毒之指环,MuOnline/Data/lang/kor/item(Kor).txt L1462,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,249,7,3,13/21,火之指环,火之指环,MuOnline/Data/lang/kor/item(Kor).txt L1474,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,250,7,4,13/22,地之指环,地之指环,MuOnline/Data/lang/kor/item(Kor).txt L1475,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,251,7,5,13/23,风之指环,风之指环,MuOnline/Data/lang/kor/item(Kor).txt L1476,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,252,7,6,13/24,魔之指环,魔之指环,MuOnline/Data/lang/kor/item(Kor).txt L1477,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,253,7,7,13/12,雷之项链,雷之项链,MuOnline/Data/lang/kor/item(Kor).txt L1465,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,254,7,8,13/13,火之项链,火之项链,MuOnline/Data/lang/kor/item(Kor).txt L1466,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,255,7,9,13/25,冰之项链,冰之项链,MuOnline/Data/lang/kor/item(Kor).txt L1478,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,256,7,10,13/26,风之项链,风之项链,MuOnline/Data/lang/kor/item(Kor).txt L1479,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,257,7,11,13/27,水之项链,水之项链,MuOnline/Data/lang/kor/item(Kor).txt L1480,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,258,7,12,13/28,紫晶项链,紫晶项链,MuOnline/Data/lang/kor/item(Kor).txt L1481,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,261,8,1,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,262,8,2,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,263,8,3,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,264,8,4,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,265,8,5,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,266,8,6,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,267,8,7,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,268,8,8,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,269,8,9,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,270,8,10,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,271,8,11,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,272,8,12,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,275,9,1,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,276,9,2,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,277,9,3,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,278,9,4,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,279,9,5,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,280,9,6,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,281,9,7,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,282,9,8,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,283,9,9,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,284,9,10,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,285,9,11,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,286,9,12,0/26,虚伪之剑,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,289,10,1,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,290,10,2,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,291,10,3,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,292,10,4,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,293,10,5,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,294,10,6,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,295,10,7,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,296,10,8,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,297,10,9,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,298,10,10,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,299,10,11,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,300,10,12,13/37,炎狼兽之角,炎狼兽之角,MuOnline/Data/lang/kor/item(Kor).txt L1490,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,303,11,1,12/36,暴风之翼,暴风之翼,MuOnline/Data/lang/kor/item(Kor).txt L1915,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,304,11,2,12/37,时空之翼,时空之翼,MuOnline/Data/lang/kor/item(Kor).txt L1916,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,305,11,3,12/38,幻影之翼,幻影之翼,MuOnline/Data/lang/kor/item(Kor).txt L1917,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,306,11,4,12/39,破灭之翼,破灭之翼,MuOnline/Data/lang/kor/item(Kor).txt L1918,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,307,11,5,12/40,帝王披风,帝王披风,MuOnline/Data/lang/kor/item(Kor).txt L1919,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,308,11,6,12/43,次元之翼,次元之翼,MuOnline/Data/lang/kor/item(Kor).txt L1922,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,309,11,7,12/36,暴风之翼,暴风之翼,MuOnline/Data/lang/kor/item(Kor).txt L1915,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,310,11,8,12/37,时空之翼,时空之翼,MuOnline/Data/lang/kor/item(Kor).txt L1916,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,311,11,9,12/38,幻影之翼,幻影之翼,MuOnline/Data/lang/kor/item(Kor).txt L1917,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,312,11,10,12/39,破灭之翼,破灭之翼,MuOnline/Data/lang/kor/item(Kor).txt L1918,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,313,11,11,12/40,帝王披风,帝王披风,MuOnline/Data/lang/kor/item(Kor).txt L1919,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,314,11,12,12/43,次元之翼,次元之翼,MuOnline/Data/lang/kor/item(Kor).txt L1922,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,319,12,1,0/22,龙骨巨晶剑,龙骨巨晶剑,MuOnline/Data/lang/kor/item(Kor).txt L66,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,320,12,2,0/23,傲天魔剑,傲天魔剑,MuOnline/Data/lang/kor/item(Kor).txt L67,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,321,12,3,2/14,圣尊天使权杖,圣尊天使权杖,MuOnline/Data/lang/kor/item(Kor).txt L208,相同,18,12,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,322,12,4,4/21,紫焰之弓,紫焰之弓,MuOnline/Data/lang/kor/item(Kor).txt L329,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,323,12,5,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,324,12,6,5/12,死神之杖,死神之杖,MuOnline/Data/lang/kor/item(Kor).txt L386,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,325,12,7,5/12,死神之杖,死神之杖,MuOnline/Data/lang/kor/item(Kor).txt L386,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,326,12,8,0/22,龙骨巨晶剑,龙骨巨晶剑,MuOnline/Data/lang/kor/item(Kor).txt L66,相同,15,10,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,327,12,9,2/14,圣尊天使权杖,圣尊天使权杖,MuOnline/Data/lang/kor/item(Kor).txt L208,相同,18,12,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,328,12,10,4/21,紫焰之弓,紫焰之弓,MuOnline/Data/lang/kor/item(Kor).txt L329,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,329,12,11,5/12,死神之杖,死神之杖,MuOnline/Data/lang/kor/item(Kor).txt L386,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,330,12,12,5/12,死神之杖,死神之杖,MuOnline/Data/lang/kor/item(Kor).txt L386,相同,12,8,是
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,333,13,1,7/30,法魂玄灵之盔,法魂玄灵之盔,MuOnline/Data/lang/kor/item(Kor).txt L578,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,334,13,2,8/30,法魂玄灵之铠,法魂玄灵之铠,MuOnline/Data/lang/kor/item(Kor).txt L751,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,335,13,3,9/30,法魂玄灵护腿,法魂玄灵护腿,MuOnline/Data/lang/kor/item(Kor).txt L938,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,336,13,4,10/30,法魂玄灵护手,法魂玄灵护手,MuOnline/Data/lang/kor/item(Kor).txt L1124,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,337,13,5,11/30,法魂玄灵之靴,法魂玄灵之靴,MuOnline/Data/lang/kor/item(Kor).txt L1297,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,338,13,6,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,339,13,7,7/30,法魂玄灵之盔,法魂玄灵之盔,MuOnline/Data/lang/kor/item(Kor).txt L578,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,340,13,8,8/30,法魂玄灵之铠,法魂玄灵之铠,MuOnline/Data/lang/kor/item(Kor).txt L751,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,341,13,9,9/30,法魂玄灵护腿,法魂玄灵护腿,MuOnline/Data/lang/kor/item(Kor).txt L938,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,342,13,10,10/30,法魂玄灵护手,法魂玄灵护手,MuOnline/Data/lang/kor/item(Kor).txt L1124,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,343,13,11,11/30,法魂玄灵之靴,法魂玄灵之靴,MuOnline/Data/lang/kor/item(Kor).txt L1297,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,344,13,12,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,347,14,1,7/29,暗黑斗神之盔,暗黑斗神之盔,MuOnline/Data/lang/kor/item(Kor).txt L577,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,348,14,2,8/29,暗黑斗神之铠,暗黑斗神之铠,MuOnline/Data/lang/kor/item(Kor).txt L750,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,349,14,3,9/29,暗黑斗神护腿,暗黑斗神护腿,MuOnline/Data/lang/kor/item(Kor).txt L937,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,350,14,4,10/29,暗黑斗神护手,暗黑斗神护手,MuOnline/Data/lang/kor/item(Kor).txt L1123,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,351,14,5,11/29,暗黑斗神之靴,暗黑斗神之靴,MuOnline/Data/lang/kor/item(Kor).txt L1296,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,352,14,6,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,353,14,7,7/29,暗黑斗神之盔,暗黑斗神之盔,MuOnline/Data/lang/kor/item(Kor).txt L577,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,354,14,8,8/29,暗黑斗神之铠,暗黑斗神之铠,MuOnline/Data/lang/kor/item(Kor).txt L750,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,355,14,9,9/29,暗黑斗神护腿,暗黑斗神护腿,MuOnline/Data/lang/kor/item(Kor).txt L937,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,356,14,10,10/29,暗黑斗神护手,暗黑斗神护手,MuOnline/Data/lang/kor/item(Kor).txt L1123,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,357,14,11,11/29,暗黑斗神之靴,暗黑斗神之靴,MuOnline/Data/lang/kor/item(Kor).txt L1296,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,358,14,12,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,361,15,1,7/33,宙斯之盔,宙斯之盔,MuOnline/Data/lang/kor/item(Kor).txt L581,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,362,15,2,8/33,宙斯之铠,宙斯之铠,MuOnline/Data/lang/kor/item(Kor).txt L754,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,363,15,3,9/33,宙斯护腿,宙斯护腿,MuOnline/Data/lang/kor/item(Kor).txt L941,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,364,15,4,10/33,宙斯护手,宙斯护手,MuOnline/Data/lang/kor/item(Kor).txt L1127,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,365,15,5,11/33,宙斯之靴,宙斯之靴,MuOnline/Data/lang/kor/item(Kor).txt L1300,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,366,15,6,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,367,15,7,7/33,宙斯之盔,宙斯之盔,MuOnline/Data/lang/kor/item(Kor).txt L581,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,368,15,8,8/33,宙斯之铠,宙斯之铠,MuOnline/Data/lang/kor/item(Kor).txt L754,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,369,15,9,9/33,宙斯护腿,宙斯护腿,MuOnline/Data/lang/kor/item(Kor).txt L941,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,370,15,10,10/33,宙斯护手,宙斯护手,MuOnline/Data/lang/kor/item(Kor).txt L1127,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,371,15,11,11/33,宙斯之靴,宙斯之靴,MuOnline/Data/lang/kor/item(Kor).txt L1300,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,372,15,12,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,375,16,1,7/31,紫灵之盔,紫灵之盔,MuOnline/Data/lang/kor/item(Kor).txt L579,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,376,16,2,8/31,紫灵之铠,紫灵之铠,MuOnline/Data/lang/kor/item(Kor).txt L752,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,377,16,3,9/31,紫灵护腿,紫灵护腿,MuOnline/Data/lang/kor/item(Kor).txt L939,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,378,16,4,10/31,紫灵护手,紫灵护手,MuOnline/Data/lang/kor/item(Kor).txt L1125,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,379,16,5,11/31,紫灵之靴,紫灵之靴,MuOnline/Data/lang/kor/item(Kor).txt L1298,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,380,16,6,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,381,16,7,7/31,紫灵之盔,紫灵之盔,MuOnline/Data/lang/kor/item(Kor).txt L579,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,382,16,8,8/31,紫灵之铠,紫灵之铠,MuOnline/Data/lang/kor/item(Kor).txt L752,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,383,16,9,9/31,紫灵护腿,紫灵护腿,MuOnline/Data/lang/kor/item(Kor).txt L939,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,384,16,10,10/31,紫灵护手,紫灵护手,MuOnline/Data/lang/kor/item(Kor).txt L1125,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,385,16,11,11/31,紫灵之靴,紫灵之靴,MuOnline/Data/lang/kor/item(Kor).txt L1298,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,386,16,12,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,389,17,1,7/43,风影之盔,风影之盔,MuOnline/Data/lang/kor/item(Kor).txt L591,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,390,17,2,8/43,风影之铠,风影之铠,MuOnline/Data/lang/kor/item(Kor).txt L764,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,391,17,3,9/43,风影护腿,风影护腿,MuOnline/Data/lang/kor/item(Kor).txt L951,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,392,17,4,10/43,风影护手,风影护手,MuOnline/Data/lang/kor/item(Kor).txt L1137,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,393,17,5,11/43,风影之靴,风影之靴,MuOnline/Data/lang/kor/item(Kor).txt L1310,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,394,17,6,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,395,17,7,7/43,风影之盔,风影之盔,MuOnline/Data/lang/kor/item(Kor).txt L591,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,396,17,8,8/43,风影之铠,风影之铠,MuOnline/Data/lang/kor/item(Kor).txt L764,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,397,17,9,9/43,风影护腿,风影护腿,MuOnline/Data/lang/kor/item(Kor).txt L951,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,398,17,10,10/43,风影护手,风影护手,MuOnline/Data/lang/kor/item(Kor).txt L1137,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,399,17,11,11/43,风影之靴,风影之靴,MuOnline/Data/lang/kor/item(Kor).txt L1310,相同,12,8,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,400,17,12,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,403,18,1,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,404,18,2,8/32,天魔斗神之铠,天魔斗神之铠,MuOnline/Data/lang/kor/item(Kor).txt L753,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,405,18,3,9/32,天魔斗神护腿,天魔斗神护腿,MuOnline/Data/lang/kor/item(Kor).txt L940,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,406,18,4,10/32,天魔斗神护手,天魔斗神护手,MuOnline/Data/lang/kor/item(Kor).txt L1126,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,407,18,5,11/32,天魔斗神之靴,天魔斗神之靴,MuOnline/Data/lang/kor/item(Kor).txt L1299,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,408,18,6,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,409,18,7,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,410,18,8,8/32,天魔斗神之铠,天魔斗神之铠,MuOnline/Data/lang/kor/item(Kor).txt L753,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,411,18,9,9/32,天魔斗神护腿,天魔斗神护腿,MuOnline/Data/lang/kor/item(Kor).txt L940,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,412,18,10,10/32,天魔斗神护手,天魔斗神护手,MuOnline/Data/lang/kor/item(Kor).txt L1126,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,413,18,11,11/32,天魔斗神之靴,天魔斗神之靴,MuOnline/Data/lang/kor/item(Kor).txt L1299,相同,18,12,预置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,414,18,12,14/57,紫色玛雅宝箱,紫色玛雅宝箱,MuOnline/Data/lang/kor/item(Kor).txt L1702,相同,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,7,1,1,0/26,Flameberge,虚伪之剑,MuEx/Data/Local/item.bmd #27 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,8,1,2,0/27,Sword Breaker,杀戮之剑,MuEx/Data/Local/item.bmd #28 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,9,1,3,0/28,Rune Bastard Sword,双子之剑,MuEx/Data/Local/item.bmd #29 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,10,1,4,2/17,Absolute Scepter,独裁权杖,MuEx/Data/Local/item.bmd #157 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,11,1,5,4/23,Dark Stinger,神羽之弓,MuEx/Data/Local/item.bmd #261 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,12,1,6,5/30,Deadly Staff,致命魔杖,MuEx/Data/Local/item.bmd #319 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,13,1,7,5/31,Inberial Staff,魔狱之杖,MuEx/Data/Local/item.bmd #320 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,14,1,8,5/32,Merlin Staff,圣灵之杖,MuEx/Data/Local/item.bmd #321 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,15,1,9,6/18,Salamander Shield,火蛇之盾,MuEx/Data/Local/item.bmd #390 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,16,1,10,6/20,Guardian Shield,亡魂之盾,MuEx/Data/Local/item.bmd #392 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,17,1,11,5/32,Merlin Staff,圣灵之杖,MuEx/Data/Local/item.bmd #321 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,18,1,12,6/18,Salamander Shield,火蛇之盾,MuEx/Data/Local/item.bmd #390 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,21,2,1,7/45,Titan Helm,泰坦之盔,MuEx/Data/Local/item.bmd #489 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,22,2,2,7/46,Brave Helm,勇气之盔,MuEx/Data/Local/item.bmd #490 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,23,2,3,7/49,Seraphim Helm,恐惧之盔,MuEx/Data/Local/item.bmd #491 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,24,2,4,7/50,Divine Helm,灵光之盔,MuEx/Data/Local/item.bmd #492 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,25,2,5,7/51,Royal Helm,霸王之盔,MuEx/Data/Local/item.bmd #493 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,26,2,6,7/52,Hades Helm,冥王之盔,MuEx/Data/Local/item.bmd #494 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,27,2,7,7/53,Queen Helm,女妖之盔,MuEx/Data/Local/item.bmd #495 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,28,2,8,7/46,Brave Helm,勇气之盔,MuEx/Data/Local/item.bmd #490 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,29,2,9,7/50,Divine Helm,灵光之盔,MuEx/Data/Local/item.bmd #492 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,30,2,10,7/51,Royal Helm,霸王之盔,MuEx/Data/Local/item.bmd #493 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,31,2,11,7/52,Hades Helm,冥王之盔,MuEx/Data/Local/item.bmd #494 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,32,2,12,7/53,Queen Helm,女妖之盔,MuEx/Data/Local/item.bmd #495 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,35,3,1,8/45,Titan Armor,泰坦之铠,MuEx/Data/Local/item.bmd #644 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,36,3,2,8/46,Brave Armor,勇气之铠,MuEx/Data/Local/item.bmd #645 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,37,3,3,8/47,Phantom Armor,巨石之铠,MuEx/Data/Local/item.bmd #646 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,38,3,4,8/48,Destroy Armor,破灭之铠,MuEx/Data/Local/item.bmd #647 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,39,3,5,8/49,Seraphim Armor,恐惧之铠,MuEx/Data/Local/item.bmd #648 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,40,3,6,8/50,Divine Armor,灵光之铠,MuEx/Data/Local/item.bmd #649 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,41,3,7,8/51,Royal Armor,霸王之铠,MuEx/Data/Local/item.bmd #650 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,42,3,8,8/52,Hades Armor,冥王之铠,MuEx/Data/Local/item.bmd #651 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,43,3,9,8/53,Queen Armor,女妖之铠,MuEx/Data/Local/item.bmd #652 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,44,3,10,8/48,Destroy Armor,破灭之铠,MuEx/Data/Local/item.bmd #647 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,45,3,11,8/50,Divine Armor,灵光之铠,MuEx/Data/Local/item.bmd #649 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,46,3,12,8/53,Queen Armor,女妖之铠,MuEx/Data/Local/item.bmd #652 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,49,4,1,9/45,Titan Pants,泰坦之护腿,MuEx/Data/Local/item.bmd #816 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,50,4,2,9/46,Brave Pants,勇气之护腿,MuEx/Data/Local/item.bmd #817 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,51,4,3,9/47,Phantom Pants,巨石之护腿,MuEx/Data/Local/item.bmd #818 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,52,4,4,9/48,Destroy Pants,破灭之护腿,MuEx/Data/Local/item.bmd #819 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,53,4,5,9/49,Seraphim Pants,恐惧之护腿,MuEx/Data/Local/item.bmd #820 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,54,4,6,9/50,Divine Pants,灵光之护腿,MuEx/Data/Local/item.bmd #821 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,55,4,7,9/51,Royal Pants,霸王之护腿,MuEx/Data/Local/item.bmd #822 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,56,4,8,9/52,Hades Pants,冥王之护腿,MuEx/Data/Local/item.bmd #823 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,57,4,9,9/53,Queen Pants,女妖之护腿,MuEx/Data/Local/item.bmd #824 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,58,4,10,9/48,Destroy Pants,破灭之护腿,MuEx/Data/Local/item.bmd #819 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,59,4,11,9/50,Divine Pants,灵光之护腿,MuEx/Data/Local/item.bmd #821 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,60,4,12,9/53,Queen Pants,女妖之护腿,MuEx/Data/Local/item.bmd #824 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,63,5,1,10/45,Titan Gloves,泰坦之护手,MuEx/Data/Local/item.bmd #988 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,64,5,2,10/46,Brave Gloves,勇气之护手,MuEx/Data/Local/item.bmd #989 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,65,5,3,10/47,Phantom Gloves,巨石之护手,MuEx/Data/Local/item.bmd #990 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,66,5,4,10/48,Destroy Gloves,破灭之护手,MuEx/Data/Local/item.bmd #991 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,67,5,5,10/49,Seraphim Gloves,恐惧之护手,MuEx/Data/Local/item.bmd #992 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,68,5,6,10/50,Divine Gloves,灵光之护手,MuEx/Data/Local/item.bmd #993 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,69,5,7,10/51,Royal Gloves,霸王之护手,MuEx/Data/Local/item.bmd #994 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,70,5,8,10/52,Hades Gloves,冥王之护手,MuEx/Data/Local/item.bmd #995 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,71,5,9,10/53,Queen Gloves,女妖之护手,MuEx/Data/Local/item.bmd #996 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,72,5,10,10/48,Destroy Gloves,破灭之护手,MuEx/Data/Local/item.bmd #991 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,73,5,11,10/50,Divine Gloves,灵光之护手,MuEx/Data/Local/item.bmd #993 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,74,5,12,10/53,Queen Gloves,女妖之护手,MuEx/Data/Local/item.bmd #996 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,77,6,1,11/45,Titan Boots,泰坦之靴,MuEx/Data/Local/item.bmd #1139 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,78,6,2,11/46,Brave Boots,勇气之靴,MuEx/Data/Local/item.bmd #1140 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,79,6,3,11/47,Phantom Boots,巨石之靴,MuEx/Data/Local/item.bmd #1141 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,80,6,4,11/48,Destroy Boots,破灭之靴,MuEx/Data/Local/item.bmd #1142 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,81,6,5,11/49,Seraphim Boots,恐惧之靴,MuEx/Data/Local/item.bmd #1143 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,82,6,6,11/50,Divine Boots,灵光之靴,MuEx/Data/Local/item.bmd #1144 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,83,6,7,11/51,Royal Boots,霸王之靴,MuEx/Data/Local/item.bmd #1145 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,84,6,8,11/52,Hades Boots,冥王之靴,MuEx/Data/Local/item.bmd #1146 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,85,6,9,11/53,Queen Boots,女妖之靴,MuEx/Data/Local/item.bmd #1147 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,86,6,10,11/48,Destroy Boots,破灭之靴,MuEx/Data/Local/item.bmd #1142 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,87,6,11,11/50,Divine Boots,灵光之靴,MuEx/Data/Local/item.bmd #1144 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,88,6,12,11/53,Queen Boots,女妖之靴,MuEx/Data/Local/item.bmd #1147 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,91,7,1,13/8,Ring of Ice,冰之指环,MuEx/Data/Local/item.bmd #1436 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,92,7,2,13/9,Ring of Poison,毒之指环,MuEx/Data/Local/item.bmd #1437 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,93,7,3,13/21,Ring of Fire,火之指环,MuEx/Data/Local/item.bmd #1449 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,94,7,4,13/22,Ring of Earth,地之指环,MuEx/Data/Local/item.bmd #1450 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,95,7,5,13/23,Ring of Wind,风之指环,MuEx/Data/Local/item.bmd #1451 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,96,7,6,13/24,Ring of Magic,魔之指环,MuEx/Data/Local/item.bmd #1452 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,97,7,7,13/12,Pendant of Lighting,雷之项链,MuEx/Data/Local/item.bmd #1440 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,98,7,8,13/13,Pendant of Lighting,火之项链,MuEx/Data/Local/item.bmd #1441 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,99,7,9,13/25,Pendant of Ice,冰之项链,MuEx/Data/Local/item.bmd #1453 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,100,7,10,13/26,Pendant of Wind,风之项链,MuEx/Data/Local/item.bmd #1454 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,101,7,11,13/27,Pendant of Water,水之项链,MuEx/Data/Local/item.bmd #1455 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,102,7,12,13/28,Pendant of Ability,紫晶项链,MuEx/Data/Local/item.bmd #1456 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,105,8,1,0/104,Sword Archangel,Sword Archangel,本版客户端预览0/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,15,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,106,8,2,2/104,Scepter Archangel,Scepter Archangel,本版客户端预览2/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,17,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,107,8,3,4/104,Bow Archangel,Bow Archangel,本版客户端预览4/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,13,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,108,8,4,5/104,Staff Archangel,Staff Archangel,本版客户端预览5/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,15,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,109,8,5,6/104,Shield Archangel,Shield Archangel,本版客户端预览6/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,16,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,110,8,6,12/140,Pack 100 Harmonys,Pack 100 Harmonys,本版客户端预览12/140，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,17,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,111,8,7,0/104,Sword Archangel,Sword Archangel,本版客户端预览0/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,15,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,112,8,8,2/104,Scepter Archangel,Scepter Archangel,本版客户端预览2/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,17,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,113,8,9,4/104,Bow Archangel,Bow Archangel,本版客户端预览4/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,13,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,114,8,10,5/104,Staff Archangel,Staff Archangel,本版客户端预览5/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,15,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,115,8,11,6/104,Shield Archangel,Shield Archangel,本版客户端预览6/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,16,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,116,8,12,12/140,Pack 100 Harmonys,Pack 100 Harmonys,本版客户端预览12/140，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,17,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,119,9,1,7/104,Helm Archangel [M],Helm Archangel [M],本版客户端预览7/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,18,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,120,9,2,8/104,Armor Archangel [M],Armor Archangel [M],本版客户端预览8/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,19,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,121,9,3,9/104,Pants Archangel [M],Pants Archangel [M],本版客户端预览9/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,19,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,122,9,4,10/104,Gloves Archangel [M],Gloves Archangel [M],本版客户端预览10/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,20,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,123,9,5,11/104,Boots Archangel [M],Boots Archangel [M],本版客户端预览11/104，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,19,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,124,9,6,12/140,Pack 100 Harmonys,Pack 100 Harmonys,本版客户端预览12/140，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,17,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,125,9,7,7/105,Helm Archangel [F],Helm Archangel [F],本版客户端预览7/105，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,18,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,126,9,8,8/105,Armor Archangel [F],Armor Archangel [F],本版客户端预览8/105，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,19,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,127,9,9,9/105,Pants Archangel [F],Pants Archangel [F],本版客户端预览9/105，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,19,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,128,9,10,10/105,Gloves Archangel [F],Gloves Archangel [F],本版客户端预览10/105，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,20,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,129,9,11,11/105,Boots Archangel [F],Boots Archangel [F],本版客户端预览11/105，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,19,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,130,9,12,12/140,Pack 100 Harmonys,Pack 100 Harmonys,本版客户端预览12/140，服务端同盘同槽0/26，须取得一致的奖池定义。,配置分歧,17,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,133,10,1,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,134,10,2,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,135,10,3,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,136,10,4,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,137,10,5,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,138,10,6,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,139,10,7,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,140,10,8,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,141,10,9,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,142,10,10,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,143,10,11,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,144,10,12,13/37,Horn of Fenrir,炎狼兽之角,MuEx/Data/Local/item.bmd #1465 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,147,11,1,12/36,Wing of Storm,暴风之翼,MuEx/Data/Local/item.bmd #1297 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,148,11,2,12/37,Wing of Eternal,时空之翼,MuEx/Data/Local/item.bmd #1298 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,149,11,3,12/38,Wing of Illusion,幻影之翼,MuEx/Data/Local/item.bmd #1299 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,150,11,4,12/39,Wing of Ruim,破灭之翼,MuEx/Data/Local/item.bmd #1300 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,151,11,5,12/40,Cape of Emperor,帝王披风,MuEx/Data/Local/item.bmd #1301 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,152,11,6,12/43,Wing of Dimension,次元之翼,MuEx/Data/Local/item.bmd #1304 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,153,11,7,12/36,Wing of Storm,暴风之翼,MuEx/Data/Local/item.bmd #1297 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,154,11,8,12/37,Wing of Eternal,时空之翼,MuEx/Data/Local/item.bmd #1298 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,155,11,9,12/38,Wing of Illusion,幻影之翼,MuEx/Data/Local/item.bmd #1299 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,156,11,10,12/39,Wing of Ruim,破灭之翼,MuEx/Data/Local/item.bmd #1300 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,157,11,11,12/40,Cape of Emperor,帝王披风,MuEx/Data/Local/item.bmd #1301 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,158,11,12,12/43,Wing of Dimension,次元之翼,MuEx/Data/Local/item.bmd #1304 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,162,12,1,0/22,Bone Blade Sword,龙骨巨晶剑,MuEx/Data/Local/item.bmd #23 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,163,12,2,0/23,Explosion Blade,傲天魔剑,MuEx/Data/Local/item.bmd #24 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,164,12,3,2/14,Soleil Sceptor,圣尊天使权杖,MuEx/Data/Local/item.bmd #154 +528,修改,18,12,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,165,12,4,4/21,Sylphd Wind Bow,紫焰之弓,MuEx/Data/Local/item.bmd #259 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,166,12,5,14/57,Box 380 Semi ,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,167,12,6,5/12,Grand Viper Staff,死神之杖,MuEx/Data/Local/item.bmd #307 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,168,12,7,5/19,Storm Blitz Stick,Storm Blitz Stick,本版客户端预览5/19，服务端同盘同槽5/12，须取得一致的奖池定义。,配置分歧,17,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,169,12,8,0/22,Bone Blade Sword,龙骨巨晶剑,MuEx/Data/Local/item.bmd #23 +528,修改,15,10,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,170,12,9,2/14,Soleil Sceptor,圣尊天使权杖,MuEx/Data/Local/item.bmd #154 +528,修改,18,12,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,171,12,10,4/21,Sylphd Wind Bow,紫焰之弓,MuEx/Data/Local/item.bmd #259 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,172,12,11,5/12,Grand Viper Staff,死神之杖,MuEx/Data/Local/item.bmd #307 +528,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,173,12,12,5/19,Storm Blitz Stick,Storm Blitz Stick,本版客户端预览5/19，服务端同盘同槽5/12，须取得一致的奖池定义。,配置分歧,17,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,176,13,1,7/30,Helm Venom Mist,法魂玄灵之盔,MuEx/Data/Local/item.bmd #476 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,177,13,2,8/30,Armor Venom Mist,法魂玄灵之铠,MuEx/Data/Local/item.bmd #629 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,178,13,3,9/30,Pants Venom Mist,法魂玄灵护腿,MuEx/Data/Local/item.bmd #801 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,179,13,4,10/30,Gloves Venom Mist,法魂玄灵护手,MuEx/Data/Local/item.bmd #973 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,180,13,5,11/30,Boots Venom Mist,法魂玄灵之靴,MuEx/Data/Local/item.bmd #1124 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,181,13,6,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,182,13,7,7/30,Helm Venom Mist,法魂玄灵之盔,MuEx/Data/Local/item.bmd #476 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,183,13,8,8/30,Armor Venom Mist,法魂玄灵之铠,MuEx/Data/Local/item.bmd #629 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,184,13,9,9/30,Pants Venom Mist,法魂玄灵护腿,MuEx/Data/Local/item.bmd #801 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,185,13,10,10/30,Gloves Venom Mist,法魂玄灵护手,MuEx/Data/Local/item.bmd #973 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,186,13,11,11/30,Boots Venom Mist,法魂玄灵之靴,MuEx/Data/Local/item.bmd #1124 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,187,13,12,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,190,14,1,7/29,Helm Dragon Knight,暗黑斗神之盔,MuEx/Data/Local/item.bmd #475 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,191,14,2,8/29,Armor Dragon Knight,暗黑斗神之铠,MuEx/Data/Local/item.bmd #628 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,192,14,3,9/29,Pants Dragon Knight,暗黑斗神护腿,MuEx/Data/Local/item.bmd #800 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,193,14,4,10/29,Gloves Dragon Knight,暗黑斗神护手,MuEx/Data/Local/item.bmd #972 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,194,14,5,11/29,Boots Dragon Knight,暗黑斗神之靴,MuEx/Data/Local/item.bmd #1123 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,195,14,6,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,196,14,7,7/29,Helm Dragon Knight,暗黑斗神之盔,MuEx/Data/Local/item.bmd #475 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,197,14,8,8/29,Armor Dragon Knight,暗黑斗神之铠,MuEx/Data/Local/item.bmd #628 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,198,14,9,9/29,Pants Dragon Knight,暗黑斗神护腿,MuEx/Data/Local/item.bmd #800 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,199,14,10,10/29,Gloves Dragon Knight,暗黑斗神护手,MuEx/Data/Local/item.bmd #972 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,200,14,11,11/29,Boots Dragon Knight,暗黑斗神之靴,MuEx/Data/Local/item.bmd #1123 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,201,14,12,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,204,15,1,7/33,Sunlight Mask,宙斯之盔,MuEx/Data/Local/item.bmd #478 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,205,15,2,8/33,Armor Sunlight,宙斯之铠,MuEx/Data/Local/item.bmd #632 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,206,15,3,9/33,Pants Sunlight,宙斯护腿,MuEx/Data/Local/item.bmd #804 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,207,15,4,10/33,Gloves Sunlight,宙斯护手,MuEx/Data/Local/item.bmd #976 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,208,15,5,11/33,Boots Sunlight,宙斯之靴,MuEx/Data/Local/item.bmd #1127 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,209,15,6,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,210,15,7,7/33,Sunlight Mask,宙斯之盔,MuEx/Data/Local/item.bmd #478 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,211,15,8,8/33,Armor Sunlight,宙斯之铠,MuEx/Data/Local/item.bmd #632 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,212,15,9,9/33,Pants Sunlight,宙斯护腿,MuEx/Data/Local/item.bmd #804 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,213,15,10,10/33,Gloves Sunlight,宙斯护手,MuEx/Data/Local/item.bmd #976 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,214,15,11,11/33,Boots Sunlight,宙斯之靴,MuEx/Data/Local/item.bmd #1127 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,215,15,12,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,218,16,1,7/31,Helm Sylphid Ray,紫灵之盔,MuEx/Data/Local/item.bmd #477 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,219,16,2,8/31,Armor Sylphid Ray,紫灵之铠,MuEx/Data/Local/item.bmd #630 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,220,16,3,9/31,Pants Sylphid Ray,紫灵护腿,MuEx/Data/Local/item.bmd #802 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,221,16,4,10/31,Gloves Sylphid Ray,紫灵护手,MuEx/Data/Local/item.bmd #974 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,222,16,5,11/31,Boots Sylphid Ray,紫灵之靴,MuEx/Data/Local/item.bmd #1125 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,223,16,6,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,224,16,7,7/31,Helm Sylphid Ray,紫灵之盔,MuEx/Data/Local/item.bmd #477 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,225,16,8,8/31,Armor Sylphid Ray,紫灵之铠,MuEx/Data/Local/item.bmd #630 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,226,16,9,9/31,Pants Sylphid Ray,紫灵护腿,MuEx/Data/Local/item.bmd #802 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,227,16,10,10/31,Gloves Sylphid Ray,紫灵护手,MuEx/Data/Local/item.bmd #974 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,228,16,11,11/31,Boots Sylphid Ray,紫灵之靴,MuEx/Data/Local/item.bmd #1125 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,229,16,12,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,232,17,1,7/43,Helm Storm Blitz,风影之盔,MuEx/Data/Local/item.bmd #487 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,233,17,2,8/43,Armor Storm Blitz,风影之铠,MuEx/Data/Local/item.bmd #642 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,234,17,3,9/43,Pants Storm Blitz,风影护腿,MuEx/Data/Local/item.bmd #814 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,235,17,4,10/43,Gloves Storm Blitz,风影护手,MuEx/Data/Local/item.bmd #986 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,236,17,5,11/43,Boots Storm Blitz,风影之靴,MuEx/Data/Local/item.bmd #1137 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,237,17,6,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,238,17,7,7/43,Helm Storm Blitz,风影之盔,MuEx/Data/Local/item.bmd #487 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,239,17,8,8/43,Armor Storm Blitz,风影之铠,MuEx/Data/Local/item.bmd #642 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,240,17,9,9/43,Pants Storm Blitz,风影护腿,MuEx/Data/Local/item.bmd #814 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,241,17,10,10/43,Gloves Storm Blitz,风影护手,MuEx/Data/Local/item.bmd #986 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,242,17,11,11/43,Boots Storm Blitz,风影之靴,MuEx/Data/Local/item.bmd #1137 +528,修改,12,8,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,243,17,12,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,246,18,1,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,247,18,2,8/32,Armor Volcano,天魔斗神之铠,MuEx/Data/Local/item.bmd #631 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,248,18,3,9/32,Pants Volcano,天魔斗神护腿,MuEx/Data/Local/item.bmd #803 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,249,18,4,10/32,Gloves Volcano,天魔斗神护手,MuEx/Data/Local/item.bmd #975 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,250,18,5,11/32,Boots Volcano,天魔斗神之靴,MuEx/Data/Local/item.bmd #1126 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,251,18,6,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,252,18,7,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,253,18,8,8/32,Armor Volcano,天魔斗神之铠,MuEx/Data/Local/item.bmd #631 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,254,18,9,9/32,Pants Volcano,天魔斗神护腿,MuEx/Data/Local/item.bmd #803 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,255,18,10,10/32,Gloves Volcano,天魔斗神护手,MuEx/Data/Local/item.bmd #975 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,256,18,11,11/32,Boots Volcano,天魔斗神之靴,MuEx/Data/Local/item.bmd #1126 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,257,18,12,14/57,Box 380 Semi,紫色玛雅宝箱,MuEx/Data/Local/item.bmd #1660 +528,修改,18,12,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,35,1,,1,血色城堡,血色城堡,MuEx/Data/Local/Text.bmd ID 56,相同,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,39,2,,2,恶魔广场,恶魔广场,MuEx/Data/Local/Text.bmd ID 39,相同,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,43,3,,3,混沌城堡,赤色要塞,MuEx/Data/Local/Text.bmd ID 57,修改,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,47,4,,4,幻影寺院,幻影寺院,MuEx/Data/Local/Text.bmd ID 2369,相同,12,8,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,51,5,,5,骷髅王入侵,骷髅王入侵,客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。,缺同端原文,15,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,55,6,,6,红龙入侵,红龙入侵,客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,59,7,,7,黄金军团入侵,黄金军团入侵,客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。,缺同端原文,18,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,63,8,,8,白巫师入侵,白巫师入侵,客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。,缺同端原文,15,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,67,9,,9,新年活动,新年活动,客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,71,10,,10,兔子入侵,兔子入侵,客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,75,11,,11,夏日活动,夏日活动,客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,79,12,,12,圣诞活动,圣诞活动,客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,83,13,,13,矿石采集,矿石采集,客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,16,窗口,1,H,活动时间,活动时间,TimerEvents.RenderText 的窗口标题、超过一天、已开启、刷新四个分支，MuEx Text无相同事件面板字段。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,17,窗口,2,H,%d 天以上,%d 天以上,TimerEvents.RenderText 的窗口标题、超过一天、已开启、刷新四个分支，MuEx Text无相同事件面板字段。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,18,窗口,3,H,活动已开启,活动已开启,TimerEvents.RenderText 的窗口标题、超过一天、已开启、刷新四个分支，MuEx Text无相同事件面板字段。,缺同端原文,15,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,19,窗口,4,H,刷新页面,刷新页面,TimerEvents.RenderText 的窗口标题、超过一天、已开启、刷新四个分支，MuEx Text无相同事件面板字段。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,10,兑换码,1,Eng,Guardião dos Brindes,Guardião dos Brindes,NPC255奖励码兑换窗口的第1项，Guardiao de Brindes.lua L381。MuEx缺同一兑换界面。,缺同端原文,21,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,11,兑换码,2,Eng,"Olá, eu sou o Guardião de Brindes!","Olá, eu sou o Guardião de Brindes!",NPC255奖励码兑换窗口的第2项，Guardiao de Brindes.lua L436。MuEx缺同一兑换界面。,缺同端原文,36,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,12,兑换码,3,Eng,Sempre que você receber um brinde,Sempre que você receber um brinde,NPC255奖励码兑换窗口的第3项，Guardiao de Brindes.lua L441。MuEx缺同一兑换界面。,缺同端原文,34,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,13,兑换码,4,Eng,"ou prêmio via código, eu os guardarei","ou prêmio via código, eu os guardarei",NPC255奖励码兑换窗口的第4项，Guardiao de Brindes.lua L442。MuEx缺同一兑换界面。,缺同端原文,39,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,14,兑换码,5,Eng,até que você possa retirá-los comigo.,até que você possa retirá-los comigo.,NPC255奖励码兑换窗口的第5项，Guardiao de Brindes.lua L443。MuEx缺同一兑换界面。,缺同端原文,40,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,15,兑换码,6,Eng,"Para retirar, basta que você me","Para retirar, basta que você me",NPC255奖励码兑换窗口的第6项，Guardiao de Brindes.lua L445。MuEx缺同一兑换界面。,缺同端原文,32,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,16,兑换码,7,Eng,informe seu Código de Acesso:,informe seu Código de Acesso:,NPC255奖励码兑换窗口的第7项，Guardiao de Brindes.lua L446。MuEx缺同一兑换界面。,缺同端原文,30,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,17,兑换码,8,Eng,Acessar Código,Acessar Código,NPC255奖励码兑换窗口的第8项，Guardiao de Brindes.lua L465。MuEx缺同一兑换界面。,缺同端原文,15,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,18,兑换码,9,Eng,Meus Brindes,Meus Brindes,NPC255奖励码兑换窗口的第9项，Guardiao de Brindes.lua L466。MuEx缺同一兑换界面。,缺同端原文,12,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,19,兑换码,11,Eng,Selecione um brinde na lista abaixo,Selecione um brinde na lista abaixo,NPC255奖励码兑换窗口的第11项，Guardiao de Brindes.lua L588。MuEx缺同一兑换界面。,缺同端原文,35,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,20,兑换码,12,Eng,Acessar,Acessar,NPC255奖励码兑换窗口的第12项，Guardiao de Brindes.lua L571。MuEx缺同一兑换界面。,缺同端原文,7,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,21,兑换码,13,Eng,Código de Acesso,Código de Acesso,NPC255奖励码兑换窗口的第13项，Guardiao de Brindes.lua L577。MuEx缺同一兑换界面。,缺同端原文,17,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,22,兑换码,14,Eng,Validade do Código,Validade do Código,NPC255奖励码兑换窗口的第14项，Guardiao de Brindes.lua L578。MuEx缺同一兑换界面。,缺同端原文,19,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,23,兑换码,15,Eng,Retirar,Retirar,NPC255奖励码兑换窗口的第15项，Guardiao de Brindes.lua L705。MuEx缺同一兑换界面。,缺同端原文,7,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,24,兑换码,16,Eng,Selecione um item na lista abaixo,Selecione um item na lista abaixo,NPC255奖励码兑换窗口的第16项，Guardiao de Brindes.lua L708。MuEx缺同一兑换界面。,缺同端原文,33,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,25,兑换码,17,Eng,Seu item foi retirado com sucesso!,Seu item foi retirado com sucesso!,NPC255奖励码兑换窗口的第17项，Guardiao de Brindes.lua L318。MuEx缺同一兑换界面。,缺同端原文,34,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,26,兑换码,18,Eng,Esse item não está mais disponível,Esse item não está mais disponível,NPC255奖励码兑换窗口的第18项，Guardiao de Brindes.lua L322。MuEx缺同一兑换界面。,缺同端原文,37,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,27,兑换码,19,Eng,Código de Acesso inválido,Código de Acesso inválido,"NPC255奖励码兑换窗口的第19项，Guardiao de Brindes.lua L759,802。MuEx缺同一兑换界面。",缺同端原文,27,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,28,兑换码,20,Eng,Nenhum item disponível para,Nenhum item disponível para,NPC255奖励码兑换窗口的第20项，Guardiao de Brindes.lua L262。MuEx缺同一兑换界面。,缺同端原文,28,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,29,兑换码,21,Eng,o código de acesso informado,o código de acesso informado,NPC255奖励码兑换窗口的第21项，Guardiao de Brindes.lua L263。MuEx缺同一兑换界面。,缺同端原文,29,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,30,兑换码,22,Eng,Não há mais itens a serem retirados,Não há mais itens a serem retirados,NPC255奖励码兑换窗口的预置字段，未见直接使用。MuEx缺同一兑换界面。,缺同端原文,37,,预置
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,31,兑换码,23,Eng,Você não possuí brindes a serem retirados,Você não possuí brindes a serem retirados,NPC255奖励码兑换窗口的第23项，Guardiao de Brindes.lua L277。MuEx缺同一兑换界面。,缺同端原文,44,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua,32,兑换码,24,Eng,Não há espaço para o item no iventário,Não há espaço para o item no iventário,NPC255奖励码兑换窗口的第24项，Guardiao de Brindes.lua L326。MuEx缺同一兑换界面。 2284在WSclient.cpp:12614与2928组成商城保管箱使用失败提示，不是此NPC兑换结果。,缺同端原文,42,,有出口
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,263,界面按钮,1,Por,幸运转盘,幸运转盘,LuckyWheel.Draw使用Por表。未见参考客户端的同一自定义转盘按钮/货币布局。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,264,界面按钮,2,Por,旋转,旋转,LuckyWheel.Draw使用Por表。未见参考客户端的同一自定义转盘按钮/货币布局。,缺同端原文,6,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,265,界面按钮,3,Por,关闭,关闭,MuEx/Data/Local/Text.bmd ID 1002,相同,6,4,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,266,界面按钮,4,Por,领奖,领奖,LuckyWheel.Draw使用Por表。未见参考客户端的同一自定义转盘按钮/货币布局。,缺同端原文,6,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,267,界面按钮,5,Por,花费：,花费：,LuckyWheel.Draw使用Por表。未见参考客户端的同一自定义转盘按钮/货币布局。,缺同端原文,9,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,268,界面按钮,6,Por,可用余额,可用余额,LuckyWheel.Draw使用Por表。未见参考客户端的同一自定义转盘按钮/货币布局。,缺同端原文,12,,是
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,27,日历,1,Eng,每日奖励,每日奖励,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,28,日历,2,Eng,记得每天领取奖励！,记得每天领取奖励！,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,27,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,29,日历,3,Eng,领取,领取,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,6,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,30,日历,4,Eng,关闭,关闭,MuEx/Data/Local/Text.bmd ID 1002,相同,6,4,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,31,日历,5,Eng,本月奖励,本月奖励,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,32,日历,6,Eng,日,日,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,3,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,33,日历,7,Eng,已领取,已领取,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,9,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,34,日历,8,Eng,已错过,已错过,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,9,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,35,日历,9,Eng,可领取！,可领取！,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,36,日历,10,Eng,今天的奖励已领取！,今天的奖励已领取！,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,27,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,37,日历,11,Eng,奖励领取成功！,奖励领取成功！,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,21,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,38,日历,12,Eng,本月奖励已领取！,本月奖励已领取！,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,24,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,39,日历,13,Eng,背包已满，请腾出空间后重试。,背包已满，请腾出空间后重试。,DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。,缺同端原文,42,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,41,月份,1,Eng,1月,1月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,4,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,41,月份,2,Eng,2月,2月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,4,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,41,月份,3,Eng,3月,3月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,4,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,41,月份,4,Eng,4月,4月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,4,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,42,月份,5,Eng,5月,5月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,4,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,42,月份,6,Eng,6月,6月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,4,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,42,月份,7,Eng,7月,7月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,4,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,42,月份,8,Eng,8月,8月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,4,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,43,月份,9,Eng,9月,9月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,4,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,43,月份,10,Eng,10月,10月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,5,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,43,月份,11,Eng,11月,11月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,5,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua,43,月份,12,Eng,12月,12月,DR_State.month选中MonthNames；MuEx未找到独立月份标签。,缺同端原文,5,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,52,市场,1,Eng,交易市场,交易市场,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,53,市场,2,Eng,关闭,关闭,MuEx/Data/Local/Text.bmd ID 1002,相同,6,4,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,54,市场,3,Eng,请选择一件物品,请选择一件物品,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,21,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,55,市场,4,Eng,购买,购买,MuEx/Data/Local/Text.bmd ID 1124,相同,6,4,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,56,市场,5,Eng,撤下,撤下,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,6,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,57,市场,6,Eng,卖家：%s,卖家：%s,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,11,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,58,市场,7,Eng,价格：%d %s,价格：%d %s,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,14,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,59,市场,8,Eng,强化等级：+%d,强化等级：+%d,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,18,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,60,市场,9,Eng,幸运：%s,幸运：%s,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,11,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,61,市场,10,Eng,技能：%s,技能：%s,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,11,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,62,市场,11,Eng,卓越：%s,卓越：%s,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,11,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,63,市场,12,Eng,你的商品，点击可撤下,你的商品，点击可撤下,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,30,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,64,市场,13,Eng,是,是,MuEx/Data/Local/Text.bmd ID 1037,相同,3,2,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,65,市场,14,Eng,否,否,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,3,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,66,市场,15,Eng,请输入价格：,请输入价格：,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,18,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,67,市场,16,Eng,货币或宝石：,货币或宝石：,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,18,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,68,市场,17,Eng,上架物品,上架物品,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,69,市场,18,Eng,撤下商品,撤下商品,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,70,市场,19,Eng,请选择支付方式：,请选择支付方式：,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,24,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,71,市场,20,Eng,货币,货币,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,6,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua,72,市场,21,Eng,宝石,宝石,Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。,缺同端原文,6,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,9,账号锁,9,通用,账号锁,账号锁,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,9,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,10,账号锁,10,通用,设置数字密码,设置数字密码,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,18,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,11,账号锁,11,通用,密码：,密码：,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,9,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,12,账号锁,12,通用,再次输入密码：,再次输入密码：,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,21,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,13,账号锁,13,通用,设置密码,设置密码,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,14,账号锁,14,通用,请输入密码,请输入密码,MuEx/Data/Local/Text.bmd ID 404,相同,15,10,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,15,账号锁,15,通用,密码：,密码：,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,9,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,16,账号锁,16,通用,解锁,解锁,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,6,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,17,账号锁,17,通用,锁定设置（测试版）,锁定设置（测试版）,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,27,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,18,账号锁,18,通用,保存,保存,MuEx/Data/Local/Text.bmd ID 8299,相同,6,4,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,19,账号锁,19,通用,按 Esc 关闭，放弃本次修改,按 Esc 关闭，放弃本次修改,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,35,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,21,账号锁,21,通用,锁定交易,锁定交易,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,22,账号锁,22,通用,锁定 NPC 和仓库,锁定 NPC 和仓库,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,20,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,23,账号锁,23,通用,锁定传送,锁定传送,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,24,账号锁,24,通用,锁定 PvP,锁定 PvP,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,10,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,25,账号锁,25,通用,锁定个人商店,锁定个人商店,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,18,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,26,账号锁,26,通用,锁定物品操作,锁定物品操作,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,18,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,27,账号锁,27,通用,锁定丢弃,锁定丢弃,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,28,账号锁,28,通用,锁定拾取,锁定拾取,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,29,账号锁,29,通用,锁定组队,锁定组队,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,12,,配置字段
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua,30,账号锁,30,通用,锁定命令,锁定命令,AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。,缺同端原文,12,,配置字段

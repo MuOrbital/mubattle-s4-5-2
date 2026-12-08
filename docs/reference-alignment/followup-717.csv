@@ -2,45 +2,45 @@
 MuServer/Data/Monster/Monster.txt,42,无同键参考,实体或模型未对应,MuOnline/Data/Monster/Monster.txt；本版 MonsterSetBase,本版红龙入侵用 42，本站另设 44 火龙王。MuOnline EventManagement.dat L18 的火龙王明确为 44，MuEx 正常 NPC 表无 42，不能据共用龙模型把两种实体合并
 MuServer/Data/Monster/Monster.txt,252,空白占位实体,缺少有效入口,MuOnline/Data/Monster/Monster.txt；本版 MonsterSetBase / 两端模型与刷新入口,空白占位实体；本版实体 252，模型及活动身份无法从同号取得可用名
 Cliente/Data/Local/Eng/NpcName_eng.txt,42,两张参考表有分歧或缺少同ID、Rate记录,实体或模型未对应,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号,本版红龙入侵用 42，本站另设 44 火龙王。MuOnline EventManagement.dat L18 的火龙王明确为 44，MuEx 正常 NPC 表无 42，不能据共用龙模型把两种实体合并
-Cliente/Data/Local/Eng/NpcName_eng.txt,204,两张参考表有分歧或缺少同ID、Rate记录,尚未完成跨号调查,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号,实际读表无 ID 204/Rate 1 的有效名称；狼像模型
-Cliente/Data/Local/Eng/NpcName_eng.txt,205,两张参考表有分歧或缺少同ID、Rate记录,尚未完成跨号调查,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号,实际读表无 ID 205/Rate 1 的有效名称；狼魂要塞对应序号祭坛模型
-Cliente/Data/Local/Eng/NpcName_eng.txt,206,两张参考表有分歧或缺少同ID、Rate记录,尚未完成跨号调查,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号,实际读表无 ID 206/Rate 1 的有效名称；狼魂要塞对应序号祭坛模型
-Cliente/Data/Local/Eng/NpcName_eng.txt,207,两张参考表有分歧或缺少同ID、Rate记录,尚未完成跨号调查,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号,实际读表无 ID 207/Rate 1 的有效名称；狼魂要塞对应序号祭坛模型
-Cliente/Data/Local/Eng/NpcName_eng.txt,208,两张参考表有分歧或缺少同ID、Rate记录,尚未完成跨号调查,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号,实际读表无 ID 208/Rate 1 的有效名称；狼魂要塞对应序号祭坛模型
-Cliente/Data/Local/Eng/NpcName_eng.txt,209,两张参考表有分歧或缺少同ID、Rate记录,尚未完成跨号调查,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号,实际读表无 ID 209/Rate 1 的有效名称；狼魂要塞对应序号祭坛模型
-Cliente/Data/Local/Eng/NpcName_eng.txt,252,两张参考表有分歧或缺少同ID、Rate记录,尚未完成跨号调查,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号,实际读表无 ID 252/Rate 1 的有效名称；本版空名占位
-Cliente/Data/Local/Eng/NpcName_eng.txt,463,两张参考表有分歧或缺少同ID、Rate记录,尚未完成跨号调查,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号,实际读表无 ID 463/Rate 1 的有效名称；夏季活动怪物
-Cliente/Data/Local/Eng/NpcName_eng.txt,464,两张参考表有分歧或缺少同ID、Rate记录,尚未完成跨号调查,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号,实际读表无 ID 464/Rate 1 的有效名称；恢复帮助 NPC
+Cliente/Data/Local/Eng/NpcName_eng.txt,204,两张参考表有分歧或缺少同ID、Rate记录,参考字段不同,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号 / ZzzCharacter.cpp:14673–14723/14894；MuEx Text 1951–1959；InvasionManager.dat L167,不可活动的狼像模型；1951–1953的神狼雕像是任务内称谓，1957另用战狼神座；缺实体名称字段。
+Cliente/Data/Local/Eng/NpcName_eng.txt,205,两张参考表有分歧或缺少同ID、Rate记录,参考字段不同,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号 / ZzzCharacter.cpp:14673–14723/14894；MuEx Text 1951–1959；InvasionManager.dat L167,第1座祭坛；设置Visible=false及HiddenMesh=-2。1958/1959为绑定说明，未列此编号的独立名称。
+Cliente/Data/Local/Eng/NpcName_eng.txt,206,两张参考表有分歧或缺少同ID、Rate记录,参考字段不同,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号 / ZzzCharacter.cpp:14673–14723/14894；MuEx Text 1951–1959；InvasionManager.dat L167,第2座祭坛；设置Visible=false及HiddenMesh=-2。1958/1959为绑定说明，未列此编号的独立名称。
+Cliente/Data/Local/Eng/NpcName_eng.txt,207,两张参考表有分歧或缺少同ID、Rate记录,参考字段不同,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号 / ZzzCharacter.cpp:14673–14723/14894；MuEx Text 1951–1959；InvasionManager.dat L167,第3座祭坛；设置Visible=false及HiddenMesh=-2。1958/1959为绑定说明，未列此编号的独立名称。
+Cliente/Data/Local/Eng/NpcName_eng.txt,208,两张参考表有分歧或缺少同ID、Rate记录,参考字段不同,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号 / ZzzCharacter.cpp:14673–14723/14894；MuEx Text 1951–1959；InvasionManager.dat L167,第4座祭坛；设置Visible=false及HiddenMesh=-2。1958/1959为绑定说明，未列此编号的独立名称。
+Cliente/Data/Local/Eng/NpcName_eng.txt,209,两张参考表有分歧或缺少同ID、Rate记录,参考字段不同,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号 / ZzzCharacter.cpp:14673–14723/14894；MuEx Text 1951–1959；InvasionManager.dat L167,第5座祭坛；设置Visible=false及HiddenMesh=-2。1958/1959为绑定说明，未列此编号的独立名称。
+Cliente/Data/Local/Eng/NpcName_eng.txt,252,两张参考表有分歧或缺少同ID、Rate记录,缺少有效入口,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号 / ZzzCharacter.cpp:14673–14723/14894；MuEx Text 1951–1959；InvasionManager.dat L167,本版为空名占位，参考实体表没有该键，未找到需名称的实例。
+Cliente/Data/Local/Eng/NpcName_eng.txt,463,两张参考表有分歧或缺少同ID、Rate记录,实体或模型未对应,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号 / ZzzCharacter.cpp:14673–14723/14894；MuEx Text 1951–1959；InvasionManager.dat L167,夏日入侵配置6生成463。官方活动清单无此活动，同端中文NPC无相同身份的火焰实体。
+Cliente/Data/Local/Eng/NpcName_eng.txt,464,两张参考表有分歧或缺少同ID、Rate记录,实体或模型未对应,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp / MuEx/RPK/MonsterAdd.txt 无此编号 / ZzzCharacter.cpp:14673–14723/14894；MuEx Text 1951–1959；InvasionManager.dat L167,464创建MODEL_PLAYER再配置装备。NPC名称表/RPK没有该编号，玩家共用模型不能区分NPC身份。
 Cliente/Data/Local/Eng/NpcName_eng.txt,499,两张参考表有分歧或缺少同ID、Rate记录,已逐字配对,MuEx/Data/Local/NpcName(chs).bmd 全部744条；muex-npc-io.csv；ZzzCharacter.cpp,中文参考启动仅打开 chs，读取区间覆盖 #469 的 ID 499、Rate 1
-MuServer/Data/Item/Item.txt,"(12, 150)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (12, 150)「节奏之翼」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(13, 96)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (13, 96)「强悍符咒」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(13, 123)",宠物模型身份冲突,实体或效果不对应,MuOnline/Data/lang/kor/item(Kor).txt L1574,宠物模型身份冲突；本版「骨龙宠物」，同端候选「幼龙骨架」
-MuServer/Data/Item/Item.txt,"(14, 114)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 114)「大师技能初始化」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 115)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 115)「调整属性点」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 116)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 116)「角色移动服务」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 117)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 117)「角色名称变更服务」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 118)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 118)「转服务器服务」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 119)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 119)「奖品组合包」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 120)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 120)「葛布林点数」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 126)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 126)「30日包月卡」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 127)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 127)「90日包月卡」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 128)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 128)「30日包月卡-点数」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 129)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 129)「90日包月卡-点数」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 130)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 130)「3 小时点卷」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 131)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 131)「5 小时点卷」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 132)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 132)「10 小时点卷」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 244)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 244)「等级宝石」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 245)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 245)「技能宝石」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 246)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 246)「幸运宝石」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 247)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 247)「追加宝石」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 248)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 248)「卓越宝石」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 249)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 249)「镶嵌宝石」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 250)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 250)「套装宝石1」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 251)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 251)「套装宝石2」，同端表没有已证实的同键原文"
-MuServer/Data/Item/Item.txt,"(14, 252)",无同键参考,尚未完成跨号调查,MuOnline/Data/lang/kor/item(Kor).txt,"Item.txt 目标键 (14, 252)「元素宝石」，同端表没有已证实的同键原文"
+MuServer/Data/Item/Item.txt,"(12, 150)",无同键参考,实体或模型未对应,MuOnline/Data/lang/kor/item(Kor).txt / CustomWing.txt L2、CustomWings.lua L5、MuEx item.bmd #1371,本版定制Wing150；Conqueror注释对应候选12/300 ConquerorWing，但模型绑定不同，无法凭注释确认。
+MuServer/Data/Item/Item.txt,"(13, 96)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:1851/2880、MuOnline BuffEffect 104、MuEx BuffEffect 104,日本PC房分支显示模型，参考104绑定13/96并命名状态“强悍印章”。物品名表和89行商品均无此物品的名称字段。
+MuServer/Data/Item/Item.txt,"(13, 123)",宠物模型身份冲突,已逐字配对,MuOnline/Data/lang/kor/item(Kor).txt L1574,ZzzOpenData.cpp:929、ZzzInventory.cpp:7192、Attack.cpp:1333/1445。原版宠物13/123使用skeletonpet，两份同名模型94204字节且SHA256相同。进化宠物为17/5。
+MuServer/Data/Item/Item.txt,"(14, 114)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2980为功能或期限说明，商品三表没有组14序号114的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 115)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2981为功能或期限说明，商品三表没有组14序号115的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 116)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2982为功能或期限说明，商品三表没有组14序号116的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 117)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2983为功能或期限说明，商品三表没有组14序号117的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 118)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2984为功能或期限说明，商品三表没有组14序号118的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 119)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2972为功能或期限说明，商品三表没有组14序号119的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 120)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2971为功能或期限说明，商品三表没有组14序号120的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 126)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2973为功能或期限说明，商品三表没有组14序号126的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 127)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2974为功能或期限说明，商品三表没有组14序号127的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 128)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2975为功能或期限说明，商品三表没有组14序号128的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 129)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2976为功能或期限说明，商品三表没有组14序号129的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 130)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2977为功能或期限说明，商品三表没有组14序号130的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 131)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2978为功能或期限说明，商品三表没有组14序号131的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 132)",无同键参考,参考字段不同,MuOnline/Data/lang/kor/item(Kor).txt / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2979为功能或期限说明，商品三表没有组14序号132的商品名；同端物品主表也无此项。
+MuServer/Data/Item/Item.txt,"(14, 244)",无同键参考,本版自定义,MuOnline/Data/lang/kor/item(Kor).txt / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为装备等级15。参考自定义16/0配置升一级，其他编号无相同成功配置。
+MuServer/Data/Item/Item.txt,"(14, 245)",无同键参考,本版自定义,MuOnline/Data/lang/kor/item(Kor).txt / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为技能1。参考自定义16/0配置升一级，其他编号无相同成功配置。
+MuServer/Data/Item/Item.txt,"(14, 246)",无同键参考,本版自定义,MuOnline/Data/lang/kor/item(Kor).txt / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为幸运1。参考自定义16/0配置升一级，其他编号无相同成功配置。
+MuServer/Data/Item/Item.txt,"(14, 247)",无同键参考,本版自定义,MuOnline/Data/lang/kor/item(Kor).txt / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为追加7。参考自定义16/0配置升一级，其他编号无相同成功配置。
+MuServer/Data/Item/Item.txt,"(14, 248)",无同键参考,本版自定义,MuOnline/Data/lang/kor/item(Kor).txt / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为卓越项1。参考自定义16/0配置升一级，其他编号无相同成功配置。
+MuServer/Data/Item/Item.txt,"(14, 249)",无同键参考,本版自定义,MuOnline/Data/lang/kor/item(Kor).txt / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为新增插槽1。参考自定义16/0配置升一级，其他编号无相同成功配置。
+MuServer/Data/Item/Item.txt,"(14, 250)",无同键参考,本版自定义,MuOnline/Data/lang/kor/item(Kor).txt / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为套装标志5。参考自定义16/0配置升一级，其他编号无相同成功配置。
+MuServer/Data/Item/Item.txt,"(14, 251)",无同键参考,本版自定义,MuOnline/Data/lang/kor/item(Kor).txt / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为套装标志6。参考自定义16/0配置升一级，其他编号无相同成功配置。
+MuServer/Data/Item/Item.txt,"(14, 252)",无同键参考,本版自定义,MuOnline/Data/lang/kor/item(Kor).txt / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为等级15及技能、幸运、追加7、卓越6。参考自定义16/0配置升一级，其他编号无相同成功配置。
 MuServer/Data/Skill/Skill.txt,50,同号技能属性与用途冲突,实体或效果不对应,MuOnline/Data/lang/kor/skill(Kor).txt L69,同号技能属性与用途冲突；本版「恶魔的咆哮(怪物)」，同端候选「恶魔的咆哮(怪物)」
-MuServer/Data/Skill/Skill.txt,75,无同键参考,尚未完成跨号调查,已检查首批 Skill.txt 对应的参考表及该键,Skill.txt 目标键 75「烙印」，同端表没有已证实的同键原文
-MuServer/Data/Skill/Skill.txt,216,无同键参考,尚未完成跨号调查,已检查首批 Skill.txt 对应的参考表及该键,Skill.txt 目标键 216「电涌」，同端表没有已证实的同键原文
+MuServer/Data/Skill/Skill.txt,75,无同键参考,参考字段不同,已检查首批 Skill.txt 对应的参考表及该键 / SkillManager.h:99/113，SkillManager.cpp Brand/ElectricSurge 分支；MuEx skill.bmd 和MuOnline skill(Kor).txt,Brand施加攻城效果19。效果名称存在，技能名表中缺该技能。
+MuServer/Data/Skill/Skill.txt,216,无同键参考,经查无同端对应,已检查首批 Skill.txt 对应的参考表及该键 / SkillManager.h:99/113，SkillManager.cpp Brand/ElectricSurge 分支；MuEx skill.bmd 和MuOnline skill(Kor).txt,ElectricSurge与圣导师ElectricSpark分属不同枚举；两份技能名清单未见同效果对应项。
 MuServer/Data/Skill/Skill.txt,315,大师树不同编号体系,已逐字配对,MasterSkillTree.h/.cpp 新旧枚举与效果写入；MuOnline/Data/Skill/MasterSkillTreeData.txt 职业掩码、skill(Kor).txt；MuEx/Skill.bmd,315–319 → 300；武器及防具耐久，两分支写相同两字段
 MuServer/Data/Skill/Skill.txt,316,大师树不同编号体系,已逐字配对,MasterSkillTree.h/.cpp 新旧枚举与效果写入；MuOnline/Data/Skill/MasterSkillTreeData.txt 职业掩码、skill(Kor).txt；MuEx/Skill.bmd,315–319 → 300；武器及防具耐久，两分支写相同两字段
 MuServer/Data/Skill/Skill.txt,317,大师树不同编号体系,已逐字配对,MasterSkillTree.h/.cpp 新旧枚举与效果写入；MuOnline/Data/Skill/MasterSkillTreeData.txt 职业掩码、skill(Kor).txt；MuEx/Skill.bmd,315–319 → 300；武器及防具耐久，两分支写相同两字段
@@ -98,27 +98,27 @@ Cliente/Data/Local/Text.txt,543,跨版服务器名称序号或文本用途不同
 Cliente/Data/Local/Text.txt,544,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 544,本版「拉穆语Name」；MuEx 同键「(服务器5)」
 Cliente/Data/Local/Text.txt,545,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 545,本版「纳卡尔」；MuEx 同键「(服务器6)」
 Cliente/Data/Local/Text.txt,546,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 546,本版「拉萨」；MuEx 同键「(服务器7)」
-Cliente/Data/Local/Text.txt,547,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 547,本版「(服务器1)」；MuEx 同键「(服务器8)」
-Cliente/Data/Local/Text.txt,548,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 548,本版「(服务器2)」；MuEx 同键「(服务器9)」
-Cliente/Data/Local/Text.txt,549,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 549,本版「(服务器3)」；MuEx 同键「(服务器10)」
-Cliente/Data/Local/Text.txt,550,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 550,本版「(服务器4)」；MuEx 同键「服务器11」
-Cliente/Data/Local/Text.txt,551,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 551 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,552,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 552 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,553,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 553 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,554,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 554 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,555,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 555 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,556,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 556 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,557,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 557 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,558,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 558 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,728,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 728 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,729,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 729 没有非空对应原文；需查该键实际 UI
+Cliente/Data/Local/Text.txt,547,跨版服务器名称序号或文本用途不同,已逐字配对,MuEx/Data/Local/Text.bmd ID 540,编号为第1服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,548,跨版服务器名称序号或文本用途不同,已逐字配对,MuEx/Data/Local/Text.bmd ID 541,编号为第2服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,549,跨版服务器名称序号或文本用途不同,已逐字配对,MuEx/Data/Local/Text.bmd ID 542,编号为第3服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,550,跨版服务器名称序号或文本用途不同,已逐字配对,MuEx/Data/Local/Text.bmd ID 543,编号为第4服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,551,无同键参考,已逐字配对,MuEx/Data/Local/Text.bmd ID 544,编号为第5服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,552,无同键参考,已逐字配对,MuEx/Data/Local/Text.bmd ID 545,编号为第6服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,553,无同键参考,已逐字配对,MuEx/Data/Local/Text.bmd ID 546,编号为第7服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,554,无同键参考,已逐字配对,MuEx/Data/Local/Text.bmd ID 547,编号为第8服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,555,无同键参考,已逐字配对,MuEx/Data/Local/Text.bmd ID 548,编号为第9服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,556,无同键参考,已逐字配对,MuEx/Data/Local/Text.bmd ID 549,编号为第10服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,557,无同键参考,已逐字配对,MuEx/Data/Local/Text.bmd ID 550,编号为第11服的资源标签。两表都有唯一连续第1至11服，559同为测试服务器。普通选服代码ServerListManager.cpp:192–224用动态实例名，未确认标签被绘制。
+Cliente/Data/Local/Text.txt,558,无同键参考,经查无同端对应,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:192–224、MuEx Text 540–550/559,本版第12服；参考连续通用服标签至第11服，559转为测试服。实际选服使用动态名。
+Cliente/Data/Local/Text.txt,728,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,附魂系统标题，同键空。未见该词的直接显示入口，无法把其他灵魂或附魔系统说明作为标题。
+Cliente/Data/Local/Text.txt,729,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,"本地条目「洛伦是一个高级剑术大师王国的名称,也是许多著名黑暗骑士的故乡.」；同键无原文。客户端未见直接引用。选服说明实际从ServerList.bmd解码；缺参考区服/介绍绑定。"
 Cliente/Data/Local/Text.txt,823,当前玩法/货币或说明对象不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 823,本版「如果您有奇迹通宝就交给我吧！」；MuEx 同键「如果您有祝福碎片就交给我吧！」
-Cliente/Data/Local/Text.txt,897,参考字段为空,尚未完成跨号调查,MuEx/Data/Local/Text.bmd ID 897,MuEx Text.bmd ID 897 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,898,参考字段为空,尚未完成跨号调查,MuEx/Data/Local/Text.bmd ID 898,MuEx Text.bmd ID 898 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,1272,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 1272 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,1273,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 1273 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,1274,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 1274 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,1275,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 1275 没有非空对应原文；需查该键实际 UI
+Cliente/Data/Local/Text.txt,897,参考字段为空,参考无非空文案,MuEx/Data/Local/Text.bmd ID 897 / NewUIGoldBowmanWindow.cpp:256/260、MuEx Text 244/247/722,幸运数字登记期或静态日期；参考有幸运数字按钮及兑换说明，未列同一登记期/日期。3083未见直接引用。
+Cliente/Data/Local/Text.txt,898,参考字段为空,参考无非空文案,MuEx/Data/Local/Text.bmd ID 898 / NewUIGoldBowmanWindow.cpp:256/260、MuEx Text 244/247/722,幸运数字登记期或静态日期；参考有幸运数字按钮及兑换说明，未列同一登记期/日期。3083未见直接引用。
+Cliente/Data/Local/Text.txt,1272,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,本地条目「银( 混合)」；同键无原文。客户端未见直接引用。选服说明实际从ServerList.bmd解码；缺参考区服/介绍绑定。
+Cliente/Data/Local/Text.txt,1273,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,本地条目「风暴( 已合并)」；同键无原文。客户端未见直接引用。选服说明实际从ServerList.bmd解码；缺参考区服/介绍绑定。
+Cliente/Data/Local/Text.txt,1274,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,"本地条目「来源于 QQ 银色猎人, 欧斯瓦尔德的昵称,全大陆最伟大的射手。 总是使用银色的 rr」；同键无原文。客户端未见直接引用。选服说明实际从ServerList.bmd解码；缺参考区服/介绍绑定。"
+Cliente/Data/Local/Text.txt,1275,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,"本地条目「起源于圣骑士,是十字军英雄云的绰号,传说中战斗中出现狂风暴雨.」；同键无原文。客户端未见直接引用。选服说明实际从ServerList.bmd解码；缺参考区服/介绍绑定。"
 Cliente/Data/Local/Text.txt,1620,格式参数不同,已逐字配对,MuEx/Data/Local/Text.bmd ID 1620,ZzzInventory.cpp 的唯一调用传入税价、原价和额外空串；两端前两个 %s 相同，参考只消费前两项
 Cliente/Data/Local/Text.txt,1717,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 1717,"本版「Re Arl是一种古老的语言,它意味着一个堕落的天使而得到这个翅膀的人将有一个诅咒的命运,将伤害」；MuEx 同键「服务器1」"
 Cliente/Data/Local/Text.txt,1718,跨版服务器名称序号或文本用途不同,已逐字配对,MuEx/Data/Local/Text.bmd ID 1718,同一编号、专名与完整背景描述逐字一致
@@ -140,29 +140,29 @@ Cliente/Data/Local/Text.txt,1733,跨版服务器名称序号或文本用途不�
 Cliente/Data/Local/Text.txt,1734,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 1734,本版「命运之星这颗星与MU大陆有着共同的命运它提醒了大陆的邪恶灵魂」；MuEx 同键「服务器18」
 Cliente/Data/Local/Text.txt,1735,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 1735,本版「来自MU大陆的古老文明.这种文明的存在一直是历史学家之间的争议.」；MuEx 同键「服务器19」
 Cliente/Data/Local/Text.txt,1736,跨版服务器名称序号或文本用途不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 1736,"本版「地下城坎图尔中心处的壮观魔石,坎图尔的人称这颗魔石为玛雅.」；MuEx 同键「服务器20」"
-Cliente/Data/Local/Text.txt,1829,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 1829 没有非空对应原文；需查该键实际 UI
+Cliente/Data/Local/Text.txt,1829,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,本地条目「勒阿尔(新)」；同键无原文。客户端未见直接引用。选服说明实际从ServerList.bmd解码；缺参考区服/介绍绑定。
 Cliente/Data/Local/Text.txt,1865,当前玩法/货币或说明对象不同,已逐字配对,MuEx/Data/Local/Text.bmd ID 1865,CFenrirRepairMsgBoxLayout 确认修理炎狼兽之角，实际入口明确
-Cliente/Data/Local/Text.txt,1873,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 1873 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,1874,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 1874 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,1876,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 1876 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,1877,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 1877 没有非空对应原文；需查该键实际 UI
+Cliente/Data/Local/Text.txt,1873,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,本地条目「赫拉( 整合)」；同键无原文。客户端未见直接引用。选服说明实际从ServerList.bmd解码；缺参考区服/介绍绑定。
+Cliente/Data/Local/Text.txt,1874,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,本地条目「调整( 整合)」；同键无原文。客户端未见直接引用。选服说明实际从ServerList.bmd解码；缺参考区服/介绍绑定。
+Cliente/Data/Local/Text.txt,1876,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,"本地条目「古代祖先在MU大陆建立之前所崇拜的女神;赫拉代表着大地的母亲, 」；同键无原文。客户端未见直接引用。选服说明实际从ServerList.bmd解码；缺参考区服/介绍绑定。"
+Cliente/Data/Local/Text.txt,1877,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ServerListManager.cpp:49–95/192–224、MuEx Text.bmd 全表,本地条目「克利珀德王朝是曼联大陆第一位大公的称号;他确立了来自巴的传奇贡献.」；同键无原文。客户端未见直接引用。选服说明实际从ServerList.bmd解码；缺参考区服/介绍绑定。
 Cliente/Data/Local/Text.txt,2685,当前玩法/货币或说明对象不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 2685,"本版「水, 风, 土」；MuEx 同键「水, 风」"
-Cliente/Data/Local/Text.txt,2800,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 2800 没有非空对应原文；需查该键实际 UI
+Cliente/Data/Local/Text.txt,2800,无同键参考,缺少有效入口,MuEx/Data/Local/Text.bmd / ZzzInterface.cpp:4629–4632,聊天输入FindText命中后播放PLAYER_JACK_1并发送AT_JACK1。MuEx无同键文字，缺参考端该动作的聊天触发词。
 Cliente/Data/Local/Text.txt,2884,当前玩法/货币或说明对象不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 2884,本版「哥布林点数 : %s」；MuEx 同键「元宝数量 : %s」
-Cliente/Data/Local/Text.txt,3083,参考字段为空,尚未完成跨号调查,MuEx/Data/Local/Text.bmd ID 3083,MuEx Text.bmd ID 3083 没有非空对应原文；需查该键实际 UI
+Cliente/Data/Local/Text.txt,3083,参考字段为空,参考无非空文案,MuEx/Data/Local/Text.bmd ID 3083 / NewUIGoldBowmanWindow.cpp:256/260、MuEx Text 244/247/722,幸运数字登记期或静态日期；参考有幸运数字按钮及兑换说明，未列同一登记期/日期。3083未见直接引用。
 Cliente/Data/Local/Text.txt,3144,当前玩法/货币或说明对象不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 3144,本版「X店积分」；MuEx 同键「W Coin(P)」
 Cliente/Data/Local/Text.txt,3145,当前玩法/货币或说明对象不同,玩法或区服不对应,MuEx/Data/Local/Text.bmd ID 3145,本版「元宝 : %s」；MuEx 同键「My W Coin(P) : %s」
-Cliente/Data/Local/Text.txt,4000,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 4000 没有非空对应原文；需查该键实际 UI
-Cliente/Data/Local/Text.txt,4001,无同键参考,尚未完成跨号调查,MuEx/Data/Local/Text.bmd,MuEx Text.bmd ID 4001 没有非空对应原文；需查该键实际 UI
+Cliente/Data/Local/Text.txt,4000,无同键参考,经查无同端对应,MuEx/Data/Local/Text.bmd / MuEx Text 全表、项目助手设置,本版普通攻击设置/技能不可用时的普通攻击说明。参考主动攻击技能、攻击力属性均不对应这一开关。
+Cliente/Data/Local/Text.txt,4001,无同键参考,经查无同端对应,MuEx/Data/Local/Text.bmd / MuEx Text 全表、项目助手设置,本版普通攻击设置/技能不可用时的普通攻击说明。参考主动攻击技能、攻击力属性均不对应这一开关。
 Cliente/Data/Local/Eng/item_eng.bmd,29@0,本版无服务端物品，同号模型未确认,已逐字配对,MuEx/Data/Local/item.bmd #30 +528；模型 balhalla_sword.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,客户端同组号 0/29、原显示名逐字相同、参考模型 balhalla_sword.bmd；无改写
-Cliente/Data/Local/Eng/item_eng.bmd,32@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #33 +528；模型 Sword33.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 0/32「祝福大天使之剑」，参考模型 Sword33.bmd、名称「神圣火焰拳刃」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,1043@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #159 +528；模型 thunder_bolt.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 2/19「祝福大天使绝对权杖」，参考模型 thunder_bolt.bmd、名称「巨电权杖」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,2073@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #263 +528；模型 bow26.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 4/25「祝福大天使之弩」，参考模型 bow26.bmd、名称「圣天使之弓」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,2595@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #324 +528；模型 MiracleStaff.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 5/35「祝福大天使之杖」，参考模型 MiracleStaff.bmd、名称「轮回之杖」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,6294@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 6294@0「节奏之翼」，同端表没有已证实的同键原文
+Cliente/Data/Local/Eng/item_eng.bmd,32@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #33 +528；模型 Sword33.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / MuEx item.bmd 普通/传奇/神话条目、505物品表、ChaosBox.cpp:3513–3697,本地 0/32「祝福大天使之剑」，参考模型 Sword33.bmd、名称「神圣火焰拳刃」；缺少本地服务端定义或明确模型绑定。参考普通、传奇、神话共享同一模型。武器配方受>=701限制。
+Cliente/Data/Local/Eng/item_eng.bmd,1043@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #159 +528；模型 thunder_bolt.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / MuEx item.bmd 普通/传奇/神话条目、505物品表、ChaosBox.cpp:3513–3697,本地 2/19「祝福大天使绝对权杖」，参考模型 thunder_bolt.bmd、名称「巨电权杖」；缺少本地服务端定义或明确模型绑定。参考普通、传奇、神话共享同一模型。武器配方受>=701限制。
+Cliente/Data/Local/Eng/item_eng.bmd,2073@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #263 +528；模型 bow26.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / MuEx item.bmd 普通/传奇/神话条目、505物品表、ChaosBox.cpp:3513–3697,本地 4/25「祝福大天使之弩」，参考模型 bow26.bmd、名称「圣天使之弓」；缺少本地服务端定义或明确模型绑定。参考普通、传奇、神话共享同一模型。武器配方受>=701限制。
+Cliente/Data/Local/Eng/item_eng.bmd,2595@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #324 +528；模型 MiracleStaff.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / MuEx item.bmd 普通/传奇/神话条目、505物品表、ChaosBox.cpp:3513–3697,本地 5/35「祝福大天使之杖」，参考模型 MiracleStaff.bmd、名称「轮回之杖」；缺少本地服务端定义或明确模型绑定。参考普通、传奇、神话共享同一模型。武器配方受>=701限制。
+Cliente/Data/Local/Eng/item_eng.bmd,6294@0,无同键参考,实体或模型未对应,MuEx/Data/Local/item.bmd / CustomWing.txt L2、CustomWings.lua L5、MuEx item.bmd #1371,本版定制Wing150；Conqueror注释对应候选12/300 ConquerorWing，但模型绑定不同，无法凭注释确认。
 Cliente/Data/Local/Eng/item_eng.bmd,6344@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd；模型 ；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 12/200「胜利之翼」，参考模型 没有有效定义、名称「」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,6752@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 6752@0「强悍符咒」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,6779@0,宠物模型身份冲突,实体或效果不对应,MuEx/Data/Local/item.bmd #1545 +528,宠物模型身份冲突；本版「骨龙宠物」，同端候选「幼龙骨架」
+Cliente/Data/Local/Eng/item_eng.bmd,6752@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:1851/2880、MuOnline BuffEffect 104、MuEx BuffEffect 104,日本PC房分支显示模型，参考104绑定13/96并命名状态“强悍印章”。物品名表和89行商品均无此物品的名称字段。
+Cliente/Data/Local/Eng/item_eng.bmd,6779@0,宠物模型身份冲突,已逐字配对,MuEx/Data/Local/item.bmd #1545 +528,ZzzOpenData.cpp:929、ZzzInventory.cpp:7192、Attack.cpp:1333/1445。原版宠物13/123使用skeletonpet，两份同名模型94204字节且SHA256相同。进化宠物为17/5。
 Cliente/Data/Local/Eng/item_eng.bmd,6786@0,本版无服务端物品，同号模型未确认,已逐字配对,MuEx/Data/Local/item.bmd #1552 +528；双方效果 ID 124、物品代码、InventoryEquipment.cpp,参考模型 ork_cham.bmd，两端四个护符的相同状态绑定和相同序号，区分普通与黄金两级
 Cliente/Data/Local/Eng/item_eng.bmd,6787@0,本版无服务端物品，同号模型未确认,已逐字配对,MuEx/Data/Local/item.bmd #1553 +528；双方效果 ID 125、物品代码、InventoryEquipment.cpp,参考模型 Empty，两端四个护符的相同状态绑定和相同序号，区分普通与黄金两级
 Cliente/Data/Local/Eng/item_eng.bmd,6788@0,本版无服务端物品，同号模型未确认,已逐字配对,MuEx/Data/Local/item.bmd #1554 +528；双方效果 ID 126、物品代码、InventoryEquipment.cpp,参考模型 goldenork_cham.bmd，两端四个护符的相同状态绑定和相同序号，区分普通与黄金两级
@@ -179,64 +179,64 @@ Cliente/Data/Local/Eng/item_eng.bmd,6798@0,本版无服务端物品，同号模�
 Cliente/Data/Local/Eng/item_eng.bmd,6799@0,本版无服务端物品，同号模型未确认,已逐字配对,MuEx/Data/Local/item.bmd #1565 +528；模型 LuckyCardred.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,客户端同组号 13/143、原显示名逐字相同、参考模型 LuckyCardred.bmd；无改写
 Cliente/Data/Local/Eng/item_eng.bmd,6800@0,本版无服务端物品，同号模型未确认,已逐字配对,MuEx/Data/Local/item.bmd #1566 +528；模型 LuckyCardred.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,客户端同组号 13/144、原显示名逐字相同、参考模型 LuckyCardred.bmd；无改写
 Cliente/Data/Local/Eng/item_eng.bmd,6803@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1569 +528；模型 trophy.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 13/147「蓝冰龙」，参考模型 trophy.bmd、名称「战场战利品」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7282@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7282@0「大师技能初始化」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7283@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7283@0「调整属性点」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7284@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7284@0「角色移动服务」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7285@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7285@0「角色名称变更服务」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7286@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7286@0「转服务器服务」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7287@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7287@0「奖品组合包」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7288@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7288@0「葛布林点数」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7294@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7294@0「30日包月卡」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7295@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7295@0「90日包月卡」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7296@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7296@0「30日包月卡-点数」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7297@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7297@0「90日包月卡-点数」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7298@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7298@0「3 小时点卷」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7299@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7299@0「5 小时点卷」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7300@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7300@0「10 小时点卷」，同端表没有已证实的同键原文
+Cliente/Data/Local/Eng/item_eng.bmd,7282@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2980为功能或期限说明，商品三表没有组14序号114的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7283@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2981为功能或期限说明，商品三表没有组14序号115的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7284@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2982为功能或期限说明，商品三表没有组14序号116的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7285@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2983为功能或期限说明，商品三表没有组14序号117的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7286@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2984为功能或期限说明，商品三表没有组14序号118的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7287@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2972为功能或期限说明，商品三表没有组14序号119的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7288@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2971为功能或期限说明，商品三表没有组14序号120的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7294@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2973为功能或期限说明，商品三表没有组14序号126的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7295@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2974为功能或期限说明，商品三表没有组14序号127的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7296@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2975为功能或期限说明，商品三表没有组14序号128的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7297@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2976为功能或期限说明，商品三表没有组14序号129的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7298@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2977为功能或期限说明，商品三表没有组14序号130的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7299@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2978为功能或期限说明，商品三表没有组14序号131的商品名；同端物品主表也无此项。
+Cliente/Data/Local/Eng/item_eng.bmd,7300@0,无同键参考,参考字段不同,MuEx/Data/Local/item.bmd / CGFxMainUi.cpp:2035–2058、ZzzInventory.cpp:4065、MuEx Text 2971–2985、shop-products.csv,参考2979为功能或期限说明，商品三表没有组14序号132的商品名；同端物品主表也无此项。
 Cliente/Data/Local/Eng/item_eng.bmd,7330@0,本版无服务端物品，同号模型未确认,已逐字配对,MuEx/Data/Local/item.bmd #1750 +528；模型 Mbag.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,客户端同组号 14/162、原显示名逐字相同、参考模型 Mbag.bmd；无改写
 Cliente/Data/Local/Eng/item_eng.bmd,7331@0,本版无服务端物品，同号模型未确认,已逐字配对,MuEx/Data/Local/item.bmd #1751 +528；模型 Exbond.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,客户端同组号 14/163、原显示名逐字相同、参考模型 Exbond.bmd；无改写
 Cliente/Data/Local/Eng/item_eng.bmd,7343@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd；模型 ；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/175「右击物品1」，参考模型 没有有效定义、名称「」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7344@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1760 +528；模型 DeathKingBone.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/176「右击物品2」，参考模型 DeathKingBone.bmd、名称「骷髅王骨头」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7345@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1761 +528；模型 hellmine.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/177「右击物品3」，参考模型 hellmine.bmd、名称「丛林召唤者的皮」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7346@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1762 +528；模型 DarkPhoenixBz.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/178「右击物品4」，参考模型 DarkPhoenixBz.bmd、名称「天魔菲尼斯的火花」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7347@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1763 +528；模型 deathsoul.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/179「右击物品5」，参考模型 deathsoul.bmd、名称「炽炎魔的灵魂」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7348@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1764 +528；模型 icewalker.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/180「右击物品6」，参考模型 icewalker.bmd、名称「冰之魔犬的鬃毛」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7349@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1765 +528；模型 MDfur.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/181「右击物品7」，参考模型 MDfur.bmd、名称「猛犸的毛片」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7350@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1766 +528；模型 GiantIce.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/182「右击物品8」，参考模型 GiantIce.bmd、名称「巨人的冰块」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7351@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1767 +528；模型 coulposion.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/183「右击物品9」，参考模型 coulposion.bmd、名称「魔蛛的猛毒」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7352@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1768 +528；模型 inightheart.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/184「右击物品10」，参考模型 inightheart.bmd、名称「铁轮战士的心脏」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7353@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1769 +528；模型 DMhorn.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/185「右击物品11」，参考模型 DMhorn.bmd、名称「黑暗魔象的角」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7354@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1770 +528；模型 DarkGiantAx.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/186「右击物品12」，参考模型 DarkGiantAx.bmd、名称「黑暗巨人的斧头」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7355@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1771 +528；模型 dcoulblood.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/187「右击物品13」，参考模型 dcoulblood.bmd、名称「黑暗魔蛛的血」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7356@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1772 +528；模型 DarkIKsword.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/188「右击物品14」，参考模型 DarkIKsword.bmd、名称「黑暗钢铁骑士的剑」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7357@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1773 +528；模型 bujuck01_blue.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/189「右击物品15」，参考模型 bujuck01_blue.bmd、名称「属性 幸运符咒」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7358@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1774 +528；模型 StrengamuletBlue.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/190「右击物品16」，参考模型 StrengamuletBlue.bmd、名称「属性 混沌合成符咒」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7359@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1775 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/191「右击物品17」，参考模型 doubt_paper.bmd、名称「疾风之剑合成纸条」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7360@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1776 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/192「右击物品18」，参考模型 doubt_paper.bmd、名称「旋风之剑合成纸条」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7361@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1777 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/193「右击物品19」，参考模型 doubt_paper.bmd、名称「冰晶之剑合成纸条」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7362@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1778 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/194「右击物品20」，参考模型 doubt_paper.bmd、名称「熔岩之矛合成纸条」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7363@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1779 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/195「右击物品21」，参考模型 doubt_paper.bmd、名称「灭世之锤合成纸条」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7364@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1780 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/196「右击物品22」，参考模型 doubt_paper.bmd、名称「圣天使之弓合成纸条」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7365@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1781 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/197「右击物品23」，参考模型 doubt_paper.bmd、名称「恶魔之弩合成纸条」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7366@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1782 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/198「右击物品24」，参考模型 doubt_paper.bmd、名称「轮回之杖合成纸条」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7367@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1783 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/199「右击物品25」，参考模型 doubt_paper.bmd、名称「怨恨之杖合成纸条」；缺少本地服务端定义或明确模型绑定
-Cliente/Data/Local/Eng/item_eng.bmd,7412@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7412@0「等级宝石」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7413@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7413@0「技能宝石」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7414@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7414@0「幸运宝石」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7415@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7415@0「追加宝石」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7416@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7416@0「卓越宝石」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7417@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7417@0「镶嵌宝石」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7418@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7418@0「套装宝石1」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7419@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7419@0「套装宝石2」，同端表没有已证实的同键原文
-Cliente/Data/Local/Eng/item_eng.bmd,7420@0,无同键参考,尚未完成跨号调查,MuEx/Data/Local/item.bmd,item_eng.bmd 目标键 7420@0「元素宝石」，同端表没有已证实的同键原文
+Cliente/Data/Local/Eng/item_eng.bmd,7344@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1760 +528；模型 DeathKingBone.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/176。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7345@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1761 +528；模型 hellmine.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/177。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7346@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1762 +528；模型 DarkPhoenixBz.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/178。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7347@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1763 +528；模型 deathsoul.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/179。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7348@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1764 +528；模型 icewalker.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/180。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7349@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1765 +528；模型 MDfur.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/181。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7350@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1766 +528；模型 GiantIce.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/182。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7351@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1767 +528；模型 coulposion.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/183。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7352@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1768 +528；模型 inightheart.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/184。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7353@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1769 +528；模型 DMhorn.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/185。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7354@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1770 +528；模型 DarkGiantAx.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/186。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7355@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1771 +528；模型 dcoulblood.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/187。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7356@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1772 +528；模型 DarkIKsword.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/188。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7357@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1773 +528；模型 bujuck01_blue.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,服务器14/189标注属性合成符咒，客户端保存“右击物品15”。未找到本版该ID模型或客户端专用动作；MuEx有属性符咒模型，缺两者绑定。
+Cliente/Data/Local/Eng/item_eng.bmd,7358@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd #1774 +528；模型 StrengamuletBlue.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,服务器14/190标注属性合成符咒，客户端保存“右击物品16”。未找到本版该ID模型或客户端专用动作；MuEx有属性符咒模型，缺两者绑定。
+Cliente/Data/Local/Eng/item_eng.bmd,7359@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1775 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/191。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7360@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1776 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/192。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7361@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1777 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/193。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7362@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1778 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/194。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7363@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1779 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/195。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7364@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1780 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/196。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7365@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1781 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/197。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7366@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1782 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/198。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7367@0,本版无服务端物品，同号模型未确认,缺少有效入口,MuEx/Data/Local/item.bmd #1783 +528；模型 doubt_paper.bmd；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd / ChaosBox.cpp:137/413/3360/3513/3636、ItemMove.txt:111–112、ZzzInventory.cpp物品名取表,505本版未定义服务端物品14/199。ChaosBox.cpp的怪物之翼和武器配方仅在>=701编译。缺本客户端物品模型或原本自定义右击定义。
+Cliente/Data/Local/Eng/item_eng.bmd,7412@0,无同键参考,本版自定义,MuEx/Data/Local/item.bmd / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为装备等级15。参考自定义16/0配置升一级，其他编号无相同成功配置。
+Cliente/Data/Local/Eng/item_eng.bmd,7413@0,无同键参考,本版自定义,MuEx/Data/Local/item.bmd / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为技能1。参考自定义16/0配置升一级，其他编号无相同成功配置。
+Cliente/Data/Local/Eng/item_eng.bmd,7414@0,无同键参考,本版自定义,MuEx/Data/Local/item.bmd / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为幸运1。参考自定义16/0配置升一级，其他编号无相同成功配置。
+Cliente/Data/Local/Eng/item_eng.bmd,7415@0,无同键参考,本版自定义,MuEx/Data/Local/item.bmd / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为追加7。参考自定义16/0配置升一级，其他编号无相同成功配置。
+Cliente/Data/Local/Eng/item_eng.bmd,7416@0,无同键参考,本版自定义,MuEx/Data/Local/item.bmd / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为卓越项1。参考自定义16/0配置升一级，其他编号无相同成功配置。
+Cliente/Data/Local/Eng/item_eng.bmd,7417@0,无同键参考,本版自定义,MuEx/Data/Local/item.bmd / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为新增插槽1。参考自定义16/0配置升一级，其他编号无相同成功配置。
+Cliente/Data/Local/Eng/item_eng.bmd,7418@0,无同键参考,本版自定义,MuEx/Data/Local/item.bmd / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为套装标志5。参考自定义16/0配置升一级，其他编号无相同成功配置。
+Cliente/Data/Local/Eng/item_eng.bmd,7419@0,无同键参考,本版自定义,MuEx/Data/Local/item.bmd / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为套装标志6。参考自定义16/0配置升一级，其他编号无相同成功配置。
+Cliente/Data/Local/Eng/item_eng.bmd,7420@0,无同键参考,本版自定义,MuEx/Data/Local/item.bmd / CustomJewel.txt 两节、LoadItens.lua、MuEx/RPK/CustomJewels.txt、MuOnline/Data/Item/CustomJewels.txt,本版成功结果为等级15及技能、幸运、追加7、卓越6。参考自定义16/0配置升一级，其他编号无相同成功配置。
 Cliente/Data/Local/Eng/item_eng.bmd,7421@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd；模型 ；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/253「XX宝石」，参考模型 没有有效定义、名称「」；缺少本地服务端定义或明确模型绑定
 Cliente/Data/Local/Eng/item_eng.bmd,7422@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd；模型 ；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/254「XX宝石」，参考模型 没有有效定义、名称「」；缺少本地服务端定义或明确模型绑定
 Cliente/Data/Local/Eng/item_eng.bmd,7423@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd；模型 ；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/255「XX宝石」，参考模型 没有有效定义、名称「」；缺少本地服务端定义或明确模型绑定
 Cliente/Data/Local/Eng/item_eng.bmd,7424@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd；模型 ；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/256「XX宝石」，参考模型 没有有效定义、名称「」；缺少本地服务端定义或明确模型绑定
 Cliente/Data/Local/Eng/item_eng.bmd,7425@0,本版无服务端物品，同号模型未确认,实体或模型未对应,MuEx/Data/Local/item.bmd；模型 ；本版 ZzzOpenData.cpp、CashShopPackage/Product、item_eng.bmd,本地 14/257「XX宝石」，参考模型 没有有效定义、名称「」；缺少本地服务端定义或明确模型绑定
 Cliente/Data/Local/Eng/skill_eng.bmd,50@0,同号技能属性与用途冲突,实体或效果不对应,MuEx/Data/Local/skill.bmd #51 +0,同号技能属性与用途冲突；本版「恶魔的咆哮(怪物)」，同端候选「恶魔的咆哮(怪物)」
-Cliente/Data/Local/Eng/skill_eng.bmd,75@0,参考字段为空,参考无非空文案,MuEx/Data/Local/skill.bmd #76 +0,参考同条为空，当前值「烙印」
-Cliente/Data/Local/Eng/skill_eng.bmd,216@0,参考字段为空,参考无非空文案,MuEx/Data/Local/skill.bmd #217 +0,参考同条为空，当前值「电涌」
+Cliente/Data/Local/Eng/skill_eng.bmd,75@0,参考字段为空,参考字段不同,MuEx/Data/Local/skill.bmd #76 +0 / SkillManager.h:99/113，SkillManager.cpp Brand/ElectricSurge 分支；MuEx skill.bmd 和MuOnline skill(Kor).txt,Brand施加攻城效果19。效果名称存在，技能名表中缺该技能。
+Cliente/Data/Local/Eng/skill_eng.bmd,216@0,参考字段为空,经查无同端对应,MuEx/Data/Local/skill.bmd #217 +0 / SkillManager.h:99/113，SkillManager.cpp Brand/ElectricSurge 分支；MuEx skill.bmd 和MuOnline skill(Kor).txt,ElectricSurge与圣导师ElectricSpark分属不同枚举；两份技能名清单未见同效果对应项。
 Cliente/Data/Local/Eng/skill_eng.bmd,270@0,凤凰之箭与神圣气旋的技能用途不同,实体或效果不对应,MuEx/Data/Local/skill.bmd #271 +0,凤凰之箭与神圣气旋的技能用途不同；本版「凤凰之箭」，同端候选「神圣气旋」
 Cliente/Data/Local/Eng/skill_eng.bmd,315@0,大师树不同编号体系,已逐字配对,MasterSkillTree.h/.cpp 新旧枚举与效果写入；MuOnline/Data/Skill/MasterSkillTreeData.txt 职业掩码、skill(Kor).txt；MuEx/Skill.bmd,315–319 → 300；武器及防具耐久，两分支写相同两字段
 Cliente/Data/Local/Eng/skill_eng.bmd,316@0,大师树不同编号体系,已逐字配对,MasterSkillTree.h/.cpp 新旧枚举与效果写入；MuOnline/Data/Skill/MasterSkillTreeData.txt 职业掩码、skill(Kor).txt；MuEx/Skill.bmd,315–319 → 300；武器及防具耐久，两分支写相同两字段
@@ -414,7 +414,7 @@ MuServer/Data/Message.txt,3,无同键参考,参数或触发不兼容,MuOnline/Da
 MuServer/Data/Message.txt,7,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；BloodCastle.cpp:1643,1160–1167 是入场倒计时、胜败及奖励，没有等级检查
 MuServer/Data/Message.txt,8,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；BloodCastle.cpp:1729,1168–1170 按武器种类细分；本版不传类别
 MuServer/Data/Message.txt,9,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；BloodCastle.cpp:1747,1174–1176 按杖、剑、弩细分；本版不传类别
-MuServer/Data/Message.txt,13,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；CommandManager.cpp:1920,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：只允许在城里使用!
+MuServer/Data/Message.txt,13,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CommandManager.cpp:1920,开启远程仓库的安全区限制。3640只约束挂机。
 MuServer/Data/Message.txt,16,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；ChaosCastle.cpp:276,1257 是入场并有要塞名参数，当前仅传分钟
 MuServer/Data/Message.txt,17,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；ChaosCastle.cpp:298,1232/1257 是还有多久入场，当前已截止
 MuServer/Data/Message.txt,18,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；ChaosCastle.cpp:299,参考开始广播的时间单位或参数数量不同
@@ -498,10 +498,10 @@ MuServer/Data/Message.txt,162,无同键参考,已逐字配对,MuOnline/Data/lang
 MuServer/Data/Message.txt,163,无同键参考,多候选或一对多,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:891、Duel.cpp:1008,1183/1184/1185 分邀请、决斗中与已有请求，当前合并三种对象状态
 MuServer/Data/Message.txt,164,无同键参考,多候选或一对多,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:897、Duel.cpp:1017、Duel.cpp:1026,1193/1194/1195 分目标三种状态且都用 %s，当前无参
 MuServer/Data/Message.txt,167,无同键参考,多候选或一对多,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:917、Duel.cpp:925、Duel.cpp:1037、Duel.cpp:1048,1190/1204/1231/3445 各指不同地图，本调用合并 8 类地图与竞技场服配置
-MuServer/Data/Message.txt,168,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:933、Duel.cpp:1059,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：围城时不能决战
+MuServer/Data/Message.txt,168,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:933、Duel.cpp:1059,攻城通知、准备、开始三状态都会阻止新决斗。3445仅生魂广场，1190仅血色城堡。
 MuServer/Data/Message.txt,170,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:953,1213 要求与对方互为正当防卫，当前检查发起者任一 SelfDefense 槽
 MuServer/Data/Message.txt,171,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:959,1213 要求与对方互为正当防卫，当前检查目标任一 SelfDefense 槽
-MuServer/Data/Message.txt,173,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:1085,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：现在所有的竞技场都满了
+MuServer/Data/Message.txt,173,无同键参考,经查无同端对应,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:1085,AddDuelArena申请场地失败。3419–3434覆盖倒计时、结束和决斗限制，未列满场公告。
 MuServer/Data/Message.txt,174,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:228,参考决斗通知发给个人，当前为公开双方姓名
 MuServer/Data/Message.txt,175,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Duel.cpp:726,1216/1217 是个人输赢且只有一个 %s，当前全服公布双方
 MuServer/Data/Message.txt,178,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；IllusionTemple.cpp:310,3394 是入场截止，当前是比赛开始
@@ -509,71 +509,71 @@ MuServer/Data/Message.txt,180,无同键参考,参数或触发不兼容,MuOnline/
 MuServer/Data/Message.txt,182,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；IllusionTemple.cpp:1485,3401 是等级不符；此处是两种通行道具 13/51、13/61 均缺少
 MuServer/Data/Message.txt,183,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；IllusionTemple.cpp:1563,参考缺少同一遗物丢弃广播
 MuServer/Data/Message.txt,184,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；IllusionTemple.cpp:1583,参考缺少同一遗物持有广播
-MuServer/Data/Message.txt,192,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L95 活动 0 的开始广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：斯凯勒顿·金的入侵已经开始了!
+MuServer/Data/Message.txt,192,无同键参考,经查无同端对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L95 活动 0 的开始广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动0实体55的开始广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
 MuServer/Data/Message.txt,193,无同键参考,实体或模型未对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L96 活动 1 的开始广播 / InvasionManager.cpp:342,355,699",本版活动 1 的实体是 42 红龙；参考 EventManagement.dat L18 明定 44 火龙王，故 1156 火龙王袭击未采用
 MuServer/Data/Message.txt,194,无同键参考,实体或模型未对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L97 活动 2 的开始广播 / InvasionManager.cpp:342,355,699",本版广播出现在全部 12 个黄金怪组出场，1158 只指特定黄金火龙王；本版 2/1 实体 79
-MuServer/Data/Message.txt,196,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L99 活动 4 的开始广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：新年入侵已经开始了!
-MuServer/Data/Message.txt,197,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L100 活动 5 的开始广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：兔子袭击已经开始了!
-MuServer/Data/Message.txt,198,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L101 活动 6 的开始广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：夏季入侵已经开始了!
-MuServer/Data/Message.txt,200,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：美杜莎的入侵已经开始了!
+MuServer/Data/Message.txt,196,无同键参考,经查无同端对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L99 活动 4 的开始广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动4实体365的开始广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
+MuServer/Data/Message.txt,197,无同键参考,经查无同端对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L100 活动 5 的开始广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动5实体413的开始广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
+MuServer/Data/Message.txt,198,无同键参考,经查无同端对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L101 活动 6 的开始广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动6实体463的开始广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
+MuServer/Data/Message.txt,200,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定200。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
 MuServer/Data/Message.txt,202,无同键参考,缺少有效入口,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L95 活动 0 的击杀广播 / InvasionManager.cpp:342,355,699",本版配置已填 BossMsg，但同一行 BossIndex 为 *，InvasionManager.cpp:695 的怪物类别相等条件无法在该活动产生击杀公告
 MuServer/Data/Message.txt,203,无同键参考,缺少有效入口,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L96 活动 1 的击杀广播 / InvasionManager.cpp:342,355,699",本版配置已填 BossMsg，但同一行 BossIndex 为 *，InvasionManager.cpp:695 的怪物类别相等条件无法在该活动产生击杀公告
 MuServer/Data/Message.txt,204,无同键参考,缺少有效入口,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L97 活动 2 的击杀广播 / InvasionManager.cpp:342,355,699",本版配置已填 BossMsg，但同一行 BossIndex 为 *，InvasionManager.cpp:695 的怪物类别相等条件无法在该活动产生击杀公告
 MuServer/Data/Message.txt,205,无同键参考,缺少有效入口,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L98 活动 3 的击杀广播 / InvasionManager.cpp:342,355,699",本版配置已填 BossMsg，但同一行 BossIndex 为 *，InvasionManager.cpp:695 的怪物类别相等条件无法在该活动产生击杀公告
-MuServer/Data/Message.txt,206,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家 %s 击败了 Cursed Santa！
-MuServer/Data/Message.txt,207,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家 %s 击败了 Medusa！
+MuServer/Data/Message.txt,206,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定206。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,207,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定207。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
 MuServer/Data/Message.txt,208,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；MossMerchant.cpp:214,1262 是玩家从莫斯处中奖并带两个 %s，此处是 NPC 出现
 MuServer/Data/Message.txt,209,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；MossMerchant.cpp:228,1262 是中奖广播，此处是 NPC 离开
-MuServer/Data/Message.txt,210,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：恶魔入侵已经开始了!
-MuServer/Data/Message.txt,211,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：鸡蛋入侵已经开始了!
+MuServer/Data/Message.txt,210,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定210。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,211,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定211。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
 MuServer/Data/Message.txt,225,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Move.cpp:171,1126 只写金不足，此处传所需金额 %d；568 为日志，带账户和扣除前后数值
-MuServer/Data/Message.txt,228,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；Move.cpp:195、Move.cpp:201,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：你没有合适的设备可以移动。
+MuServer/Data/Message.txt,228,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Move.cpp:195、Move.cpp:201,同键覆盖亚特兰蒂斯禁骑，以及天空和坎特鲁需飞行的相反限制。
 MuServer/Data/Message.txt,231,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；Move.cpp:159,Move.cpp 检查本服传送最低转生次数，与参考地图等级不同
 MuServer/Data/Message.txt,232,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；Move.cpp:165,Move.cpp 检查本服传送最高转生次数，与参考地图等级不同
-MuServer/Data/Message.txt,240,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:517,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：高三现在不活跃了
-MuServer/Data/Message.txt,241,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:528,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：高三在围城期间不工作
-MuServer/Data/Message.txt,242,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:534,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：你需要在拥有城堡的盾牌上 使用高级
-MuServer/Data/Message.txt,243,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:540,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：一定要拥有盾才能使用高级
-MuServer/Data/Message.txt,244,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:573,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：守卫在西格城堡里不工作
+MuServer/Data/Message.txt,240,无同键参考,未能确定参考触发,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:517,普通服分支与城服分开，1627用于攻城地图判断，无法确定NPC是否同一。
+MuServer/Data/Message.txt,241,无同键参考,未能确定参考触发,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:528,攻城开始时Senior停止服务。1620公告攻城结束，3645属冰风堡。
+MuServer/Data/Message.txt,242,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:534,Senior检查城主战盟成员，3767专指进入地图。
+MuServer/Data/Message.txt,243,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:540,Senior允许盟主和副盟主，1629专指召唤佣兵，3647只允许盟主。
+MuServer/Data/Message.txt,244,无同键参考,未能确定参考触发,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:573,城战进行时Guard的NPC拒绝对话，1625为参战者入场。
 MuServer/Data/Message.txt,246,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:699,571 需要创建战盟的具体等级 %d，本处未传 m_GuildCreateMinLevel
-MuServer/Data/Message.txt,247,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；NpcTalk.cpp:1314,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：存储为空
+MuServer/Data/Message.txt,247,无同键参考,已逐字配对,MuOnline/Data/lang/Message.txt L273 ID 1146,NpcTalk.cpp:1312–1314，NPC商店物品数量为0时由NPC向交谈者发言。
 MuServer/Data/Message.txt,248,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：账号级别: 免费
 MuServer/Data/Message.txt,249,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：账号级别:Vip Bronze( %s)
 MuServer/Data/Message.txt,250,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：账号级别: Vip Silver (%s)
 MuServer/Data/Message.txt,251,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：账号级别:Vip Gold (%s)
-MuServer/Data/Message.txt,256,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；DSProtocol.cpp:1587,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：欢迎，%s！
-MuServer/Data/Message.txt,260,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；Map.cpp:442,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：现在不能拿这个东西
-MuServer/Data/Message.txt,265,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；ObjectManager.cpp:872,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：你不能因为自卫就退出游戏.
-MuServer/Data/Message.txt,269,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；Protocol.cpp:1132、Protocol.cpp:1224,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：您不能发言%d秒
-MuServer/Data/Message.txt,270,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；Protocol.cpp:1243,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：你不能给自己发信息
-MuServer/Data/Message.txt,271,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,"已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：你好,我是同志警卫"
+MuServer/Data/Message.txt,256,无同键参考,经查无同端对应,MuOnline/Data/lang/Message.txt 全表；DSProtocol.cpp:1587,角色登录向本人显示单个名字。1171欢迎入血色城堡且需整数层级。
+MuServer/Data/Message.txt,260,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Map.cpp:442,拾取保护期且物品属他人，非任务物品有队伍例外。1152需要物品所有者%s，本键无参数。
+MuServer/Data/Message.txt,265,无同键参考,未能确定参考触发,MuOnline/Data/lang/Message.txt 全表；ObjectManager.cpp:872,自卫后30秒内阻止登出。1132仅称无法退出，1133陈述已进入自卫状态，缺同一条退出原因。
+MuServer/Data/Message.txt,269,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Protocol.cpp:1132、Protocol.cpp:1224,普通和私聊共用禁言剩余秒数。1247的%d是分钟。
+MuServer/Data/Message.txt,270,无同键参考,经查无同端对应,MuOnline/Data/lang/Message.txt 全表；Protocol.cpp:1243,私聊收件人等于本人。参考消息中未查到同条件无参数提示。
+MuServer/Data/Message.txt,271,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,未见调用271的警卫对话或消息配置。1122–1124不能确定同一警卫、交谈状态。
 MuServer/Data/Message.txt,272,无同键参考,多候选或一对多,MuOnline/Data/lang/Message.txt 全表；Protocol.cpp:1761、SkillManager.cpp:2446、SkillManager.cpp:2454、User.cpp:2381、User.cpp:2733,1252/1604/1613/3771 都有移动失败文字，本条共用于传送技能、玩家位置和一般移动
 MuServer/Data/Message.txt,274,无同键参考,实体或效果不对应,MuOnline/Data/lang/Message.txt 全表；User.cpp:2471,702 特指独角兽；本版 User.cpp 的区域和坐骑检查覆盖本版装备组合
-MuServer/Data/Message.txt,275,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；User.cpp:2477,"已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：没有翅膀,你不能移动到地图上"
-MuServer/Data/Message.txt,276,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；CashShop.cpp:1105、CashShop.cpp:1164,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：现金跳动礼品
-MuServer/Data/Message.txt,301,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；CommandManager.cpp:301,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：你不能使用这个命令!
-MuServer/Data/Message.txt,305,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；DoubleGoer.cpp:1292、ImperialGuardian.cpp:1972,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：你不够强壮 进入双高尔。
-MuServer/Data/Message.txt,306,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；DoubleGoer.cpp:1700,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：冰沃克被打败了!
-MuServer/Data/Message.txt,339,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：对抗玛雅的战役很快就要开始了 准备好吧
-MuServer/Data/Message.txt,352,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；CastleDeep.cpp:264,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：Castle Deep5分钟后开始
-MuServer/Data/Message.txt,353,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；CastleDeep.cpp:269,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：Castle Deep开始了.
-MuServer/Data/Message.txt,354,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；CastleDeep.cpp:289,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：Castle Deep's finished.卡塞尔·迪普结束了。
-MuServer/Data/Message.txt,355,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；CastleDeep.cpp:460,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：Erohim Player 被%s 杀死
-MuServer/Data/Message.txt,356,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；CastleDeep.cpp:465,3228 接受敌人名，本版带玩家与敌人两个参数
+MuServer/Data/Message.txt,275,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；User.cpp:2477,天空之城/坎特鲁三层均允许有翅膀或13/3、13/37坐骑。1252的泛用禁止移动未指明飞行条件。
+MuServer/Data/Message.txt,276,无同键参考,参考字段不同,MuOnline/Data/lang/Message.txt 全表；CashShop.cpp:1105、CashShop.cpp:1164,GEMailMessageSend的礼物邮件标题。参考商店商品和发货消息未列同一邮件标题。
+MuServer/Data/Message.txt,301,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CommandManager.cpp:301,GM权限低于命令配置要求，额外传命令名，本句不消费。1622为运营战盟权限。
+MuServer/Data/Message.txt,305,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；DoubleGoer.cpp:1292、ImperialGuardian.cpp:1972 / MuOnline/Data/Event/DoppelgangerEventInfo.txt,DoubleGoer与ImperialGuardian共用入场等级不足。1117需%d且只说明地区。
+MuServer/Data/Message.txt,306,无同键参考,未能确定参考触发,MuOnline/Data/lang/Message.txt 全表；DoubleGoer.cpp:1700 / MuOnline/Data/Event/DoppelgangerEventInfo.txt,531冰之魔犬死亡；3442为出现，3444为未杀死，3443泛称任务成功。缺击杀成功所发参考ID。
+MuServer/Data/Message.txt,339,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,KanturuBattleStanby用338，Maya只有340/341/343。3360泛称力量出现，缺339实际分派。
+MuServer/Data/Message.txt,352,无同键参考,未能确定参考触发,MuOnline/Data/lang/Message.txt 全表；CastleDeep.cpp:264 / MuOnline/Data/Event/CastleDeepEvent.dat,启动前最多300秒的唯一提醒。3224是请求援军，参考配置只记录出怪时间，未载广播的提前量。
+MuServer/Data/Message.txt,353,无同键参考,已逐字配对,MuOnline/Data/lang/Message.txt L581 ID 3225,CastleDeep.cpp:267–271，罗兰逆袭进入START，全服广播。参考CastleDeepEvent.dat第22–31行从第0分钟开始出怪。
+MuServer/Data/Message.txt,354,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；CastleDeep.cpp:289 / MuOnline/Data/Event/CastleDeepEvent.dat,定时结束不要求击败怪物。3226/3230均宣布胜利。
+MuServer/Data/Message.txt,355,无同键参考,已逐字配对,MuOnline/Data/lang/Message.txt L585 ID 3229,CastleDeep.cpp:453–460，活动标记62且295号炼狱魔王死亡。广播击杀者。两边怪物295同名，参考CastleDeepEvent.dat L103。
+MuServer/Data/Message.txt,356,无同键参考,已逐字配对,MuOnline/Data/lang/Message.txt L583 ID 3227,CastleDeep.cpp:463–465，300–303死亡广播，参数先怪物后玩家。两端Monster四个实体完全同名，参考3227按此顺序接受两个%s。
 MuServer/Data/Message.txt,370,无同键参考,多候选或一对多,MuOnline/Data/lang/Message.txt 全表；Crywolf.cpp:498,Crywolf.cpp:498 设置 READY，530 才开战。参考 3301 与 3302 分别为发起进攻、准备攻占，未取得参考服务器状态到其中一条的唯一对应
 MuServer/Data/Message.txt,385,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Crywolf.cpp:983,3316、3317 是名次，本版传结算经验量
-MuServer/Data/Message.txt,391,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；CrywolfAltar.cpp:236,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：%s 连接到祭坛%d
-MuServer/Data/Message.txt,403,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；Crywolf.cpp:1096,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：连接需要260级以上
+MuServer/Data/Message.txt,391,无同键参考,已逐字配对,MuOnline/Data/lang/Message.txt L611 ID 3324,CrywolfAltar.cpp:225–241，状态2达到契约时间，向本人发390、向地图广播391，随后置已绑定。参考3323–3325为相邻成功提示，3329为尝试。原句的“邦定绑定”逐字保留。
+MuServer/Data/Message.txt,403,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；Crywolf.cpp:1096,本版弓箭手等级>=260及状态0。3336、3337为300/350级。
 MuServer/Data/Message.txt,418,无同键参考,已逐字配对,MuOnline/Data/lang/Message.txt L421 ID 1615 / MuOnline/Data/lang/Message.txt 全表；CastleSiege.cpp:1406,CastleSiege.cpp:1406 的 REGMARK 定期全服公告；417 报名、418 累积标识、419 确定参战战盟，对应参考连续 1614–1616。3215 是带三个计时参数的状态查询
 MuServer/Data/Message.txt,448,无同键参考,多候选或一对多,MuOnline/Data/lang/Message.txt 全表；LifeStone.cpp:45,守城地图及当前攻城状态共用一条；1627 只描述地图，1645 只描述复活石时间
 MuServer/Data/Message.txt,464,无同键参考,多候选或一对多,MuOnline/Data/lang/Message.txt 全表；Mercenary.cpp:52,佣兵创建对地图与攻城状态共用一条；1627 只描述地图，1630 只描述时间
-MuServer/Data/Message.txt,482,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；User.cpp:2777、User.cpp:2794,"已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：这是重复的项目,请联系管理员 。"
+MuServer/Data/Message.txt,482,无同键参考,已逐字配对,MuOnline/Data/lang/Message.txt L229 ID 1102,User.cpp:2775–2795，背包或仓库检测到相同非零序号，向本人提示复制物品并联系运营。529/530是有五个参数的日志。
 MuServer/Data/Message.txt,485,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；User.cpp:3617,1114 对受击者说“由于%s的攻击”，本版同一消息投递双方和队友
 MuServer/Data/Message.txt,486,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；User.cpp:3655,1115 的单一对象描述无法对本版双方共同收件人解释
-MuServer/Data/Message.txt,491,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；MiningSystem.cpp:386,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：%s 赢得%d 祝福之珠
-MuServer/Data/Message.txt,534,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；InvasionManager.cpp:334,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：%s的入侵将在%d 分钟开始
-MuServer/Data/Message.txt,639,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；DSProtocol.cpp:1600,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：管理员 %s 已上线。
-MuServer/Data/Message.txt,640,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；DSProtocol.cpp:1607,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家 %s 已上线。
+MuServer/Data/Message.txt,491,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；MiningSystem.cpp:386,挖矿奖励玩家名和可配置宝石数量。3005/3006仅为命令，556/557为有多个编号参数的祝福宝石日志。
+MuServer/Data/Message.txt,534,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；InvasionManager.cpp:334,取配置活动名称和预告分钟两个参数。1156/1158只列具体入侵名。
+MuServer/Data/Message.txt,639,无同键参考,玩法或触发不兼容,MuOnline/Data/lang/Message.txt 全表；DSProtocol.cpp:1600,任意管理员登录广播名字。3600仅限冰风堡城主。
+MuServer/Data/Message.txt,640,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；DSProtocol.cpp:1607,PostMessageUserON广播普通玩家上线，3600限冰风堡城主。
 MuServer/Data/Message.txt,648,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CommandManager.cpp:2386,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：命令:<type> /reload 常见
 MuServer/Data/Message.txt,649,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CommandManager.cpp:2390,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：重新装入已成功
 MuServer/Data/Message.txt,650,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CommandManager.cpp:295,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：您必须等待%d 秒才能再次使用命令%s
@@ -588,8 +588,8 @@ MuServer/Data/Message.txt,658,无同键参考,本版自定义,MuOnline/Data/lang
 MuServer/Data/Message.txt,659,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CustomAttack.cpp:330、CustomPick.cpp:446,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：[标]已绝.
 MuServer/Data/Message.txt,660,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：[标]时间磨损.
 MuServer/Data/Message.txt,661,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CustomAttack.cpp:161、CustomAttack.cpp:173、CustomAttack.cpp:179,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：[OffAttack]你必须激活 /attack 在此之前
-MuServer/Data/Message.txt,663,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；DoubleGoer.cpp:352,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：双神事件将在%d 分钟内开始 !
-MuServer/Data/Message.txt,664,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；DoubleGoer.cpp:368,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：双人高尔事件开始了!
+MuServer/Data/Message.txt,663,无同键参考,参数或触发不兼容,MuOnline/Data/lang/Message.txt 全表；DoubleGoer.cpp:352 / MuOnline/Data/Event/DoppelgangerEventInfo.txt,全服广播生魂开放剩余分钟；3441是副本内传送门倒计时。
+MuServer/Data/Message.txt,664,无同键参考,经查无同端对应,MuOnline/Data/lang/Message.txt 全表；DoubleGoer.cpp:368 / MuOnline/Data/Event/DoppelgangerEventInfo.txt,生魂报名开启全服通知。3436是关内下一道门，3438是任务完成。
 MuServer/Data/Message.txt,665,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；ItemBagEx.cpp:355,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：玩家%s] 以 [%s/100] 的机会 放弃了%s!
 MuServer/Data/Message.txt,666,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CommandManager.cpp:244,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：命令必须用在Tiny!
 MuServer/Data/Message.txt,752,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CustomPick.cpp:509、CustomPick.cpp:531、CustomPick.cpp:553、CustomPick.cpp:583,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：[点击%s] 启用 !
@@ -601,32 +601,32 @@ MuServer/Data/Message.txt,672,无同键参考,本版自定义,MuOnline/Data/lang
 MuServer/Data/Message.txt,673,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：[Top Hit Boss] -第三位置: 玩家:%s - 损坏:%s
 MuServer/Data/Message.txt,674,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CommandManager.cpp:1184,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：[入侵]%s -%d 活着的怪物依然存在.
 MuServer/Data/Message.txt,675,无同键参考,本版自定义,MuOnline/Data/lang/Message.txt 全表；CommandManager.cpp:1190,本版指令、账户等级或运营公告模板；同端消息库未确认相同指令及参数：[入侵]%s -所有怪物都被消灭了!
-MuServer/Data/Message.txt,2000,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家%s] 击败了斯凯尔顿王!
-MuServer/Data/Message.txt,2001,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家[%s]击败了一只红龙!
-MuServer/Data/Message.txt,2002,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家[%s]击败了高德曼!.
-MuServer/Data/Message.txt,2003,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家%s] 击败了 Wite 向导 !
-MuServer/Data/Message.txt,2004,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家[%s]击败了”祝福的邮袋”!
-MuServer/Data/Message.txt,2005,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家%s]击败了一只月兔!
-MuServer/Data/Message.txt,2006,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家%s]击败了火焰幽灵!
-MuServer/Data/Message.txt,2007,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家%s]击败了被诅咒的戈布林!
-MuServer/Data/Message.txt,2008,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家%s] 击败昆都姆!
-MuServer/Data/Message.txt,2009,无同键参考,尚未完成跨号调查,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量,已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：玩家%s] 击败埃罗希姆!
-MuServer/Data/Message.txt,2010,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L95 活动 0 的结束广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：斯凯勒顿王入侵已经结束了!
-MuServer/Data/Message.txt,2011,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L96 活动 1 的结束广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：红龙入侵结束!
-MuServer/Data/Message.txt,2012,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L97 活动 2 的结束广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：金色入侵已经结束了!
-MuServer/Data/Message.txt,2014,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L99 活动 4 的结束广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：新年入侵结束了!
-MuServer/Data/Message.txt,2015,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L100 活动 5 的结束广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：兔子入侵已经结束了!
-MuServer/Data/Message.txt,2016,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L101 活动 6 的结束广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：夏天的入侵已经结束了!
-MuServer/Data/Message.txt,2017,无同键参考,尚未完成跨号调查,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L102 活动 7 的结束广播 / InvasionManager.cpp:342,355,699",已索引调用与 MuOnline 消息全文；无法为此具体触发唯一指定跨号原句：圣诞入侵结束了!
-MuServer/Data/Effect.txt,19,跨版本状态效果类型待核,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt L32,本版效果 19 Guild State 5，参考同键「圣导师攻城技能」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,20,跨版本状态效果类型待核,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt L33,本版效果 20 Guild State 6，参考同键「皇冠登录状态」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,59,跨版本状态效果类型待核,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt L72,本版效果 59 Physi Damage Immunity，参考同键「攻击力减少」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,60,跨版本状态效果类型待核,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt L73,本版效果 60 Magic Damage Immunity，参考同键「魔力减少」，尚无可核实的等效技能/物品触发
+MuServer/Data/Message.txt,2000,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定2000。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,2001,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定2001。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,2002,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定2002。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,2003,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定2003。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,2004,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定2004。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,2005,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定2005。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,2006,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定2006。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,2007,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定2007。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,2008,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定2008。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,2009,无同键参考,缺少有效入口,MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat 节1 L95–102、节3 L150–168；InvasionManager.cpp:158–174/694–700、DeathMessage.lua,现有8组开始/结束/Boss消息字段均未绑定2009。BossIndex全部为*（MemScript.cpp:196取-1），击杀还需怪物Class等于BossIndex；Lua死亡公告另行格式化。缺启用该条目的配置。
+MuServer/Data/Message.txt,2010,无同键参考,经查无同端对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L95 活动 0 的结束广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动0实体55的结束广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
+MuServer/Data/Message.txt,2011,无同键参考,实体或效果不对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L96 活动 1 的结束广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动1实体42的结束广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
+MuServer/Data/Message.txt,2012,无同键参考,经查无同端对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L97 活动 2 的结束广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动2实体43/53/54/78–83的结束广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
+MuServer/Data/Message.txt,2014,无同键参考,经查无同端对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L99 活动 4 的结束广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动4实体365的结束广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
+MuServer/Data/Message.txt,2015,无同键参考,经查无同端对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L100 活动 5 的结束广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动5实体413的结束广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
+MuServer/Data/Message.txt,2016,无同键参考,经查无同端对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L101 活动 6 的结束广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动6实体463的结束广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
+MuServer/Data/Message.txt,2017,无同键参考,经查无同端对应,"MuOnline/Data/lang/Message.txt 全表；配置或动态分派，未见直接 GetMessage 常量 / InvasionManager.dat L102 活动 7 的结束广播 / InvasionManager.cpp:342,355,699 / MuOnline/Data/Event/EventManagement.dat L18–30、XMasAttackEvent.dat、RingAttackEvent.dat",配置活动7实体466的结束广播。参考EventManagement、XMasAttack、RingAttack与消息1156/1158/2583无同实体同阶段公告。
+MuServer/Data/Effect.txt,19,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L32,SkillManager.cpp:2893–2924，Brand 在攻城地图或试炼之地施加状态19，组16。
+MuServer/Data/Effect.txt,20,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L33,CastleSiege.cpp:5534/5538，皇冠登记的添加与移除，组17。
+MuServer/Data/Effect.txt,59,跨版本状态效果类型待核,实体或效果不对应,MuOnline/Data/Item/BuffEffect.txt L72 / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版为物理伤害免疫，参考同号是降低攻/魔。参考63/64是独立怪物抗性，本版已有绑定。
+MuServer/Data/Effect.txt,60,跨版本状态效果类型待核,实体或效果不对应,MuOnline/Data/Item/BuffEffect.txt L73 / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版为魔法伤害免疫，参考同号是降低攻/魔。参考63/64是独立怪物抗性，本版已有绑定。
 MuServer/Data/Effect.txt,63,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L76,怪物物理/魔法免疫，参考两项次序相反；按效果类配对到 64
 MuServer/Data/Effect.txt,64,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L77,怪物物理/魔法免疫，参考两项次序相反；按效果类配对到 63
-MuServer/Data/Effect.txt,87,跨版本状态效果类型待核,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt L100,本版效果 87 Seal of Life，参考同键「大师经验印章」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,88,跨版本状态效果类型待核,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt L101,本版效果 88 Seal of Mana，参考同键「大师神圣印章」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,105,跨版本状态效果类型待核,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt L118,本版效果 105 Double Goer Delete，参考同键「升天」，尚无可核实的等效技能/物品触发
+MuServer/Data/Effect.txt,87,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L100,EffectManager.cpp:605，绑定13/62，增加经验与生命恢复。
+MuServer/Data/Effect.txt,88,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L101,EffectManager.cpp:609，绑定13/63，增加掉率与魔力恢复。
+MuServer/Data/Effect.txt,105,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L118,DoubleGoer.cpp:1445/1463/1481/1504，删除生魂怪物前施加，参考组54并注有生魂怪物升天。
 MuServer/Data/Effect.txt,124,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L135；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 124 与分组 77，本版 Oak Charm；参考效果 提高最大生命值 +50；兽人符文
 MuServer/Data/Effect.txt,125,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L136；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 125 与分组 77，本版 Maple Charm；参考效果 提高最大魔法值 +50；枫叶符文
 MuServer/Data/Effect.txt,126,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L137；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 126 与分组 77，本版 Golden Oak Charm；参考效果 最大生命值 +100/最大SD +500；黄金兽人符文
@@ -646,9 +646,9 @@ MuServer/Data/Effect.txt,146,跨版本状态效果类型待核,已逐字配对,M
 MuServer/Data/Effect.txt,147,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L160；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 147 与分组 91，本版 Earth Prison；参考效果 无法移动；大地束缚技能Debuff (skill index : 497)
 MuServer/Data/Effect.txt,148,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L161；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 148 与分组 5，本版 Greater Critical D. Mastered；参考效果 提高致命一击伤害与几率。；致命一击伤害提高强化(3) Buff (skill index : 517)
 MuServer/Data/Effect.txt,149,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L162；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 149 与分组 5，本版 Greater Critical D. Extended；参考效果 提高致命一击伤害与几率，/提高卓越一击几率。；致命一击伤害提高强化(4) Buff (skill index : 522)
-MuServer/Data/Effect.txt,150,跨版本状态效果类型待核,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt L163,同端 BuffEffect 同号「狂暴」，本版效果 Sword Power Improved；需查技能产生及效果应用分支
-MuServer/Data/Effect.txt,151,跨版本状态效果类型待核,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt L164,同端 BuffEffect 同号「狂暴」，本版效果 Sword Power Enhanced；需查技能产生及效果应用分支
-MuServer/Data/Effect.txt,152,跨版本状态效果类型待核,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt L165,同端 BuffEffect 同号「狂暴」，本版效果 Sword Power Mastered；需查技能产生及效果应用分支
+MuServer/Data/Effect.txt,150,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L163,EffectManager.h:156–158、EffectManager.cpp:768–785 以不同枚举执行狂暴的攻防/生命/魔力变化。参考在各行注有469/470/472，505不启用602大师技能分支。只匹配状态名称。
+MuServer/Data/Effect.txt,151,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L164,EffectManager.h:156–158、EffectManager.cpp:768–785 以不同枚举执行狂暴的攻防/生命/魔力变化。参考在各行注有469/470/472，505不启用602大师技能分支。只匹配状态名称。
+MuServer/Data/Effect.txt,152,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L165,EffectManager.h:156–158、EffectManager.cpp:768–785 以不同枚举执行狂暴的攻防/生命/魔力变化。参考在各行注有469/470/472，505不启用602大师技能分支。只匹配状态名称。
 MuServer/Data/Effect.txt,153,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L166；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 153 与分组 81，本版 Greater D. S. Rate Improved；参考效果 提高最大防御成功率。；提高防御成功率强化(skill index : 569)
 MuServer/Data/Effect.txt,154,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L167；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 154 与分组 81，本版 Greater D. S. Rate Enhanced；参考效果 提高最大防御成功率与防御力。；提高防御成功率精通(skill index : 572)
 MuServer/Data/Effect.txt,155,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L168；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 155 与分组 80，本版 Fitness Improved；参考效果 提高体力值。；提高体力强化(skill index : 573)
@@ -656,7 +656,7 @@ MuServer/Data/Effect.txt,157,跨版本状态效果类型待核,已逐字配对,M
 MuServer/Data/Effect.txt,158,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L172；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 158 与分组 93，本版 Chain Driver Enhanced；参考效果 寒冰伤害，每秒降低生命值。；寒气精通Debuff (skill index : 562)
 MuServer/Data/Effect.txt,159,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L173；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 159 与分组 94，本版 Poison Arrow；参考效果 猛毒伤害，每秒降低生命值。；毒箭 毒伤害Debuff (skill index : 427)
 MuServer/Data/Effect.txt,160,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L174；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 160 与分组 94，本版 Poison Arrow Improved；参考效果 猛毒伤害，每秒降低生命值。；毒箭强化毒伤害Debuff (skill index : 434)
-MuServer/Data/Effect.txt,161,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 161 Bless Improved，参考同键「」，尚无可核实的等效技能/物品触发
+MuServer/Data/Effect.txt,161,无同键参考,参考无非空文案,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,MuOnline BuffEffect L175的161“祝福”整行以//注释，实际不加载。142为基础效果，433在505是另一大师技能。
 MuServer/Data/Effect.txt,162,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L176；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 162 与分组 43，本版 Lesser Damage Improved；参考效果 降低攻击力。；虚弱阵强化Debuff (skill index : 459)
 MuServer/Data/Effect.txt,163,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L177；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 163 与分组 44，本版 Lesser Defense Improved；参考效果 降低防御力。；破御阵强化Debuff (skill index : 460)
 MuServer/Data/Effect.txt,164,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L178；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 164 与分组 30，本版 Fire Slash Enhanced；参考效果 降低防御力。；鲜血攻击精通Debuff (skill index : 493)
@@ -669,21 +669,21 @@ MuServer/Data/Effect.txt,176,跨版本状态效果类型待核,已逐字配对,M
 MuServer/Data/Effect.txt,177,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L193；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 177 与分组 101，本版 Pentagram Jewel Half HP；参考效果 降低一半HP。；黑玛瑙前五名技能Debuff
 MuServer/Data/Effect.txt,178,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L194；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 178 与分组 102，本版 Pentagram Jewel Stun；参考效果 眩晕状态，无法进行任何操作。 ；黑玛瑙前五名技能Debuff
 MuServer/Data/Effect.txt,186,跨版本状态效果类型待核,已逐字配对,MuOnline/Data/Item/BuffEffect.txt L204；EffectManager.h/.cpp、Attack.cpp、SkillManager.cpp、InventoryEquipment.cpp,双方状态 ID 186 与分组 109，本版 Pentagram Jewel Slow；参考效果 受到属性攻击时，一定几率减少移动速度。；黑玛瑙第一名技能Debuff
-MuServer/Data/Effect.txt,190,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 190 Talisman of Ascension 1，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,191,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 191 Talisman of Ascension 2，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,192,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 192 Talisman of Ascension 3，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,193,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 193 Seal of Ascension，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,194,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 194 Master Seal of Ascension，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,195,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 195 Blessing of Light，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,196,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 196 Master Scroll of Defense，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,197,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 197 Master Scroll of Magic Damage，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,198,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 198 Master Scroll of Life，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,199,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 199 Master Scroll of Mana，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,200,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 200 Master Scroll of Damage，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,201,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 201 Master Scroll of Healing，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,202,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 202 Master Scroll of Battle，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,203,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 203 Master Scroll of Strength，参考同键「」，尚无可核实的等效技能/物品触发
-MuServer/Data/Effect.txt,204,无同键参考,尚未完成跨号调查,MuOnline/Data/Item/BuffEffect.txt,本版效果 204 Master Scroll of Quick，参考同键「」，尚无可核实的等效技能/物品触发
+MuServer/Data/Effect.txt,190,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组115绑定13/177；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,191,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组115绑定13/178；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,192,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组115绑定13/179；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,193,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组60绑定13/180；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,194,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组60绑定13/181；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,195,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组116绑定14/224；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,196,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组68绑定14/225；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,197,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组70绑定14/226；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,198,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组71绑定14/227；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,199,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组72绑定14/228；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,200,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组69绑定14/229；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,201,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组75绑定14/230；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,202,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组14绑定14/231；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,203,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组14绑定14/232；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
+MuServer/Data/Effect.txt,204,无同键参考,经查无同端对应,MuOnline/Data/Item/BuffEffect.txt / EffectManager.h/.cpp、MuOnline BuffEffect.txt 与PeriodBuffEffect.txt、MuEx BuffEffect.bmd,本版组67绑定14/235；参考有效Buff行中无该物品绑定，效果表至187。普通卷轴/印章另有独立物品，PeriodBuffEffect未补此名称。
 MuServer/Data/Event/InvasionManager.dat,4,无同键参考,经查无同端对应,双方 EventManagement.dat 与目标 InvasionManager.dat 第 1、4 段；MuOnline/Data/Event 的事件配置,本地事件 4 的目标怪 365；参考 EventManagement.dat L30 五项未含该活动，现有其他事件文件未提供相同怪物、触发及事件标题
 MuServer/Data/Event/InvasionManager.dat,6,无同键参考,经查无同端对应,双方 EventManagement.dat 与目标 InvasionManager.dat 第 1、4 段；MuOnline/Data/Event 的事件配置,本地事件 6 的目标怪 463；参考 EventManagement.dat L30 五项未含该活动，现有其他事件文件未提供相同怪物、触发及事件标题
 MuServer/Data/Util/Notice.txt,L2,定时欢迎公告无同触发的参考,本版自定义,MuOnline/Data/Event,本版定时欢迎计划；参考欢迎/登录消息触发不同

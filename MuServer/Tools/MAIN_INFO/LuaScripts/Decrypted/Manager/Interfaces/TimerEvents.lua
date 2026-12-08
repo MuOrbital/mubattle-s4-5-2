@@ -40,7 +40,7 @@ TIMER_EVENTS_INFO[2] = {
 }
 
 TIMER_EVENTS_INFO[3] = {
-    eventNameEng = '混沌城堡', eventNamePor = '[Event] Chaos Castle', eventNameSpn = '[Event] Chaos Castle'
+    eventNameEng = '赤色要塞', eventNamePor = '[Event] Chaos Castle', eventNameSpn = '[Event] Chaos Castle'
 }
 
 TIMER_EVENTS_INFO[4] = {

@@ -1671,7 +1671,7 @@ MuServer/Data/Item/Item.txt,"(13, 119)",修改,中级活力秘药,中级级活�
 MuServer/Data/Item/Item.txt,"(13, 120)",相同,上级活力秘药,上级活力秘药,上级活力秘药,MuOnline/Data/lang/kor/item(Kor).txt L1571,,18,12
 MuServer/Data/Item/Item.txt,"(13, 121)",相同,赤色要塞自由入场券,赤色要塞自由入场券,赤色要塞自由入场券,MuOnline/Data/lang/kor/item(Kor).txt L1572,,27,18
 MuServer/Data/Item/Item.txt,"(13, 122)",相同,骷髅变身戒指,骷髅变身戒指,骷髅变身戒指,MuOnline/Data/lang/kor/item(Kor).txt L1573,,18,12
-MuServer/Data/Item/Item.txt,"(13, 123)",待核,骨龙宠物,幼龙骨架,骨龙宠物,MuOnline/Data/lang/kor/item(Kor).txt L1574,宠物模型身份冲突,12,8
+MuServer/Data/Item/Item.txt,"(13, 123)",修改,骨龙宠物,幼龙骨架,幼龙骨架,MuOnline/Data/lang/kor/item(Kor).txt L1574,,12,8
 MuServer/Data/Item/Item.txt,"(13, 124)",相同,收费频道入场券,收费频道入场券,收费频道入场券,MuOnline/Data/lang/kor/item(Kor).txt L1575,,21,14
 MuServer/Data/Item/Item.txt,"(13, 125)",相同,生魂广场自由入场券,生魂广场自由入场券,生魂广场自由入场券,MuOnline/Data/lang/kor/item(Kor).txt L1576,,27,18
 MuServer/Data/Item/Item.txt,"(13, 126)",相同,巴尔卡自由入场券,巴尔卡自由入场券,巴尔卡自由入场券,MuOnline/Data/lang/kor/item(Kor).txt L1577,,24,16
@@ -2876,17 +2876,17 @@ Cliente/Data/Local/Text.txt,543,待核,卡拉,(服务器4),卡拉,MuEx/Data/Loca
 Cliente/Data/Local/Text.txt,544,待核,拉穆语Name,(服务器5),拉穆语Name,MuEx/Data/Local/Text.bmd ID 544,跨版服务器名称序号或文本用途不同,13,9
 Cliente/Data/Local/Text.txt,545,待核,纳卡尔,(服务器6),纳卡尔,MuEx/Data/Local/Text.bmd ID 545,跨版服务器名称序号或文本用途不同,9,9
 Cliente/Data/Local/Text.txt,546,待核,拉萨,(服务器7),拉萨,MuEx/Data/Local/Text.bmd ID 546,跨版服务器名称序号或文本用途不同,6,9
-Cliente/Data/Local/Text.txt,547,待核,(服务器1),(服务器8),(服务器1),MuEx/Data/Local/Text.bmd ID 547,跨版服务器名称序号或文本用途不同,12,9
-Cliente/Data/Local/Text.txt,548,待核,(服务器2),(服务器9),(服务器2),MuEx/Data/Local/Text.bmd ID 548,跨版服务器名称序号或文本用途不同,12,9
-Cliente/Data/Local/Text.txt,549,待核,(服务器3),(服务器10),(服务器3),MuEx/Data/Local/Text.bmd ID 549,跨版服务器名称序号或文本用途不同,12,10
-Cliente/Data/Local/Text.txt,550,待核,(服务器4),服务器11,(服务器4),MuEx/Data/Local/Text.bmd ID 550,跨版服务器名称序号或文本用途不同,12,8
-Cliente/Data/Local/Text.txt,551,待核,(服务器5),,(服务器5),,无同键参考,12,0
-Cliente/Data/Local/Text.txt,552,待核,(服务器6),,(服务器6),,无同键参考,12,0
-Cliente/Data/Local/Text.txt,553,待核,(服务器7),,(服务器7),,无同键参考,12,0
-Cliente/Data/Local/Text.txt,554,待核,(服务器8),,(服务器8),,无同键参考,12,0
-Cliente/Data/Local/Text.txt,555,待核,(服务器9),,(服务器9),,无同键参考,12,0
-Cliente/Data/Local/Text.txt,556,待核,(服务器10),,(服务器10),,无同键参考,13,0
-Cliente/Data/Local/Text.txt,557,待核,(服务器11),,(服务器11),,无同键参考,13,0
+Cliente/Data/Local/Text.txt,547,相同,(服务器1),(服务器1),(服务器1),MuEx/Data/Local/Text.bmd ID 540,,12,9
+Cliente/Data/Local/Text.txt,548,相同,(服务器2),(服务器2),(服务器2),MuEx/Data/Local/Text.bmd ID 541,,12,9
+Cliente/Data/Local/Text.txt,549,相同,(服务器3),(服务器3),(服务器3),MuEx/Data/Local/Text.bmd ID 542,,12,9
+Cliente/Data/Local/Text.txt,550,相同,(服务器4),(服务器4),(服务器4),MuEx/Data/Local/Text.bmd ID 543,,12,9
+Cliente/Data/Local/Text.txt,551,相同,(服务器5),(服务器5),(服务器5),MuEx/Data/Local/Text.bmd ID 544,,12,9
+Cliente/Data/Local/Text.txt,552,相同,(服务器6),(服务器6),(服务器6),MuEx/Data/Local/Text.bmd ID 545,,12,9
+Cliente/Data/Local/Text.txt,553,相同,(服务器7),(服务器7),(服务器7),MuEx/Data/Local/Text.bmd ID 546,,12,9
+Cliente/Data/Local/Text.txt,554,相同,(服务器8),(服务器8),(服务器8),MuEx/Data/Local/Text.bmd ID 547,,12,9
+Cliente/Data/Local/Text.txt,555,相同,(服务器9),(服务器9),(服务器9),MuEx/Data/Local/Text.bmd ID 548,,12,9
+Cliente/Data/Local/Text.txt,556,相同,(服务器10),(服务器10),(服务器10),MuEx/Data/Local/Text.bmd ID 549,,13,10
+Cliente/Data/Local/Text.txt,557,修改,(服务器11),服务器11,服务器11,MuEx/Data/Local/Text.bmd ID 550,,11,8
 Cliente/Data/Local/Text.txt,558,待核,(服务器12),,(服务器12),,无同键参考,13,0
 Cliente/Data/Local/Text.txt,559,修改,,测试服务器,测试服务器,MuEx/Data/Local/Text.bmd ID 559,,15,10
 Cliente/Data/Local/Text.txt,560,相同,准备中,准备中,准备中,MuEx/Data/Local/Text.bmd ID 560,,9,6
@@ -6009,7 +6009,7 @@ Cliente/Data/Local/Eng/item_eng.bmd,6775@0,修改,中级活力秘药,中级级�
 Cliente/Data/Local/Eng/item_eng.bmd,6776@0,修改,高级活力秘药,上级活力秘药,上级活力秘药,MuEx/Data/Local/item.bmd #1542 +528,,18,12
 Cliente/Data/Local/Eng/item_eng.bmd,6777@0,修改,赤色要塞自由入场卷,赤色要塞自由入场券,赤色要塞自由入场券,MuEx/Data/Local/item.bmd #1543 +528,,27,18
 Cliente/Data/Local/Eng/item_eng.bmd,6778@0,相同,骷髅变身戒指,骷髅变身戒指,骷髅变身戒指,MuEx/Data/Local/item.bmd #1544 +528,,18,12
-Cliente/Data/Local/Eng/item_eng.bmd,6779@0,待核,骨龙宠物,幼龙骨架,骨龙宠物,MuEx/Data/Local/item.bmd #1545 +528,宠物模型身份冲突,12,8
+Cliente/Data/Local/Eng/item_eng.bmd,6779@0,修改,骨龙宠物,幼龙骨架,幼龙骨架,MuEx/Data/Local/item.bmd #1545 +528,,12,8
 Cliente/Data/Local/Eng/item_eng.bmd,6780@0,修改,付费频道入场券,收费频道入场券,收费频道入场券,MuEx/Data/Local/item.bmd #1546 +528,,21,14
 Cliente/Data/Local/Eng/item_eng.bmd,6781@0,相同,生魂广场自由入场券,生魂广场自由入场券,生魂广场自由入场券,MuEx/Data/Local/item.bmd #1547 +528,,27,18
 Cliente/Data/Local/Eng/item_eng.bmd,6782@0,相同,巴尔卡自由入场券,巴尔卡自由入场券,巴尔卡自由入场券,MuEx/Data/Local/item.bmd #1548 +528,,24,16
@@ -9686,7 +9686,7 @@ MuServer/Data/Message.txt,243,待核,一定要拥有盾才能使用高级,,一�
 MuServer/Data/Message.txt,244,待核,守卫在西格城堡里不工作,,守卫在西格城堡里不工作,,无同键参考,33,0
 MuServer/Data/Message.txt,245,相同,您不是已经是某个战盟的成员了吗？,您不是已经是某个战盟的成员了吗？,您不是已经是某个战盟的成员了吗？,MuOnline/Data/lang/Message.txt L267 ID 1140,,48,32
 MuServer/Data/Message.txt,246,待核,你没有足够水平来创建盾牌,,你没有足够水平来创建盾牌,,无同键参考,36,0
-MuServer/Data/Message.txt,247,待核,存储为空,,存储为空,,无同键参考,12,0
+MuServer/Data/Message.txt,247,修改,存储为空,没有可卖的东西...请到其他地方看看,没有可卖的东西...请到其他地方看看,MuOnline/Data/lang/Message.txt L273 ID 1146,,48,33
 MuServer/Data/Message.txt,248,待核,账号级别: 免费,,账号级别: 免费,,无同键参考,20,0
 MuServer/Data/Message.txt,249,待核,账号级别:Vip Bronze( %s),,账号级别:Vip Bronze( %s),,无同键参考,28,0
 MuServer/Data/Message.txt,250,待核,账号级别: Vip Silver (%s),,账号级别: Vip Silver (%s),,无同键参考,29,0
@@ -9731,10 +9731,10 @@ MuServer/Data/Message.txt,341,相同,与咒怨魔王的战斗即将开始.,与�
 MuServer/Data/Message.txt,342,相同,已击败咒怨魔王.通往提炼之塔的路打开了.,已击败咒怨魔王.通往提炼之塔的路打开了.,已击败咒怨魔王.通往提炼之塔的路打开了.,MuOnline/Data/lang/Message.txt L650 ID 3363,,56,38
 MuServer/Data/Message.txt,343,相同,"因限制的时间已过,将强制退回坎特鲁安全地区.","因限制的时间已过,将强制退回坎特鲁安全地区.","因限制的时间已过,将强制退回坎特鲁安全地区.",MuOnline/Data/lang/Message.txt L651 ID 3364,,62,42
 MuServer/Data/Message.txt,352,待核,Castle Deep5分钟后开始,,Castle Deep5分钟后开始,,无同键参考,27,0
-MuServer/Data/Message.txt,353,待核,Castle Deep开始了.,,Castle Deep开始了.,,无同键参考,21,0
+MuServer/Data/Message.txt,353,修改,Castle Deep开始了.,怪物部队已经发动攻击了！让它们尝尝你们的利害吧！,怪物部队已经发动攻击了！让它们尝尝你们的利害吧！,MuOnline/Data/lang/Message.txt L581 ID 3225,,72,48
 MuServer/Data/Message.txt,354,待核,Castle Deep's finished.卡塞尔·迪普结束了。,,Castle Deep's finished.卡塞尔·迪普结束了。,,无同键参考,52,0
-MuServer/Data/Message.txt,355,待核,Erohim Player 被%s 杀死,,Erohim Player 被%s 杀死,,无同键参考,26,0
-MuServer/Data/Message.txt,356,待核,%s 被玩家%s 杀死,,%s 被玩家%s 杀死,,无同键参考,21,0
+MuServer/Data/Message.txt,355,修改,Erohim Player 被%s 杀死,袭击罗兰峡谷的炼狱魔王部队被%s 打败了.,袭击罗兰峡谷的炼狱魔王部队被%s 打败了.,MuOnline/Data/lang/Message.txt L585 ID 3229,,55,38
+MuServer/Data/Message.txt,356,修改,%s 被玩家%s 杀死,袭击罗兰峡谷的怪物%s被%s打败了.,袭击罗兰峡谷的怪物%s被%s打败了.,MuOnline/Data/lang/Message.txt L583 ID 3227,,44,31
 MuServer/Data/Message.txt,368,相同,受昆顿命令的巴卡斯正为占领狼魂要塞准备发起进攻.,受昆顿命令的巴卡斯正为占领狼魂要塞准备发起进攻.,受昆顿命令的巴卡斯正为占领狼魂要塞准备发起进攻.,MuOnline/Data/lang/Message.txt L587 ID 3300,,70,47
 MuServer/Data/Message.txt,369,相同,巴卡斯军团正为攻占狼魂要塞而做准备.,巴卡斯军团正为攻占狼魂要塞而做准备.,巴卡斯军团正为攻占狼魂要塞而做准备.,MuOnline/Data/lang/Message.txt L589 ID 3302,,52,35
 MuServer/Data/Message.txt,370,待核,巴尔加斯 阿尔马达正向冰原堡垒进军,,巴尔加斯 阿尔马达正向冰原堡垒进军,,无同键参考,49,0
@@ -9758,7 +9758,7 @@ MuServer/Data/Message.txt,387,相同,巴卡斯被消灭了.,巴卡斯被消灭�
 MuServer/Data/Message.txt,388,相同, 巴卡斯军团的[%d]分队长暗黑指挥官被[%s]消灭了., 巴卡斯军团的[%d]分队长暗黑指挥官被[%s]消灭了., 巴卡斯军团的[%d]分队长暗黑指挥官被[%s]消灭了.,MuOnline/Data/lang/Message.txt L608 ID 3321,,64,46
 MuServer/Data/Message.txt,389,相同,现在的要塞战役分是 %d.,现在的要塞战役分是 %d.,现在的要塞战役分是 %d.,MuOnline/Data/lang/Message.txt L609 ID 3322,,31,22
 MuServer/Data/Message.txt,390,相同,绑定了神狼[%d]护台.,绑定了神狼[%d]护台.,绑定了神狼[%d]护台.,MuOnline/Data/lang/Message.txt L610 ID 3323,,26,19
-MuServer/Data/Message.txt,391,待核,%s 连接到祭坛%d,,%s 连接到祭坛%d,,无同键参考,20,0
+MuServer/Data/Message.txt,391,修改,%s 连接到祭坛%d,[%s]邦定绑定了[%d]护台.,[%s]邦定绑定了[%d]护台.,MuOnline/Data/lang/Message.txt L611 ID 3324,,30,23
 MuServer/Data/Message.txt,392,相同,神狼[%d]护台已被绑定.,神狼[%d]护台已被绑定.,神狼[%d]护台已被绑定.,MuOnline/Data/lang/Message.txt L612 ID 3325,,29,21
 MuServer/Data/Message.txt,393,相同,还没到重新绑定[%d]护台的时间.,还没到重新绑定[%d]护台的时间.,还没到重新绑定[%d]护台的时间.,MuOnline/Data/lang/Message.txt L613 ID 3326,,41,29
 MuServer/Data/Message.txt,394,相同,神狼[%d]护台的最大可绑定次数已超过.,神狼[%d]护台的最大可绑定次数已超过.,神狼[%d]护台的最大可绑定次数已超过.,MuOnline/Data/lang/Message.txt L614 ID 3327,,50,35
@@ -9809,7 +9809,7 @@ MuServer/Data/Message.txt,468,相同,成功召唤佣兵,成功召唤佣兵,成�
 MuServer/Data/Message.txt,469,相同,召唤佣兵失败,召唤佣兵失败,召唤佣兵失败,MuOnline/Data/lang/Message.txt L439 ID 1633,,18,12
 MuServer/Data/Message.txt,480,相同,游戏服务器关闭,游戏服务器关闭,游戏服务器关闭,MuOnline/Data/lang/Message.txt L68 ID 449,,21,14
 MuServer/Data/Message.txt,481,相同,%d 秒钟后服务器将自动关闭.,%d 秒钟后服务器将自动关闭.,%d 秒钟后服务器将自动关闭.,MuOnline/Data/lang/Message.txt L266 ID 1139,,37,26
-MuServer/Data/Message.txt,482,待核,"这是重复的项目,请联系管理员 。",,"这是重复的项目,请联系管理员 。",,无同键参考,44,0
+MuServer/Data/Message.txt,482,修改,"这是重复的项目,请联系管理员 。",注意 该物品为非法复制品 请与本公司顾客服务中心联系,注意 该物品为非法复制品 请与本公司顾客服务中心联系,MuOnline/Data/lang/Message.txt L229 ID 1102,,74,50
 MuServer/Data/Message.txt,483,相同,已解除禁止聊天,已解除禁止聊天,已解除禁止聊天,MuOnline/Data/lang/Message.txt L367 ID 1241,,21,14
 MuServer/Data/Message.txt,484,相同,还剩%d秒结束游戏,还剩%d秒结束游戏,还剩%d秒结束游戏,MuOnline/Data/lang/Message.txt L243 ID 1116,,23,16
 MuServer/Data/Message.txt,485,待核,对%s 的自卫开始,,对%s 的自卫开始,,无同键参考,21,0
@@ -9886,8 +9886,8 @@ MuServer/Data/Effect.txt,15,修改,Guild State 2,攻城战盟1,攻城战盟1,MuO
 MuServer/Data/Effect.txt,16,修改,Guild State 3,攻城战盟2,攻城战盟2,MuOnline/Data/Item/BuffEffect.txt L29,,13,9
 MuServer/Data/Effect.txt,17,修改,Guild State 4,攻城战盟3,攻城战盟3,MuOnline/Data/Item/BuffEffect.txt L30,,13,9
 MuServer/Data/Effect.txt,18,修改,Invisibility,透明术,透明术,MuOnline/Data/Item/BuffEffect.txt L31,,9,6
-MuServer/Data/Effect.txt,19,待核,Guild State 5,圣导师攻城技能,Guild State 5,MuOnline/Data/Item/BuffEffect.txt L32,跨版本状态效果类型待核,13,14
-MuServer/Data/Effect.txt,20,待核,Guild State 6,皇冠登录状态,Guild State 6,MuOnline/Data/Item/BuffEffect.txt L33,跨版本状态效果类型待核,13,12
+MuServer/Data/Effect.txt,19,修改,Guild State 5,圣导师攻城技能,圣导师攻城技能,MuOnline/Data/Item/BuffEffect.txt L32,,21,14
+MuServer/Data/Effect.txt,20,修改,Guild State 6,皇冠登录状态,皇冠登录状态,MuOnline/Data/Item/BuffEffect.txt L33,,18,12
 MuServer/Data/Effect.txt,21,修改,Crywolf State 1,可绑定神狼护台,可绑定神狼护台,MuOnline/Data/Item/BuffEffect.txt L34,,21,14
 MuServer/Data/Effect.txt,22,修改,Crywolf State 2,无法绑定神狼护台,无法绑定神狼护台,MuOnline/Data/Item/BuffEffect.txt L35,,24,16
 MuServer/Data/Effect.txt,23,修改,Crywolf State 3,神狼护台绑定状态,神狼护台绑定状态,MuOnline/Data/Item/BuffEffect.txt L36,,24,16
@@ -9954,8 +9954,8 @@ MuServer/Data/Effect.txt,83,修改,Sword Slash,火剑袭,火剑袭,MuOnline/Data
 MuServer/Data/Effect.txt,84,修改,Lightning Storm,闪电轰顶,闪电轰顶,MuOnline/Data/Item/BuffEffect.txt L97,,12,8
 MuServer/Data/Effect.txt,85,修改,Red Storm,烈光闪,烈光闪,MuOnline/Data/Item/BuffEffect.txt L98,,9,6
 MuServer/Data/Effect.txt,86,修改,Frozen Stab,严寒,严寒,MuOnline/Data/Item/BuffEffect.txt L99,,6,4
-MuServer/Data/Effect.txt,87,待核,Seal of Life,大师经验印章,Seal of Life,MuOnline/Data/Item/BuffEffect.txt L100,跨版本状态效果类型待核,12,12
-MuServer/Data/Effect.txt,88,待核,Seal of Mana,大师神圣印章,Seal of Mana,MuOnline/Data/Item/BuffEffect.txt L101,跨版本状态效果类型待核,12,12
+MuServer/Data/Effect.txt,87,修改,Seal of Life,大师经验印章,大师经验印章,MuOnline/Data/Item/BuffEffect.txt L100,,18,12
+MuServer/Data/Effect.txt,88,修改,Seal of Mana,大师神圣印章,大师神圣印章,MuOnline/Data/Item/BuffEffect.txt L101,,18,12
 MuServer/Data/Effect.txt,89,修改,Scroll of Battle,幸运一击卷轴,幸运一击卷轴,MuOnline/Data/Item/BuffEffect.txt L102,,18,12
 MuServer/Data/Effect.txt,90,修改,Scroll of Strength,卓越一击卷轴,卓越一击卷轴,MuOnline/Data/Item/BuffEffect.txt L103,,18,12
 MuServer/Data/Effect.txt,91,修改,Christmas 1,雪之祝福,雪之祝福,MuOnline/Data/Item/BuffEffect.txt L104,,12,8
@@ -9971,7 +9971,7 @@ MuServer/Data/Effect.txt,100,修改,Talisman of Protection,装备保护符咒,�
 MuServer/Data/Effect.txt,101,修改,Master Seal of Ascension,大师等级经验印章,大师等级经验印章,MuOnline/Data/Item/BuffEffect.txt L114,,24,16
 MuServer/Data/Effect.txt,102,修改,Master Seal of Wealth,大师等级神圣印章,大师等级神圣印章,MuOnline/Data/Item/BuffEffect.txt L115,,24,16
 MuServer/Data/Effect.txt,103,修改,Gladiator's Glory,角斗士的荣誉,角斗士的荣誉,MuOnline/Data/Item/BuffEffect.txt L116,,18,12
-MuServer/Data/Effect.txt,105,待核,Double Goer Delete,升天,Double Goer Delete,MuOnline/Data/Item/BuffEffect.txt L118,跨版本状态效果类型待核,18,4
+MuServer/Data/Effect.txt,105,修改,Double Goer Delete,升天,升天,MuOnline/Data/Item/BuffEffect.txt L118,,6,4
 MuServer/Data/Effect.txt,112,修改,Party Experience Bonus,提升组队经验值物品,提升组队经验值物品,MuOnline/Data/Item/BuffEffect.txt L122,,27,18
 MuServer/Data/Effect.txt,113,修改,Max AG Boost Aura,最大AG提升 光环,最大AG提升 光环,MuOnline/Data/Item/BuffEffect.txt L123,,21,15
 MuServer/Data/Effect.txt,114,修改,Max SD Boost Aura,最大SD提升 光环,最大SD提升 光环,MuOnline/Data/Item/BuffEffect.txt L124,,21,15
@@ -10002,9 +10002,9 @@ MuServer/Data/Effect.txt,146,修改,Ice Storm Enhanced,冻结,冻结,MuOnline/Da
 MuServer/Data/Effect.txt,147,修改,Earth Prison,大地束缚,大地束缚,MuOnline/Data/Item/BuffEffect.txt L160,,12,8
 MuServer/Data/Effect.txt,148,修改,Greater Critical D. Mastered,提高致命一击伤害,提高致命一击伤害,MuOnline/Data/Item/BuffEffect.txt L161,,24,16
 MuServer/Data/Effect.txt,149,修改,Greater Critical D. Extended,提高致命一击伤害,提高致命一击伤害,MuOnline/Data/Item/BuffEffect.txt L162,,24,16
-MuServer/Data/Effect.txt,150,待核,Sword Power Improved,狂暴,Sword Power Improved,MuOnline/Data/Item/BuffEffect.txt L163,跨版本状态效果类型待核,20,4
-MuServer/Data/Effect.txt,151,待核,Sword Power Enhanced,狂暴,Sword Power Enhanced,MuOnline/Data/Item/BuffEffect.txt L164,跨版本状态效果类型待核,20,4
-MuServer/Data/Effect.txt,152,待核,Sword Power Mastered,狂暴,Sword Power Mastered,MuOnline/Data/Item/BuffEffect.txt L165,跨版本状态效果类型待核,20,4
+MuServer/Data/Effect.txt,150,修改,Sword Power Improved,狂暴,狂暴,MuOnline/Data/Item/BuffEffect.txt L163,,6,4
+MuServer/Data/Effect.txt,151,修改,Sword Power Enhanced,狂暴,狂暴,MuOnline/Data/Item/BuffEffect.txt L164,,6,4
+MuServer/Data/Effect.txt,152,修改,Sword Power Mastered,狂暴,狂暴,MuOnline/Data/Item/BuffEffect.txt L165,,6,4
 MuServer/Data/Effect.txt,153,修改,Greater D. S. Rate Improved,提高防御成功率,提高防御成功率,MuOnline/Data/Item/BuffEffect.txt L166,,21,14
 MuServer/Data/Effect.txt,154,修改,Greater D. S. Rate Enhanced,提高防御成功率,提高防御成功率,MuOnline/Data/Item/BuffEffect.txt L167,,21,14
 MuServer/Data/Effect.txt,155,修改,Fitness Improved,提高体力,提高体力,MuOnline/Data/Item/BuffEffect.txt L168,,12,8
