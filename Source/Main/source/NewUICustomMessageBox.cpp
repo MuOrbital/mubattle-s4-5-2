@@ -5881,11 +5881,11 @@ void SEASON3B::CLuckyTradeMenuMsgBox::SetButtonInfo()
 	x = GetPos().x + msgboxhalfwidth - btnhalfwidth;
 	y = GetPos().y + 85;
 	m_BtnTrade.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_EMPTY, x, y, width, height, CNewUIMessageBoxButton::MSGBOX_BTN_SIZE_EMPTY);
-	m_BtnTrade.SetText(u8"\u5E78\u8FD0\u88C5\u5907\u5151\u6362");	// "GlobalText"
+	m_BtnTrade.SetText(u8"\u5E78\u8FD0\u9053\u5177\u4EA4\u6362");	// "GlobalText"
 
 	y = GetPos().y + 120;
 	m_BtnRefinery.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_EMPTY, x, y, width, height, CNewUIMessageBoxButton::MSGBOX_BTN_SIZE_EMPTY);
-	m_BtnRefinery.SetText(u8"\u5E78\u8FD0\u88C5\u5907\u63D0\u70BC");	// "GlobalText"
+	m_BtnRefinery.SetText(u8"\u5E78\u8FD0\u9053\u5177\u63D0\u70BC");	// "GlobalText"
 
 	width = MSGBOX_BTN_EMPTY_SMALL_WIDTH;
 	btnhalfwidth = width / 2.f;

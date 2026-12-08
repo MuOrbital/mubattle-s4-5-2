@@ -1,0 +1,46 @@
+﻿编辑源,发布资源,字节与明文核验,显式渲染或消息出口数,配置引入可见文字位置
+Config/CustomMaps.lua,Cliente/Data/Lua/Config/CustomMaps.lua,一致,0,L3 地图 85，TextIndex 4014 与 ArenaVIP.tga，MuEx DataMap L120 同号为生魂广场
+Config/CustomServerName.lua,Cliente/Data/Lua/Config/CustomServerName.lua,一致,0,L3 ServerID 1 / Sala - Easy Principal → L9 SetServerName；本地区服实例
+Config/EventEntryLevel.lua,Cliente/Data/Lua/Config/EventEntryLevel.lua,一致,0,该索引未发现直接文字渲染
+Controller/Interface.lua,Cliente/Data/Lua/Controller/Interface.lua,一致,0,该索引未发现直接文字渲染
+Controller/LoadImages.lua,Cliente/Data/Lua/Controller/LoadImages.lua,一致,0,该索引未发现直接文字渲染
+EffectSystem/CharacterEffectItens.lua,Cliente/Data/Lua/EffectSystem/CharacterEffectItens.lua,一致,0,该索引未发现直接文字渲染
+EffectSystem/CharacterSetEffect.lua,Cliente/Data/Lua/EffectSystem/CharacterSetEffect.lua,一致,0,该索引未发现直接文字渲染
+EffectSystem/DisableExcellent.lua,Cliente/Data/Lua/EffectSystem/DisableExcellent.lua,一致,0,该索引未发现直接文字渲染
+EffectSystem/RenderModel.lua,Cliente/Data/Lua/EffectSystem/RenderModel.lua,一致,0,该索引未发现直接文字渲染
+ItemManager/CharacterCreateCape.lua,Cliente/Data/Lua/ItemManager/CharacterCreateCape.lua,一致,0,该索引未发现直接文字渲染
+ItemManager/CharacterHelper.lua,Cliente/Data/Lua/ItemManager/CharacterHelper.lua,一致,0,该索引未发现直接文字渲染
+ItemManager/CustomItemPosition.lua,Cliente/Data/Lua/ItemManager/CustomItemPosition.lua,一致,0,该索引未发现直接文字渲染
+ItemManager/CustomItemSize.lua,Cliente/Data/Lua/ItemManager/CustomItemSize.lua,一致,0,该索引未发现直接文字渲染
+ItemManager/CustomJewel.lua,Cliente/Data/Lua/ItemManager/CustomJewel.lua,一致,0,该索引未发现直接文字渲染
+ItemManager/CustomWings.lua,Cliente/Data/Lua/ItemManager/CustomWings.lua,一致,0,该索引未发现直接文字渲染
+ItemManager/Descriptions.lua,Cliente/Data/Lua/ItemManager/Descriptions.lua,一致,0,本版道具 14/511 的 NPC Maluco 宝箱、DROP PADRÃO、VIP/免费及百分比，参考无同设定
+ItemManager/LoadItens.lua,Cliente/Data/Lua/ItemManager/LoadItens.lua,一致,0,该索引未发现直接文字渲染
+ItemManager/NewOptions.lua,Cliente/Data/Lua/ItemManager/NewOptions.lua,一致,0,NewOptionItem 按物品组、序号和强化等级写显示值；保留本版额外生命/魔法/攻防属性与数值
+Manager/Central/Configs/AccountLock_Config.lua,Cliente/Data/Lua/Manager/Central/Configs/AccountLock_Config.lua,一致,0,该索引未发现直接文字渲染
+Manager/Central/Interface/AccountLock.lua,Cliente/Data/Lua/Manager/Central/Interface/AccountLock.lua,一致,16,"渲染 153,156,159,160,165,168,185,190,193,196,201,218,223,227,246,279 / 文案 32,33,34,35"
+Manager/ChaosMachine/ChaosMachine.lua,Cliente/Data/Lua/Manager/ChaosMachine/ChaosMachine.lua,一致,17,Eng 键 1–14。GetLanguage 在第 120–792 行按界面和回包使用；7 传 %.2f，MuEx 584 要 %s、%d%%，595 限玛雅物品
+Manager/DailyReward/Configs/DailReward_Config.lua,Cliente/Data/Lua/Manager/DailyReward/Configs/DailReward_Config.lua,一致,0,"渲染  / 文案 7,8,9,10,11,12,13,14,15,16,17,18,19,21,22,23,26,27,28,29,30,31,32,33,34,35,36,37,38,39,41,42,43"
+Manager/DailyReward/Interface/DailReward.lua,Cliente/Data/Lua/Manager/DailyReward/Interface/DailReward.lua,一致,15,"渲染 172,178,184,229,235,242,247,272,284,290,337,360,447,457,464 / 文案 93,101,370"
+Manager/Definitions/Defines.lua,Cliente/Data/Lua/Manager/Definitions/Defines.lua,一致,0,渲染  / 文案 60
+Manager/Definitions/KeysValue.lua,Cliente/Data/Lua/Manager/Definitions/KeysValue.lua,一致,0,该索引未发现直接文字渲染
+Manager/Guardiao/Configs/Guardiao de Brindes.lua,Cliente/Data/Lua/Manager/Guardiao/Configs/Guardiao de Brindes.lua,一致,0,"渲染  / 文案 9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84"
+Manager/Guardiao/Configs/WarTeamConfig.lua,Cliente/Data/Lua/Manager/Guardiao/Configs/WarTeamConfig.lua,一致,0,该索引未发现直接文字渲染
+Manager/Guardiao/Interface/Guardiao de Brindes.lua,Cliente/Data/Lua/Manager/Guardiao/Interface/Guardiao de Brindes.lua,一致,32,"渲染 262,263,277,318,322,326,381,436,441,442,443,445,446,448,455,457,462,465,466,571,575,577,578,580,582,584,588,593,705,708,713,759 / 文案 51,262,263,277,318,322,326,381,436,441,442,443,445,446,465,466,571,577,578,588,705,708,759,802,975,1006"
+Manager/Guardiao/Interface/WarTeam.lua,Cliente/Data/Lua/Manager/Guardiao/Interface/WarTeam.lua,一致,0,该索引未发现直接文字渲染
+Manager/Interfaces/CustomRanking.lua,Cliente/Data/Lua/Manager/Interfaces/CustomRanking.lua,一致,18,"渲染 151,165,169,175,186,187,188,189,190,191,195,200,219,222,223,224,227,230 / 文案 13,14,15,16,17,18,37,62,67,68,69,108"
+Manager/Interfaces/fps.lua,Cliente/Data/Lua/Manager/Interfaces/fps.lua,一致,1,渲染 44 / 文案
+Manager/Interfaces/GetHardwareID.lua,Cliente/Data/Lua/Manager/Interfaces/GetHardwareID.lua,一致,0,该索引未发现直接文字渲染
+Manager/Interfaces/JewelBank.lua,Cliente/Data/Lua/Manager/Interfaces/JewelBank.lua,一致,9,"渲染 213,271,281,283,296,302,325,329,339 / 文案 19,20,21,22,23,24,25,26,27,28,30,31,32,33,34,35,36,37,38,43,44,45,46,48,49,50,51,52,55,56,57,58,86,348,450,483"
+Manager/Interfaces/MiningStone.lua,Cliente/Data/Lua/Manager/Interfaces/MiningStone.lua,一致,1,渲染 61 / 文案
+Manager/Interfaces/TimerEvents.lua,Cliente/Data/Lua/Manager/Interfaces/TimerEvents.lua,一致,11,"渲染 143,171,177,184,204,207,209,225,230,234,242 / 文案 9,10,11,12,15,16,17,18,19,23,24,25,26"
+Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,Cliente/Data/Lua/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua,一致,0,"渲染  / 文案 7,8,9,10,11,12,13,14,15,16,17,18,21,22,23,24,25,26,27,28,29,30,31,32,35,36,37,38,39,40,41,42,43,44,45,46,49,50,51,52,53,54,55,56,57,58,59,60,63,64,65,66,67,68,69,70,71,72,73,74,77,78,79,80,81,82,83,84,85,86,87,88,91,92,93,94,95,96,97,98,99,100,101,102,105,106,107,108,109,110,111,112,113,114,115,116,119,120,121,122,123,124,125,126,127,128,129,130,133,134,135,136,137,138,139,140,141,142,143,144,147,148,149,150,151,152,153,154,155,156,157,158,162,163,164,165,166,167,168,169,170,171,172,173,176,177,178,179,180,181,182,183,184,185,186,187,190,191,192,193,194,195,196,197,198,199,200,201,204,205,206,207,208,209,210,211,212,213,214,215,218,219,220,221,222,223,224,225,226,227,228,229,232,233,234,235,236,237,238,239,240,241,242,243,246,247,248,249,250,251,252,253,254,255,256,257,263,264,265,266,267,268"
+Manager/LuckyWheel/Interface/LuckyWheel.lua,Cliente/Data/Lua/Manager/LuckyWheel/Interface/LuckyWheel.lua,一致,15,"渲染 332,337,346,352,361,368,384,391,396,401,406,416,420,423,634 / 文案 383,440,448,550,558,561,569,572"
+Manager/Marketplace/Configs/MarketPlace_Config.lua,Cliente/Data/Lua/Manager/Marketplace/Configs/MarketPlace_Config.lua,一致,0,"渲染  / 文案 29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95"
+Manager/Marketplace/Interface/MarketPlace.lua,Cliente/Data/Lua/Manager/Marketplace/Interface/MarketPlace.lua,一致,22,"渲染 131,144,148,184,207,331,342,366,377,474,499,551,574,699,701,711,726,731,784,855,1040,1323 / 文案 89,905,972,984,1164,1184,1195,1371"
+Manager/WarTeam/Configs/WarTeamConfig.lua,Cliente/Data/Lua/Manager/WarTeam/Configs/WarTeamConfig.lua,一致,0,该索引未发现直接文字渲染
+Manager/WarTeam/Interface/WarTeam.lua,Cliente/Data/Lua/Manager/WarTeam/Interface/WarTeam.lua,一致,7,"渲染 208,223,236,268,273,305,330 / 文案 91,93,94"
+Monster/CustomMonster.lua,Cliente/Data/Lua/Monster/CustomMonster.lua,一致,0,该索引未发现直接文字渲染
+Monster/CustomMonsterEffect.lua,Cliente/Data/Lua/Monster/CustomMonsterEffect.lua,一致,0,该索引未发现直接文字渲染
+Monster/CustomMonsterGlow.lua,Cliente/Data/Lua/Monster/CustomMonsterGlow.lua,一致,0,该索引未发现直接文字渲染
+Monster/CustomMonsterName.lua,Cliente/Data/Lua/Monster/CustomMonsterName.lua,一致,0,"L2 模板 NpcName - Activate；仅实体 600 在地图 0 (130,130) 走 SetCustomMonsterName"

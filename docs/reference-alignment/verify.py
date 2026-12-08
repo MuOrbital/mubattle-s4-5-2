@@ -60,7 +60,16 @@ def verify(path, rows):
     edits = {r[1]: r for r in rows if r[2] == '修改'}
     for row in rows:
         if row[2] != '待核':
-            assert row[4] == row[5] and FORMAT.findall(row[3]) == FORMAT.findall(row[5]), (path, row[1])
+            assert row[4] == row[5], (path, row[1])
+            old_args, new_args = FORMAT.findall(row[3]), FORMAT.findall(row[5])
+            if path == 'Cliente/Data/Local/Text.txt' and row[1] == '1620':
+                # The final argument in the sole caller is an optional empty string.
+                source = Path('Source/Main/source/ZzzInventory.cpp').read_bytes()
+                assert source.count(b'GlobalText[1620]') == 1
+                assert b'GlobalText[1620], Text2, Text, "")' in source
+                assert old_args == ['%s'] * 3 and new_args == ['%s'] * 2
+            else:
+                assert old_args == new_args, (path, row[1])
         assert len(row[5].encode()) == int(row[8]), (path, row[1])
     if not edits:
         assert actual == original, path
@@ -221,6 +230,7 @@ def verify_reference(groups, server, client):
                     key = 32 if name.lower() == 'credit.bmd' else 256
                     value = xor(data[offset:offset+key], offset).split(b'\0')[0].decode('gbk')
             assert value == expected, (row[0], row[1], location)
+            assert len(value.encode('gbk')) == int(row[9]), (row[0], row[1], location)
             count += 1
     return count
 

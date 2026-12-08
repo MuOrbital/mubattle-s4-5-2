@@ -983,7 +983,7 @@ Cliente/Data/Local/Eng/NpcName_eng.txt,495,相同,黄金石巨人,黄金石巨�
 Cliente/Data/Local/Eng/NpcName_eng.txt,496,修改,金色结壳,黄金恶灵,黄金恶灵,MuEx/Data/Local/ NpcName.bmd #466 / NpcName(chs).bmd #466,,12,8
 Cliente/Data/Local/Eng/NpcName_eng.txt,497,修改,金色的萨蒂罗斯,黄金半兽人,黄金半兽人,MuEx/Data/Local/ NpcName.bmd #467 / NpcName(chs).bmd #467,,15,10
 Cliente/Data/Local/Eng/NpcName_eng.txt,498,修改,黄金双尾,黄金独步妖,黄金独步妖,MuEx/Data/Local/ NpcName.bmd #468 / NpcName(chs).bmd #468,,15,10
-Cliente/Data/Local/Eng/NpcName_eng.txt,499,待核,金铁骑士,黄金冰铁剑魂 | 黄金铁轮战士,金铁骑士,MuEx/Data/Local/ NpcName.bmd #469 / NpcName(chs).bmd #469,两张参考表有分歧或缺少同ID、Rate记录,12,27
+Cliente/Data/Local/Eng/NpcName_eng.txt,499,修改,金铁骑士,黄金冰铁剑魂,黄金冰铁剑魂,MuEx/Data/Local/NpcName(chs).bmd #469,,18,12
 Cliente/Data/Local/Eng/NpcName_eng.txt,500,修改,金纳平,黄金巨人,黄金巨人,MuEx/Data/Local/ NpcName.bmd #470 / NpcName(chs).bmd #470,,12,8
 Cliente/Data/Local/Eng/NpcName_eng.txt,501,修改,大金龙,黄金巨龙,黄金巨龙,MuEx/Data/Local/ NpcName.bmd #471 / NpcName(chs).bmd #471,,12,8
 Cliente/Data/Local/Eng/NpcName_eng.txt,503,修改,变形熊猫,变身熊猫,变身熊猫,MuEx/Data/Local/ NpcName.bmd #472 / NpcName(chs).bmd #472,,12,8
@@ -1976,16 +1976,16 @@ MuServer/Data/Skill/Skill.txt,311,修改,对人防御率上升,PVP防御率提�
 MuServer/Data/Skill/Skill.txt,312,修改,对人防御率上升,PVP防御率提高,PVP防御率提高,MuOnline/Data/lang/kor/skill(Kor).txt L146,,18,13
 MuServer/Data/Skill/Skill.txt,313,修改,对人防御率上升,PVP防御率提高,PVP防御率提高,MuOnline/Data/lang/kor/skill(Kor).txt L146,,18,13
 MuServer/Data/Skill/Skill.txt,314,修改,对人防御率上升,PVP防御率提高,PVP防御率提高,MuOnline/Data/lang/kor/skill(Kor).txt L146,,18,13
-MuServer/Data/Skill/Skill.txt,315,待核,装备耐久持久增加,套装防御力增加,装备耐久持久增加,MuOnline/Data/lang/kor/skill(Kor).txt L160,大师树不同编号体系,24,14
-MuServer/Data/Skill/Skill.txt,316,待核,装备耐久持久增加,复仇,装备耐久持久增加,MuOnline/Data/lang/kor/skill(Kor).txt L161,大师树不同编号体系,24,4
-MuServer/Data/Skill/Skill.txt,317,待核,装备耐久持久增加,智力属性增加,装备耐久持久增加,MuOnline/Data/lang/kor/skill(Kor).txt L162,大师树不同编号体系,24,12
-MuServer/Data/Skill/Skill.txt,318,待核,装备耐久持久增加,体力属性增加,装备耐久持久增加,MuOnline/Data/lang/kor/skill(Kor).txt L163,大师树不同编号体系,24,12
-MuServer/Data/Skill/Skill.txt,319,待核,装备耐久持久增加,敏捷属性增加,装备耐久持久增加,MuOnline/Data/lang/kor/skill(Kor).txt L164,大师树不同编号体系,24,12
-MuServer/Data/Skill/Skill.txt,320,待核,饰品耐久持久增加,力量属性增加,饰品耐久持久增加,MuOnline/Data/lang/kor/skill(Kor).txt L165,大师树不同编号体系,24,12
-MuServer/Data/Skill/Skill.txt,321,待核,饰品耐久持久增加,暴风之翼吸收强化,饰品耐久持久增加,MuOnline/Data/lang/kor/skill(Kor).txt L168,大师树不同编号体系,24,16
-MuServer/Data/Skill/Skill.txt,322,待核,饰品耐久持久增加,暴风之翼防御强化,饰品耐久持久增加,MuOnline/Data/lang/kor/skill(Kor).txt L169,大师树不同编号体系,24,16
-MuServer/Data/Skill/Skill.txt,323,待核,饰品耐久持久增加,施展无敌,饰品耐久持久增加,MuOnline/Data/lang/kor/skill(Kor).txt L170,大师树不同编号体系,24,8
-MuServer/Data/Skill/Skill.txt,324,待核,饰品耐久持久增加,暴风之翼攻击强化,饰品耐久持久增加,MuOnline/Data/lang/kor/skill(Kor).txt L171,大师树不同编号体系,24,16
+MuServer/Data/Skill/Skill.txt,315,修改,装备耐久持久增加,减少耐久 (1),减少耐久 (1),MuOnline/Data/lang/kor/skill(Kor).txt L145,,16,12
+MuServer/Data/Skill/Skill.txt,316,修改,装备耐久持久增加,减少耐久 (1),减少耐久 (1),MuOnline/Data/lang/kor/skill(Kor).txt L145,,16,12
+MuServer/Data/Skill/Skill.txt,317,修改,装备耐久持久增加,减少耐久 (1),减少耐久 (1),MuOnline/Data/lang/kor/skill(Kor).txt L145,,16,12
+MuServer/Data/Skill/Skill.txt,318,修改,装备耐久持久增加,减少耐久 (1),减少耐久 (1),MuOnline/Data/lang/kor/skill(Kor).txt L145,,16,12
+MuServer/Data/Skill/Skill.txt,319,修改,装备耐久持久增加,减少耐久 (1),减少耐久 (1),MuOnline/Data/lang/kor/skill(Kor).txt L145,,16,12
+MuServer/Data/Skill/Skill.txt,320,修改,饰品耐久持久增加,减少耐久 (2),减少耐久 (2),MuOnline/Data/lang/kor/skill(Kor).txt L150,,16,12
+MuServer/Data/Skill/Skill.txt,321,修改,饰品耐久持久增加,减少耐久 (2),减少耐久 (2),MuOnline/Data/lang/kor/skill(Kor).txt L150,,16,12
+MuServer/Data/Skill/Skill.txt,322,修改,饰品耐久持久增加,减少耐久 (2),减少耐久 (2),MuOnline/Data/lang/kor/skill(Kor).txt L150,,16,12
+MuServer/Data/Skill/Skill.txt,323,修改,饰品耐久持久增加,减少耐久 (2),减少耐久 (2),MuOnline/Data/lang/kor/skill(Kor).txt L150,,16,12
+MuServer/Data/Skill/Skill.txt,324,修改,饰品耐久持久增加,减少耐久 (2),减少耐久 (2),MuOnline/Data/lang/kor/skill(Kor).txt L150,,16,12
 MuServer/Data/Skill/Skill.txt,325,修改,抵抗力上升(毒),毒抵抗力提高,毒抵抗力提高,MuOnline/Data/lang/kor/skill(Kor).txt L149,,18,12
 MuServer/Data/Skill/Skill.txt,326,修改,抵抗力上升(毒),毒抵抗力提高,毒抵抗力提高,MuOnline/Data/lang/kor/skill(Kor).txt L149,,18,12
 MuServer/Data/Skill/Skill.txt,327,修改,抵抗力上升(毒),毒抵抗力提高,毒抵抗力提高,MuOnline/Data/lang/kor/skill(Kor).txt L149,,18,12
@@ -2081,11 +2081,11 @@ MuServer/Data/Skill/Skill.txt,416,修改,最小魔力上升,最小魔法攻击�
 MuServer/Data/Skill/Skill.txt,417,修改,最小魔力上升,最小魔法攻击力提高,最小魔法攻击力提高,MuOnline/Data/lang/kor/skill(Kor).txt L261,,27,18
 MuServer/Data/Skill/Skill.txt,418,修改,最小魔力上升,最小魔法攻击力提高,最小魔法攻击力提高,MuOnline/Data/lang/kor/skill(Kor).txt L261,,27,18
 MuServer/Data/Skill/Skill.txt,419,修改,最小魔力上升,最小魔法攻击力提高,最小魔法攻击力提高,MuOnline/Data/lang/kor/skill(Kor).txt L261,,27,18
-MuServer/Data/Skill/Skill.txt,420,待核,宠物耐久消耗减少,攻击力提高强化,宠物耐久消耗减少,MuOnline/Data/lang/kor/skill(Kor).txt L280,大师树不同编号体系,24,14
-MuServer/Data/Skill/Skill.txt,421,待核,宠物耐久消耗减少,武器精通,宠物耐久消耗减少,MuOnline/Data/lang/kor/skill(Kor).txt L281,大师树不同编号体系,24,8
-MuServer/Data/Skill/Skill.txt,422,待核,宠物耐久消耗减少,攻击力提高精通,宠物耐久消耗减少,MuOnline/Data/lang/kor/skill(Kor).txt L282,大师树不同编号体系,24,14
-MuServer/Data/Skill/Skill.txt,423,待核,宠物耐久消耗减少,防御力提高精通,宠物耐久消耗减少,MuOnline/Data/lang/kor/skill(Kor).txt L283,大师树不同编号体系,24,14
-MuServer/Data/Skill/Skill.txt,424,待核,宠物耐久消耗减少,冰箭强化,宠物耐久消耗减少,MuOnline/Data/lang/kor/skill(Kor).txt L284,大师树不同编号体系,24,8
+MuServer/Data/Skill/Skill.txt,420,修改,宠物耐久消耗减少,宠物生命值强化,宠物生命值强化,MuOnline/Data/lang/kor/skill(Kor).txt L410,,21,14
+MuServer/Data/Skill/Skill.txt,421,修改,宠物耐久消耗减少,宠物生命值强化,宠物生命值强化,MuOnline/Data/lang/kor/skill(Kor).txt L410,,21,14
+MuServer/Data/Skill/Skill.txt,422,修改,宠物耐久消耗减少,宠物生命值强化,宠物生命值强化,MuOnline/Data/lang/kor/skill(Kor).txt L410,,21,14
+MuServer/Data/Skill/Skill.txt,423,修改,宠物耐久消耗减少,宠物生命值强化,宠物生命值强化,MuOnline/Data/lang/kor/skill(Kor).txt L410,,21,14
+MuServer/Data/Skill/Skill.txt,424,修改,宠物耐久消耗减少,宠物生命值强化,宠物生命值强化,MuOnline/Data/lang/kor/skill(Kor).txt L410,,21,14
 MuServer/Data/Skill/Skill.txt,425,待核,最大攻击力/魔力上升,驱散,最大攻击力/魔力上升,MuOnline/Data/lang/kor/skill(Kor).txt L285,大师树不同编号体系,28,4
 MuServer/Data/Skill/Skill.txt,426,待核,最大攻击力/魔力上升,组队治疗,最大攻击力/魔力上升,MuOnline/Data/lang/kor/skill(Kor).txt L286,大师树不同编号体系,28,8
 MuServer/Data/Skill/Skill.txt,427,待核,最大攻击力/魔力上升,毒箭,最大攻击力/魔力上升,MuOnline/Data/lang/kor/skill(Kor).txt L287,大师树不同编号体系,28,4
@@ -2191,11 +2191,11 @@ MuServer/Data/Skill/Skill.txt,526,相同,火舞旋风强化,火舞旋风强化,�
 MuServer/Data/Skill/Skill.txt,527,相同,火舞旋风强化,火舞旋风强化,火舞旋风强化,MuOnline/Data/lang/kor/skill(Kor).txt L391,,18,12
 MuServer/Data/Skill/Skill.txt,528,相同,火舞旋风强化,火舞旋风强化,火舞旋风强化,MuOnline/Data/lang/kor/skill(Kor).txt L391,,18,12
 MuServer/Data/Skill/Skill.txt,529,相同,火舞旋风强化,火舞旋风强化,火舞旋风强化,MuOnline/Data/lang/kor/skill(Kor).txt L391,,18,12
-MuServer/Data/Skill/Skill.txt,530,待核,黑龙波强化,天鹰强化 (2),黑龙波强化,MuOnline/Data/lang/kor/skill(Kor).txt L405,大师树不同编号体系,15,12
-MuServer/Data/Skill/Skill.txt,531,待核,黑龙波强化,权杖精通,黑龙波强化,MuOnline/Data/lang/kor/skill(Kor).txt L406,大师树不同编号体系,15,8
-MuServer/Data/Skill/Skill.txt,532,待核,黑龙波强化,盾牌精通,黑龙波强化,MuOnline/Data/lang/kor/skill(Kor).txt L407,大师树不同编号体系,15,8
-MuServer/Data/Skill/Skill.txt,533,待核,黑龙波强化,统帅攻击力 增加,黑龙波强化,MuOnline/Data/lang/kor/skill(Kor).txt L408,大师树不同编号体系,15,15
-MuServer/Data/Skill/Skill.txt,534,待核,黑龙波强化,天鹰强化 (3),黑龙波强化,MuOnline/Data/lang/kor/skill(Kor).txt L409,大师树不同编号体系,15,12
+MuServer/Data/Skill/Skill.txt,530,相同,黑龙波强化,黑龙波强化,黑龙波强化,MuOnline/Data/lang/kor/skill(Kor).txt L359,,15,10
+MuServer/Data/Skill/Skill.txt,531,相同,黑龙波强化,黑龙波强化,黑龙波强化,MuOnline/Data/lang/kor/skill(Kor).txt L359,,15,10
+MuServer/Data/Skill/Skill.txt,532,相同,黑龙波强化,黑龙波强化,黑龙波强化,MuOnline/Data/lang/kor/skill(Kor).txt L359,,15,10
+MuServer/Data/Skill/Skill.txt,533,相同,黑龙波强化,黑龙波强化,黑龙波强化,MuOnline/Data/lang/kor/skill(Kor).txt L359,,15,10
+MuServer/Data/Skill/Skill.txt,534,相同,黑龙波强化,黑龙波强化,黑龙波强化,MuOnline/Data/lang/kor/skill(Kor).txt L359,,15,10
 MuServer/Data/Skill/Skill.txt,535,修改,增强睡眠器,昏睡术强化,昏睡术强化,MuOnline/Data/lang/kor/skill(Kor).txt L320,,15,10
 MuServer/Data/Skill/Skill.txt,536,修改,增强睡眠器,昏睡术强化,昏睡术强化,MuOnline/Data/lang/kor/skill(Kor).txt L320,,15,10
 MuServer/Data/Skill/Skill.txt,537,修改,增强睡眠器,昏睡术强化,昏睡术强化,MuOnline/Data/lang/kor/skill(Kor).txt L320,,15,10
@@ -3934,7 +3934,7 @@ Cliente/Data/Local/Text.txt,1616,相同,已经存在,已经存在,已经存在,M
 Cliente/Data/Local/Text.txt,1617,相同,需要%d金,需要%d金,需要%d金,MuEx/Data/Local/Text.bmd ID 1617,,11,8
 Cliente/Data/Local/Text.txt,1618,相同,(单位:%s金),(单位:%s金),(单位:%s金),MuEx/Data/Local/Text.bmd ID 1618,,14,11
 Cliente/Data/Local/Text.txt,1619,相同,设定完成,设定完成,设定完成,MuEx/Data/Local/Text.bmd ID 1619,,12,8
-Cliente/Data/Local/Text.txt,1620,待核,购买价格: %s(%s) %s,购买价格: %s(%s),购买价格: %s(%s) %s,MuEx/Data/Local/Text.bmd ID 1620,格式参数不同,23,16
+Cliente/Data/Local/Text.txt,1620,修改,购买价格: %s(%s) %s,购买价格: %s(%s),购买价格: %s(%s),MuEx/Data/Local/Text.bmd ID 1620,,20,16
 Cliente/Data/Local/Text.txt,1621,相同,一般合成 (税率 : %d%%),一般合成 (税率 : %d%%),一般合成 (税率 : %d%%),MuEx/Data/Local/Text.bmd ID 1621,,28,22
 Cliente/Data/Local/Text.txt,1622,相同,必要的金: %s(%s),必要的金: %s(%s),必要的金: %s(%s),MuEx/Data/Local/Text.bmd ID 1622,,20,16
 Cliente/Data/Local/Text.txt,1623,相同,税率: %d%% (时时变动),税率: %d%% (时时变动),税率: %d%% (时时变动),MuEx/Data/Local/Text.bmd ID 1623,,27,21
@@ -4032,18 +4032,18 @@ Cliente/Data/Local/Text.txt,1714,相同,成功删除角色。,成功删除角色
 Cliente/Data/Local/Text.txt,1715,相同,包含非法字符。,包含非法字符。,包含非法字符。,MuEx/Data/Local/Text.bmd ID 1715,,21,14
 Cliente/Data/Local/Text.txt,1716,相同,输入的角色名字不正确或该角色名已被使用。,输入的角色名字不正确或该角色名已被使用。,输入的角色名字不正确或该角色名已被使用。,MuEx/Data/Local/Text.bmd ID 1716,,60,40
 Cliente/Data/Local/Text.txt,1717,待核,"Re Arl是一种古老的语言,它意味着一个堕落的天使而得到这个翅膀的人将有一个诅咒的命运,将伤害",服务器1,"Re Arl是一种古老的语言,它意味着一个堕落的天使而得到这个翅膀的人将有一个诅咒的命运,将伤害",MuEx/Data/Local/Text.bmd ID 1717,跨版服务器名称序号或文本用途不同,128,7
-Cliente/Data/Local/Text.txt,1718,待核,光之神鲁加德是天界的支配者，是长官光的绝对之神。,光之神鲁加德是天界的支配者，是长官光的绝对之神。,光之神鲁加德是天界的支配者，是长官光的绝对之神。,MuEx/Data/Local/Text.bmd ID 1718,跨版服务器名称序号或文本用途不同,72,48
-Cliente/Data/Local/Text.txt,1719,待核,梅兰是封印塞科内恩的三英雄之一，统一大陆之后，坐上了帝国初代的皇帝位子。,梅兰是封印塞科内恩的三英雄之一，统一大陆之后，坐上了帝国初代的皇帝位子。,梅兰是封印塞科内恩的三英雄之一，统一大陆之后，坐上了帝国初代的皇帝位子。,MuEx/Data/Local/Text.bmd ID 1719,跨版服务器名称序号或文本用途不同,108,72
-Cliente/Data/Local/Text.txt,1720,待核,梅兰城堡的莱斯米伦，古代语为'宠爱之人'。,梅兰城堡的莱斯米伦，古代语为'宠爱之人'。,梅兰城堡的莱斯米伦，古代语为'宠爱之人'。,MuEx/Data/Local/Text.bmd ID 1720,跨版服务器名称序号或文本用途不同,59,40
-Cliente/Data/Local/Text.txt,1721,待核,梅兰宠爱的最高魔剑士加温，之后加温将背叛梅兰。,梅兰宠爱的最高魔剑士加温，之后加温将背叛梅兰。,梅兰宠爱的最高魔剑士加温，之后加温将背叛梅兰。,MuEx/Data/Local/Text.bmd ID 1721,跨版服务器名称序号或文本用途不同,69,46
-Cliente/Data/Local/Text.txt,1722,待核,鲁内是封印塞科内恩的三英雄之一鲁内迪的简称，她是领导妖精的领导者，是仙踪林的女王。,鲁内是封印塞科内恩的三英雄之一鲁内迪的简称，她是领导妖精的领导者，是仙踪林的女王。,鲁内是封印塞科内恩的三英雄之一鲁内迪的简称，她是领导妖精的领导者，是仙踪林的女王。,MuEx/Data/Local/Text.bmd ID 1722,跨版服务器名称序号或文本用途不同,123,82
-Cliente/Data/Local/Text.txt,1723,待核,塞利安是称作'指引之星'，是不更换位置的唯一的星星，所以将成为指引方向的指标。,塞利安是称作'指引之星'，是不更换位置的唯一的星星，所以将成为指引方向的指标。,塞利安是称作'指引之星'，是不更换位置的唯一的星星，所以将成为指引方向的指标。,MuEx/Data/Local/Text.bmd ID 1723,跨版服务器名称序号或文本用途不同,113,76
-Cliente/Data/Local/Text.txt,1724,待核,艾尔卡是鲁加德神族的一员，长官幸运与和平的慈祥女神。,艾尔卡是鲁加德神族的一员，长官幸运与和平的慈祥女神。,艾尔卡是鲁加德神族的一员，长官幸运与和平的慈祥女神。,MuEx/Data/Local/Text.bmd ID 1724,跨版服务器名称序号或文本用途不同,78,52
-Cliente/Data/Local/Text.txt,1725,待核,泰坦是守护封印昆顿场所科特海通的巨人，为了守护封印石，艾特拉姆制作的。,泰坦是守护封印昆顿场所科特海通的巨人，为了守护封印石，艾特拉姆制作的。,泰坦是守护封印昆顿场所科特海通的巨人，为了守护封印石，艾特拉姆制作的。,MuEx/Data/Local/Text.bmd ID 1725,跨版服务器名称序号或文本用途不同,105,70
-Cliente/Data/Local/Text.txt,1726,待核,莫亚是离大陆稍微远一点的地方的传说之岛，因为魔法结界谁也无法进入的神秘的地方。,莫亚是离大陆稍微远一点的地方的传说之岛，因为魔法结界谁也无法进入的神秘的地方。,莫亚是离大陆稍微远一点的地方的传说之岛，因为魔法结界谁也无法进入的神秘的地方。,MuEx/Data/Local/Text.bmd ID 1726,跨版服务器名称序号或文本用途不同,117,78
-Cliente/Data/Local/Text.txt,1727,待核,加鲁达组的发慌维兹拉，维兹拉是帮助鲁内迪将梅兰的儿子奇李安坐上了帝国的皇位。,加鲁达组的发慌维兹拉，维兹拉是帮助鲁内迪将梅兰的儿子奇李安坐上了帝国的皇位。,加鲁达组的发慌维兹拉，维兹拉是帮助鲁内迪将梅兰的儿子奇李安坐上了帝国的皇位。,MuEx/Data/Local/Text.bmd ID 1727,跨版服务器名称序号或文本用途不同,114,76
-Cliente/Data/Local/Text.txt,1728,待核,死亡沙漠的塔尔坎，塔尔用古代语是'沙漠的沙子'。,死亡沙漠的塔尔坎，塔尔用古代语是'沙漠的沙子'。,死亡沙漠的塔尔坎，塔尔用古代语是'沙漠的沙子'。,MuEx/Data/Local/Text.bmd ID 1728,跨版服务器名称序号或文本用途不同,68,46
-Cliente/Data/Local/Text.txt,1729,待核,亚特兰蒂斯是坎图尔人利用发达的技术力创造的海底城市的名字，比本国坎图尔拥有者更灿烂的文化。,亚特兰蒂斯是坎图尔人利用发达的技术力创造的海底城市的名字，比本国坎图尔拥有者更灿烂的文化。,亚特兰蒂斯是坎图尔人利用发达的技术力创造的海底城市的名字，比本国坎图尔拥有者更灿烂的文化。,MuEx/Data/Local/Text.bmd ID 1729,跨版服务器名称序号或文本用途不同,135,90
+Cliente/Data/Local/Text.txt,1718,相同,光之神鲁加德是天界的支配者，是长官光的绝对之神。,光之神鲁加德是天界的支配者，是长官光的绝对之神。,光之神鲁加德是天界的支配者，是长官光的绝对之神。,MuEx/Data/Local/Text.bmd ID 1718,,72,48
+Cliente/Data/Local/Text.txt,1719,相同,梅兰是封印塞科内恩的三英雄之一，统一大陆之后，坐上了帝国初代的皇帝位子。,梅兰是封印塞科内恩的三英雄之一，统一大陆之后，坐上了帝国初代的皇帝位子。,梅兰是封印塞科内恩的三英雄之一，统一大陆之后，坐上了帝国初代的皇帝位子。,MuEx/Data/Local/Text.bmd ID 1719,,108,72
+Cliente/Data/Local/Text.txt,1720,相同,梅兰城堡的莱斯米伦，古代语为'宠爱之人'。,梅兰城堡的莱斯米伦，古代语为'宠爱之人'。,梅兰城堡的莱斯米伦，古代语为'宠爱之人'。,MuEx/Data/Local/Text.bmd ID 1720,,59,40
+Cliente/Data/Local/Text.txt,1721,相同,梅兰宠爱的最高魔剑士加温，之后加温将背叛梅兰。,梅兰宠爱的最高魔剑士加温，之后加温将背叛梅兰。,梅兰宠爱的最高魔剑士加温，之后加温将背叛梅兰。,MuEx/Data/Local/Text.bmd ID 1721,,69,46
+Cliente/Data/Local/Text.txt,1722,相同,鲁内是封印塞科内恩的三英雄之一鲁内迪的简称，她是领导妖精的领导者，是仙踪林的女王。,鲁内是封印塞科内恩的三英雄之一鲁内迪的简称，她是领导妖精的领导者，是仙踪林的女王。,鲁内是封印塞科内恩的三英雄之一鲁内迪的简称，她是领导妖精的领导者，是仙踪林的女王。,MuEx/Data/Local/Text.bmd ID 1722,,123,82
+Cliente/Data/Local/Text.txt,1723,相同,塞利安是称作'指引之星'，是不更换位置的唯一的星星，所以将成为指引方向的指标。,塞利安是称作'指引之星'，是不更换位置的唯一的星星，所以将成为指引方向的指标。,塞利安是称作'指引之星'，是不更换位置的唯一的星星，所以将成为指引方向的指标。,MuEx/Data/Local/Text.bmd ID 1723,,113,76
+Cliente/Data/Local/Text.txt,1724,相同,艾尔卡是鲁加德神族的一员，长官幸运与和平的慈祥女神。,艾尔卡是鲁加德神族的一员，长官幸运与和平的慈祥女神。,艾尔卡是鲁加德神族的一员，长官幸运与和平的慈祥女神。,MuEx/Data/Local/Text.bmd ID 1724,,78,52
+Cliente/Data/Local/Text.txt,1725,相同,泰坦是守护封印昆顿场所科特海通的巨人，为了守护封印石，艾特拉姆制作的。,泰坦是守护封印昆顿场所科特海通的巨人，为了守护封印石，艾特拉姆制作的。,泰坦是守护封印昆顿场所科特海通的巨人，为了守护封印石，艾特拉姆制作的。,MuEx/Data/Local/Text.bmd ID 1725,,105,70
+Cliente/Data/Local/Text.txt,1726,相同,莫亚是离大陆稍微远一点的地方的传说之岛，因为魔法结界谁也无法进入的神秘的地方。,莫亚是离大陆稍微远一点的地方的传说之岛，因为魔法结界谁也无法进入的神秘的地方。,莫亚是离大陆稍微远一点的地方的传说之岛，因为魔法结界谁也无法进入的神秘的地方。,MuEx/Data/Local/Text.bmd ID 1726,,117,78
+Cliente/Data/Local/Text.txt,1727,相同,加鲁达组的发慌维兹拉，维兹拉是帮助鲁内迪将梅兰的儿子奇李安坐上了帝国的皇位。,加鲁达组的发慌维兹拉，维兹拉是帮助鲁内迪将梅兰的儿子奇李安坐上了帝国的皇位。,加鲁达组的发慌维兹拉，维兹拉是帮助鲁内迪将梅兰的儿子奇李安坐上了帝国的皇位。,MuEx/Data/Local/Text.bmd ID 1727,,114,76
+Cliente/Data/Local/Text.txt,1728,相同,死亡沙漠的塔尔坎，塔尔用古代语是'沙漠的沙子'。,死亡沙漠的塔尔坎，塔尔用古代语是'沙漠的沙子'。,死亡沙漠的塔尔坎，塔尔用古代语是'沙漠的沙子'。,MuEx/Data/Local/Text.bmd ID 1728,,68,46
+Cliente/Data/Local/Text.txt,1729,相同,亚特兰蒂斯是坎图尔人利用发达的技术力创造的海底城市的名字，比本国坎图尔拥有者更灿烂的文化。,亚特兰蒂斯是坎图尔人利用发达的技术力创造的海底城市的名字，比本国坎图尔拥有者更灿烂的文化。,亚特兰蒂斯是坎图尔人利用发达的技术力创造的海底城市的名字，比本国坎图尔拥有者更灿烂的文化。,MuEx/Data/Local/Text.bmd ID 1729,,135,90
 Cliente/Data/Local/Text.txt,1730,待核,"这是古代语言”塔鲁塔·德·拉萨”的缩写,意思是”天下最聪明的人”,用来说",服务器14,"这是古代语言”塔鲁塔·德·拉萨”的缩写,意思是”天下最聪明的人”,用来说",MuEx/Data/Local/Text.bmd ID 1730,跨版服务器名称序号或文本用途不同,102,8
 Cliente/Data/Local/Text.txt,1731,待核,"纳卡尔史诗由历史学家发现,在第二次德莫高贡战争中,展现了3位英雄在行动中的史诗.",服务器15,"纳卡尔史诗由历史学家发现,在第二次德莫高贡战争中,展现了3位英雄在行动中的史诗.",MuEx/Data/Local/Text.bmd ID 1731,跨版服务器名称序号或文本用途不同,112,8
 Cliente/Data/Local/Text.txt,1732,待核,"起源于最伟大的巫师伊图拉木,他献出生命来保护封石.",服务器16,"起源于最伟大的巫师伊图拉木,他献出生命来保护封石.",MuEx/Data/Local/Text.bmd ID 1732,跨版服务器名称序号或文本用途不同,71,8
@@ -4159,7 +4159,7 @@ Cliente/Data/Local/Text.txt,1861,相同,最终伤害吸收 %d%% ,最终伤害吸
 Cliente/Data/Local/Text.txt,1862,相同,需要转职才能使用。,需要转职才能使用。,需要转职才能使用。,MuEx/Data/Local/Text.bmd ID 1862,,27,18
 Cliente/Data/Local/Text.txt,1863,相同,+破坏,+破坏,+破坏,MuEx/Data/Local/Text.bmd ID 1863,,7,5
 Cliente/Data/Local/Text.txt,1864,相同,+守护,+守护,+守护,MuEx/Data/Local/Text.bmd ID 1864,,7,5
-Cliente/Data/Local/Text.txt,1865,待核,有可能失败，确定要修理吗？,确定要修理炎狼兽之角吗？,有可能失败，确定要修理吗？,MuEx/Data/Local/Text.bmd ID 1865,当前玩法/货币或说明对象不同,39,24
+Cliente/Data/Local/Text.txt,1865,修改,有可能失败，确定要修理吗？,确定要修理炎狼兽之角吗？,确定要修理炎狼兽之角吗？,MuEx/Data/Local/Text.bmd ID 1865,,36,24
 Cliente/Data/Local/Text.txt,1866,修改,+幻影,+欢迎,+欢迎,MuEx/Data/Local/Text.bmd ID 1866,,7,5
 Cliente/Data/Local/Text.txt,1867,相同,增加 %d 生命值,增加 %d 生命值,增加 %d 生命值,MuEx/Data/Local/Text.bmd ID 1867,,19,14
 Cliente/Data/Local/Text.txt,1868,相同,增加 %d 魔法值,增加 %d 魔法值,增加 %d 魔法值,MuEx/Data/Local/Text.bmd ID 1868,,19,14
@@ -5407,7 +5407,7 @@ Cliente/Data/Local/Eng/item_eng.bmd,25@0,相同,烈火巨刃,烈火巨刃,烈火
 Cliente/Data/Local/Eng/item_eng.bmd,26@0,相同,虚伪之剑,虚伪之剑,虚伪之剑,MuEx/Data/Local/item.bmd #27 +528,,12,8
 Cliente/Data/Local/Eng/item_eng.bmd,27@0,相同,杀戮之剑,杀戮之剑,杀戮之剑,MuEx/Data/Local/item.bmd #28 +528,,12,8
 Cliente/Data/Local/Eng/item_eng.bmd,28@0,相同,双子之剑,双子之剑,双子之剑,MuEx/Data/Local/item.bmd #29 +528,,12,8
-Cliente/Data/Local/Eng/item_eng.bmd,29@0,待核,疾风之剑,疾风之剑,疾风之剑,MuEx/Data/Local/item.bmd #30 +528,本版无服务端物品，同号模型未确认,12,8
+Cliente/Data/Local/Eng/item_eng.bmd,29@0,相同,疾风之剑,疾风之剑,疾风之剑,MuEx/Data/Local/item.bmd #30 +528,,12,8
 Cliente/Data/Local/Eng/item_eng.bmd,31@0,相同,天雷剑,天雷剑,天雷剑,MuEx/Data/Local/item.bmd #32 +528,,9,6
 Cliente/Data/Local/Eng/item_eng.bmd,32@0,待核,祝福大天使之剑,神圣火焰拳刃,祝福大天使之剑,MuEx/Data/Local/item.bmd #33 +528,本版无服务端物品，同号模型未确认,21,12
 Cliente/Data/Local/Eng/item_eng.bmd,512@0,相同,短斧,短斧,短斧,MuEx/Data/Local/item.bmd #131 +528,,6,4
@@ -6016,21 +6016,21 @@ Cliente/Data/Local/Eng/item_eng.bmd,6782@0,相同,巴尔卡自由入场券,巴�
 Cliente/Data/Local/Eng/item_eng.bmd,6783@0,相同,巴尔卡7自由入场券,巴尔卡7自由入场券,巴尔卡7自由入场券,MuEx/Data/Local/item.bmd #1549 +528,,25,17
 Cliente/Data/Local/Eng/item_eng.bmd,6784@0,修改,雕形雕像,神鹰雕像,神鹰雕像,MuEx/Data/Local/item.bmd #1550 +528,,12,8
 Cliente/Data/Local/Eng/item_eng.bmd,6785@0,修改,山羊形雕像,山羊雕像,山羊雕像,MuEx/Data/Local/item.bmd #1551 +528,,12,8
-Cliente/Data/Local/Eng/item_eng.bmd,6786@0,待核,枫叶符,兽人符文,枫叶符,MuEx/Data/Local/item.bmd #1552 +528,本版无服务端物品，同号模型未确认,9,8
-Cliente/Data/Local/Eng/item_eng.bmd,6787@0,待核,橡树符,枫叶符文,橡树符,MuEx/Data/Local/item.bmd #1553 +528,本版无服务端物品，同号模型未确认,9,8
-Cliente/Data/Local/Eng/item_eng.bmd,6788@0,待核,黄金枫叶符,黄金兽人符文,黄金枫叶符,MuEx/Data/Local/item.bmd #1554 +528,本版无服务端物品，同号模型未确认,15,12
-Cliente/Data/Local/Eng/item_eng.bmd,6789@0,待核,黄金橡树符,黄金枫叶符文,黄金橡树符,MuEx/Data/Local/item.bmd #1555 +528,本版无服务端物品，同号模型未确认,15,12
-Cliente/Data/Local/Eng/item_eng.bmd,6790@0,待核,破旧铁蹄,破旧铁蹄,破旧铁蹄,MuEx/Data/Local/item.bmd #1556 +528,本版无服务端物品，同号模型未确认,12,8
-Cliente/Data/Local/Eng/item_eng.bmd,6791@0,待核,幸运盔甲一级兑换券,幸运盔甲一级兑换券,幸运盔甲一级兑换券,MuEx/Data/Local/item.bmd #1557 +528,本版无服务端物品，同号模型未确认,27,18
-Cliente/Data/Local/Eng/item_eng.bmd,6792@0,待核,幸运裤子一级兑换券,幸运裤子一级兑换券,幸运裤子一级兑换券,MuEx/Data/Local/item.bmd #1558 +528,本版无服务端物品，同号模型未确认,27,18
-Cliente/Data/Local/Eng/item_eng.bmd,6793@0,待核,幸运头盔一级兑换券,幸运头盔一级兑换券,幸运头盔一级兑换券,MuEx/Data/Local/item.bmd #1559 +528,本版无服务端物品，同号模型未确认,27,18
-Cliente/Data/Local/Eng/item_eng.bmd,6794@0,待核,幸运手套一级兑换券,幸运手套一级兑换券,幸运手套一级兑换券,MuEx/Data/Local/item.bmd #1560 +528,本版无服务端物品，同号模型未确认,27,18
-Cliente/Data/Local/Eng/item_eng.bmd,6795@0,待核,幸运鞋子一级兑换券,幸运鞋子一级兑换券,幸运鞋子一级兑换券,MuEx/Data/Local/item.bmd #1561 +528,本版无服务端物品，同号模型未确认,27,18
-Cliente/Data/Local/Eng/item_eng.bmd,6796@0,待核,幸运盔甲二级兑换券,幸运盔甲二级兑换券,幸运盔甲二级兑换券,MuEx/Data/Local/item.bmd #1562 +528,本版无服务端物品，同号模型未确认,27,18
-Cliente/Data/Local/Eng/item_eng.bmd,6797@0,待核,幸运裤子二级兑换券,幸运裤子二级兑换券,幸运裤子二级兑换券,MuEx/Data/Local/item.bmd #1563 +528,本版无服务端物品，同号模型未确认,27,18
-Cliente/Data/Local/Eng/item_eng.bmd,6798@0,待核,幸运头盔二级兑换券,幸运头盔二级兑换券,幸运头盔二级兑换券,MuEx/Data/Local/item.bmd #1564 +528,本版无服务端物品，同号模型未确认,27,18
-Cliente/Data/Local/Eng/item_eng.bmd,6799@0,待核,幸运手套二级兑换券,幸运手套二级兑换券,幸运手套二级兑换券,MuEx/Data/Local/item.bmd #1565 +528,本版无服务端物品，同号模型未确认,27,18
-Cliente/Data/Local/Eng/item_eng.bmd,6800@0,待核,幸运鞋子二级兑换券,幸运鞋子二级兑换券,幸运鞋子二级兑换券,MuEx/Data/Local/item.bmd #1566 +528,本版无服务端物品，同号模型未确认,27,18
+Cliente/Data/Local/Eng/item_eng.bmd,6786@0,修改,枫叶符,兽人符文,兽人符文,MuEx/Data/Local/item.bmd #1552 +528,,12,8
+Cliente/Data/Local/Eng/item_eng.bmd,6787@0,修改,橡树符,枫叶符文,枫叶符文,MuEx/Data/Local/item.bmd #1553 +528,,12,8
+Cliente/Data/Local/Eng/item_eng.bmd,6788@0,修改,黄金枫叶符,黄金兽人符文,黄金兽人符文,MuEx/Data/Local/item.bmd #1554 +528,,18,12
+Cliente/Data/Local/Eng/item_eng.bmd,6789@0,修改,黄金橡树符,黄金枫叶符文,黄金枫叶符文,MuEx/Data/Local/item.bmd #1555 +528,,18,12
+Cliente/Data/Local/Eng/item_eng.bmd,6790@0,相同,破旧铁蹄,破旧铁蹄,破旧铁蹄,MuEx/Data/Local/item.bmd #1556 +528,,12,8
+Cliente/Data/Local/Eng/item_eng.bmd,6791@0,相同,幸运盔甲一级兑换券,幸运盔甲一级兑换券,幸运盔甲一级兑换券,MuEx/Data/Local/item.bmd #1557 +528,,27,18
+Cliente/Data/Local/Eng/item_eng.bmd,6792@0,相同,幸运裤子一级兑换券,幸运裤子一级兑换券,幸运裤子一级兑换券,MuEx/Data/Local/item.bmd #1558 +528,,27,18
+Cliente/Data/Local/Eng/item_eng.bmd,6793@0,相同,幸运头盔一级兑换券,幸运头盔一级兑换券,幸运头盔一级兑换券,MuEx/Data/Local/item.bmd #1559 +528,,27,18
+Cliente/Data/Local/Eng/item_eng.bmd,6794@0,相同,幸运手套一级兑换券,幸运手套一级兑换券,幸运手套一级兑换券,MuEx/Data/Local/item.bmd #1560 +528,,27,18
+Cliente/Data/Local/Eng/item_eng.bmd,6795@0,相同,幸运鞋子一级兑换券,幸运鞋子一级兑换券,幸运鞋子一级兑换券,MuEx/Data/Local/item.bmd #1561 +528,,27,18
+Cliente/Data/Local/Eng/item_eng.bmd,6796@0,相同,幸运盔甲二级兑换券,幸运盔甲二级兑换券,幸运盔甲二级兑换券,MuEx/Data/Local/item.bmd #1562 +528,,27,18
+Cliente/Data/Local/Eng/item_eng.bmd,6797@0,相同,幸运裤子二级兑换券,幸运裤子二级兑换券,幸运裤子二级兑换券,MuEx/Data/Local/item.bmd #1563 +528,,27,18
+Cliente/Data/Local/Eng/item_eng.bmd,6798@0,相同,幸运头盔二级兑换券,幸运头盔二级兑换券,幸运头盔二级兑换券,MuEx/Data/Local/item.bmd #1564 +528,,27,18
+Cliente/Data/Local/Eng/item_eng.bmd,6799@0,相同,幸运手套二级兑换券,幸运手套二级兑换券,幸运手套二级兑换券,MuEx/Data/Local/item.bmd #1565 +528,,27,18
+Cliente/Data/Local/Eng/item_eng.bmd,6800@0,相同,幸运鞋子二级兑换券,幸运鞋子二级兑换券,幸运鞋子二级兑换券,MuEx/Data/Local/item.bmd #1566 +528,,27,18
 Cliente/Data/Local/Eng/item_eng.bmd,6803@0,待核,蓝冰龙,战场战利品,蓝冰龙,MuEx/Data/Local/item.bmd #1569 +528,本版无服务端物品，同号模型未确认,9,10
 Cliente/Data/Local/Eng/item_eng.bmd,7168@0,相同,苹果,苹果,苹果,MuEx/Data/Local/item.bmd #1605 +528,,6,4
 Cliente/Data/Local/Eng/item_eng.bmd,7169@0,相同,小瓶治疗药水,小瓶治疗药水,小瓶治疗药水,MuEx/Data/Local/item.bmd #1606 +528,,18,12
@@ -6180,8 +6180,8 @@ Cliente/Data/Local/Eng/item_eng.bmd,7315@0,修改,稀有物品兑换票9,宝物�
 Cliente/Data/Local/Eng/item_eng.bmd,7316@0,修改,稀有物品兑换票10,宝物封印10,宝物封印10,MuEx/Data/Local/item.bmd #1736 +528,,14,10
 Cliente/Data/Local/Eng/item_eng.bmd,7317@0,修改,稀有物品兑换票11,宝物封印11,宝物封印11,MuEx/Data/Local/item.bmd #1737 +528,,14,10
 Cliente/Data/Local/Eng/item_eng.bmd,7318@0,修改,稀有物品兑换票12,宝物封印12,宝物封印12,MuEx/Data/Local/item.bmd #1738 +528,,14,10
-Cliente/Data/Local/Eng/item_eng.bmd,7330@0,待核,魔法背包,魔法背包,魔法背包,MuEx/Data/Local/item.bmd #1750 +528,本版无服务端物品，同号模型未确认,12,8
-Cliente/Data/Local/Eng/item_eng.bmd,7331@0,待核,仓库扩展证书,仓库扩展证书,仓库扩展证书,MuEx/Data/Local/item.bmd #1751 +528,本版无服务端物品，同号模型未确认,18,12
+Cliente/Data/Local/Eng/item_eng.bmd,7330@0,相同,魔法背包,魔法背包,魔法背包,MuEx/Data/Local/item.bmd #1750 +528,,12,8
+Cliente/Data/Local/Eng/item_eng.bmd,7331@0,相同,仓库扩展证书,仓库扩展证书,仓库扩展证书,MuEx/Data/Local/item.bmd #1751 +528,,18,12
 Cliente/Data/Local/Eng/item_eng.bmd,7343@0,待核,右击物品1,,右击物品1,MuEx/Data/Local/item.bmd,本版无服务端物品，同号模型未确认,13,0
 Cliente/Data/Local/Eng/item_eng.bmd,7344@0,待核,右击物品2,骷髅王骨头,右击物品2,MuEx/Data/Local/item.bmd #1760 +528,本版无服务端物品，同号模型未确认,13,10
 Cliente/Data/Local/Eng/item_eng.bmd,7345@0,待核,右击物品3,丛林召唤者的皮,右击物品3,MuEx/Data/Local/item.bmd #1761 +528,本版无服务端物品，同号模型未确认,13,14
@@ -6367,16 +6367,16 @@ Cliente/Data/Local/Eng/skill_eng.bmd,311@0,修改,对人防御率上升,PVP防�
 Cliente/Data/Local/Eng/skill_eng.bmd,312@0,修改,对人防御率上升,PVP防御率提高,PVP防御率提高,MuEx/Data/Local/skill.bmd #302 +0,,18,13
 Cliente/Data/Local/Eng/skill_eng.bmd,313@0,修改,对人防御率上升,PVP防御率提高,PVP防御率提高,MuEx/Data/Local/skill.bmd #302 +0,,18,13
 Cliente/Data/Local/Eng/skill_eng.bmd,314@0,修改,对人防御率上升,PVP防御率提高,PVP防御率提高,MuEx/Data/Local/skill.bmd #302 +0,,18,13
-Cliente/Data/Local/Eng/skill_eng.bmd,315@0,待核,装备耐久持久增加,套装防御力增加,装备耐久持久增加,MuEx/Data/Local/skill.bmd #316 +0,大师树不同编号体系,24,14
-Cliente/Data/Local/Eng/skill_eng.bmd,316@0,待核,装备耐久持久增加,复仇,装备耐久持久增加,MuEx/Data/Local/skill.bmd #317 +0,大师树不同编号体系,24,4
-Cliente/Data/Local/Eng/skill_eng.bmd,317@0,待核,装备耐久持久增加,智力属性增加,装备耐久持久增加,MuEx/Data/Local/skill.bmd #318 +0,大师树不同编号体系,24,12
-Cliente/Data/Local/Eng/skill_eng.bmd,318@0,待核,装备耐久持久增加,体力属性增加,装备耐久持久增加,MuEx/Data/Local/skill.bmd #319 +0,大师树不同编号体系,24,12
-Cliente/Data/Local/Eng/skill_eng.bmd,319@0,待核,装备耐久持久增加,敏捷属性增加,装备耐久持久增加,MuEx/Data/Local/skill.bmd #320 +0,大师树不同编号体系,24,12
-Cliente/Data/Local/Eng/skill_eng.bmd,320@0,待核,饰品耐久持久增加,力量属性增加,饰品耐久持久增加,MuEx/Data/Local/skill.bmd #321 +0,大师树不同编号体系,24,12
-Cliente/Data/Local/Eng/skill_eng.bmd,321@0,待核,饰品耐久持久增加,暴风之翼吸收强化,饰品耐久持久增加,MuEx/Data/Local/skill.bmd #322 +0,大师树不同编号体系,24,16
-Cliente/Data/Local/Eng/skill_eng.bmd,322@0,待核,饰品耐久持久增加,暴风之翼防御强化,饰品耐久持久增加,MuEx/Data/Local/skill.bmd #323 +0,大师树不同编号体系,24,16
-Cliente/Data/Local/Eng/skill_eng.bmd,323@0,待核,饰品耐久持久增加,施展无敌,饰品耐久持久增加,MuEx/Data/Local/skill.bmd #324 +0,大师树不同编号体系,24,8
-Cliente/Data/Local/Eng/skill_eng.bmd,324@0,待核,饰品耐久持久增加,暴风之翼攻击强化,饰品耐久持久增加,MuEx/Data/Local/skill.bmd #325 +0,大师树不同编号体系,24,16
+Cliente/Data/Local/Eng/skill_eng.bmd,315@0,修改,装备耐久持久增加,减少耐久 (1),减少耐久 (1),MuEx/Data/Local/skill.bmd #301 +0,,16,12
+Cliente/Data/Local/Eng/skill_eng.bmd,316@0,修改,装备耐久持久增加,减少耐久 (1),减少耐久 (1),MuEx/Data/Local/skill.bmd #301 +0,,16,12
+Cliente/Data/Local/Eng/skill_eng.bmd,317@0,修改,装备耐久持久增加,减少耐久 (1),减少耐久 (1),MuEx/Data/Local/skill.bmd #301 +0,,16,12
+Cliente/Data/Local/Eng/skill_eng.bmd,318@0,修改,装备耐久持久增加,减少耐久 (1),减少耐久 (1),MuEx/Data/Local/skill.bmd #301 +0,,16,12
+Cliente/Data/Local/Eng/skill_eng.bmd,319@0,修改,装备耐久持久增加,减少耐久 (1),减少耐久 (1),MuEx/Data/Local/skill.bmd #301 +0,,16,12
+Cliente/Data/Local/Eng/skill_eng.bmd,320@0,修改,饰品耐久持久增加,减少耐久 (2),减少耐久 (2),MuEx/Data/Local/skill.bmd #306 +0,,16,12
+Cliente/Data/Local/Eng/skill_eng.bmd,321@0,修改,饰品耐久持久增加,减少耐久 (2),减少耐久 (2),MuEx/Data/Local/skill.bmd #306 +0,,16,12
+Cliente/Data/Local/Eng/skill_eng.bmd,322@0,修改,饰品耐久持久增加,减少耐久 (2),减少耐久 (2),MuEx/Data/Local/skill.bmd #306 +0,,16,12
+Cliente/Data/Local/Eng/skill_eng.bmd,323@0,修改,饰品耐久持久增加,减少耐久 (2),减少耐久 (2),MuEx/Data/Local/skill.bmd #306 +0,,16,12
+Cliente/Data/Local/Eng/skill_eng.bmd,324@0,修改,饰品耐久持久增加,减少耐久 (2),减少耐久 (2),MuEx/Data/Local/skill.bmd #306 +0,,16,12
 Cliente/Data/Local/Eng/skill_eng.bmd,325@0,修改,抵抗力上升(毒),毒抵抗力提高,毒抵抗力提高,MuEx/Data/Local/skill.bmd #305 +0,,18,12
 Cliente/Data/Local/Eng/skill_eng.bmd,326@0,修改,抵抗力上升(毒),毒抵抗力提高,毒抵抗力提高,MuEx/Data/Local/skill.bmd #305 +0,,18,12
 Cliente/Data/Local/Eng/skill_eng.bmd,327@0,修改,抵抗力上升(毒),毒抵抗力提高,毒抵抗力提高,MuEx/Data/Local/skill.bmd #305 +0,,18,12
@@ -6472,11 +6472,11 @@ Cliente/Data/Local/Eng/skill_eng.bmd,416@0,修改,最小魔力上升,最小魔�
 Cliente/Data/Local/Eng/skill_eng.bmd,417@0,修改,最小魔力上升,最小魔法攻击力提高,最小魔法攻击力提高,MuEx/Data/Local/skill.bmd #406 +0,,27,18
 Cliente/Data/Local/Eng/skill_eng.bmd,418@0,修改,最小魔力上升,最小魔法攻击力提高,最小魔法攻击力提高,MuEx/Data/Local/skill.bmd #406 +0,,27,18
 Cliente/Data/Local/Eng/skill_eng.bmd,419@0,修改,最小魔力上升,最小魔法攻击力提高,最小魔法攻击力提高,MuEx/Data/Local/skill.bmd #406 +0,,27,18
-Cliente/Data/Local/Eng/skill_eng.bmd,420@0,待核,宠物耐久消耗减少,攻击力提高强化,宠物耐久消耗减少,MuEx/Data/Local/skill.bmd #421 +0,大师树不同编号体系,24,14
-Cliente/Data/Local/Eng/skill_eng.bmd,421@0,待核,宠物耐久消耗减少,武器精通,宠物耐久消耗减少,MuEx/Data/Local/skill.bmd #422 +0,大师树不同编号体系,24,8
-Cliente/Data/Local/Eng/skill_eng.bmd,422@0,待核,宠物耐久消耗减少,攻击力提高精通,宠物耐久消耗减少,MuEx/Data/Local/skill.bmd #423 +0,大师树不同编号体系,24,14
-Cliente/Data/Local/Eng/skill_eng.bmd,423@0,待核,宠物耐久消耗减少,防御力提高精通,宠物耐久消耗减少,MuEx/Data/Local/skill.bmd #424 +0,大师树不同编号体系,24,14
-Cliente/Data/Local/Eng/skill_eng.bmd,424@0,待核,宠物耐久消耗减少,冰箭强化,宠物耐久消耗减少,MuEx/Data/Local/skill.bmd #425 +0,大师树不同编号体系,24,8
+Cliente/Data/Local/Eng/skill_eng.bmd,420@0,修改,宠物耐久消耗减少,宠物生命值强化,宠物生命值强化,MuEx/Data/Local/skill.bmd #536 +0,,21,14
+Cliente/Data/Local/Eng/skill_eng.bmd,421@0,修改,宠物耐久消耗减少,宠物生命值强化,宠物生命值强化,MuEx/Data/Local/skill.bmd #536 +0,,21,14
+Cliente/Data/Local/Eng/skill_eng.bmd,422@0,修改,宠物耐久消耗减少,宠物生命值强化,宠物生命值强化,MuEx/Data/Local/skill.bmd #536 +0,,21,14
+Cliente/Data/Local/Eng/skill_eng.bmd,423@0,修改,宠物耐久消耗减少,宠物生命值强化,宠物生命值强化,MuEx/Data/Local/skill.bmd #536 +0,,21,14
+Cliente/Data/Local/Eng/skill_eng.bmd,424@0,修改,宠物耐久消耗减少,宠物生命值强化,宠物生命值强化,MuEx/Data/Local/skill.bmd #536 +0,,21,14
 Cliente/Data/Local/Eng/skill_eng.bmd,425@0,待核,最大攻击力/魔力上升,驱散,最大攻击力/魔力上升,MuEx/Data/Local/skill.bmd #426 +0,大师树不同编号体系,28,4
 Cliente/Data/Local/Eng/skill_eng.bmd,426@0,待核,最大攻击力/魔力上升,组队治疗,最大攻击力/魔力上升,MuEx/Data/Local/skill.bmd #427 +0,大师树不同编号体系,28,8
 Cliente/Data/Local/Eng/skill_eng.bmd,427@0,待核,最大攻击力/魔力上升,毒箭,最大攻击力/魔力上升,MuEx/Data/Local/skill.bmd #428 +0,大师树不同编号体系,28,4
@@ -6582,11 +6582,11 @@ Cliente/Data/Local/Eng/skill_eng.bmd,526@0,相同,火舞旋风强化,火舞旋�
 Cliente/Data/Local/Eng/skill_eng.bmd,527@0,相同,火舞旋风强化,火舞旋风强化,火舞旋风强化,MuEx/Data/Local/skill.bmd #519 +0,,18,12
 Cliente/Data/Local/Eng/skill_eng.bmd,528@0,相同,火舞旋风强化,火舞旋风强化,火舞旋风强化,MuEx/Data/Local/skill.bmd #519 +0,,18,12
 Cliente/Data/Local/Eng/skill_eng.bmd,529@0,相同,火舞旋风强化,火舞旋风强化,火舞旋风强化,MuEx/Data/Local/skill.bmd #519 +0,,18,12
-Cliente/Data/Local/Eng/skill_eng.bmd,530@0,待核,黑龙波强化,天鹰强化 (2),黑龙波强化,MuEx/Data/Local/skill.bmd #531 +0,大师树不同编号体系,15,12
-Cliente/Data/Local/Eng/skill_eng.bmd,531@0,待核,黑龙波强化,权杖精通,黑龙波强化,MuEx/Data/Local/skill.bmd #532 +0,大师树不同编号体系,15,8
-Cliente/Data/Local/Eng/skill_eng.bmd,532@0,待核,黑龙波强化,盾牌精通,黑龙波强化,MuEx/Data/Local/skill.bmd #533 +0,大师树不同编号体系,15,8
-Cliente/Data/Local/Eng/skill_eng.bmd,533@0,待核,黑龙波强化,统帅攻击力 增加,黑龙波强化,MuEx/Data/Local/skill.bmd #534 +0,大师树不同编号体系,15,15
-Cliente/Data/Local/Eng/skill_eng.bmd,534@0,待核,黑龙波强化,天鹰强化 (3),黑龙波强化,MuEx/Data/Local/skill.bmd #535 +0,大师树不同编号体系,15,12
+Cliente/Data/Local/Eng/skill_eng.bmd,530@0,相同,黑龙波强化,黑龙波强化,黑龙波强化,MuEx/Data/Local/skill.bmd #488 +0,,15,10
+Cliente/Data/Local/Eng/skill_eng.bmd,531@0,相同,黑龙波强化,黑龙波强化,黑龙波强化,MuEx/Data/Local/skill.bmd #488 +0,,15,10
+Cliente/Data/Local/Eng/skill_eng.bmd,532@0,相同,黑龙波强化,黑龙波强化,黑龙波强化,MuEx/Data/Local/skill.bmd #488 +0,,15,10
+Cliente/Data/Local/Eng/skill_eng.bmd,533@0,相同,黑龙波强化,黑龙波强化,黑龙波强化,MuEx/Data/Local/skill.bmd #488 +0,,15,10
+Cliente/Data/Local/Eng/skill_eng.bmd,534@0,相同,黑龙波强化,黑龙波强化,黑龙波强化,MuEx/Data/Local/skill.bmd #488 +0,,15,10
 Cliente/Data/Local/Eng/skill_eng.bmd,535@0,修改,增强睡眠器,昏睡术强化,昏睡术强化,MuEx/Data/Local/skill.bmd #455 +0,,15,10
 Cliente/Data/Local/Eng/skill_eng.bmd,536@0,修改,增强睡眠器,昏睡术强化,昏睡术强化,MuEx/Data/Local/skill.bmd #455 +0,,15,10
 Cliente/Data/Local/Eng/skill_eng.bmd,537@0,修改,增强睡眠器,昏睡术强化,昏睡术强化,MuEx/Data/Local/skill.bmd #455 +0,,15,10
@@ -6768,7 +6768,7 @@ Cliente/Data/Local/Eng/movereq_eng.bmd,"(45, 334)@4",修改,坎特鲁大陆,坎�
 Cliente/Data/Local/Eng/movereq_eng.bmd,"(30, 139)@4",相同,坎特鲁遗址,坎特鲁遗址,坎特鲁遗址,MuEx/Data/Local/movereq.bmd #33 +4,,15,10
 Cliente/Data/Local/Eng/movereq_eng.bmd,"(34, 287)@4",相同,冰霜之城,冰霜之城,冰霜之城,MuEx/Data/Local/movereq.bmd #36 +4,,12,8
 Cliente/Data/Local/Eng/movereq_eng.bmd,"(33, 273)@4",修改,幻术园3,安宁池,安宁池,MuEx/Data/Local/movereq.bmd #37 +4,,9,6
-Cliente/Data/Local/Eng/movereq_eng.bmd,"(26, 118)@4",待核,狼魂要塞,,狼魂要塞,MuEx/Data/Local/movereq.bmd,无同键参考,12,0
+Cliente/Data/Local/Eng/movereq_eng.bmd,"(26, 118)@4",相同,狼魂要塞,狼魂要塞,狼魂要塞,MuEx/Data/Local/Text.bmd ID 1851,,12,8
 Cliente/Data/Local/Eng/Quest_eng.bmd,0@6,相同,寻找'帝王之书'!,寻找'帝王之书'!,寻找'帝王之书'!,MuEx/Data/Local/Quest.bmd #1 +6,,21,15
 Cliente/Data/Local/Eng/Quest_eng.bmd,1@6,相同,奇迹大陆的3种宝物,奇迹大陆的3种宝物,奇迹大陆的3种宝物,MuEx/Data/Local/Quest.bmd #2 +6,,25,17
 Cliente/Data/Local/Eng/Quest_eng.bmd,2@6,修改,获得'英雄资格'!,获得'英雄资格'! ,获得'英雄资格'! ,MuEx/Data/Local/Quest.bmd #3 +6,,22,16
@@ -7195,8 +7195,8 @@ Cliente/Data/Local/Eng/BuffEffect_eng.bmd,103@58,修改,提升经验值 20%% /�
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,104@5,相同,强悍印章,强悍印章,强悍印章,MuEx/Data/Local/BuffEffect.bmd #104 +5,,12,8
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,104@58,修改,提升攻击成功率和防御成功率,提升攻击力与防御力',提升攻击力与防御力',MuEx/Data/Local/BuffEffect.bmd #104 +58,,28,19
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,105@5,修改,胜天,升天,升天,MuEx/Data/Local/BuffEffect.bmd #105 +5,,6,4
-Cliente/Data/Local/Eng/BuffEffect_eng.bmd,106@5,待核,PK限制,PK惩罚,PK限制,MuEx/Data/Local/BuffEffect.bmd #106 +5,同键的身份字段不同,8,6
-Cliente/Data/Local/Eng/BuffEffect_eng.bmd,106@58,待核,5分钟之内无法使用移动窗口,5分钟内无法使用移动命令窗.,5分钟之内无法使用移动窗口,MuEx/Data/Local/BuffEffect.bmd #106 +58,同键的身份字段不同,37,26
+Cliente/Data/Local/Eng/BuffEffect_eng.bmd,106@5,修改,PK限制,PK惩罚,PK惩罚,MuEx/Data/Local/BuffEffect.bmd #106 +5,,8,6
+Cliente/Data/Local/Eng/BuffEffect_eng.bmd,106@58,修改,5分钟之内无法使用移动窗口,5分钟内无法使用移动命令窗.,5分钟内无法使用移动命令窗.,MuEx/Data/Local/BuffEffect.bmd #106 +58,,38,26
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,107@5,修改,防沉迷系统1,体能处罚 1阶段,体能处罚 1阶段,MuEx/Data/Local/BuffEffect.bmd #107 +5,,20,14
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,107@58,修改,经验值 50%% /掉宝率 50%%,经验值获得量 50%% /物品掉落概率 50%% ,经验值获得量 50%% /物品掉落概率 50%% ,MuEx/Data/Local/BuffEffect.bmd #107 +58,,49,37
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,108@5,修改,防沉迷系统2,体能处罚 2阶段,体能处罚 2阶段,MuEx/Data/Local/BuffEffect.bmd #108 +5,,20,14
@@ -7215,8 +7215,8 @@ Cliente/Data/Local/Eng/BuffEffect_eng.bmd,117@5,相同,中级活力,中级活力
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,117@58,修改,经验值 100%%/掉宝率 100%%/一定时间内防沉迷系统不作用,经验值获得量 100%%/物品掉落概率 100%%/一定时间内体能不会减少.,经验值获得量 100%%/物品掉落概率 100%%/一定时间内体能不会减少.,MuEx/Data/Local/BuffEffect.bmd #114 +58,,84,61
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,118@5,相同,高级活力,高级活力,高级活力,MuEx/Data/Local/BuffEffect.bmd #115 +5,,12,8
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,118@58,修改,经验值 100%%/掉宝率 100%%/一定时间内防沉迷系统不作用,经验值获得量 100%%/物品掉落概率 100%%/一定时间内体能不会减少.,经验值获得量 100%%/物品掉落概率 100%%/一定时间内体能不会减少.,MuEx/Data/Local/BuffEffect.bmd #115 +58,,84,61
-Cliente/Data/Local/Eng/BuffEffect_eng.bmd,119@5,待核,富饶的印章,丰收印章,富饶的印章,MuEx/Data/Local/BuffEffect.bmd #116 +5,同键的身份字段不同,15,8
-Cliente/Data/Local/Eng/BuffEffect_eng.bmd,119@58,待核,掉宝率增加至 150%%,物品掉落概率提升至 150%%,掉宝率增加至 150%%,MuEx/Data/Local/BuffEffect.bmd #116 +58,同键的身份字段不同,24,24
+Cliente/Data/Local/Eng/BuffEffect_eng.bmd,119@5,修改,富饶的印章,丰收印章,丰收印章,MuEx/Data/Local/BuffEffect.bmd #116 +5,,12,8
+Cliente/Data/Local/Eng/BuffEffect_eng.bmd,119@58,修改,掉宝率增加至 150%%,物品掉落概率提升至 150%%,物品掉落概率提升至 150%%,MuEx/Data/Local/BuffEffect.bmd #116 +58,,33,24
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,120@5,修改,防沉迷系统,盗版程序制裁,盗版程序制裁,MuEx/Data/Local/BuffEffect.bmd #117 +5,,18,12
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,120@58,修改,经验值降低 50%% 掉宝率降低 0%%,经验值获得量 50%% /物品掉落概率 0%% ,经验值获得量 50%% /物品掉落概率 0%% ,MuEx/Data/Local/BuffEffect.bmd #117 +58,,48,36
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,121@5,修改,治疗卷轴,恢复卷轴,恢复卷轴,MuEx/Data/Local/BuffEffect.bmd #118 +5,,12,8
@@ -8442,97 +8442,97 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd,6006,修改,......,……,……,MuEx/
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6007,修改,"当然,这个简单的任务是什么?",好！简单的任务是什么？ （接受）,好！简单的任务是什么？ （接受）,MuEx/Data/Local/QuestWords.bmd #1230,,46,31
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6008,修改,我没必要这样被审判!,我不需要鉴定！ （拒绝）,我不需要鉴定！ （拒绝）,MuEx/Data/Local/QuestWords.bmd #1231,,34,23
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6009,修改,"很遗憾,有许多方法可以变得更强,但需要时间,记住这一点。",太可惜了。,太可惜了。,MuEx/Data/Local/QuestWords.bmd #1232,,15,10
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6010,待核,"你接受了第一次审判,我希望你通过在混沌城堡击败5名卫兵,在血城堡运送阿查安格尔的武器,在恶魔广场生存到最后,来证明你的战斗能力,完成任务后,你会得到奖赏,或者奖赏一个""祝福的宝石"",一个""灵魂的宝石"",或者一个""混乱的宝石"".",您已接受第一个考验。首先为了评价战斗能力，在混沌城堡除掉攻城卫兵5只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,"你接受了第一次审判,我希望你通过在混沌城堡击败5名卫兵,在血城堡运送阿查安格尔的武器,在恶魔广场生存到最后,来证明你的战斗能力,完成任务后,你会得到奖赏,或者奖赏一个""祝福的宝石"",一个""灵魂的宝石"",或者一个""混乱的宝石"".",MuEx/Data/Local/QuestWords.bmd #1233,跨版任务数值与触发条件待核,305,177
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6010,修改,"你接受了第一次审判,我希望你通过在混沌城堡击败5名卫兵,在血城堡运送阿查安格尔的武器,在恶魔广场生存到最后,来证明你的战斗能力,完成任务后,你会得到奖赏,或者奖赏一个""祝福的宝石"",一个""灵魂的宝石"",或者一个""混乱的宝石"".",您已接受第一个考验。首先为了评价战斗能力，在混沌城堡除掉攻城卫兵5只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,您已接受第一个考验。首先为了评价战斗能力，在混沌城堡除掉攻城卫兵5只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,MuEx/Data/Local/QuestWords.bmd #1233,,262,177
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6011,修改,"恭喜。您已完成了第一次任务。那么我马上给你第二次任务。您愿意接受这个任务吗 ? (基本字符: 240 - 270级,高级字符: 220 - 260级)",祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （第一次角色：240~270级，第二次角色220~260级）,祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （第一次角色：240~270级，第二次角色220~260级）,MuEx/Data/Local/QuestWords.bmd #1234,,150,105
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6012,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1235,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6013,修改,我接受这个任务。 (接受),接受。（接受）,接受。（接受）,MuEx/Data/Local/QuestWords.bmd #1236,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6014,修改,"不,我需要先休息一会儿。",我需要休息。（拒绝）,我需要休息。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1237,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6015,修改,"很遗憾,放弃了第二次任务,就不能重复第一次任务,必须完成第二次任务才能重复第一次任务,如果改变主意,请返回.",太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,MuEx/Data/Local/QuestWords.bmd #1238,,180,120
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6016,待核,"这个任务需要你通过声称在意幻寺获胜来提高你的价值 完成这个任务,你会得到80万的奖金",想得好。这次任务是为了在幻影寺院提高自身的价值，胜利后回来吧。可获得经验奖励800，000。,"这个任务需要你通过声称在意幻寺获胜来提高你的价值 完成这个任务,你会得到80万的奖金",MuEx/Data/Local/QuestWords.bmd #1239,跨版任务数值与触发条件待核,118,86
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6017,待核,"你完成了第一个成为英雄的尝试。 下一个任务就是看看你是否具有成为英雄的勇气。你会接受这个任务吗 ? (基本角色: 300 - 320, 高级角色: 271 - 320)",您已通过勇士资格的第一个考验。下一个作为勇士，鉴定勇气的任务。接受任务吗？ （第一次角色：300~320级，第二次角色：280~310级）,"你完成了第一个成为英雄的尝试。 下一个任务就是看看你是否具有成为英雄的勇气。你会接受这个任务吗 ? (基本角色: 300 - 320, 高级角色: 271 - 320)",MuEx/Data/Local/QuestWords.bmd #1240,跨版任务数值与触发条件待核,192,123
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6016,修改,"这个任务需要你通过声称在意幻寺获胜来提高你的价值 完成这个任务,你会得到80万的奖金",想得好。这次任务是为了在幻影寺院提高自身的价值，胜利后回来吧。可获得经验奖励800，000。,想得好。这次任务是为了在幻影寺院提高自身的价值，胜利后回来吧。可获得经验奖励800，000。,MuEx/Data/Local/QuestWords.bmd #1239,,126,86
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6017,修改,"你完成了第一个成为英雄的尝试。 下一个任务就是看看你是否具有成为英雄的勇气。你会接受这个任务吗 ? (基本角色: 300 - 320, 高级角色: 271 - 320)",您已通过勇士资格的第一个考验。下一个作为勇士，鉴定勇气的任务。接受任务吗？ （第一次角色：300~320级，第二次角色：280~310级）,您已通过勇士资格的第一个考验。下一个作为勇士，鉴定勇气的任务。接受任务吗？ （第一次角色：300~320级，第二次角色：280~310级）,MuEx/Data/Local/QuestWords.bmd #1240,,177,123
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6018,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1241,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6019,修改,我接受这个任务。 (接受),接受。（接受）,接受。（接受）,MuEx/Data/Local/QuestWords.bmd #1242,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6020,修改,我想我有足够的勇气了。,不了。（拒绝）,不了。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1243,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6021,修改,"勇气是英雄最重要的特质,如果缺乏适当的勇气,永远不能像英雄那样重生.",勇士最根本就是勇气。没有勇气的话，无法成为勇士。,勇士最根本就是勇气。没有勇气的话，无法成为勇士。,MuEx/Data/Local/QuestWords.bmd #1244,,72,48
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6022,待核,"第二次审判的第一个任务就是在混沌城堡击败10名警卫,在血城堡运送Archangel的武器,并活到恶魔广场结束。完成任务后,你将得到奖赏,要么是圣洁、灵魂、混沌之珠,要么是和谐之珠。",想得好。第二个考验的第一个任务是在混沌城堡除掉攻城卫兵10只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,"第二次审判的第一个任务就是在混沌城堡击败10名警卫,在血城堡运送Archangel的武器,并活到恶魔广场结束。完成任务后,你将得到奖赏,要么是圣洁、灵魂、混沌之珠,要么是和谐之珠。",MuEx/Data/Local/QuestWords.bmd #1245,跨版任务数值与触发条件待核,238,168
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6023,待核,"恭喜,你完成了第一次任务,然后我马上给你第二次任务,你会接受这个任务吗? (基本字符:300-320级,高级字符:271-320级)",祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （第一次角色：300~320级，第二次角色280~310级）,"恭喜,你完成了第一次任务,然后我马上给你第二次任务,你会接受这个任务吗? (基本字符:300-320级,高级字符:271-320级)",MuEx/Data/Local/QuestWords.bmd #1246,跨版任务数值与触发条件待核,150,105
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6022,修改,"第二次审判的第一个任务就是在混沌城堡击败10名警卫,在血城堡运送Archangel的武器,并活到恶魔广场结束。完成任务后,你将得到奖赏,要么是圣洁、灵魂、混沌之珠,要么是和谐之珠。",想得好。第二个考验的第一个任务是在混沌城堡除掉攻城卫兵10只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,想得好。第二个考验的第一个任务是在混沌城堡除掉攻城卫兵10只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,MuEx/Data/Local/QuestWords.bmd #1245,,248,168
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6023,修改,"恭喜,你完成了第一次任务,然后我马上给你第二次任务,你会接受这个任务吗? (基本字符:300-320级,高级字符:271-320级)",祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （第一次角色：300~320级，第二次角色280~310级）,祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （第一次角色：300~320级，第二次角色280~310级）,MuEx/Data/Local/QuestWords.bmd #1246,,150,105
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6024,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1247,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6025,修改,我接受这个任务。 (接受),接受。（接受）,接受。（接受）,MuEx/Data/Local/QuestWords.bmd #1248,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6026,修改,"不,我需要先休息一会儿。",我需要休息。（拒绝）,我需要休息。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1249,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6027,修改,"很遗憾,放弃了第二次任务,就不能重复第一次任务,必须完成第二次任务才能重复第一次任务,如果改变主意,请返回.",太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,MuEx/Data/Local/QuestWords.bmd #1250,,180,120
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6028,待核,"我马上给你第二次任务 一次不要害怕一些敌人,在幻影寺取得胜利,完成任务,你将得到300,000,000特快的奖励",马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励3，000，000。,"我马上给你第二次任务 一次不要害怕一些敌人,在幻影寺取得胜利,完成任务,你将得到300,000,000特快的奖励",MuEx/Data/Local/QuestWords.bmd #1251,跨版任务数值与触发条件待核,138,69
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6028,修改,"我马上给你第二次任务 一次不要害怕一些敌人,在幻影寺取得胜利,完成任务,你将得到300,000,000特快的奖励",马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励3，000，000。,马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励3，000，000。,MuEx/Data/Local/QuestWords.bmd #1251,,100,69
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6029,修改,"现在,你完成了第二场成为英雄的试验。接下来的任务就是看看你是否有战斗精神成为英雄。你愿意接受这个任务吗? (级别331 - 350)",您已通过勇士资格的第二个考验。作为勇士，为了鉴定斗志，我会给你任务的。接受任务吗？ （331~350级）,您已通过勇士资格的第二个考验。作为勇士，为了鉴定斗志，我会给你任务的。接受任务吗？ （331~350级）,MuEx/Data/Local/QuestWords.bmd #1252,,140,96
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6030,修改,......,…,…,MuEx/Data/Local/QuestWords.bmd #1253,,3,2
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6031,修改,这次是战斗精神吗我接受这个任务,这次是勇士的斗志吗？接受。（接受）,这次是勇士的斗志吗？接受。（接受）,MuEx/Data/Local/QuestWords.bmd #1254,,51,34
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6032,修改,战斗精神对英雄没有好处。 (Refuse),斗志不符合勇士。（拒绝）,斗志不符合勇士。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1255,,36,24
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6033,修改,我希望你明白没有战斗精神的英雄 只是一个懦夫,别忘了没有斗志的勇士只是胆小鬼。,别忘了没有斗志的勇士只是胆小鬼。,MuEx/Data/Local/QuestWords.bmd #1256,,48,32
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6034,待核,"你做了明智的选择,第三次审判的第一个任务就是在混沌城堡击败20名卫兵,在血城堡运送阿查安格尔的武器,并活到恶魔广场结束,完成任务后,你会得到奖赏,要么是""祝福之珠"",""生命之珠"",""和谐之珠"",要么是""灵魂之珠"".",第三次考验的第一个任务�8�9 在混沌城堡攻城卫兵20只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,"你做了明智的选择,第三次审判的第一个任务就是在混沌城堡击败20名卫兵,在血城堡运送阿查安格尔的武器,并活到恶魔广场结束,完成任务后,你会得到奖赏,要么是""祝福之珠"",""生命之珠"",""和谐之珠"",要么是""灵魂之珠"".",MuEx/Data/Local/QuestWords.bmd #1257,参考编码无效,281,159
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6035,待核,"恭喜,你完成了第一个任务,我马上给你第二个任务,你愿意接受这个任务吗?",祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （331~350级）,"恭喜,你完成了第一个任务,我马上给你第二个任务,你愿意接受这个任务吗?",MuEx/Data/Local/QuestWords.bmd #1258,跨版任务数值与触发条件待核,97,72
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6035,修改,"恭喜,你完成了第一个任务,我马上给你第二个任务,你愿意接受这个任务吗?",祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （331~350级）,祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （331~350级）,MuEx/Data/Local/QuestWords.bmd #1258,,104,72
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6036,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1259,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6037,修改,这个可能有点挑战性我接受这个任务,这次有点难度？接受。（接受）,这次有点难度？接受。（接受）,MuEx/Data/Local/QuestWords.bmd #1260,,42,28
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6038,修改,我还没有准备好。 (参考),还没准备好。（拒绝）,还没准备好。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1261,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6039,修改,"很遗憾,放弃了第二次任务,就不能重复第一次任务,必须完成第二次任务才能重复第一次任务,如果改变主意,请返回.",太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,MuEx/Data/Local/QuestWords.bmd #1262,,180,120
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6040,待核,"然后,我马上给你第二次任务,通过在幻影寺取得胜利,使你的对手失去理智,完成任务,你将得到500万的奖金。",马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励5，000，000。,"然后,我马上给你第二次任务,通过在幻影寺取得胜利,使你的对手失去理智,完成任务,你将得到500万的奖金。",MuEx/Data/Local/QuestWords.bmd #1263,跨版任务数值与触发条件待核,140,69
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6040,修改,"然后,我马上给你第二次任务,通过在幻影寺取得胜利,使你的对手失去理智,完成任务,你将得到500万的奖金。",马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励5，000，000。,马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励5，000，000。,MuEx/Data/Local/QuestWords.bmd #1263,,100,69
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6041,修改,"你现在完成了第三次成为英雄的尝试,接下来的任务就是看看你是否具有成为英雄的正确心态。你会接受这个任务吗? (级别351-380).",您已通过勇士资格的第三个考验。作为勇士，为了鉴定精神，我会给你任务的。接受任务吗？ （351~380级）,您已通过勇士资格的第三个考验。作为勇士，为了鉴定精神，我会给你任务的。接受任务吗？ （351~380级）,MuEx/Data/Local/QuestWords.bmd #1264,,140,96
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6042,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1265,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6043,修改,我会一直专心到最后!,继续坚持！ （接受）,继续坚持！ （接受）,MuEx/Data/Local/QuestWords.bmd #1266,,28,19
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6044,修改,我现在没时间了,现在太忙了。（拒绝）,现在太忙了。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1267,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6045,修改,"没有坚强头脑的英雄比尸体要好得多,请继续挑战自己直到最后.",如果勇士没有强韧的精神的话，就是一具尸体，坚持到最后吧。,如果勇士没有强韧的精神的话，就是一具尸体，坚持到最后吧。,MuEx/Data/Local/QuestWords.bmd #1268,,84,56
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6046,待核,"第四次审判的第一个任务就是在混沌城堡击败30名警卫,在血城堡运送阿查安格尔的武器,并活到恶魔广场结束。完成任务后,你会得到奖赏,要么是一枚""祝福之珠"",一枚""生命之珠"",一枚""和谐之珠"",要么是两枚""灵魂之珠"".",想得好。第四个考验的第一个任务是在混沌城堡攻城卫兵30只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,"第四次审判的第一个任务就是在混沌城堡击败30名警卫,在血城堡运送阿查安格尔的武器,并活到恶魔广场结束。完成任务后,你会得到奖赏,要么是一枚""祝福之珠"",一枚""生命之珠"",一枚""和谐之珠"",要么是两枚""灵魂之珠"".",MuEx/Data/Local/QuestWords.bmd #1269,跨版任务数值与触发条件待核,282,164
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6047,待核,"恭喜,你完成了第一次任务,我马上给你第二次任务,你愿意接受吗?",祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （351~380级）,"恭喜,你完成了第一次任务,我马上给你第二次任务,你愿意接受吗?",MuEx/Data/Local/QuestWords.bmd #1270,跨版任务数值与触发条件待核,85,72
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6046,修改,"第四次审判的第一个任务就是在混沌城堡击败30名警卫,在血城堡运送阿查安格尔的武器,并活到恶魔广场结束。完成任务后,你会得到奖赏,要么是一枚""祝福之珠"",一枚""生命之珠"",一枚""和谐之珠"",要么是两枚""灵魂之珠"".",想得好。第四个考验的第一个任务是在混沌城堡攻城卫兵30只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,想得好。第四个考验的第一个任务是在混沌城堡攻城卫兵30只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,MuEx/Data/Local/QuestWords.bmd #1269,,242,164
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6047,修改,"恭喜,你完成了第一次任务,我马上给你第二次任务,你愿意接受吗?",祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （351~380级）,祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （351~380级）,MuEx/Data/Local/QuestWords.bmd #1270,,104,72
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6048,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1271,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6049,修改,越来越难了我接受这个任务,越来越难了。接受。（接受）,越来越难了。接受。（接受）,MuEx/Data/Local/QuestWords.bmd #1272,,39,26
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6050,修改,"我放弃了,再往前走就超越我了。",我放弃了。（拒绝）,我放弃了。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1273,,27,18
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6051,修改,"很遗憾,放弃了第二次任务,就不能重复第一次任务,必须完成第二次任务才能重复第一次任务,如果改变主意,请返回.",太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,MuEx/Data/Local/QuestWords.bmd #1274,,180,120
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6052,待核,"保护圣物,不要放弃在你胜利之前,在幻影寺,完成使命,你将得到八百万的奖金",马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励8，000，000。,"保护圣物,不要放弃在你胜利之前,在幻影寺,完成使命,你将得到八百万的奖金",MuEx/Data/Local/QuestWords.bmd #1275,跨版任务数值与触发条件待核,100,69
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6052,修改,"保护圣物,不要放弃在你胜利之前,在幻影寺,完成使命,你将得到八百万的奖金",马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励8，000，000。,马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励8，000，000。,MuEx/Data/Local/QuestWords.bmd #1275,,100,69
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6053,修改,"现在,你完成了第四场成为英雄的试验。接下来的任务就是看看你是否具有成为英雄的顽强性。你会接受这个任务吗? (第381 - 400级)",您已通过勇士资格的第四个考验。作为勇士，为了鉴定耐心，我会给你任务的。接受任务吗？ （381~400级）,您已通过勇士资格的第四个考验。作为勇士，为了鉴定耐心，我会给你任务的。接受任务吗？ （381~400级）,MuEx/Data/Local/QuestWords.bmd #1276,,140,96
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6054,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1277,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6055,修改,"英雄是无情的,我接受",勇士的挑战精神……接受。（接受）,勇士的挑战精神……接受。（接受）,MuEx/Data/Local/QuestWords.bmd #1278,,48,32
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6056,修改,我现在没时间了,现在太忙了。（拒绝）,现在太忙了。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1279,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6057,修改,"Tenacity是英雄无法摆脱的另一种特质,请记住,如果你不够顽强,你就不能变得更强.",作为勇士，耐心是必不可少的能力之一，没有耐心就无法强大。,作为勇士，耐心是必不可少的能力之一，没有耐心就无法强大。,MuEx/Data/Local/QuestWords.bmd #1280,,84,56
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6058,待核,"第五次审判的第一个任务就是在混沌城堡幸存下来,在血城堡运送阿查安格尔的武器,并一直活到恶魔广场结束。完成任务后,你会得到奖赏,要么是一枚""祝福之珠"",一枚""生命之珠"",一枚""和谐之珠"",要么是两枚""灵魂之珠"".",想得好。第五个考验的第一个任务是在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,"第五次审判的第一个任务就是在混沌城堡幸存下来,在血城堡运送阿查安格尔的武器,并一直活到恶魔广场结束。完成任务后,你会得到奖赏,要么是一枚""祝福之珠"",一枚""生命之珠"",一枚""和谐之珠"",要么是两枚""灵魂之珠"".",MuEx/Data/Local/QuestWords.bmd #1281,跨版任务数值与触发条件待核,283,156
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6059,待核,"恭喜,你完成了第一次任务,我马上给你第二次任务,你愿意接受吗?",祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （381~400级）,"恭喜,你完成了第一次任务,我马上给你第二次任务,你愿意接受吗?",MuEx/Data/Local/QuestWords.bmd #1282,跨版任务数值与触发条件待核,85,72
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6058,修改,"第五次审判的第一个任务就是在混沌城堡幸存下来,在血城堡运送阿查安格尔的武器,并一直活到恶魔广场结束。完成任务后,你会得到奖赏,要么是一枚""祝福之珠"",一枚""生命之珠"",一枚""和谐之珠"",要么是两枚""灵魂之珠"".",想得好。第五个考验的第一个任务是在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,想得好。第五个考验的第一个任务是在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成后可以获得祝福宝石x1，灵魂宝石x1，玛雅宝石x1中的一个。,MuEx/Data/Local/QuestWords.bmd #1281,,231,156
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6059,修改,"恭喜,你完成了第一次任务,我马上给你第二次任务,你愿意接受吗?",祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （381~400级）,祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （381~400级）,MuEx/Data/Local/QuestWords.bmd #1282,,104,72
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6060,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1283,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6061,修改,越来越难了我接受这个任务,越来越难了。接受。（接受）,越来越难了。接受。（接受）,MuEx/Data/Local/QuestWords.bmd #1284,,39,26
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6062,修改,"没有了,再往前走就超出我的范围了",太难了，我放弃。（拒绝）,太难了，我放弃。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1285,,36,24
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6063,修改,"很遗憾,放弃了第二次任务,就不能重复第一次任务,必须完成第二次任务才能重复第一次任务,如果改变主意,请返回.",太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,MuEx/Data/Local/QuestWords.bmd #1286,,180,120
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6064,待核,"我马上给你第二次任务,我知道难以在幻觉寺取得胜利, 永不退缩,胜利将归你,完成任务,你将得到八百万的奖金。",马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励8，000，000。,"我马上给你第二次任务,我知道难以在幻觉寺取得胜利, 永不退缩,胜利将归你,完成任务,你将得到八百万的奖金。",MuEx/Data/Local/QuestWords.bmd #1287,跨版任务数值与触发条件待核,147,69
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6064,修改,"我马上给你第二次任务,我知道难以在幻觉寺取得胜利, 永不退缩,胜利将归你,完成任务,你将得到八百万的奖金。",马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励8，000，000。,马上给你第二个任务。在幻影寺院获得胜利吧。可获得经验奖励8，000，000。,MuEx/Data/Local/QuestWords.bmd #1287,,100,69
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6065,修改,"你完成了第五场成为英雄的试演,我接下来要给你的任务就是最后一个看你是否值得成为英雄的任务。 (硕士级)",您已通过勇士资格的第五个考验。作为勇士，为了最后的鉴定，我会给你任务的。（大师级）,您已通过勇士资格的第五个考验。作为勇士，为了最后的鉴定，我会给你任务的。（大师级）,MuEx/Data/Local/QuestWords.bmd #1288,,123,82
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6066,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1289,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6067,修改,最后一个障碍我接受这个任务,终于是最后了。接受。（接受）,终于是最后了。接受。（接受）,MuEx/Data/Local/QuestWords.bmd #1290,,42,28
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6068,修改,我还没有准备好。 (参考),还没准备好。（拒绝）,还没准备好。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1291,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6069,修改,这扇门不会永远对你敞开的,挑战之门不是永远敞开着的。,挑战之门不是永远敞开着的。,MuEx/Data/Local/QuestWords.bmd #1292,,39,26
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6070,待核,"正确决定。 上次审判的第一个任务涉及在混沌城堡幸存下来,在血城堡中运送阿查安格尔的武器, 并一直存活到恶魔广场结束。 成功完成这项任务,你可能以英雄身份重生。你的名声将在整个MU大陆回响。你将会得到奖赏, 要么是""祝福之珠""、 "" 生命之珠"" 或 "" 灵魂之珠 "" 。",想得好。最后考验的第一个任务是在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成这些任务的话，是可以在奇迹大陆成为勇士的。完成后可以获得祝福宝石x1，灵魂宝石x2，生命宝石x2。,"正确决定。 上次审判的第一个任务涉及在混沌城堡幸存下来,在血城堡中运送阿查安格尔的武器, 并一直存活到恶魔广场结束。 成功完成这项任务,你可能以英雄身份重生。你的名声将在整个MU大陆回响。你将会得到奖赏, 要么是""祝福之珠""、 "" 生命之珠"" 或 "" 灵魂之珠 "" 。",MuEx/Data/Local/QuestWords.bmd #1293,跨版任务数值与触发条件待核,356,192
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6070,修改,"正确决定。 上次审判的第一个任务涉及在混沌城堡幸存下来,在血城堡中运送阿查安格尔的武器, 并一直存活到恶魔广场结束。 成功完成这项任务,你可能以英雄身份重生。你的名声将在整个MU大陆回响。你将会得到奖赏, 要么是""祝福之珠""、 "" 生命之珠"" 或 "" 灵魂之珠 "" 。",想得好。最后考验的第一个任务是在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成这些任务的话，是可以在奇迹大陆成为勇士的。完成后可以获得祝福宝石x1，灵魂宝石x2，生命宝石x2。,想得好。最后考验的第一个任务是在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。完成这些任务的话，是可以在奇迹大陆成为勇士的。完成后可以获得祝福宝石x1，灵魂宝石x2，生命宝石x2。,MuEx/Data/Local/QuestWords.bmd #1293,,285,192
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6071,修改,"恭喜,你完成了第一个任务,我马上给你第二个任务,你能接受这个任务吗?",祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （大师级）,祝贺你，完成了第一个任务。马上给你第二个任务。接受任务吗？ （大师级）,MuEx/Data/Local/QuestWords.bmd #1294,,103,69
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6072,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1295,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6073,修改,我几乎可以看到结尾! (接受),终于看到曙光了！ （接受）,终于看到曙光了！ （接受）,MuEx/Data/Local/QuestWords.bmd #1296,,37,25
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6074,修改,我不能再继续了。,无法继续了。（拒绝）,无法继续了。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1297,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6075,修改,"很遗憾,放弃了第二次任务,就不能重复第一次任务,必须完成第二次任务才能重复第一次任务,如果改变主意,请返回.",太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,太可惜了。放弃第二个任务就无法重新获得第一个任务。必须完成第二个任务之后，才可重新接受第一个任务。改变想法后再来找我吧。,MuEx/Data/Local/QuestWords.bmd #1298,,180,120
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6076,待核,"然后,我马上给你第二次任务,在幻影寺取得胜利,完成任务后,你将得到500,000 Exp的奖励,请带领MU走向一个繁荣的时代.",马上给你第二个任务。在幻影寺院获得胜利吧。将获得经验奖励5，000，000。希望您能创造奇迹大陆的繁荣。,"然后,我马上给你第二次任务,在幻影寺取得胜利,完成任务后,你将得到500,000 Exp的奖励,请带领MU走向一个繁荣的时代.",MuEx/Data/Local/QuestWords.bmd #1299,跨版任务数值与触发条件待核,151,97
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6076,修改,"然后,我马上给你第二次任务,在幻影寺取得胜利,完成任务后,你将得到500,000 Exp的奖励,请带领MU走向一个繁荣的时代.",马上给你第二个任务。在幻影寺院获得胜利吧。将获得经验奖励5，000，000。希望您能创造奇迹大陆的繁荣。,马上给你第二个任务。在幻影寺院获得胜利吧。将获得经验奖励5，000，000。希望您能创造奇迹大陆的繁荣。,MuEx/Data/Local/QuestWords.bmd #1299,,142,97
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6801,修改,"要迅速成长并成为强大的战士,你必须完成各种事件地图。如果想要进行事件地图的搜索,请找到一个幽灵战士。",为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,MuEx/Data/Local/QuestWords.bmd #1300,,141,94
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6802,修改,"在混沌城堡中击败5个怪物,向血城堡中的阿尔坎格尔运送武器,并生存到恶魔广场尽头,完成全部3个并返回幽灵战士以获得你的奖励.",在混沌城堡除掉攻城卫兵5只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,在混沌城堡除掉攻城卫兵5只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,MuEx/Data/Local/QuestWords.bmd #1301,,173,116
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6803,修改,那你必须清除幻影寺 找一个幽灵战士去寻找幻影寺,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,MuEx/Data/Local/QuestWords.bmd #1302,,90,60
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6804,待核,"清光绪帝庙,回影幽灵兵,获八十万进士.",在幻影寺院胜利后，去找幻影导师员，可获得经验8，000，000。,"清光绪帝庙,回影幽灵兵,获八十万进士.",MuEx/Data/Local/QuestWords.bmd #1303,跨版任务数值与触发条件待核,51,57
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6804,修改,"清光绪帝庙,回影幽灵兵,获八十万进士.",在幻影寺院胜利后，去找幻影导师员，可获得经验8，000，000。,在幻影寺院胜利后，去找幻影导师员，可获得经验8，000，000。,MuEx/Data/Local/QuestWords.bmd #1303,,82,57
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6805,修改,"要迅速成长并成为强大的战士,你必须完成各种事件地图。如果想要进行事件地图的搜索,请找到一个幽灵战士。",为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,MuEx/Data/Local/QuestWords.bmd #1304,,141,94
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6806,待核,"在混沌城堡打败10个怪物,向血城堡中的阿查安格尔运送武器,并生存到恶魔广场尽头,完成全部三个任务,回到幽灵战士那里得到你的奖励.",在混沌城堡攻城卫兵10只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,"在混沌城堡打败10个怪物,向血城堡中的阿查安格尔运送武器,并生存到恶魔广场尽头,完成全部三个任务,回到幽灵战士那里得到你的奖励.",MuEx/Data/Local/QuestWords.bmd #1305,跨版任务数值与触发条件待核,178,113
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6806,修改,"在混沌城堡打败10个怪物,向血城堡中的阿查安格尔运送武器,并生存到恶魔广场尽头,完成全部三个任务,回到幽灵战士那里得到你的奖励.",在混沌城堡攻城卫兵10只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,在混沌城堡攻城卫兵10只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,MuEx/Data/Local/QuestWords.bmd #1305,,168,113
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6807,修改,那你必须清除幻影寺 找一个幽灵战士开始幻影寺的探险,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,MuEx/Data/Local/QuestWords.bmd #1306,,90,60
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6808,待核,"清光绪帝庙,回影幽灵兵,获三百万 ⁇ 运.",在幻影寺院胜利后，去找幻影导师员，可获得经验3，000，000。,"清光绪帝庙,回影幽灵兵,获三百万 ⁇ 运.",MuEx/Data/Local/QuestWords.bmd #1307,跨版任务数值与触发条件待核,53,57
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6808,修改,"清光绪帝庙,回影幽灵兵,获三百万 ⁇ 运.",在幻影寺院胜利后，去找幻影导师员，可获得经验3，000，000。,在幻影寺院胜利后，去找幻影导师员，可获得经验3，000，000。,MuEx/Data/Local/QuestWords.bmd #1307,,82,57
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6809,修改,"要迅速成长并成为强大的战士,你必须完成各种事件地图。如果想要进行事件地图的搜索,请找到一个幽灵战士。",为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,MuEx/Data/Local/QuestWords.bmd #1308,,141,94
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6810,待核,"在混沌城堡击败20个怪物,向血城堡中的阿查安格尔运送武器,并生存到恶魔广场尽头,完成全部三个任务,回到幽灵战士那里得到你的奖励.",在混沌城堡攻城卫兵20只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,"在混沌城堡击败20个怪物,向血城堡中的阿查安格尔运送武器,并生存到恶魔广场尽头,完成全部三个任务,回到幽灵战士那里得到你的奖励.",MuEx/Data/Local/QuestWords.bmd #1309,跨版任务数值与触发条件待核,178,113
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6810,修改,"在混沌城堡击败20个怪物,向血城堡中的阿查安格尔运送武器,并生存到恶魔广场尽头,完成全部三个任务,回到幽灵战士那里得到你的奖励.",在混沌城堡攻城卫兵20只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,在混沌城堡攻城卫兵20只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,MuEx/Data/Local/QuestWords.bmd #1309,,168,113
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6811,修改,那你必须清除幻影寺 找一个幽灵战士开始幻影寺的探险,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,MuEx/Data/Local/QuestWords.bmd #1310,,90,60
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6812,待核,"清光绪帝庙,回影幽灵兵,获三百万 ⁇ 运.",在幻影寺院胜利后，去找幻影导师员，可获得经验3，000，000。,"清光绪帝庙,回影幽灵兵,获三百万 ⁇ 运.",MuEx/Data/Local/QuestWords.bmd #1311,跨版任务数值与触发条件待核,53,57
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6812,修改,"清光绪帝庙,回影幽灵兵,获三百万 ⁇ 运.",在幻影寺院胜利后，去找幻影导师员，可获得经验3，000，000。,在幻影寺院胜利后，去找幻影导师员，可获得经验3，000，000。,MuEx/Data/Local/QuestWords.bmd #1311,,82,57
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6813,修改,"要迅速成长并成为强大的战士,你必须完成各种事件地图。如果想要进行事件地图的搜索,请找到一个幽灵战士。",为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,MuEx/Data/Local/QuestWords.bmd #1312,,141,94
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6814,待核,"在混沌城堡打败30个怪物,向血城堡中的阿尔坎格尔运送武器,并生存到恶魔广场的尽头,完成所有三个,回到幽灵战士那里得到你的奖励.",在混沌城堡攻城卫兵30只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,"在混沌城堡打败30个怪物,向血城堡中的阿尔坎格尔运送武器,并生存到恶魔广场的尽头,完成所有三个,回到幽灵战士那里得到你的奖励.",MuEx/Data/Local/QuestWords.bmd #1313,跨版任务数值与触发条件待核,175,113
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6814,修改,"在混沌城堡打败30个怪物,向血城堡中的阿尔坎格尔运送武器,并生存到恶魔广场的尽头,完成所有三个,回到幽灵战士那里得到你的奖励.",在混沌城堡攻城卫兵30只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,在混沌城堡攻城卫兵30只，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,MuEx/Data/Local/QuestWords.bmd #1313,,168,113
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6815,修改,那你必须清除幻影寺 找一个幽灵战士开始幻影寺的探险,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,MuEx/Data/Local/QuestWords.bmd #1314,,90,60
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6816,待核,"清光绪帝庙,回影幽灵兵,收八百万 ⁇ .",在幻影寺院胜利后，去找幻影导师员，可获得经验8，000，000。,"清光绪帝庙,回影幽灵兵,收八百万 ⁇ .",MuEx/Data/Local/QuestWords.bmd #1315,跨版任务数值与触发条件待核,50,57
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6816,修改,"清光绪帝庙,回影幽灵兵,收八百万 ⁇ .",在幻影寺院胜利后，去找幻影导师员，可获得经验8，000，000。,在幻影寺院胜利后，去找幻影导师员，可获得经验8，000，000。,MuEx/Data/Local/QuestWords.bmd #1315,,82,57
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6817,修改,"要迅速成长并成为强大的战士,你必须完成各种事件地图。如果想要进行事件地图的搜索,请找到一个幽灵战士。",为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,MuEx/Data/Local/QuestWords.bmd #1316,,141,94
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6818,待核,"成为最后一位站在混沌城堡的人,向血城堡中的Archangel运送武器,并生存到恶魔广场的尽头,完成所有三个,回到幽灵战士那里得到你的奖励.",在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,"成为最后一位站在混沌城堡的人,向血城堡中的Archangel运送武器,并生存到恶魔广场的尽头,完成所有三个,回到幽灵战士那里得到你的奖励.",MuEx/Data/Local/QuestWords.bmd #1317,跨版任务数值与触发条件待核,179,105
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6818,修改,"成为最后一位站在混沌城堡的人,向血城堡中的Archangel运送武器,并生存到恶魔广场的尽头,完成所有三个,回到幽灵战士那里得到你的奖励.",在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,MuEx/Data/Local/QuestWords.bmd #1317,,157,105
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6819,修改,那你必须清除幻影寺 找一个幽灵战士开始幻影寺的探险,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,MuEx/Data/Local/QuestWords.bmd #1318,,90,60
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6820,待核,"清光绪帝庙,回影幽灵兵,收八百万 ⁇ .",在幻影寺院胜利后，去找幻影导师员，可获得经验8，000，000。,"清光绪帝庙,回影幽灵兵,收八百万 ⁇ .",MuEx/Data/Local/QuestWords.bmd #1319,跨版任务数值与触发条件待核,50,57
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6820,修改,"清光绪帝庙,回影幽灵兵,收八百万 ⁇ .",在幻影寺院胜利后，去找幻影导师员，可获得经验8，000，000。,在幻影寺院胜利后，去找幻影导师员，可获得经验8，000，000。,MuEx/Data/Local/QuestWords.bmd #1319,,82,57
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6821,修改,"要迅速成长并成为强大的战士,你必须完成各种事件地图。如果想要进行事件地图的搜索,请找到一个幽灵战士。",为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,为了快速成长和成为强大的战士，必须完成各种活动地图。想要进行活动地图任务的话，去找欢迎队员吧。,MuEx/Data/Local/QuestWords.bmd #1320,,141,94
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6822,待核,"成为最后一位站在混沌城堡的人,向血城堡中的Archangel运送武器,并生存到恶魔广场的尽头,完成所有三个,回到幽灵战士那里得到你的奖励.",在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,"成为最后一位站在混沌城堡的人,向血城堡中的Archangel运送武器,并生存到恶魔广场的尽头,完成所有三个,回到幽灵战士那里得到你的奖励.",MuEx/Data/Local/QuestWords.bmd #1321,跨版任务数值与触发条件待核,179,105
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6822,修改,"成为最后一位站在混沌城堡的人,向血城堡中的Archangel运送武器,并生存到恶魔广场的尽头,完成所有三个,回到幽灵战士那里得到你的奖励.",在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,在混沌城堡存活，收集血色城堡的大天使武器，在恶魔广场中存活到最后。3个任务完成后，去找幻影队员领取奖励吧。,MuEx/Data/Local/QuestWords.bmd #1321,,157,105
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6823,修改,那你必须清除幻影寺 找一个幽灵战士开始幻影寺的探险,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,接着要通关幻影寺院。想要进行幻影寺院任务的话，请找幻影队员。,MuEx/Data/Local/QuestWords.bmd #1322,,90,60
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,6824,待核,清虚寺 归影幽灵兵 收五百万 Exp.,在幻影寺院胜利后，去找幻影导师员，可获得经验5，000，000。,清虚寺 归影幽灵兵 收五百万 Exp.,MuEx/Data/Local/QuestWords.bmd #1323,跨版任务数值与触发条件待核,43,57
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,6824,修改,清虚寺 归影幽灵兵 收五百万 Exp.,在幻影寺院胜利后，去找幻影导师员，可获得经验5，000，000。,在幻影寺院胜利后，去找幻影导师员，可获得经验5，000，000。,MuEx/Data/Local/QuestWords.bmd #1323,,82,57
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6901,修改,英雄素质,勇士的资质,勇士的资质,MuEx/Data/Local/QuestWords.bmd #1324,,15,10
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6902,修改,英雄勇气,勇士的勇气,勇士的勇气,MuEx/Data/Local/QuestWords.bmd #1325,,15,10
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,6903,修改,英雄战斗精神,勇士的斗志,勇士的斗志,MuEx/Data/Local/QuestWords.bmd #1326,,15,10
@@ -8553,12 +8553,12 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd,7011,修改,你知道什么是背包�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7012,修改,你在说什么交易?,什么交易？,什么交易？,MuEx/Data/Local/QuestWords.bmd #1341,,15,10
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7013,修改,"魔法衣可以让你在背包里多带一些东西。如果你给我带魔法衣,我可以把你的背包变大。你可以把更多的东西放到以前。",只要有魔法布料的话，可以装更多的东西。给我拿来魔法不了的话，我可以用剩余的布料给你扩充背包，可以放更多东西。,只要有魔法布料的话，可以装更多的东西。给我拿来魔法不了的话，我可以用剩余的布料给你扩充背包，可以放更多东西。,MuEx/Data/Local/QuestWords.bmd #1342,,162,108
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7014,修改,......,….,….,MuEx/Data/Local/QuestWords.bmd #1343,,4,3
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,7015,待核,"顺便说一句,你能给我魔衣吗?",给我拿来魔法布料吗？（150级以上 角色）,"顺便说一句,你能给我魔衣吗?",MuEx/Data/Local/QuestWords.bmd #1344,跨版任务数值与触发条件待核,38,38
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,7015,修改,"顺便说一句,你能给我魔衣吗?",给我拿来魔法布料吗？（150级以上 角色）,给我拿来魔法布料吗？（150级以上 角色）,MuEx/Data/Local/QuestWords.bmd #1344,,55,38
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7016,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #1345,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7017,修改,"好吧,(接受),我说...",知道了。（接受）,知道了。（接受）,MuEx/Data/Local/QuestWords.bmd #1346,,24,16
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7018,修改,"我帮不上忙,我很忙",不用了。（拒绝）,不用了。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1347,,24,16
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7019,修改,"真不幸,如果你改变主意了,请回来",太可惜了。需要的话，再来找我吧。（任务取消）,太可惜了。需要的话，再来找我吧。（任务取消）,MuEx/Data/Local/QuestWords.bmd #1348,,66,44
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,7020,待核,"你可以从Atlans的Silver Valkyrie那里得到Magic Cloth,这工作不容易,但对于扩展的魔法背包来说值得,请给我魔力Cloth,在重新连接后你可以检查魔法背包.",在亚特兰蒂斯3层的银弓海怪可以获得魔法布料，虽然很难获得，但为了扩充背包，这是值得的。帮我收集魔法布料吧。魔法背包需要重新登陆后，才可确认。,"你可以从Atlans的Silver Valkyrie那里得到Magic Cloth,这工作不容易,但对于扩展的魔法背包来说值得,请给我魔力Cloth,在重新连接后你可以检查魔法背包.",MuEx/Data/Local/QuestWords.bmd #1349,跨版任务数值与触发条件待核,189,139
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,7020,修改,"你可以从Atlans的Silver Valkyrie那里得到Magic Cloth,这工作不容易,但对于扩展的魔法背包来说值得,请给我魔力Cloth,在重新连接后你可以检查魔法背包.",在亚特兰蒂斯3层的银弓海怪可以获得魔法布料，虽然很难获得，但为了扩充背包，这是值得的。帮我收集魔法布料吧。魔法背包需要重新登陆后，才可确认。,在亚特兰蒂斯3层的银弓海怪可以获得魔法布料，虽然很难获得，但为了扩充背包，这是值得的。帮我收集魔法布料吧。魔法背包需要重新登陆后，才可确认。,MuEx/Data/Local/QuestWords.bmd #1349,,208,139
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7021,修改,你来这干嘛?,什么事？,什么事？,MuEx/Data/Local/QuestWords.bmd #1350,,12,8
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7022,修改,有没有办法延长魔法背包?,可以扩充魔法背包的方法吗？,可以扩充魔法背包的方法吗？,MuEx/Data/Local/QuestWords.bmd #1351,,39,26
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7023,修改,"您想要扩展魔法背包吗? 任务很艰巨,但有办法。一些魔术师说, 浪费的空间可以通过使用 Space Cloth 来扩展 。",你想扩充魔法背包？虽然挺难的，但方法还是有的。某个魔法师好像可以用空间布料减少浪费的空间。,你想扩充魔法背包？虽然挺难的，但方法还是有的。某个魔法师好像可以用空间布料减少浪费的空间。,MuEx/Data/Local/QuestWords.bmd #1352,,135,90
@@ -8568,13 +8568,13 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd,7026,修改,......,……,……,MuEx/
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7027,修改,"好吧,(接受),我说...",知道了。（接受）,知道了。（接受）,MuEx/Data/Local/QuestWords.bmd #1356,,24,16
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7028,修改,"我帮不上忙,我很忙",不用了。（拒绝）,不用了。（拒绝）,MuEx/Data/Local/QuestWords.bmd #1357,,24,16
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7029,修改,"真不幸,如果你还想要扩展存储,请回来。 (请求已被取消)",太可惜了，如果需要扩充仓库的话，再来找我吧。（任务取消）,太可惜了，如果需要扩充仓库的话，再来找我吧。（任务取消）,MuEx/Data/Local/QuestWords.bmd #1358,,84,56
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,7030,待核,"你可以从艾卡罗斯的Alquamos那里得到太空克洛斯。如果你带了太空克洛斯,我就会再给你的魔法背包再加一点。在重新连接后,你可以检查一下魔法背包。",在天空之城1层的阿卡摩斯可以获得空间布料。收集空间布料个我的话，我可以帮你扩充魔法背包。魔法背包扩充需要重新登陆后，才可确认。,"你可以从艾卡罗斯的Alquamos那里得到太空克洛斯。如果你带了太空克洛斯,我就会再给你的魔法背包再加一点。在重新连接后,你可以检查一下魔法背包。",MuEx/Data/Local/QuestWords.bmd #1359,跨版任务数值与触发条件待核,199,125
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,7030,修改,"你可以从艾卡罗斯的Alquamos那里得到太空克洛斯。如果你带了太空克洛斯,我就会再给你的魔法背包再加一点。在重新连接后,你可以检查一下魔法背包。",在天空之城1层的阿卡摩斯可以获得空间布料。收集空间布料个我的话，我可以帮你扩充魔法背包。魔法背包扩充需要重新登陆后，才可确认。,在天空之城1层的阿卡摩斯可以获得空间布料。收集空间布料个我的话，我可以帮你扩充魔法背包。魔法背包扩充需要重新登陆后，才可确认。,MuEx/Data/Local/QuestWords.bmd #1359,,187,125
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7801,修改,"欲延储,请访商锡罗.",如果需要扩充仓库的话，去找旅行商人杰罗吧。,如果需要扩充仓库的话，去找旅行商人杰罗吧。,MuEx/Data/Local/QuestWords.bmd #1360,,63,42
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7802,修改,你可以从商家Zyro那里得到扩展存储器如果你从Lost Tower的死亡骑士那里得到他的古代神像,在失落之塔上层，除掉死神骑士收集古代的雕像，交给旅行商人杰罗的话，可以确认扩充的仓库。,在失落之塔上层，除掉死神骑士收集古代的雕像，交给旅行商人杰罗的话，可以确认扩充的仓库。,MuEx/Data/Local/QuestWords.bmd #1361,,129,86
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,7803,待核,"如果你想要第1个延期的存货,请访问商号Zyro.",需要第一次扩充背包的话，去找旅行商人杰罗吧。,"如果你想要第1个延期的存货,请访问商号Zyro.",MuEx/Data/Local/QuestWords.bmd #1362,跨版任务数值与触发条件待核,58,44
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,7804,待核,"如果你从阿特兰斯的Silver Valkyrie那里给他买到魔衣,你可以从商人Zyro那里得到第1个扩展的库存。如果你想检查扩展的库存,请重新连接。",在亚特兰蒂斯，除掉银弓海怪收集魔法布料后，交给旅行商人杰罗的话，可确认第一次扩充的背包。魔法背包扩充需要重新登陆后，才可确认。,"如果你从阿特兰斯的Silver Valkyrie那里给他买到魔衣,你可以从商人Zyro那里得到第1个扩展的库存。如果你想检查扩展的库存,请重新连接。",MuEx/Data/Local/QuestWords.bmd #1363,跨版任务数值与触发条件待核,178,126
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,7805,待核,"如果你想要第2个延期的存货,请访问商号Zyro.",需要第二次扩充背包的话，去找旅行商人杰罗吧。,"如果你想要第2个延期的存货,请访问商号Zyro.",MuEx/Data/Local/QuestWords.bmd #1364,跨版任务数值与触发条件待核,58,44
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,7806,待核,"您可以从商人Zyro那里获得第2个扩展目录,如果您在Icarus从Alquamos那里得到这个目录。如果您想要查看扩展目录,请重新连接 。",在天空之城，除掉阿卡摩斯收集空间布料后，交给旅行商人杰罗的话，可确认第二次扩充的背包。魔法背包扩充需要重新登陆后，才可确认。,"您可以从商人Zyro那里获得第2个扩展目录,如果您在Icarus从Alquamos那里得到这个目录。如果您想要查看扩展目录,请重新连接 。",MuEx/Data/Local/QuestWords.bmd #1365,跨版任务数值与触发条件待核,163,124
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,7803,修改,"如果你想要第1个延期的存货,请访问商号Zyro.",需要第一次扩充背包的话，去找旅行商人杰罗吧。,需要第一次扩充背包的话，去找旅行商人杰罗吧。,MuEx/Data/Local/QuestWords.bmd #1362,,66,44
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,7804,修改,"如果你从阿特兰斯的Silver Valkyrie那里给他买到魔衣,你可以从商人Zyro那里得到第1个扩展的库存。如果你想检查扩展的库存,请重新连接。",在亚特兰蒂斯，除掉银弓海怪收集魔法布料后，交给旅行商人杰罗的话，可确认第一次扩充的背包。魔法背包扩充需要重新登陆后，才可确认。,在亚特兰蒂斯，除掉银弓海怪收集魔法布料后，交给旅行商人杰罗的话，可确认第一次扩充的背包。魔法背包扩充需要重新登陆后，才可确认。,MuEx/Data/Local/QuestWords.bmd #1363,,189,126
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,7805,修改,"如果你想要第2个延期的存货,请访问商号Zyro.",需要第二次扩充背包的话，去找旅行商人杰罗吧。,需要第二次扩充背包的话，去找旅行商人杰罗吧。,MuEx/Data/Local/QuestWords.bmd #1364,,66,44
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,7806,修改,"您可以从商人Zyro那里获得第2个扩展目录,如果您在Icarus从Alquamos那里得到这个目录。如果您想要查看扩展目录,请重新连接 。",在天空之城，除掉阿卡摩斯收集空间布料后，交给旅行商人杰罗的话，可确认第二次扩充的背包。魔法背包扩充需要重新登陆后，才可确认。,在天空之城，除掉阿卡摩斯收集空间布料后，交给旅行商人杰罗的话，可确认第二次扩充的背包。魔法背包扩充需要重新登陆后，才可确认。,MuEx/Data/Local/QuestWords.bmd #1365,,186,124
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7901,修改,扩大商贸范围,与商人组合的交易扩充,与商人组合的交易扩充,MuEx/Data/Local/QuestWords.bmd #1366,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7902,修改,魔衣,魔法布料,魔法布料,MuEx/Data/Local/QuestWords.bmd #1367,,12,8
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,7903,修改,太空衣( S),空间布料,空间布料,MuEx/Data/Local/QuestWords.bmd #1368,,12,8
@@ -9265,14 +9265,14 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd,19011,修改,"真不幸,这不会花�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19012,修改,"最近塔尔坎沙漠的影子幽灵部队经常受到铁轮的攻击,去塔尔坎杀死30个铁轮,等你回来向我报告,我会给你奖励的.",驻守在死亡沙漠的幻影导师员受到铁轮战士的袭击频繁发生。前往死亡沙漠铁轮战士30只杀死后，再来找我领取奖励。,驻守在死亡沙漠的幻影导师员受到铁轮战士的袭击频繁发生。前往死亡沙漠铁轮战士30只杀死后，再来找我领取奖励。,MuEx/Data/Local/QuestWords.bmd #2310,,155,104
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19013,修改,"塔尔坎沙漠的影子幽灵小组最近的报告显示,突变人和坦塔洛斯正在在那里制造混乱。去塔尔坎杀死20名突变人和20名塔塔洛斯人。当你回来向我报告时,我会奖励你。",驻守在死亡沙漠的幻影导师员受到铁脊怪和破坏骑士的袭击而损失惨重。前往死亡沙漠铁脊怪20只，破坏骑士20只杀死后，再来找我领取奖励。,驻守在死亡沙漠的幻影导师员受到铁脊怪和破坏骑士的袭击而损失惨重。前往死亡沙漠铁脊怪20只，破坏骑士20只杀死后，再来找我领取奖励。,MuEx/Data/Local/QuestWords.bmd #2311,,187,126
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19014,修改,"最近,塔尔坎沙漠的影子幽灵部队经常受到变种人和变种人骑士的攻击,前往塔尔坎杀死20名变种人和10名变种人骑士,当你回来向我报告时,我会奖励你。",驻守在死亡沙漠的幻影导师员受到铁脊怪和黑炎魔袭击的事情频繁发生。前往死亡沙漠铁脊怪20只，黑炎魔10只杀死后，再来找我领取奖励。,驻守在死亡沙漠的幻影导师员受到铁脊怪和黑炎魔袭击的事情频繁发生。前往死亡沙漠铁脊怪20只，黑炎魔10只杀死后，再来找我领取奖励。,MuEx/Data/Local/QuestWords.bmd #2312,,184,124
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19015,待核,"塔坎沙漠的影子幽灵部队要求帮助击退变种人,并为新兵找到训练材料。去塔坎,杀死20名变种人,找到1名复活工作人员(Wizardry dress + 12),我一定会奖励你,当你带回这些工作人员时。",驻守在死亡沙漠的幻影导师发布任务，是有关消灭铁脊怪和收集新兵的培训器材的事情。前往死亡沙漠消灭20只铁脊怪后，再收集1个复活之杖给我，完成后我会给你奖励的。 ,"塔坎沙漠的影子幽灵部队要求帮助击退变种人,并为新兵找到训练材料。去塔坎,杀死20名变种人,找到1名复活工作人员(Wizardry dress + 12),我一定会奖励你,当你带回这些工作人员时。",MuEx/Data/Local/QuestWords.bmd #2313,跨版任务数值与触发条件待核,233,154
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19016,待核,"哦,这是来自塔坎沙漠的影子幽灵部队的请求,要求帮助击退变种人并找到新兵的训练材料。去塔坎,杀死20个变种人,找到10个Unirias。当你给我带来Unirias时,我会奖励你。",驻守在死亡沙漠的幻影导师发布任务，是有关消灭铁脊怪和收集新兵的培训器材的事情。前往死亡沙漠20只杀死铁脊怪后，再收集5个兽角，完成后我会给你奖励的。 ,"哦,这是来自塔坎沙漠的影子幽灵部队的请求,要求帮助击退变种人并找到新兵的训练材料。去塔坎,杀死20个变种人,找到10个Unirias。当你给我带来Unirias时,我会奖励你。",MuEx/Data/Local/QuestWords.bmd #2314,跨版任务数值与触发条件待核,218,146
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19015,修改,"塔坎沙漠的影子幽灵部队要求帮助击退变种人,并为新兵找到训练材料。去塔坎,杀死20名变种人,找到1名复活工作人员(Wizardry dress + 12),我一定会奖励你,当你带回这些工作人员时。",驻守在死亡沙漠的幻影导师发布任务，是有关消灭铁脊怪和收集新兵的培训器材的事情。前往死亡沙漠消灭20只铁脊怪后，再收集1个复活之杖给我，完成后我会给你奖励的。 ,驻守在死亡沙漠的幻影导师发布任务，是有关消灭铁脊怪和收集新兵的培训器材的事情。前往死亡沙漠消灭20只铁脊怪后，再收集1个复活之杖给我，完成后我会给你奖励的。 ,MuEx/Data/Local/QuestWords.bmd #2313,,229,154
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19016,修改,"哦,这是来自塔坎沙漠的影子幽灵部队的请求,要求帮助击退变种人并找到新兵的训练材料。去塔坎,杀死20个变种人,找到10个Unirias。当你给我带来Unirias时,我会奖励你。",驻守在死亡沙漠的幻影导师发布任务，是有关消灭铁脊怪和收集新兵的培训器材的事情。前往死亡沙漠20只杀死铁脊怪后，再收集5个兽角，完成后我会给你奖励的。 ,驻守在死亡沙漠的幻影导师发布任务，是有关消灭铁脊怪和收集新兵的培训器材的事情。前往死亡沙漠20只杀死铁脊怪后，再收集5个兽角，完成后我会给你奖励的。 ,MuEx/Data/Local/QuestWords.bmd #2314,,217,146
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19017,修改,"影子幽灵小组报告说,昆都因守望者缺少一些重要的补给,我给那些给我守望者带来补给的人一个英俊的奖励,你感兴趣吗? (290-319级).",幻影导师领导的昆顿监视者正缺少重要的补给品。收集到重要的补给品之后，我会给你很大奖励的任务。接受委托吗？（290级~319级）,幻影导师领导的昆顿监视者正缺少重要的补给品。收集到重要的补给品之后，我会给你很大奖励的任务。接受委托吗？（290级~319级）,MuEx/Data/Local/QuestWords.bmd #2315,,175,119
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19018,修改,什么样的补给?,是什么样的补给品？,是什么样的补给品？,MuEx/Data/Local/QuestWords.bmd #2316,,27,18
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19019,修改,"好吧,我试试看。 (接受)",接受委托。（接受）,接受委托。（接受）,MuEx/Data/Local/QuestWords.bmd #2317,,27,18
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19020,修改,这是军需组的工作,补给部队会做。（拒绝）,补给部队会做。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2318,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19021,修改,"真不幸,这次的征程的回报相当大...如果你改变主意,请在达到320级之前回来(征程已经取消).",太可惜了。任务奖励很丰富。320级之前再来的话，还可以接受委托。（任务取消。）,太可惜了。任务奖励很丰富。320级之前再来的话，还可以接受委托。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2319,,111,75
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19022,待核,"一个明智的决定,昆登的观察者说,他们需要""失落地图""才能进入昆登的屏障,但获取地图越来越困难,请给我带来""失落地图Lv. 4""的两页,我将以英俊的奖励给你一次探险.",想得好。昆顿的监视者为了进入昆顿所在的结界内需要'丢失的地图'，但最近物资紧缺。你去收集2张 '丢失的地图4级'后，我会给你有很大奖励的任务。,"一个明智的决定,昆登的观察者说,他们需要""失落地图""才能进入昆登的屏障,但获取地图越来越困难,请给我带来""失落地图Lv. 4""的两页,我将以英俊的奖励给你一次探险.",MuEx/Data/Local/QuestWords.bmd #2320,跨版任务数值与触发条件待核,216,135
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19022,修改,"一个明智的决定,昆登的观察者说,他们需要""失落地图""才能进入昆登的屏障,但获取地图越来越困难,请给我带来""失落地图Lv. 4""的两页,我将以英俊的奖励给你一次探险.",想得好。昆顿的监视者为了进入昆顿所在的结界内需要'丢失的地图'，但最近物资紧缺。你去收集2张 '丢失的地图4级'后，我会给你有很大奖励的任务。,想得好。昆顿的监视者为了进入昆顿所在的结界内需要'丢失的地图'，但最近物资紧缺。你去收集2张 '丢失的地图4级'后，我会给你有很大奖励的任务。,MuEx/Data/Local/QuestWords.bmd #2320,,199,135
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19023,修改,"等等,我会找一个适合你的探险请等一下(290 -319级)",请稍等。正好有符合您的任务。要等一会吗？（290~319级）,请稍等。正好有符合您的任务。要等一会吗？（290~319级）,MuEx/Data/Local/QuestWords.bmd #2321,,76,53
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19024,修改,"哦,已经走了...",稍微再等一会嘛。,稍微再等一会嘛。,MuEx/Data/Local/QuestWords.bmd #2322,,24,16
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19025,修改,"好吧,(接受),我说...",好的。（接受）,好的。（接受）,MuEx/Data/Local/QuestWords.bmd #2323,,21,14
@@ -9281,15 +9281,15 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd,19027,修改,真不幸如果你改变�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19028,修改,"暗影幽灵部队在伊卡鲁斯与兰尼埃王后,天堂城堡的门户打交道有困难,去伊卡鲁斯杀死30个兰尼埃王后,你回来报到后我会奖励你.",在天空之城风后重新制作混乱，幻影导师已陷入困境。前往天空之城风后30只杀死后，再来找我领取奖励。,在天空之城风后重新制作混乱，幻影导师已陷入困境。前往天空之城风后30只杀死后，再来找我领取奖励。,MuEx/Data/Local/QuestWords.bmd #2326,,140,94
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19029,修改,"暗影幽灵部队在控制伊卡鲁斯越来越多的阿尔夸莫斯和德拉坎斯,天堂城堡的门户方面有困难,去伊卡鲁斯杀死20个阿尔夸莫斯和20个德拉坎斯,当你回来向我报告时,我会奖励你.",在天空之城阿卡摩斯和蓝魔龙正在增加，幻影导师已陷入困境。前往天空之城阿卡摩斯20只，蓝魔龙20只杀死后，再来找我领取奖励。,在天空之城阿卡摩斯和蓝魔龙正在增加，幻影导师已陷入困境。前往天空之城阿卡摩斯20只，蓝魔龙20只杀死后，再来找我领取奖励。,MuEx/Data/Local/QuestWords.bmd #2327,,175,118
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19030,修改,"伊卡鲁斯的影子幽灵部队,天堂城堡的通道,由于阿尔夸默斯和阿尔法十字军封锁了补给路线,因此陷入困境,前往伊卡鲁斯杀死20名阿尔夸默斯和10名阿尔法十字军,等你回来向我报告,我会奖励你.",在天空之城阿卡摩斯和恶灵王已堵住幻影导师的补给，已陷入困境。前往天空之城阿卡摩斯20只，恶灵王10只杀死后，再来找我领取奖励。,在天空之城阿卡摩斯和恶灵王已堵住幻影导师的补给，已陷入困境。前往天空之城阿卡摩斯20只，恶灵王10只杀死后，再来找我领取奖励。,MuEx/Data/Local/QuestWords.bmd #2328,,181,122
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19031,待核,"这是伊卡洛斯的影子幽灵部队请求帮助击退阿尔夸莫斯并找到新兵的训练材料。去伊卡洛斯,杀死20名阿尔夸莫斯并找到1把毁灭之剑(Attack power +12),我一定会奖励你,当你给我带剑时。",在天空之城驻守的幻影导师的任务。阿卡摩斯消灭和收集新兵的培训器材的事情.消灭20只阿卡摩斯，收集1个破坏之剑我会给你奖励的。,"这是伊卡洛斯的影子幽灵部队请求帮助击退阿尔夸莫斯并找到新兵的训练材料。去伊卡洛斯,杀死20名阿尔夸莫斯并找到1把毁灭之剑(Attack power +12),我一定会奖励你,当你给我带剑时。",MuEx/Data/Local/QuestWords.bmd #2329,跨版任务数值与触发条件待核,237,120
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19032,待核,"哦,这是伊卡洛斯的影子幽灵部队要求帮助击退Alquamoses并找到新兵的训练材料。去伊卡洛斯,杀死20名Alquamoses并找到1个水晶剑(Attack power +12),我一定会奖励你,当你给我带剑时。",在天空之城驻守的幻影导师的任务。阿卡摩斯消灭和收集新兵的培训器材的事情.消灭20只阿卡摩斯，收集1个玄冰剑的话，我会给你奖励的。,"哦,这是伊卡洛斯的影子幽灵部队要求帮助击退Alquamoses并找到新兵的训练材料。去伊卡洛斯,杀死20名Alquamoses并找到1个水晶剑(Attack power +12),我一定会奖励你,当你给我带剑时。",MuEx/Data/Local/QuestWords.bmd #2330,跨版任务数值与触发条件待核,228,124
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19031,修改,"这是伊卡洛斯的影子幽灵部队请求帮助击退阿尔夸莫斯并找到新兵的训练材料。去伊卡洛斯,杀死20名阿尔夸莫斯并找到1把毁灭之剑(Attack power +12),我一定会奖励你,当你给我带剑时。",在天空之城驻守的幻影导师的任务。阿卡摩斯消灭和收集新兵的培训器材的事情.消灭20只阿卡摩斯，收集1个破坏之剑我会给你奖励的。,在天空之城驻守的幻影导师的任务。阿卡摩斯消灭和收集新兵的培训器材的事情.消灭20只阿卡摩斯，收集1个破坏之剑我会给你奖励的。,MuEx/Data/Local/QuestWords.bmd #2329,,178,120
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19032,修改,"哦,这是伊卡洛斯的影子幽灵部队要求帮助击退Alquamoses并找到新兵的训练材料。去伊卡洛斯,杀死20名Alquamoses并找到1个水晶剑(Attack power +12),我一定会奖励你,当你给我带剑时。",在天空之城驻守的幻影导师的任务。阿卡摩斯消灭和收集新兵的培训器材的事情.消灭20只阿卡摩斯，收集1个玄冰剑的话，我会给你奖励的。,在天空之城驻守的幻影导师的任务。阿卡摩斯消灭和收集新兵的培训器材的事情.消灭20只阿卡摩斯，收集1个玄冰剑的话，我会给你奖励的。,MuEx/Data/Local/QuestWords.bmd #2330,,184,124
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19033,修改,"影子幽灵小组报告说,昆都因守望者缺少一些重要的补给,我给那些给我守望者带来补给的人一个英俊的奖励,你感兴趣吗? (级别320-349).",在幻影导师中，昆顿的监视者部队正缺少重要的补给品。收集重要的补给品的话，我会给你很大奖励的任务。接受委托吗？（320级~349级）,在幻影导师中，昆顿的监视者部队正缺少重要的补给品。收集重要的补给品的话，我会给你很大奖励的任务。接受委托吗？（320级~349级）,MuEx/Data/Local/QuestWords.bmd #2331,,181,123
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19034,修改,什么样的补给?,是什么样的补给品？,是什么样的补给品？,MuEx/Data/Local/QuestWords.bmd #2332,,27,18
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19035,修改,"好吧,我试试看。 (接受)",接受委托。（接受）,接受委托。（接受）,MuEx/Data/Local/QuestWords.bmd #2333,,27,18
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19036,修改,这是军需组的工作,补给部队会做。（拒绝）,补给部队会做。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2334,,33,22
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19037,待核,"真不幸,这次征程的回报相当大...",太可惜了。任务奖励很丰富。350级之前再来的话，还可以接受委托。（任务取消。）,"真不幸,这次征程的回报相当大...",MuEx/Data/Local/QuestWords.bmd #2335,跨版任务数值与触发条件待核,43,75
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19038,待核,"一个明智的决定,昆登的观察者说,他们需要""失落地图""才能进入昆登的屏障,但获取地图越来越困难,请给我带来""失落地图Lv. 4""的两页,我将以英俊的奖励给你一次探险.",想得好。昆顿的监视者为了进入昆顿所在的结界内需要'丢失的地图'，但最近物资紧缺。你去收集2张'丢失的地图5级'后，我会给你有很大奖励的任务。,"一个明智的决定,昆登的观察者说,他们需要""失落地图""才能进入昆登的屏障,但获取地图越来越困难,请给我带来""失落地图Lv. 4""的两页,我将以英俊的奖励给你一次探险.",MuEx/Data/Local/QuestWords.bmd #2336,跨版任务数值与触发条件待核,216,134
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19039,待核,"等等,我会找到适合你的探险请等一下",请稍等。正好有符合您的任务。要等一会吗？（320~349级）,"等等,我会找到适合你的探险请等一下",MuEx/Data/Local/QuestWords.bmd #2337,跨版任务数值与触发条件待核,49,53
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19037,修改,"真不幸,这次征程的回报相当大...",太可惜了。任务奖励很丰富。350级之前再来的话，还可以接受委托。（任务取消。）,太可惜了。任务奖励很丰富。350级之前再来的话，还可以接受委托。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2335,,111,75
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19038,修改,"一个明智的决定,昆登的观察者说,他们需要""失落地图""才能进入昆登的屏障,但获取地图越来越困难,请给我带来""失落地图Lv. 4""的两页,我将以英俊的奖励给你一次探险.",想得好。昆顿的监视者为了进入昆顿所在的结界内需要'丢失的地图'，但最近物资紧缺。你去收集2张'丢失的地图5级'后，我会给你有很大奖励的任务。,想得好。昆顿的监视者为了进入昆顿所在的结界内需要'丢失的地图'，但最近物资紧缺。你去收集2张'丢失的地图5级'后，我会给你有很大奖励的任务。,MuEx/Data/Local/QuestWords.bmd #2336,,198,134
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19039,修改,"等等,我会找到适合你的探险请等一下",请稍等。正好有符合您的任务。要等一会吗？（320~349级）,请稍等。正好有符合您的任务。要等一会吗？（320~349级）,MuEx/Data/Local/QuestWords.bmd #2337,,76,53
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19040,修改,"哦,已经走了...",稍微再等一会嘛。,稍微再等一会嘛。,MuEx/Data/Local/QuestWords.bmd #2338,,24,16
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19041,修改,"好吧,(接受),我说...",好的。（接受）,好的。（接受）,MuEx/Data/Local/QuestWords.bmd #2339,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19042,修改,"我现在很忙,待会再来",下次。（拒绝）,下次。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2340,,21,14
@@ -9302,19 +9302,19 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd,19048,待核,"这是Kanturu Ruins的�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19801,修改,"""Shadow Phantom Soldier""正在寻找一个冒险家,他将为影子Phantom单位做工作,去找他看看.",幻影导师正在找可以接受任务的人去找'幻影导师员'。,幻影导师正在找可以接受任务的人去找'幻影导师员'。,MuEx/Data/Local/QuestWords.bmd #2347,,71,48
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19802,修改,查找3页的“ Lost Map Lv. 3” 返回“ Shadow Phantom Soldier ” 。,'失落的地图+3'3张收集后，去找 '幻影导师员'。,'失落的地图+3'3张收集后，去找 '幻影导师员'。,MuEx/Data/Local/QuestWords.bmd #2348,,62,44
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19803,修改,"""Shadow Phantom Soldier""正在寻找一个冒险家,他将完成影子Phantom部队的探险任务,去找他看看.", 幻影导师正在找可以接受任务的人。去找'幻影导师员'。, 幻影导师正在找可以接受任务的人。去找'幻影导师员'。,MuEx/Data/Local/QuestWords.bmd #2349,,75,51
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19804,待核,"去塔尔坎,杀死三十个铁轮,回到""沙陀幽灵战士"",要求你的奖励.",前往死亡沙漠铁轮战士30只杀死后，去找'幻影导师员'将获得奖励。,"去塔尔坎,杀死三十个铁轮,回到""沙陀幽灵战士"",要求你的奖励.",MuEx/Data/Local/QuestWords.bmd #2350,跨版任务数值与触发条件待核,81,60
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19804,修改,"去塔尔坎,杀死三十个铁轮,回到""沙陀幽灵战士"",要求你的奖励.",前往死亡沙漠铁轮战士30只杀死后，去找'幻影导师员'将获得奖励。,前往死亡沙漠铁轮战士30只杀死后，去找'幻影导师员'将获得奖励。,MuEx/Data/Local/QuestWords.bmd #2350,,88,60
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19805,修改,"去塔尔坎,杀死20个变种人和20个坦塔洛斯人,然后回到""沙多幽灵战士"",要求得到你的奖励.",前往死亡沙漠铁脊怪20只和破坏骑士20只杀死后，去找'幻影导师员'将获得奖励。,前往死亡沙漠铁脊怪20只和破坏骑士20只杀死后，去找'幻影导师员'将获得奖励。,MuEx/Data/Local/QuestWords.bmd #2351,,105,72
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19806,修改,"去塔尔坎,杀死20个变种人和10个Beam骑士 回到""沙多幻影战士"" 要求你的奖励。",前往死亡沙漠铁脊怪20只和黑炎魔10只杀死后，去找'幻影导师员'将获得奖励。,前往死亡沙漠铁脊怪20只和黑炎魔10只杀死后，去找'幻影导师员'将获得奖励。,MuEx/Data/Local/QuestWords.bmd #2352,,102,70
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19807,待核,"去塔尔坎,杀死20个变种人,带着1名复活者(Wizardry dress +12)回到""沙多幻影战士"",要求得到你的奖励.",在死亡沙漠铁脊怪20只杀死后，收集1个复活之杖，去找'幻影导师员'将获得奖励。,"去塔尔坎,杀死20个变种人,带着1名复活者(Wizardry dress +12)回到""沙多幻影战士"",要求得到你的奖励.",MuEx/Data/Local/QuestWords.bmd #2353,跨版任务数值与触发条件待核,125,73
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19808,待核,"去塔尔坎,杀死20个变种人 和10个Unirias一起回到""沙多幻影战士"" 来要求你的奖励",在死亡沙漠铁脊怪20只杀死后，收集5个兽角，去找'幻影导师员'将获得奖励。,"去塔尔坎,杀死20个变种人 和10个Unirias一起回到""沙多幻影战士"" 来要求你的奖励",MuEx/Data/Local/QuestWords.bmd #2354,跨版任务数值与触发条件待核,103,69
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19807,修改,"去塔尔坎,杀死20个变种人,带着1名复活者(Wizardry dress +12)回到""沙多幻影战士"",要求得到你的奖励.",在死亡沙漠铁脊怪20只杀死后，收集1个复活之杖，去找'幻影导师员'将获得奖励。,在死亡沙漠铁脊怪20只杀死后，收集1个复活之杖，去找'幻影导师员'将获得奖励。,MuEx/Data/Local/QuestWords.bmd #2353,,107,73
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19808,修改,"去塔尔坎,杀死20个变种人 和10个Unirias一起回到""沙多幻影战士"" 来要求你的奖励",在死亡沙漠铁脊怪20只杀死后，收集5个兽角，去找'幻影导师员'将获得奖励。,在死亡沙漠铁脊怪20只杀死后，收集5个兽角，去找'幻影导师员'将获得奖励。,MuEx/Data/Local/QuestWords.bmd #2354,,101,69
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19809,修改,"""Shadow Phantom Soldier""正在寻找一个冒险家,他将为影子Phantom单位做工作,去找他看看.",幻影导师正在找可以接受任务的人去找'幻影导师员'。,幻影导师正在找可以接受任务的人去找'幻影导师员'。,MuEx/Data/Local/QuestWords.bmd #2355,,71,48
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19810,修改,查找2页的“ Lost Map Lv. 4” 返回“ Shadow Phantom Soldier ” 。,'丢失的地图4级'2张收集后，去找 '幻影导师员'。,'丢失的地图4级'2张收集后，去找 '幻影导师员'。,MuEx/Data/Local/QuestWords.bmd #2356,,64,45
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19811,修改,"""Shadow Phantom Soldier""正在寻找一个冒险家,他将完成影子Phantom部队的探险任务,去找他看看.", 幻影导师正在找可以接受任务的人。去找'幻影导师员'。, 幻影导师正在找可以接受任务的人。去找'幻影导师员'。,MuEx/Data/Local/QuestWords.bmd #2357,,75,51
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19812,修改,"去伊卡鲁斯,杀死30个兰尼埃王后,回到""沙多幽灵战士""那里要求你的奖励.",去天空之城风后30只杀死后，去找'幻影导师员'将获得奖励。,去天空之城风后30只杀死后，去找'幻影导师员'将获得奖励。,MuEx/Data/Local/QuestWords.bmd #2358,,79,54
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19813,修改,"去伊卡鲁斯,杀死20个阿尔夸莫斯人和20个德拉坎人,回到""沙多幻影战士"",要求你的奖励.",去天空之城阿卡摩斯20只和蓝魔龙20只杀死后，去找'幻影导师员'将获得奖励。,去天空之城阿卡摩斯20只和蓝魔龙20只杀死后，去找'幻影导师员'将获得奖励。,MuEx/Data/Local/QuestWords.bmd #2359,,102,70
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19814,修改,"去伊卡鲁斯,杀死20个阿尔夸摩斯和10个阿尔法十字军,回到""沙多幽灵战士"",要求你的奖励.",去天空之城阿卡摩斯20只和恶灵王10只杀死后，去找'幻影导师员'将获得奖励。,去天空之城阿卡摩斯20只和恶灵王10只杀死后，去找'幻影导师员'将获得奖励。,MuEx/Data/Local/QuestWords.bmd #2360,,102,70
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19815,待核,"去伊卡鲁斯,杀死20名阿尔夸默斯,带着1把毁灭之剑(攻击力+12)返回""沙多幻影战士"",要求你的奖励.",在天空之城阿卡摩斯20只杀死后，收集1个破坏之剑去找'幻影导师员'将获得奖励。,"去伊卡鲁斯,杀死20名阿尔夸默斯,带着1把毁灭之剑(攻击力+12)返回""沙多幻影战士"",要求你的奖励.",MuEx/Data/Local/QuestWords.bmd #2361,跨版任务数值与触发条件待核,125,73
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,19816,待核,"去伊卡鲁斯,杀死20名阿尔夸默斯,并带着1个水晶剑(攻击力+12)返回""沙多幽灵战士"",要求你的奖励.",在天空之城阿卡摩斯20只杀死后，收集1个玄冰剑去找'幻影导师员'将获得奖励。,"去伊卡鲁斯,杀死20名阿尔夸默斯,并带着1个水晶剑(攻击力+12)返回""沙多幽灵战士"",要求你的奖励.",MuEx/Data/Local/QuestWords.bmd #2362,跨版任务数值与触发条件待核,125,71
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19815,修改,"去伊卡鲁斯,杀死20名阿尔夸默斯,带着1把毁灭之剑(攻击力+12)返回""沙多幻影战士"",要求你的奖励.",在天空之城阿卡摩斯20只杀死后，收集1个破坏之剑去找'幻影导师员'将获得奖励。,在天空之城阿卡摩斯20只杀死后，收集1个破坏之剑去找'幻影导师员'将获得奖励。,MuEx/Data/Local/QuestWords.bmd #2361,,107,73
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,19816,修改,"去伊卡鲁斯,杀死20名阿尔夸默斯,并带着1个水晶剑(攻击力+12)返回""沙多幽灵战士"",要求你的奖励.",在天空之城阿卡摩斯20只杀死后，收集1个玄冰剑去找'幻影导师员'将获得奖励。,在天空之城阿卡摩斯20只杀死后，收集1个玄冰剑去找'幻影导师员'将获得奖励。,MuEx/Data/Local/QuestWords.bmd #2362,,104,71
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19817,修改,"""Shadow Phantom Soldier""正在寻找一个冒险家,他将为影子Phantom单位做工作,去找他看看.",幻影导师正在找可以接受任务的人去找'幻影导师员'。,幻影导师正在找可以接受任务的人去找'幻影导师员'。,MuEx/Data/Local/QuestWords.bmd #2363,,71,48
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19818,修改,"查找2页的""丢失的地图 Lv. 5"",并返回""Shadow Phantom Soldier"".",'丢失的地图5级'2张收集后，去找 '幻影导师员'。,'丢失的地图5级'2张收集后，去找 '幻影导师员'。,MuEx/Data/Local/QuestWords.bmd #2364,,64,45
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19819,修改,"""Shadow Phantom Soldier""正在寻找一个冒险家,他将完成影子Phantom部队的探险任务,去找他看看.", 幻影导师正在找可以接受任务的人。去找'幻影导师员'。, 幻影导师正在找可以接受任务的人。去找'幻影导师员'。,MuEx/Data/Local/QuestWords.bmd #2365,,75,51
@@ -9329,12 +9329,12 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd,19903,修改,昆都士卫视(2).,昆�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19904,修改,影子幽灵单元的请求(2),幻影导师的委托（2）,幻影导师的委托（2）,MuEx/Data/Local/QuestWords.bmd #2374,,28,19
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19905,修改,昆都士卫视(3),昆顿的监视者（3）,昆顿的监视者（3）,MuEx/Data/Local/QuestWords.bmd #2375,,25,17
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,19906,修改,影子幽灵单元的请求(3),幻影导师的委托（3）,幻影导师的委托（3）,MuEx/Data/Local/QuestWords.bmd #2376,,28,19
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20001,待核,"欢迎来到刚成立的德维亚斯雇佣兵工会。我们是那个阻止昆都士军队 和五个主要部族一起,但现在大多数退伍军人已经退休的人。所以我们决定通过自由雇佣兵制度来开设这个工会。",欢迎。这里是这次新成立的佣兵公会的冰风谷支部。我们佣兵公会是与5大家族一起组织昆顿部队的公会，但因为老练的佣兵都隐退了，所以佣兵非常不足。所以我们佣兵公会这次创建公会事务所，决定导入自由佣兵制度。,"欢迎来到刚成立的德维亚斯雇佣兵工会。我们是那个阻止昆都士军队 和五个主要部族一起,但现在大多数退伍军人已经退休的人。所以我们决定通过自由雇佣兵制度来开设这个工会。",MuEx/Data/Local/QuestWords.bmd #2377,跨版任务数值与触发条件待核,239,195
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20001,修改,"欢迎来到刚成立的德维亚斯雇佣兵工会。我们是那个阻止昆都士军队 和五个主要部族一起,但现在大多数退伍军人已经退休的人。所以我们决定通过自由雇佣兵制度来开设这个工会。",欢迎。这里是这次新成立的佣兵公会的冰风谷支部。我们佣兵公会是与5大家族一起组织昆顿部队的公会，但因为老练的佣兵都隐退了，所以佣兵非常不足。所以我们佣兵公会这次创建公会事务所，决定导入自由佣兵制度。,欢迎。这里是这次新成立的佣兵公会的冰风谷支部。我们佣兵公会是与5大家族一起组织昆顿部队的公会，但因为老练的佣兵都隐退了，所以佣兵非常不足。所以我们佣兵公会这次创建公会事务所，决定导入自由佣兵制度。,MuEx/Data/Local/QuestWords.bmd #2377,,292,195
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20002,修改,什么是自由雇佣兵?,自由佣兵是什么？,自由佣兵是什么？,MuEx/Data/Local/QuestWords.bmd #2378,,24,16
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20003,待核,"自由雇佣兵其实不是属于雇佣兵的;任何人都可以收到申请并获得奖励,除非他/她有一定金额的注册费。我们为每项申请收取押金,但当您完成申请时,这笔押金是完全可以退还的。不用担心。我们请求您提供您所能处理的东西。",不属于佣兵公会，只要有注册费谁都可以接受委托并获得奖励，当然每个委托我们都收取押金，但成功完成委托之后，押金将如数奉还。还有，委托的标准将根据各个冒险者的能力而定，不用担心。,"自由雇佣兵其实不是属于雇佣兵的;任何人都可以收到申请并获得奖励,除非他/她有一定金额的注册费。我们为每项申请收取押金,但当您完成申请时,这笔押金是完全可以退还的。不用担心。我们请求您提供您所能处理的东西。",MuEx/Data/Local/QuestWords.bmd #2379,分段符数量不同,296,174
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20003,修改,"自由雇佣兵其实不是属于雇佣兵的;任何人都可以收到申请并获得奖励,除非他/她有一定金额的注册费。我们为每项申请收取押金,但当您完成申请时,这笔押金是完全可以退还的。不用担心。我们请求您提供您所能处理的东西。",不属于佣兵公会，只要有注册费谁都可以接受委托并获得奖励，当然每个委托我们都收取押金，但成功完成委托之后，押金将如数奉还。还有，委托的标准将根据各个冒险者的能力而定，不用担心。,不属于佣兵公会，只要有注册费谁都可以接受委托并获得奖励，当然每个委托我们都收取押金，但成功完成委托之后，押金将如数奉还。还有，委托的标准将根据各个冒险者的能力而定，不用担心。,MuEx/Data/Local/QuestWords.bmd #2379,,261,174
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20004,修改,注册费和押金是多少?,注册费多少，押金多少？,注册费多少，押金多少？,MuEx/Data/Local/QuestWords.bmd #2380,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20005,修改,"100万禅为免费雇佣兵注册,50万禅为押金。您现在会注册为免费雇佣兵吗? (第350卷 - 硕士级)",自由佣兵的注册费为100万金币，押金50万金币。首先注册为自由佣兵吗？（350级~大师级） ,自由佣兵的注册费为100万金币，押金50万金币。首先注册为自由佣兵吗？（350级~大师级） ,MuEx/Data/Local/QuestWords.bmd #2381,,118,82
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20006,待核,"嗯,自由雇佣兵...",自由佣兵，你去收集2张 '丢失的地图4级'后，,"嗯,自由雇佣兵...",MuEx/Data/Local/QuestWords.bmd #2382,跨版任务数值与触发条件待核,22,41
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20006,修改,"嗯,自由雇佣兵...",自由佣兵，你去收集2张 '丢失的地图4级'后，,自由佣兵，你去收集2张 '丢失的地图4级'后，,MuEx/Data/Local/QuestWords.bmd #2382,,59,41
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20007,修改,我会报名的 (接受),我要注册。（接受）,我要注册。（接受）,MuEx/Data/Local/QuestWords.bmd #2383,,27,18
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20008,修改,"不,我不想这样。 (Refuse)",我不想注册。（拒绝）,我不想注册。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2384,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20009,修改,"可惜,赏金是相当棒的,如果你改变主意,请回来。 (免费的雇佣兵登记已被取消。)",太可惜了。报酬还挺不错。改变想法时，再来找我。（自由佣兵注册已取消。）,太可惜了。报酬还挺不错。改变想法时，再来找我。（自由佣兵注册已取消。）,MuEx/Data/Local/QuestWords.bmd #2385,,105,70
@@ -9348,22 +9348,22 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd,20016,修改,"您的函文是请求函
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20017,修改,Mercenary 的请求因周日不同而不同。请在开始前检查位置和任务 。 (Lv. 350 - 400),佣兵的委托每天都不一样，所以请先确认委托地区与委托内容之后，再进行移动。（350级~400级）,佣兵的委托每天都不一样，所以请先确认委托地区与委托内容之后，再进行移动。（350级~400级）,MuEx/Data/Local/QuestWords.bmd #2393,,127,87
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20018,修改,"哦,有不同的要求 取决于每周的一天。",委托内容每天都不同呀。,委托内容每天都不同呀。,MuEx/Data/Local/QuestWords.bmd #2394,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20019,修改,检查请求信息 。 (接受),确认委托内容。（接受）,确认委托内容。（接受）,MuEx/Data/Local/QuestWords.bmd #2395,,33,22
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20020,待核,"卡利马的请求;地点:卡利马6号;任务:在水下寺庙中与贝娜神父交谈;奖励:随机,红框;注:将丢失的地图+6丢入地面进入Kalima",卡利玛神庙的委托。委托地区：卡利玛神庙6地区委托内容：水中神殿的信女 '贝娜'的确认委托奖励：随机奖励，红色宝箱 备注：卡利玛神庙进入是地上扔丢失的地图+6进入,"卡利马的请求;地点:卡利马6号;任务:在水下寺庙中与贝娜神父交谈;奖励:随机,红框;注:将丢失的地图+6丢入地面进入Kalima",MuEx/Data/Local/QuestWords.bmd #2396,分段符数量不同,156,153
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20021,待核,"嗨,我是水底寺的守护者贝娜神父,这是昆都因的第一个目标,因为埃特拉穆把他的尸体藏在密封的石头里,我们总是缺少战士,所以我请求帮助雇佣兵盾。你能检查一下这个请求吗?",你好。水中神殿守护者信女贝娜。这里是艾特拉姆用自己的身体替换封印石的神殿，也是昆顿的第一个攻击目标。所以始终确人，经常请佣兵公会帮忙。听听委托吗？ （350~400级）,"嗨,我是水底寺的守护者贝娜神父,这是昆都因的第一个目标,因为埃特拉穆把他的尸体藏在密封的石头里,我们总是缺少战士,所以我请求帮助雇佣兵盾。你能检查一下这个请求吗?",MuEx/Data/Local/QuestWords.bmd #2397,跨版任务数值与触发条件待核,231,160
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20020,修改,"卡利马的请求;地点:卡利马6号;任务:在水下寺庙中与贝娜神父交谈;奖励:随机,红框;注:将丢失的地图+6丢入地面进入Kalima",卡利玛神庙的委托。委托地区：卡利玛神庙6地区委托内容：水中神殿的信女 '贝娜'的确认委托奖励：随机奖励，红色宝箱 备注：卡利玛神庙进入是地上扔丢失的地图+6进入,卡利玛神庙的委托。委托地区：卡利玛神庙6地区委托内容：水中神殿的信女 '贝娜'的确认委托奖励：随机奖励，红色宝箱 备注：卡利玛神庙进入是地上扔丢失的地图+6进入,MuEx/Data/Local/QuestWords.bmd #2396,,226,153
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20021,修改,"嗨,我是水底寺的守护者贝娜神父,这是昆都因的第一个目标,因为埃特拉穆把他的尸体藏在密封的石头里,我们总是缺少战士,所以我请求帮助雇佣兵盾。你能检查一下这个请求吗?",你好。水中神殿守护者信女贝娜。这里是艾特拉姆用自己的身体替换封印石的神殿，也是昆顿的第一个攻击目标。所以始终确人，经常请佣兵公会帮忙。听听委托吗？ （350~400级）,你好。水中神殿守护者信女贝娜。这里是艾特拉姆用自己的身体替换封印石的神殿，也是昆顿的第一个攻击目标。所以始终确人，经常请佣兵公会帮忙。听听委托吗？ （350~400级）,MuEx/Data/Local/QuestWords.bmd #2397,,236,160
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20022,修改,"那么,目标应该是捍卫这个地方。",那么守护这里就是任务目标了。,那么守护这里就是任务目标了。,MuEx/Data/Local/QuestWords.bmd #2398,,42,28
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20023,修改,"是的,请。 (接受)",请说。（接受）,请说。（接受）,MuEx/Data/Local/QuestWords.bmd #2399,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20024,修改,我还没准备好请等一下,还没准备好。 （拒绝）,还没准备好。 （拒绝）,MuEx/Data/Local/QuestWords.bmd #2400,,31,21
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20025,修改,"等你准备好了,我会给你一个完整的简报,愿上帝的恩典与你同在...",准备好了我跟你说明详细内容。愿神的庇护与你同在……（任务取消。）,准备好了我跟你说明详细内容。愿神的庇护与你同在……（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2401,,96,64
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20026,待核,"首先,你们要消灭攻击神庙入口的昆都士的战斗人员,然后除掉在封石上施咒的敌人,在你们完成第1个进球,回到我身边时,我给你2个进球,这是第1个进球.;去卡利马6号,消灭30个Aegis和20个Rogue Centuries,Kundun的战斗人员。 (可能加入党)",第一个目标为除掉攻击水中神殿的入口的昆顿的战士，第二个目标位除掉诅咒封印石的敌人。第二个目标等第一个目标完成后再说。第一个目标是除掉卡利玛神庙6地区的昆顿的手下30只阿卡斯和武士20只。（可组队）,"首先,你们要消灭攻击神庙入口的昆都士的战斗人员,然后除掉在封石上施咒的敌人,在你们完成第1个进球,回到我身边时,我给你2个进球,这是第1个进球.;去卡利马6号,消灭30个Aegis和20个Rogue Centuries,Kundun的战斗人员。 (可能加入党)",MuEx/Data/Local/QuestWords.bmd #2402,分段符数量不同,296,191
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20027,待核,"你让我们更容易保护神庙入口,第2个目标是惩罚攻击封石的敌人,埃特拉穆将他的身体改成封石拯救了帝国,但他的灵魂却被疯狂吞噬,你想继续吗? (350 - 400)",辛苦了。现在守护神殿入口更容易了。第二个目标是攻击封印石的敌人。虽然艾特拉姆拯救了帝国，但因为自己的灵魂被封印石捆住，越来越疯狂了。接受委托吗？ （350~400级）,"你让我们更容易保护神庙入口,第2个目标是惩罚攻击封石的敌人,埃特拉穆将他的身体改成封石拯救了帝国,但他的灵魂却被疯狂吞噬,你想继续吗? (350 - 400)",MuEx/Data/Local/QuestWords.bmd #2403,跨版任务数值与触发条件待核,201,158
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20026,修改,"首先,你们要消灭攻击神庙入口的昆都士的战斗人员,然后除掉在封石上施咒的敌人,在你们完成第1个进球,回到我身边时,我给你2个进球,这是第1个进球.;去卡利马6号,消灭30个Aegis和20个Rogue Centuries,Kundun的战斗人员。 (可能加入党)",第一个目标为除掉攻击水中神殿的入口的昆顿的战士，第二个目标位除掉诅咒封印石的敌人。第二个目标等第一个目标完成后再说。第一个目标是除掉卡利玛神庙6地区的昆顿的手下30只阿卡斯和武士20只。（可组队）,第一个目标为除掉攻击水中神殿的入口的昆顿的战士，第二个目标位除掉诅咒封印石的敌人。第二个目标等第一个目标完成后再说。第一个目标是除掉卡利玛神庙6地区的昆顿的手下30只阿卡斯和武士20只。（可组队）,MuEx/Data/Local/QuestWords.bmd #2402,,284,191
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20027,修改,"你让我们更容易保护神庙入口,第2个目标是惩罚攻击封石的敌人,埃特拉穆将他的身体改成封石拯救了帝国,但他的灵魂却被疯狂吞噬,你想继续吗? (350 - 400)",辛苦了。现在守护神殿入口更容易了。第二个目标是攻击封印石的敌人。虽然艾特拉姆拯救了帝国，但因为自己的灵魂被封印石捆住，越来越疯狂了。接受委托吗？ （350~400级）,辛苦了。现在守护神殿入口更容易了。第二个目标是攻击封印石的敌人。虽然艾特拉姆拯救了帝国，但因为自己的灵魂被封印石捆住，越来越疯狂了。接受委托吗？ （350~400级）,MuEx/Data/Local/QuestWords.bmd #2403,,233,158
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20028,修改,比预想的要容易得多.,小意思。,小意思。,MuEx/Data/Local/QuestWords.bmd #2404,,12,8
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20029,修改,"是的,马上。",好，马上进行。（接受）,好，马上进行。（接受）,MuEx/Data/Local/QuestWords.bmd #2405,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20030,修改,我还没准备好请等一下,还没准备好。 （拒绝）,还没准备好。 （拒绝）,MuEx/Data/Local/QuestWords.bmd #2406,,31,21
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20031,修改,"等你准备好了,我给你一个完整的简报,愿上帝的恩典与你同在...",准备好了我跟你说明详细内容。愿神的庇护与你同在……（任务取消。）,准备好了我跟你说明详细内容。愿神的庇护与你同在……（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2407,,96,64
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20032,修改,"最后一个处理的是血战士兵和死亡天使在密封的石头上施咒,杀死30个血战士兵和20个死亡天使,然后回到我这里来获得奖励。 (党的可能)",最后要处理的目标是对封印石进行诅咒的龙虾守卫和死亡天使。龙虾守卫30只和死亡天使20只除掉后，再来找我领取奖励。（可组队）,最后要处理的目标是对封印石进行诅咒的龙虾守卫和死亡天使。龙虾守卫30只和死亡天使20只除掉后，再来找我领取奖励。（可组队）,MuEx/Data/Local/QuestWords.bmd #2408,,175,118
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20033,待核,"默昌特·齐罗的请求;地点:每个城镇;任务:与通用货物商船Zyro交谈;奖励:随机、绿框;注:通用货物Merchant Zyro绕过仙踪林、埃尔韦兰、勇者大陆和德维亚斯,出售物品。",商人杰罗的委托。委托地区：在各个村庄开商店委托内容：杂货商杰罗的确认委托奖励：随机奖励，绿色宝箱 备注：'杂货商杰罗'在仙踪林，幻术园，勇者大陆，冰风谷等村庄移动出售物品。,"默昌特·齐罗的请求;地点:每个城镇;任务:与通用货物商船Zyro交谈;奖励:随机、绿框;注:通用货物Merchant Zyro绕过仙踪林、埃尔韦兰、勇者大陆和德维亚斯,出售物品。",MuEx/Data/Local/QuestWords.bmd #2409,分段符数量不同,214,169
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20034,待核,"坦白地说,如果我有其他选择的话,我绝不会要求得到雇佣军的帮助...",需要帮忙吗？啊……佣兵公会的贵客。如果不是人手不够的话，也不会跟昂贵的佣兵公会进行委托。有两种委托。第一个是收集星尘的事情，第二个是收集稀有宝石的事情。接受委托吗？ （350~400级）,"坦白地说,如果我有其他选择的话,我绝不会要求得到雇佣军的帮助...",MuEx/Data/Local/QuestWords.bmd #2410,跨版任务数值与触发条件待核,89,178
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20035,待核,...他似乎很讨厌... ...,……是个铁公鸡呀。你去收集2张 '丢失的地图4级'后，,...他似乎很讨厌... ...,MuEx/Data/Local/QuestWords.bmd #2411,跨版任务数值与触发条件待核,28,49
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20033,修改,"默昌特·齐罗的请求;地点:每个城镇;任务:与通用货物商船Zyro交谈;奖励:随机、绿框;注:通用货物Merchant Zyro绕过仙踪林、埃尔韦兰、勇者大陆和德维亚斯,出售物品。",商人杰罗的委托。委托地区：在各个村庄开商店委托内容：杂货商杰罗的确认委托奖励：随机奖励，绿色宝箱 备注：'杂货商杰罗'在仙踪林，幻术园，勇者大陆，冰风谷等村庄移动出售物品。,商人杰罗的委托。委托地区：在各个村庄开商店委托内容：杂货商杰罗的确认委托奖励：随机奖励，绿色宝箱 备注：'杂货商杰罗'在仙踪林，幻术园，勇者大陆，冰风谷等村庄移动出售物品。,MuEx/Data/Local/QuestWords.bmd #2409,,252,169
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20034,修改,"坦白地说,如果我有其他选择的话,我绝不会要求得到雇佣军的帮助...",需要帮忙吗？啊……佣兵公会的贵客。如果不是人手不够的话，也不会跟昂贵的佣兵公会进行委托。有两种委托。第一个是收集星尘的事情，第二个是收集稀有宝石的事情。接受委托吗？ （350~400级）,需要帮忙吗？啊……佣兵公会的贵客。如果不是人手不够的话，也不会跟昂贵的佣兵公会进行委托。有两种委托。第一个是收集星尘的事情，第二个是收集稀有宝石的事情。接受委托吗？ （350~400级）,MuEx/Data/Local/QuestWords.bmd #2410,,263,178
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20035,修改,...他似乎很讨厌... ...,……是个铁公鸡呀。你去收集2张 '丢失的地图4级'后，,……是个铁公鸡呀。你去收集2张 '丢失的地图4级'后，,MuEx/Data/Local/QuestWords.bmd #2411,,71,49
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20036,修改,"是的,我会接受的。 (接受)",好的。（接受）,好的。（接受）,MuEx/Data/Local/QuestWords.bmd #2412,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20037,修改,我不太想这样做。 (Refuse),不了。（拒绝）,不了。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2413,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20038,修改,"最好抓住机会,而不是后悔。如果你改变主意,晚点再来。 (探索已经取消。 )",机会不是每次都来的。但你改变想法的话，我随时会给你机会的。（任务取消。）,机会不是每次都来的。但你改变想法的话，我随时会给你机会的。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2414,,108,72
@@ -9374,74 +9374,74 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd,20042,修改,"好吧,我马上去艾�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20043,修改,给我一些时间准备。,让我准备一下。（拒绝）,让我准备一下。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2419,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20044,修改,"最好抓住机会,而不是后悔。如果你改变主意,晚点再来。 (探索已经取消。 )",机会不是每次都来的。但你改变想法的话，我随时会给你机会的。（任务取消。）,机会不是每次都来的。但你改变想法的话，我随时会给你机会的。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2420,,108,72
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20045,修改,"进入艾达2,你会找到巫师皇后,他们总是带着“Kalt Stone”自己,所以消灭他们,从他们身上拿走珠宝。给我10个Kalt Stones。",幽暗森林2地区里面有'丛林女巫师'， '丛林女巫师'经常将'卡特'带在身上，除掉'丛林女巫师'后，把宝石拿回来即可。收集10个'卡特'。（可组队）,幽暗森林2地区里面有'丛林女巫师'， '丛林女巫师'经常将'卡特'带在身上，除掉'丛林女巫师'后，把宝石拿回来即可。收集10个'卡特'。（可组队）,MuEx/Data/Local/QuestWords.bmd #2421,,191,132
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20046,待核,"大臣们的要求;地点:杜普里安-勇者大陆将军、巴纳尔特-仙踪林将军;任务: 与 Gens 管理器交谈;奖励:随机、紫色盒;注意:如果您还没有加入Gens,请选择一个,现在加入来继续 。",去找属于自己家族管家的委托。委托地区：多普瑞恩-勇者大陆，巴内尔特-仙踪林委托内容：去找属于自己家族管家的确认委托奖励：随机奖励，紫色宝箱 备注：如果没有加入家族的话，现在加入也不晚。,"大臣们的要求;地点:杜普里安-勇者大陆将军、巴纳尔特-仙踪林将军;任务: 与 Gens 管理器交谈;奖励:随机、紫色盒;注意:如果您还没有加入Gens,请选择一个,现在加入来继续 。",MuEx/Data/Local/QuestWords.bmd #2422,分段符数量不同,225,181
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20046,修改,"大臣们的要求;地点:杜普里安-勇者大陆将军、巴纳尔特-仙踪林将军;任务: 与 Gens 管理器交谈;奖励:随机、紫色盒;注意:如果您还没有加入Gens,请选择一个,现在加入来继续 。",去找属于自己家族管家的委托。委托地区：多普瑞恩-勇者大陆，巴内尔特-仙踪林委托内容：去找属于自己家族管家的确认委托奖励：随机奖励，紫色宝箱 备注：如果没有加入家族的话，现在加入也不晚。,去找属于自己家族管家的委托。委托地区：多普瑞恩-勇者大陆，巴内尔特-仙踪林委托内容：去找属于自己家族管家的确认委托奖励：随机奖励，紫色宝箱 备注：如果没有加入家族的话，现在加入也不晚。,MuEx/Data/Local/QuestWords.bmd #2422,,270,181
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20047,修改,"你怎么样,我代表我们部族的主人,感谢你响应部族的号召,我个人讨厌让游民雇佣兵做这个工作,所以我请求派一个部族的人来,我希望这不会冒犯你。 (第350-400页)",过得好吗？回应家族的呼叫，替族长表示感谢。我的委托是不想给新手佣兵，所以在佣兵公会中，着急我们家族人员的委托。别介意。（350~400级）,过得好吗？回应家族的呼叫，替族长表示感谢。我的委托是不想给新手佣兵，所以在佣兵公会中，着急我们家族人员的委托。别介意。（350~400级）,MuEx/Data/Local/QuestWords.bmd #2423,,193,131
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20048,待核,...有些事似乎发生了...,……好像有很麻烦的事情，你去收集2张 '丢失的地图4级'后，,...有些事似乎发生了...,MuEx/Data/Local/QuestWords.bmd #2424,跨版任务数值与触发条件待核,30,55
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20048,修改,...有些事似乎发生了...,……好像有很麻烦的事情，你去收集2张 '丢失的地图4级'后，,……好像有很麻烦的事情，你去收集2张 '丢失的地图4级'后，,MuEx/Data/Local/QuestWords.bmd #2424,,80,55
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20049,修改,"一点也不,为氏族工作是自然的。 (接受)",不麻烦，必须做的。（接受）,不麻烦，必须做的。（接受）,MuEx/Data/Local/QuestWords.bmd #2425,,39,26
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20050,修改,"你很清楚,我不想谈这个",现在没心情。（拒绝）,现在没心情。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2426,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20051,修改,"我不是故意要折磨你,但随着部族的强大,你也是。如果你改变主意,请回来。 (这次探险已经取消了。 )",不想麻烦你，但家族的力量就是自己的力量。改变想法再来找我。（任务取消。）,不想麻烦你，但家族的力量就是自己的力量。改变想法再来找我。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2427,,108,72
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20052,修改,"谢谢,最近有事情妨碍家族的生意, 特别是瓦卡纳斯最糟糕的事情,我们做了一些调查,我们的人被刺客杀死了。请去瓦卡纳斯,消灭20个血腥的屠夫和10个邪恶的血腥屠夫。",谢谢。最近我们家族的事业正遭受打击，特别是囚禁之岛的事情不顺利。调查后发现是因为暗杀者证除掉我们家族成员。现在前往囚禁之岛，除掉幽灵暗杀者20名和幽灵残酷暗杀者10名吧。,谢谢。最近我们家族的事业正遭受打击，特别是囚禁之岛的事情不顺利。调查后发现是因为暗杀者证除掉我们家族成员。现在前往囚禁之岛，除掉幽灵暗杀者20名和幽灵残酷暗杀者10名吧。,MuEx/Data/Local/QuestWords.bmd #2428,,247,166
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20053,待核,"祝你们荣耀,我们从调查中找到了敌军的证据,我们需要立即攻击他们,你愿意接受这个工作吗?",愿荣耀与你同在.。辛苦了。在调查暗杀者的过程中，发现了敌对家族的痕迹，最好是立即报仇。接受任务吗？（350~400级）,"祝你们荣耀,我们从调查中找到了敌军的证据,我们需要立即攻击他们,你愿意接受这个工作吗?",MuEx/Data/Local/QuestWords.bmd #2429,跨版任务数值与触发条件待核,121,110
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20053,修改,"祝你们荣耀,我们从调查中找到了敌军的证据,我们需要立即攻击他们,你愿意接受这个工作吗?",愿荣耀与你同在.。辛苦了。在调查暗杀者的过程中，发现了敌对家族的痕迹，最好是立即报仇。接受任务吗？（350~400级）,愿荣耀与你同在.。辛苦了。在调查暗杀者的过程中，发现了敌对家族的痕迹，最好是立即报仇。接受任务吗？（350~400级）,MuEx/Data/Local/QuestWords.bmd #2429,,161,110
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20054,待核,"..嗯,对于家族... ...",……家族�3�5 �3�1�6�9�8�9 �8�3�3�3�9�5你去收集2张 '丢失的地图4级'后，,"..嗯,对于家族... ...",MuEx/Data/Local/QuestWords.bmd #2430,参考编码无效,25,69
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20055,修改,"好吧,我接受这个。 (接受)",知道了。好的。（接受）,知道了。好的。（接受）,MuEx/Data/Local/QuestWords.bmd #2431,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20056,修改,给我一些时间准备。,让我准备一下。（拒绝）,让我准备一下。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2432,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20057,修改,"我不是故意要折磨你,但随着部族的强大,你也是。如果你改变主意,请回来。 (这次探险已经取消了。 )",家族的力量就是自己的力量。改变想法再来找我。（任务取消。）,家族的力量就是自己的力量。改变想法再来找我。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2433,,87,58
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20058,待核,"斩杀敌族的兵力是最佳的复仇手段,给他们教训,消灭5个潜入瓦肯努斯的敌族,杀死瓦肯努斯的敌族成员,回到我这里获得奖励(只能在瓦肯努斯进行).",报仇的话，最好是减少敌对家族的人员是最好的。前往囚禁之岛除掉敌对家族的成员。除掉后，我会给你奖励的。（只可以在囚禁之岛进行）,"斩杀敌族的兵力是最佳的复仇手段,给他们教训,消灭5个潜入瓦肯努斯的敌族,杀死瓦肯努斯的敌族成员,回到我这里获得奖励(只能在瓦肯努斯进行).",MuEx/Data/Local/QuestWords.bmd #2434,跨版任务数值与触发条件待核,191,124
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20059,待核,"卡利马的请求;地点:卡利马6号;任务:在水下寺庙中与贝娜神父交谈;奖励:随机,红框;注:将丢失的地图+6丢入地面进入Kalima",卡利玛神庙的委托。委托地区：卡利玛神庙6地区委托内容：水中神殿的信女 '贝娜'的确认委托奖励：随机奖励，红色宝箱 备注：卡利玛神庙进入是丢失的地图+6后进入,"卡利马的请求;地点:卡利马6号;任务:在水下寺庙中与贝娜神父交谈;奖励:随机,红框;注:将丢失的地图+6丢入地面进入Kalima",MuEx/Data/Local/QuestWords.bmd #2435,分段符数量不同,156,149
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20058,修改,"斩杀敌族的兵力是最佳的复仇手段,给他们教训,消灭5个潜入瓦肯努斯的敌族,杀死瓦肯努斯的敌族成员,回到我这里获得奖励(只能在瓦肯努斯进行).",报仇的话，最好是减少敌对家族的人员是最好的。前往囚禁之岛除掉敌对家族的成员。除掉后，我会给你奖励的。（只可以在囚禁之岛进行）,报仇的话，最好是减少敌对家族的人员是最好的。前往囚禁之岛除掉敌对家族的成员。除掉后，我会给你奖励的。（只可以在囚禁之岛进行）,MuEx/Data/Local/QuestWords.bmd #2434,,186,124
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20059,修改,"卡利马的请求;地点:卡利马6号;任务:在水下寺庙中与贝娜神父交谈;奖励:随机,红框;注:将丢失的地图+6丢入地面进入Kalima",卡利玛神庙的委托。委托地区：卡利玛神庙6地区委托内容：水中神殿的信女 '贝娜'的确认委托奖励：随机奖励，红色宝箱 备注：卡利玛神庙进入是丢失的地图+6后进入,卡利玛神庙的委托。委托地区：卡利玛神庙6地区委托内容：水中神殿的信女 '贝娜'的确认委托奖励：随机奖励，红色宝箱 备注：卡利玛神庙进入是丢失的地图+6后进入,MuEx/Data/Local/QuestWords.bmd #2435,,220,149
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20060,修改,"我是水底寺的守护者贝纳牧师,由于你的努力,封存的石头变得更加坚固,但昆都士的军队现在也越来越强大了,我们调查封存的石头,发现昆都士的军队吸收了它的能量,而埃特拉穆的灵魂却在休息,请帮助我们,把疯魔的能量限制在封存的石头之内。 (350 - 400)",你好。水中神殿守护者信女贝娜。上次委托后，封印石变强了，但昆顿军团的力量也在变强。调查后发现艾特拉姆的灵魂暂时安息时，吸收疯狂气息并变得越来越强。别让疯狂气息流出去，帮帮我们吧。（350~400级）,你好。水中神殿守护者信女贝娜。上次委托后，封印石变强了，但昆顿军团的力量也在变强。调查后发现艾特拉姆的灵魂暂时安息时，吸收疯狂气息并变得越来越强。别让疯狂气息流出去，帮帮我们吧。（350~400级）,MuEx/Data/Local/QuestWords.bmd #2436,,283,191
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20061,修改,英雄终究只是人类 精神错乱的能量,英雄也是人，疯狂的气息。,英雄也是人，疯狂的气息。,MuEx/Data/Local/QuestWords.bmd #2437,,36,24
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20062,修改,我会帮你的告诉我该怎么做,我帮你。（接受）,我帮你。（接受）,MuEx/Data/Local/QuestWords.bmd #2438,,24,16
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20063,修改,我还没准备好请等一下,还没准备好。 （拒绝）,还没准备好。 （拒绝）,MuEx/Data/Local/QuestWords.bmd #2439,,31,21
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20064,修改,"等你准备好了,我会给你一个完整的简报,愿上帝的恩典与你同在...",准备好了我跟你说明详细内容。愿神的庇护与你同在……（任务取消。）,准备好了我跟你说明详细内容。愿神的庇护与你同在……（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2440,,96,64
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20065,待核,"根据我们的调查,尼克龙和死亡百人会吸收精神错乱的能量,而封存的石头则在休养。请除掉30个尼克龙和20个死亡百人,防止精神错乱的能量扩散。你完成这项工作后,我会准备奖励。 (党可能)",调查后发现，暗黑巫师和狂武士在形成封印石的安息时，吸收疯狂的气息。消灭卡利玛神庙6地区的封印石周围徘徊的暗黑巫师30只和狂武士20只，防止疯狂的气息扩充吧，我会给你奖励的。（可组队）,"根据我们的调查,尼克龙和死亡百人会吸收精神错乱的能量,而封存的石头则在休养。请除掉30个尼克龙和20个死亡百人,防止精神错乱的能量扩散。你完成这项工作后,我会准备奖励。 (党可能)",MuEx/Data/Local/QuestWords.bmd #2441,跨版任务数值与触发条件待核,248,177
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20066,待核,"不错,自从尼克龙和死亡百人团被消灭以来,精神错乱的能量被安全控制了,但是他们已经吸收的部分已经转移到了昆都因,所以我们需要直接攻击他。你能帮助我们吗?",辛苦了。消灭暗黑巫师和狂武士后，疯狂的气息没有扩散。但他们带走的疯狂的气息有一部分被昆顿吸收了，我们需要给昆顿造成直接性的打击。要帮忙吗？ （350~400级）,"不错,自从尼克龙和死亡百人团被消灭以来,精神错乱的能量被安全控制了,但是他们已经吸收的部分已经转移到了昆都因,所以我们需要直接攻击他。你能帮助我们吗?",MuEx/Data/Local/QuestWords.bmd #2442,跨版任务数值与触发条件待核,215,152
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20065,修改,"根据我们的调查,尼克龙和死亡百人会吸收精神错乱的能量,而封存的石头则在休养。请除掉30个尼克龙和20个死亡百人,防止精神错乱的能量扩散。你完成这项工作后,我会准备奖励。 (党可能)",调查后发现，暗黑巫师和狂武士在形成封印石的安息时，吸收疯狂的气息。消灭卡利玛神庙6地区的封印石周围徘徊的暗黑巫师30只和狂武士20只，防止疯狂的气息扩充吧，我会给你奖励的。（可组队）,调查后发现，暗黑巫师和狂武士在形成封印石的安息时，吸收疯狂的气息。消灭卡利玛神庙6地区的封印石周围徘徊的暗黑巫师30只和狂武士20只，防止疯狂的气息扩充吧，我会给你奖励的。（可组队）,MuEx/Data/Local/QuestWords.bmd #2441,,263,177
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20066,修改,"不错,自从尼克龙和死亡百人团被消灭以来,精神错乱的能量被安全控制了,但是他们已经吸收的部分已经转移到了昆都因,所以我们需要直接攻击他。你能帮助我们吗?",辛苦了。消灭暗黑巫师和狂武士后，疯狂的气息没有扩散。但他们带走的疯狂的气息有一部分被昆顿吸收了，我们需要给昆顿造成直接性的打击。要帮忙吗？ （350~400级）,辛苦了。消灭暗黑巫师和狂武士后，疯狂的气息没有扩散。但他们带走的疯狂的气息有一部分被昆顿吸收了，我们需要给昆顿造成直接性的打击。要帮忙吗？ （350~400级）,MuEx/Data/Local/QuestWords.bmd #2442,,224,152
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20067,修改,"昆登,他是个硬目标",昆顿.。强大的目标啊。,昆顿.。强大的目标啊。,MuEx/Data/Local/QuestWords.bmd #2443,,31,21
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20068,修改,"好吧,我马上照顾他。",好，马上进行。（接受）,好，马上进行。（接受）,MuEx/Data/Local/QuestWords.bmd #2444,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20069,修改,我还没准备好请等一下,还没准备好。 （拒绝）,还没准备好。 （拒绝）,MuEx/Data/Local/QuestWords.bmd #2445,,31,21
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20070,修改,"等你准备好了,我会给你一个完整的简报,愿上帝的恩典与你同在...",准备好了我跟你说明详细内容。愿神的庇护与你同在……（任务取消。）,准备好了我跟你说明详细内容。愿神的庇护与你同在……（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2446,,96,64
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20071,修改,"除掉Kundun和10名Schrikers,他们位于Kalima 6最深处的守卫士兵,然后回来给我赏金。 (党的可能)",卡利玛神庙6地区的最里面的昆顿和他的亲卫队暗黑傀儡10名消灭后，我会给你奖励的。（可组队）,卡利玛神庙6地区的最里面的昆顿和他的亲卫队暗黑傀儡10名消灭后，我会给你奖励的。（可组队）,MuEx/Data/Local/QuestWords.bmd #2447,,129,87
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20072,待核,"默昌特·齐罗的请求;地区:每个城镇都有。;任务:与通用货物商船Zyro谈话;奖励:随机、绿框;注:通用货物Merchant Zyro绕过仙踪林、埃尔韦兰、勇者大陆和德维亚斯,出售物品。",商人杰罗的委托。委托地区：在各个村庄开商店委托内容：杂货商杰罗的确认委托奖励：随机奖励，绿色宝箱 备注：'杂货商杰罗'在仙踪林，幻术园，勇者大陆，冰风谷等村庄移动出售物品。,"默昌特·齐罗的请求;地区:每个城镇都有。;任务:与通用货物商船Zyro谈话;奖励:随机、绿框;注:通用货物Merchant Zyro绕过仙踪林、埃尔韦兰、勇者大陆和德维亚斯,出售物品。",MuEx/Data/Local/QuestWords.bmd #2448,分段符数量不同,223,169
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20072,修改,"默昌特·齐罗的请求;地区:每个城镇都有。;任务:与通用货物商船Zyro谈话;奖励:随机、绿框;注:通用货物Merchant Zyro绕过仙踪林、埃尔韦兰、勇者大陆和德维亚斯,出售物品。",商人杰罗的委托。委托地区：在各个村庄开商店委托内容：杂货商杰罗的确认委托奖励：随机奖励，绿色宝箱 备注：'杂货商杰罗'在仙踪林，幻术园，勇者大陆，冰风谷等村庄移动出售物品。,商人杰罗的委托。委托地区：在各个村庄开商店委托内容：杂货商杰罗的确认委托奖励：随机奖励，绿色宝箱 备注：'杂货商杰罗'在仙踪林，幻术园，勇者大陆，冰风谷等村庄移动出售物品。,MuEx/Data/Local/QuestWords.bmd #2448,,252,169
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20073,修改,"你终于来了,任务是给我一些战争用品的装备,没有比战争用品的运送更有利可图的生意,这不像过去好的日子,而是足够稳定的收入,特别是坦塔洛斯的""装甲""和""烧杀者俱乐部""都是昂贵的。 (350 - 400列弗)",这次委托内容是收集军需品的装备，买卖中，利益最大的还是提供军需品。至少保证稳定的收入。其中破坏骑士的盔甲和幽灵屠杀者的棍棒是最贵的。（350~400级）,这次委托内容是收集军需品的装备，买卖中，利益最大的还是提供军需品。至少保证稳定的收入。其中破坏骑士的盔甲和幽灵屠杀者的棍棒是最贵的。（350~400级）,MuEx/Data/Local/QuestWords.bmd #2449,,214,145
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20074,修改,两者都很简单...,……两个都不是很难,……两个都不是很难,MuEx/Data/Local/QuestWords.bmd #2450,,27,18
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20075,修改,所以我需要那两个东西。 (接受),好的。（接受）,好的。（接受）,MuEx/Data/Local/QuestWords.bmd #2451,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20076,修改,我不太想这样做。 (Refuse),不了。（拒绝）,不了。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2452,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20077,修改,"最好抓住机会,而不是后悔。如果你改变主意,晚点再来。 (探索已经取消。 )",机会不是每次都来的。但你改变想法的话，我随时会给你机会的。（任务取消。）,机会不是每次都来的。但你改变想法的话，我随时会给你机会的。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2453,,108,72
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20078,待核,先拿坦塔洛斯的盔甲给我好吗?,首先收集破坏骑士的盔甲吧，在死亡沙漠2地区出没的破坏骑士收集破坏骑士的盔甲20个，我会给你奖励的。,先拿坦塔洛斯的盔甲给我好吗?,MuEx/Data/Local/QuestWords.bmd #2454,跨版任务数值与触发条件待核,40,95
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20079,待核,"做得好,现在请给我带 烧伤杀手俱乐部在Vulcanus。",辛苦了。在囚禁之岛出没的幽灵屠杀者收集棍棒吧.（350~400级）,"做得好,现在请给我带 烧伤杀手俱乐部在Vulcanus。",MuEx/Data/Local/QuestWords.bmd #2455,跨版任务数值与触发条件待核,64,58
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20078,修改,先拿坦塔洛斯的盔甲给我好吗?,首先收集破坏骑士的盔甲吧，在死亡沙漠2地区出没的破坏骑士收集破坏骑士的盔甲20个，我会给你奖励的。,首先收集破坏骑士的盔甲吧，在死亡沙漠2地区出没的破坏骑士收集破坏骑士的盔甲20个，我会给你奖励的。,MuEx/Data/Local/QuestWords.bmd #2454,,141,95
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20079,修改,"做得好,现在请给我带 烧伤杀手俱乐部在Vulcanus。",辛苦了。在囚禁之岛出没的幽灵屠杀者收集棍棒吧.（350~400级）,辛苦了。在囚禁之岛出没的幽灵屠杀者收集棍棒吧.（350~400级）,MuEx/Data/Local/QuestWords.bmd #2455,,83,58
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20080,修改,师曰此小儿.,很容易的.,很容易的.,MuEx/Data/Local/QuestWords.bmd #2456,,13,9
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20081,修改,我马上去Vulcanus (接受),马上前往囚禁之岛。（接受）,马上前往囚禁之岛。（接受）,MuEx/Data/Local/QuestWords.bmd #2457,,39,26
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20082,修改,给我一些时间准备。,让我准备一下。（拒绝）,让我准备一下。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2458,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20083,修改,"最好抓住机会,而不是后悔。如果你改变主意,晚点再来。 (探索已经取消。 )",机会不是每次都来的。但你改变想法的话，我随时会给你机会的。（任务取消。）,机会不是每次都来的。但你改变想法的话，我随时会给你机会的。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2459,,108,72
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20084,修改,请记住烧杀者中的英雄不会丢掉物品 带着烧杀者俱乐部的10个回到我身边,在囚禁之岛出没的幽灵屠杀者收集幽灵屠杀者的棍棒10个。但幽灵屠杀者中，英雄怪物不掉落任务道具。任务完成后我会给你奖励的。,在囚禁之岛出没的幽灵屠杀者收集幽灵屠杀者的棍棒10个。但幽灵屠杀者中，英雄怪物不掉落任务道具。任务完成后我会给你奖励的。,MuEx/Data/Local/QuestWords.bmd #2460,,176,118
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20085,待核,"大臣们的要求;地点:杜普里安-勇者大陆将军、巴纳尔特-仙踪林将军;任务: 与 Gens 管理器交谈;奖励:随机、紫色盒;注意:如果您还没有加入Gens,请选择一个,现在加入来继续 。",去找属于自己家族管家的委托。委托地区：多普瑞恩-勇者大陆，巴内尔特-仙踪林委托内容：去找属于自己家族管家的确认委托奖励：随机奖励，紫色宝箱 备注：没有家族的话，现在也不晚。,"大臣们的要求;地点:杜普里安-勇者大陆将军、巴纳尔特-仙踪林将军;任务: 与 Gens 管理器交谈;奖励:随机、紫色盒;注意:如果您还没有加入Gens,请选择一个,现在加入来继续 。",MuEx/Data/Local/QuestWords.bmd #2461,分段符数量不同,225,169
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20085,修改,"大臣们的要求;地点:杜普里安-勇者大陆将军、巴纳尔特-仙踪林将军;任务: 与 Gens 管理器交谈;奖励:随机、紫色盒;注意:如果您还没有加入Gens,请选择一个,现在加入来继续 。",去找属于自己家族管家的委托。委托地区：多普瑞恩-勇者大陆，巴内尔特-仙踪林委托内容：去找属于自己家族管家的确认委托奖励：随机奖励，紫色宝箱 备注：没有家族的话，现在也不晚。,去找属于自己家族管家的委托。委托地区：多普瑞恩-勇者大陆，巴内尔特-仙踪林委托内容：去找属于自己家族管家的确认委托奖励：随机奖励，紫色宝箱 备注：没有家族的话，现在也不晚。,MuEx/Data/Local/QuestWords.bmd #2461,,252,169
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20086,修改,"你怎么样,我代表我们部族的主人,感谢你响应部族的号召,我个人讨厌让游民雇佣兵做这个工作,所以我请求派一个部族的人来,我希望这不会冒犯你。 (第350-400页)",过得好吗？感谢回应家族的呼叫。我的委托不想交给新手佣兵，所以想让我们家族的成员来进行。别介意。（350~400级）,过得好吗？感谢回应家族的呼叫。我的委托不想交给新手佣兵，所以想让我们家族的成员来进行。别介意。（350~400级）,MuEx/Data/Local/QuestWords.bmd #2462,,157,107
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20087,修改,...有些事似乎发生了...,……好像有很麻烦的事情,……好像有很麻烦的事情,MuEx/Data/Local/QuestWords.bmd #2463,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20088,修改,"一点也不,为氏族工作是自然的。 (接受)",好的。（接受）,好的。（接受）,MuEx/Data/Local/QuestWords.bmd #2464,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20089,修改,"你很清楚,我不想谈这个",现在没时间。（拒绝）,现在没时间。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2465,,30,20
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20090,修改,"我不是故意要折磨你,但随着部族的强大,你也是。如果你改变主意,请回来。 (这次探险已经取消了。 )",不是有意想给你添麻烦。不过家族的力量就是自己的力量。改变想法再来找我。（任务取消。） ,不是有意想给你添麻烦。不过家族的力量就是自己的力量。改变想法再来找我。（任务取消。） ,MuEx/Data/Local/QuestWords.bmd #2466,,127,85
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20091,待核,"谢谢,最近有事情妨碍家族的生意, 特别是瓦卡纳斯最糟糕的事情,我们做了一些调查,我们的人被刺客杀死了。请去瓦卡纳斯,消灭20个血腥的屠夫和10个邪恶的血腥屠夫。",谢谢。最近在囚禁之岛的事情进展不顺利。调查后发现，因为英雄的怪物袭击，家族所属士兵正在死去。前往囚禁之岛，除掉'英雄'的幽灵斗士1只和'英雄'幽灵角斗士1只。,"谢谢,最近有事情妨碍家族的生意, 特别是瓦卡纳斯最糟糕的事情,我们做了一些调查,我们的人被刺客杀死了。请去瓦卡纳斯,消灭20个血腥的屠夫和10个邪恶的血腥屠夫。",MuEx/Data/Local/QuestWords.bmd #2467,跨版任务数值与触发条件待核,220,152
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20092,待核,"愿你的荣耀,好工作,控制这些英雄怪物的一定是敌人部族,我们需要立即攻击他们以报仇,你愿意接受这个工作吗?",愿荣耀与你同在.。辛苦了。操纵怪物的肯定是敌对家族，我们要马上报仇。接受任务吗？（350~400级）,"愿你的荣耀,好工作,控制这些英雄怪物的一定是敌人部族,我们需要立即攻击他们以报仇,你愿意接受这个工作吗?",MuEx/Data/Local/QuestWords.bmd #2468,跨版任务数值与触发条件待核,146,92
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20091,修改,"谢谢,最近有事情妨碍家族的生意, 特别是瓦卡纳斯最糟糕的事情,我们做了一些调查,我们的人被刺客杀死了。请去瓦卡纳斯,消灭20个血腥的屠夫和10个邪恶的血腥屠夫。",谢谢。最近在囚禁之岛的事情进展不顺利。调查后发现，因为英雄的怪物袭击，家族所属士兵正在死去。前往囚禁之岛，除掉'英雄'的幽灵斗士1只和'英雄'幽灵角斗士1只。,谢谢。最近在囚禁之岛的事情进展不顺利。调查后发现，因为英雄的怪物袭击，家族所属士兵正在死去。前往囚禁之岛，除掉'英雄'的幽灵斗士1只和'英雄'幽灵角斗士1只。,MuEx/Data/Local/QuestWords.bmd #2467,,225,152
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20092,修改,"愿你的荣耀,好工作,控制这些英雄怪物的一定是敌人部族,我们需要立即攻击他们以报仇,你愿意接受这个工作吗?",愿荣耀与你同在.。辛苦了。操纵怪物的肯定是敌对家族，我们要马上报仇。接受任务吗？（350~400级）,愿荣耀与你同在.。辛苦了。操纵怪物的肯定是敌对家族，我们要马上报仇。接受任务吗？（350~400级）,MuEx/Data/Local/QuestWords.bmd #2468,,134,92
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20093,修改,"..嗯,对于家族... ...",……为了家族的事情,……为了家族的事情,MuEx/Data/Local/QuestWords.bmd #2469,,27,18
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20094,修改,"好吧,我接受这个。 (接受)",知道了。好的。（接受）,知道了。好的。（接受）,MuEx/Data/Local/QuestWords.bmd #2470,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20095,修改,给我一些时间准备。,让我准备一下。（拒绝）,让我准备一下。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2471,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20096,修改,"随着氏族势力的加强,你也是。如果你改变主意,请回来。 (探索已被取消。 )",家族的力量就是自己的力量。改变想法再来找我。（任务取消。）,家族的力量就是自己的力量。改变想法再来找我。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2472,,87,58
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20097,修改,"斩杀敌族的兵力是最佳的复仇手段,给他们教训,消灭5个潜入瓦肯努斯的敌族,杀死瓦肯努斯的敌族成员,回到我这里获得奖励(只能在瓦肯努斯进行).",报仇的最好方法是减少敌对家族的人员。除掉潜入到囚禁之岛的敌对家族的人员5名吧。完成后我会给你奖励的。（只可以在囚禁之岛进行）,报仇的最好方法是减少敌对家族的人员。除掉潜入到囚禁之岛的敌对家族的人员5名吧。完成后我会给你奖励的。（只可以在囚禁之岛进行）,MuEx/Data/Local/QuestWords.bmd #2473,,184,123
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20098,待核,雇佣军荷兰盾的请求;地点:德维亚斯雇佣军盾;任务: 与Mercenary Guard 经理 Tercia 交谈;奖励:随机、红盒、紫盒;注:盾的长者是真正的老化石. .,佣兵公会内部的委托。委托地区：冰风谷 佣兵公会委托内容：去找佣兵管理员特蕾西亚确认委托内容。委托奖励：随机奖励，红色宝箱，紫色宝箱 备注：公会的元老太固执了。,雇佣军荷兰盾的请求;地点:德维亚斯雇佣军盾;任务: 与Mercenary Guard 经理 Tercia 交谈;奖励:随机、红盒、紫盒;注:盾的长者是真正的老化石. .,MuEx/Data/Local/QuestWords.bmd #2474,分段符数量不同,180,156
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20099,待核,"盖昂,他其实是第一个雇佣兵首领的誓死兄弟,但我们的长辈想除掉他,因为他是叛国偶像,我不明白他们的担心,因为他永远不能离开瓦尔卡。",要帮忙吗？是因为我们公会委托？初代佣兵公会大师的结拜兄弟帝国司令凯文是超越者，但因为叛逆而出名的，所以元老想让帝国司令凯文消失。但无法理解元老们那么关注无法摆脱巴尔卡的他。（350~400级）,"盖昂,他其实是第一个雇佣兵首领的誓死兄弟,但我们的长辈想除掉他,因为他是叛国偶像,我不明白他们的担心,因为他永远不能离开瓦尔卡。",MuEx/Data/Local/QuestWords.bmd #2475,跨版任务数值与触发条件待核,182,185
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20098,修改,雇佣军荷兰盾的请求;地点:德维亚斯雇佣军盾;任务: 与Mercenary Guard 经理 Tercia 交谈;奖励:随机、红盒、紫盒;注:盾的长者是真正的老化石. .,佣兵公会内部的委托。委托地区：冰风谷 佣兵公会委托内容：去找佣兵管理员特蕾西亚确认委托内容。委托奖励：随机奖励，红色宝箱，紫色宝箱 备注：公会的元老太固执了。,佣兵公会内部的委托。委托地区：冰风谷 佣兵公会委托内容：去找佣兵管理员特蕾西亚确认委托内容。委托奖励：随机奖励，红色宝箱，紫色宝箱 备注：公会的元老太固执了。,MuEx/Data/Local/QuestWords.bmd #2474,,233,156
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20099,修改,"盖昂,他其实是第一个雇佣兵首领的誓死兄弟,但我们的长辈想除掉他,因为他是叛国偶像,我不明白他们的担心,因为他永远不能离开瓦尔卡。",要帮忙吗？是因为我们公会委托？初代佣兵公会大师的结拜兄弟帝国司令凯文是超越者，但因为叛逆而出名的，所以元老想让帝国司令凯文消失。但无法理解元老们那么关注无法摆脱巴尔卡的他。（350~400级）,要帮忙吗？是因为我们公会委托？初代佣兵公会大师的结拜兄弟帝国司令凯文是超越者，但因为叛逆而出名的，所以元老想让帝国司令凯文消失。但无法理解元老们那么关注无法摆脱巴尔卡的他。（350~400级）,MuEx/Data/Local/QuestWords.bmd #2475,,274,185
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20100,修改,...这故事背后是什么?,……有什么秘密吗？,……有什么秘密吗？,MuEx/Data/Local/QuestWords.bmd #2476,,27,18
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20101,修改,-我想听更多话,我想了解详细内容。（接受）,我想了解详细内容。（接受）,MuEx/Data/Local/QuestWords.bmd #2477,,39,26
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20102,修改,我不知道这个故事能帮我什么忙。 (参考),不了。（拒绝）,不了。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2478,,21,14
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20103,修改,"你也许不想多了解他,但任务仍然是任务。如果你回来,我会告诉你更多。 (任务已经取消。 )",虽然没有帮助，但因为是公会任务，下次来跟你详细说明吧。（任务取消。）,虽然没有帮助，但因为是公会任务，下次来跟你详细说明吧。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2479,,102,68
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20104,待核,"杜拉尔,首任盾牌主帅是一位传奇人物,带领我们取得了对昆敦军队的伟大胜利,自盖翁叛乱和消灭五大部族的命令以来,他只好与世界隔绝,新组建的雇佣兵吉拉尔断绝了与盖翁的任何关系,但五大部族仍然希望雇佣兵吉拉尔德摆脱盖翁.",与凯文同为初代公会大师的'多列'是面对昆顿军团立了大功的司令官。但因为凯文的的叛乱和5大家族的封杀令，隐遁了一段时间。现在创建佣兵公会后，彻底与凯文断绝了关系。但五大家族将除掉凯文的事情留给了佣兵公会。,"杜拉尔,首任盾牌主帅是一位传奇人物,带领我们取得了对昆敦军队的伟大胜利,自盖翁叛乱和消灭五大部族的命令以来,他只好与世界隔绝,新组建的雇佣兵吉拉尔断绝了与盖翁的任何关系,但五大部族仍然希望雇佣兵吉拉尔德摆脱盖翁.",MuEx/Data/Local/QuestWords.bmd #2480,跨版任务数值与触发条件待核,304,199
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20104,修改,"杜拉尔,首任盾牌主帅是一位传奇人物,带领我们取得了对昆敦军队的伟大胜利,自盖翁叛乱和消灭五大部族的命令以来,他只好与世界隔绝,新组建的雇佣兵吉拉尔断绝了与盖翁的任何关系,但五大部族仍然希望雇佣兵吉拉尔德摆脱盖翁.",与凯文同为初代公会大师的'多列'是面对昆顿军团立了大功的司令官。但因为凯文的的叛乱和5大家族的封杀令，隐遁了一段时间。现在创建佣兵公会后，彻底与凯文断绝了关系。但五大家族将除掉凯文的事情留给了佣兵公会。,与凯文同为初代公会大师的'多列'是面对昆顿军团立了大功的司令官。但因为凯文的的叛乱和5大家族的封杀令，隐遁了一段时间。现在创建佣兵公会后，彻底与凯文断绝了关系。但五大家族将除掉凯文的事情留给了佣兵公会。,MuEx/Data/Local/QuestWords.bmd #2480,,297,199
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20105,修改,事情就是这样的,……原来如此.,……原来如此.,MuEx/Data/Local/QuestWords.bmd #2481,,19,13
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20106,修改,"攻打躲在瓦尔卡的盖昂并不容易,你最好先消灭雷蒙德和厄尔坎恩,削弱他的力量,没有这两人盖昂就不会有不可战胜的优势,去瓦尔卡,杀了雷蒙德和厄尔坎恩,回来我那里从盾那里得到奖赏.",想打败巴尔卡的帝国司令凯文不是很容易的。首先为了减弱帝国司令凯文的实力，先除掉帝国副司令和帝国指挥官。没有他们俩的话，更容易除掉帝国司令凯文。前往巴尔卡除掉帝国副司令和帝国指挥官后，会提供公会准备的奖励的。,想打败巴尔卡的帝国司令凯文不是很容易的。首先为了减弱帝国司令凯文的实力，先除掉帝国副司令和帝国指挥官。没有他们俩的话，更容易除掉帝国司令凯文。前往巴尔卡除掉帝国副司令和帝国指挥官后，会提供公会准备的奖励的。,MuEx/Data/Local/QuestWords.bmd #2482,,309,206
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20107,待核,"欢迎回来,现在你要做的就是消灭瓦卡的盖昂,准备好了吗?",现在去巴尔卡除掉帝国司令凯文就可以了。现在出发吗？（350~400级）,"欢迎回来,现在你要做的就是消灭瓦卡的盖昂,准备好了吗?",MuEx/Data/Local/QuestWords.bmd #2483,跨版任务数值与触发条件待核,75,63
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20107,修改,"欢迎回来,现在你要做的就是消灭瓦卡的盖昂,准备好了吗?",现在去巴尔卡除掉帝国司令凯文就可以了。现在出发吗？（350~400级）,现在去巴尔卡除掉帝国司令凯文就可以了。现在出发吗？（350~400级）,MuEx/Data/Local/QuestWords.bmd #2483,,91,63
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20108,修改,......,……,……,MuEx/Data/Local/QuestWords.bmd #2484,,6,4
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20109,修改,好了我准备好了,马上去。（接受）,马上去。（接受）,MuEx/Data/Local/QuestWords.bmd #2485,,24,16
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20110,修改,给我一些时间准备。,让我准备一下。（拒绝）,让我准备一下。（拒绝）,MuEx/Data/Local/QuestWords.bmd #2486,,33,22
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20111,修改,"等你准备好了再回来,我给你一个完整的简报。 (这次的征程已经被取消了。)",准备好之后，我会告诉你详细的任务内容的。（任务取消。）,准备好之后，我会告诉你详细的任务内容的。（任务取消。）,MuEx/Data/Local/QuestWords.bmd #2487,,81,54
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20112,待核,"去瓦尔卡,除掉杰林德顾问和盖恩·哈林,等你完成任务,再回来找我,我给你盾的奖励,还有,你完成这项任务时,不用一号列车申请完成证书,也可以得到退款.",前往巴尔卡除掉辅佐官 杰林特和帝国司令凯文。任务�0�7完成后，我会提供公会准备的奖励的。任务完成后，没有1级完成委托书也马上给你奖励的。,"去瓦尔卡,除掉杰林德顾问和盖恩·哈林,等你完成任务,再回来找我,我给你盾的奖励,还有,你完成这项任务时,不用一号列车申请完成证书,也可以得到退款.",MuEx/Data/Local/QuestWords.bmd #2488,参考编码无效,200,132
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20113,待核,今天的请求你同意了吗?,今天的委托都完成了吗？提交1级委托书吗？,今天的请求你同意了吗?,MuEx/Data/Local/QuestWords.bmd #2489,跨版任务数值与触发条件待核,31,39
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20113,修改,今天的请求你同意了吗?,今天的委托都完成了吗？提交1级委托书吗？,今天的委托都完成了吗？提交1级委托书吗？,MuEx/Data/Local/QuestWords.bmd #2489,,58,39
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20114,修改,......,….,….,MuEx/Data/Local/QuestWords.bmd #2490,,4,3
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20115,相同,在这里。,在这里。,在这里。,MuEx/Data/Local/QuestWords.bmd #2491,,12,8
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20116,修改,今天的要求已经解决了明天同一时间回来我会给你新的要求谢谢,今天的委托已结束。明天再更新任务。辛苦了。,今天的委托已结束。明天再更新任务。辛苦了。,MuEx/Data/Local/QuestWords.bmd #2492,,63,42
@@ -9452,7 +9452,7 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd,20120,修改,......,….,….,MuEx/Dat
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20121,修改,给,在这里。,在这里。,MuEx/Data/Local/QuestWords.bmd #2497,,12,8
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20122,修改,等你的级别要求得到满足我会通知你的谢谢,只要有符合您的任务，我会马上告诉您的。辛苦了。,只要有符合您的任务，我会马上告诉您的。辛苦了。,MuEx/Data/Local/QuestWords.bmd #2498,,69,46
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20801,修改,雇佣兵盾牌办事处在德维亚斯成立请找到盾牌办事处经理泰尔西亚,佣兵公会事务所在冰风谷新创立了。去找公会事务所管理员'特蕾西亚'吧。,佣兵公会事务所在冰风谷新创立了。去找公会事务所管理员'特蕾西亚'吧。,MuEx/Data/Local/QuestWords.bmd #2567,,98,66
-Cliente/Data/Local/Eng/QuestWords_eng.bmd,20802,待核,"你可以注册到雇佣兵盾,作为100万金币的自由雇佣兵. Tercia每天给予注册的免费雇佣兵一个任务.",佣兵公会的自由佣兵注册费为'100万金币'。给'特蕾西亚''100万金币'后，将获得佣兵资格。获得自由佣兵资格时，每天可以接受1个任务。,"你可以注册到雇佣兵盾,作为100万金币的自由雇佣兵. Tercia每天给予注册的免费雇佣兵一个任务.",MuEx/Data/Local/QuestWords.bmd #2568,跨版任务数值与触发条件待核,124,123
+Cliente/Data/Local/Eng/QuestWords_eng.bmd,20802,修改,"你可以注册到雇佣兵盾,作为100万金币的自由雇佣兵. Tercia每天给予注册的免费雇佣兵一个任务.",佣兵公会的自由佣兵注册费为'100万金币'。给'特蕾西亚''100万金币'后，将获得佣兵资格。获得自由佣兵资格时，每天可以接受1个任务。,佣兵公会的自由佣兵注册费为'100万金币'。给'特蕾西亚''100万金币'后，将获得佣兵资格。获得自由佣兵资格时，每天可以接受1个任务。,MuEx/Data/Local/QuestWords.bmd #2568,,178,123
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20803,修改,"找到荷兰盾的办公室经理Tercia 并支付50万日元作为押金 接收Lv. 1 请求函,其中载有对当天的追求.",去找公会事务所 管理员'特蕾西亚'支付押金50万金币后，可接受提示每日任务的'1级委托书'。,去找公会事务所 管理员'特蕾西亚'支付押金50万金币后，可接受提示每日任务的'1级委托书'。,MuEx/Data/Local/QuestWords.bmd #2569,,122,84
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20804,修改,"找到卡利马6号水下寺的贝纳女祭司,并检查请求信息.",卡利玛神庙6地区的水中神殿 信女 '贝娜'确认任务吧。（为了从信女贝娜领取任务，先打开下面的任务栏后，选择确认。）,卡利玛神庙6地区的水中神殿 信女 '贝娜'确认任务吧。（为了从信女贝娜领取任务，先打开下面的任务栏后，选择确认。）,MuEx/Data/Local/QuestWords.bmd #2570,,161,109
 Cliente/Data/Local/Eng/QuestWords_eng.bmd,20805,修改,和水底寺的贝娜神父谈谈 查查她向雇佣兵行乞求的细节,去找水中神殿的信女 '贝娜'，确认佣兵公会详细的委托内容。,去找水中神殿的信女 '贝娜'，确认佣兵公会详细的委托内容。,MuEx/Data/Local/QuestWords.bmd #2571,,81,55
@@ -9628,7 +9628,7 @@ MuServer/Data/Message.txt,148,待核,恶魔广场结束了。,,恶魔广场结�
 MuServer/Data/Message.txt,149,待核,你的等级不足，无法进入恶魔广场。,,你的等级不足，无法进入恶魔广场。,,无同键参考,48,0
 MuServer/Data/Message.txt,160,待核,目标玩家不在线,,目标玩家不在线,,无同键参考,21,0
 MuServer/Data/Message.txt,161,待核,你现在不能决斗,,你现在不能决斗,,无同键参考,21,0
-MuServer/Data/Message.txt,162,待核,目标玩家自动拒绝了您的决斗请求,,目标玩家自动拒绝了您的决斗请求,,无同键参考,45,0
+MuServer/Data/Message.txt,162,修改,目标玩家自动拒绝了您的决斗请求,决斗邀请被拒绝了.,决斗邀请被拒绝了.,MuOnline/Data/lang/Message.txt L313 ID 1187,,25,17
 MuServer/Data/Message.txt,163,待核,你曾经要求或被要求决斗,,你曾经要求或被要求决斗,,无同键参考,33,0
 MuServer/Data/Message.txt,164,待核,目标玩家已经要求或被要求进行决斗,,目标玩家已经要求或被要求进行决斗,,无同键参考,48,0
 MuServer/Data/Message.txt,165,相同,盟战中不能邀请决斗.,盟战中不能邀请决斗.,盟战中不能邀请决斗.,MuOnline/Data/lang/Message.txt L314 ID 1188,,28,19
@@ -9773,7 +9773,7 @@ MuServer/Data/Message.txt,402,相同,神狼雕像的保护膜生成.,神狼雕�
 MuServer/Data/Message.txt,403,待核,连接需要260级以上,,连接需要260级以上,,无同键参考,24,0
 MuServer/Data/Message.txt,416,修改,休战阶段。,攻城战结束.,攻城战结束.,MuOnline/Data/lang/Message.txt L426 ID 1620,,16,11
 MuServer/Data/Message.txt,417,修改,是攻城报名期间。,攻城战报名时间.,攻城战报名时间.,MuOnline/Data/lang/Message.txt L420 ID 1614,,22,15
-MuServer/Data/Message.txt,418,待核,累积标识时间。,,累积标识时间。,,无同键参考,21,0
+MuServer/Data/Message.txt,418,修改,累积标识时间。,"要报名参加攻城战的战盟,请累积收集的城主标识.","要报名参加攻城战的战盟,请累积收集的城主标识.",MuOnline/Data/lang/Message.txt L421 ID 1615,,65,44
 MuServer/Data/Message.txt,419,修改,等待确定攻方时间。,现在是确定参与攻城战的战盟阶段.,现在是确定参与攻城战的战盟阶段.,MuOnline/Data/lang/Message.txt L422 ID 1616,,46,31
 MuServer/Data/Message.txt,420,修改,确定攻城方时间。,已确定参加攻城战的战盟.,已确定参加攻城战的战盟.,MuOnline/Data/lang/Message.txt L423 ID 1617,,34,23
 MuServer/Data/Message.txt,421,修改,攻城战准备阶段。,攻城战准备阶段.参加攻城战的战盟请做好充分的准备.,攻城战准备阶段.参加攻城战的战盟请做好充分的准备.,MuOnline/Data/lang/Message.txt L424 ID 1618,,71,48
@@ -9930,8 +9930,8 @@ MuServer/Data/Effect.txt,59,待核,Physi Damage Immunity,攻击力减少,Physi D
 MuServer/Data/Effect.txt,60,待核,Magic Damage Immunity,魔力减少,Magic Damage Immunity,MuOnline/Data/Item/BuffEffect.txt L73,跨版本状态效果类型待核,21,8
 MuServer/Data/Effect.txt,61,修改,Stern,束缚,束缚,MuOnline/Data/Item/BuffEffect.txt L74,,6,4
 MuServer/Data/Effect.txt,62,修改,Magic Defense,魔法防御,魔法防御,MuOnline/Data/Item/BuffEffect.txt L75,,12,8
-MuServer/Data/Effect.txt,63,待核,Monster Physi Damage Immunity,怪物魔法攻击抵抗效果,Monster Physi Damage Immunity,MuOnline/Data/Item/BuffEffect.txt L76,跨版本状态效果类型待核,29,20
-MuServer/Data/Effect.txt,64,待核,Monster Magic Damage Immunity,怪物物理攻击抵抗效果,Monster Magic Damage Immunity,MuOnline/Data/Item/BuffEffect.txt L77,跨版本状态效果类型待核,29,20
+MuServer/Data/Effect.txt,63,修改,Monster Physi Damage Immunity,怪物物理攻击抵抗效果,怪物物理攻击抵抗效果,MuOnline/Data/Item/BuffEffect.txt L77,,30,20
+MuServer/Data/Effect.txt,64,修改,Monster Magic Damage Immunity,怪物魔法攻击抵抗效果,怪物魔法攻击抵抗效果,MuOnline/Data/Item/BuffEffect.txt L76,,30,20
 MuServer/Data/Effect.txt,65,修改,Order of Restraint,束缚咒语,束缚咒语,MuOnline/Data/Item/BuffEffect.txt L78,,12,8
 MuServer/Data/Effect.txt,66,修改,Crywolf State 8,狼魂要塞神座保护状态,狼魂要塞神座保护状态,MuOnline/Data/Item/BuffEffect.txt L79,,30,20
 MuServer/Data/Effect.txt,67,修改,Crywolf State 9,狼魂要塞神座保护状态,狼魂要塞神座保护状态,MuOnline/Data/Item/BuffEffect.txt L80,,30,20
@@ -9978,53 +9978,53 @@ MuServer/Data/Effect.txt,114,修改,Max SD Boost Aura,最大SD提升 光环,最�
 MuServer/Data/Effect.txt,121,修改,Scroll of Healing,恢复卷轴,恢复卷轴,MuOnline/Data/Item/BuffEffect.txt L131,,12,8
 MuServer/Data/Effect.txt,122,修改,Hawk Figurine,神鹰雕像,神鹰雕像,MuOnline/Data/Item/BuffEffect.txt L133,,12,8
 MuServer/Data/Effect.txt,123,修改,Goat Figurine,山羊雕像,山羊雕像,MuOnline/Data/Item/BuffEffect.txt L134,,12,8
-MuServer/Data/Effect.txt,124,待核,Oak Charm,兽人符文,Oak Charm,MuOnline/Data/Item/BuffEffect.txt L135,跨版本状态效果类型待核,9,8
-MuServer/Data/Effect.txt,125,待核,Maple Charm,枫叶符文,Maple Charm,MuOnline/Data/Item/BuffEffect.txt L136,跨版本状态效果类型待核,11,8
-MuServer/Data/Effect.txt,126,待核,Golden Oak Charm,黄金兽人符文,Golden Oak Charm,MuOnline/Data/Item/BuffEffect.txt L137,跨版本状态效果类型待核,16,12
-MuServer/Data/Effect.txt,127,待核,Golden Maple Charm,黄金枫叶符文,Golden Maple Charm,MuOnline/Data/Item/BuffEffect.txt L138,跨版本状态效果类型待核,18,12
+MuServer/Data/Effect.txt,124,修改,Oak Charm,兽人符文,兽人符文,MuOnline/Data/Item/BuffEffect.txt L135,,12,8
+MuServer/Data/Effect.txt,125,修改,Maple Charm,枫叶符文,枫叶符文,MuOnline/Data/Item/BuffEffect.txt L136,,12,8
+MuServer/Data/Effect.txt,126,修改,Golden Oak Charm,黄金兽人符文,黄金兽人符文,MuOnline/Data/Item/BuffEffect.txt L137,,18,12
+MuServer/Data/Effect.txt,127,修改,Golden Maple Charm,黄金枫叶符文,黄金枫叶符文,MuOnline/Data/Item/BuffEffect.txt L138,,18,12
 MuServer/Data/Effect.txt,128,修改,Worn Horseshoe,破旧铁蹄,破旧铁蹄,MuOnline/Data/Item/BuffEffect.txt L139,,12,8
 MuServer/Data/Effect.txt,129,修改,Greater Ignore Defense Rate,无视目标防御,无视目标防御,MuOnline/Data/Item/BuffEffect.txt L140,,18,12
 MuServer/Data/Effect.txt,130,修改,Fitness,提高体力值,提高体力值,MuOnline/Data/Item/BuffEffect.txt L141,,15,10
 MuServer/Data/Effect.txt,131,修改,Greater Defense Success Rate,提高防御成功率,提高防御成功率,MuOnline/Data/Item/BuffEffect.txt L142,,21,14
 MuServer/Data/Effect.txt,134,修改,Iron Defense,钢铁防御,钢铁防御,MuOnline/Data/Item/BuffEffect.txt L147,,12,8
-MuServer/Data/Effect.txt,135,待核,Greater Life Enhanced,情绪高涨,Greater Life Enhanced,MuOnline/Data/Item/BuffEffect.txt L148,跨版本状态效果类型待核,21,8
-MuServer/Data/Effect.txt,136,待核,Greater Life Mastered,情绪高涨,Greater Life Mastered,MuOnline/Data/Item/BuffEffect.txt L149,跨版本状态效果类型待核,21,8
-MuServer/Data/Effect.txt,137,待核,Death Stab Enhanced,出血,Death Stab Enhanced,MuOnline/Data/Item/BuffEffect.txt L150,跨版本状态效果类型待核,19,4
-MuServer/Data/Effect.txt,138,待核,Magic Circle Improved,魔力增强,Magic Circle Improved,MuOnline/Data/Item/BuffEffect.txt L151,跨版本状态效果类型待核,21,8
-MuServer/Data/Effect.txt,139,待核,Magic Circle Enhanced,魔力增强,Magic Circle Enhanced,MuOnline/Data/Item/BuffEffect.txt L152,跨版本状态效果类型待核,21,8
-MuServer/Data/Effect.txt,140,待核,Mana Shield Mastered,灵魂之盾,Mana Shield Mastered,MuOnline/Data/Item/BuffEffect.txt L153,跨版本状态效果类型待核,20,8
-MuServer/Data/Effect.txt,141,待核,Frozen Stab Mastered,破坏一击,Frozen Stab Mastered,MuOnline/Data/Item/BuffEffect.txt L154,跨版本状态效果类型待核,20,8
-MuServer/Data/Effect.txt,142,待核,Bless,祝福,Bless,MuOnline/Data/Item/BuffEffect.txt L155,跨版本状态效果类型待核,5,4
-MuServer/Data/Effect.txt,143,待核,Infinity Arrrow Improved,无限之箭,Infinity Arrrow Improved,MuOnline/Data/Item/BuffEffect.txt L156,跨版本状态效果类型待核,24,8
-MuServer/Data/Effect.txt,144,待核,Blind Improved,失明,Blind Improved,MuOnline/Data/Item/BuffEffect.txt L157,跨版本状态效果类型待核,14,4
-MuServer/Data/Effect.txt,145,待核,Drain Life Enhanced,吸血,Drain Life Enhanced,MuOnline/Data/Item/BuffEffect.txt L158,跨版本状态效果类型待核,19,4
-MuServer/Data/Effect.txt,146,待核,Ice Storm Enhanced,冻结,Ice Storm Enhanced,MuOnline/Data/Item/BuffEffect.txt L159,跨版本状态效果类型待核,18,4
-MuServer/Data/Effect.txt,147,待核,Earth Prison,大地束缚,Earth Prison,MuOnline/Data/Item/BuffEffect.txt L160,跨版本状态效果类型待核,12,8
-MuServer/Data/Effect.txt,148,待核,Greater Critical D. Mastered,提高致命一击伤害,Greater Critical D. Mastered,MuOnline/Data/Item/BuffEffect.txt L161,跨版本状态效果类型待核,28,16
-MuServer/Data/Effect.txt,149,待核,Greater Critical D. Extended,提高致命一击伤害,Greater Critical D. Extended,MuOnline/Data/Item/BuffEffect.txt L162,跨版本状态效果类型待核,28,16
+MuServer/Data/Effect.txt,135,修改,Greater Life Enhanced,情绪高涨,情绪高涨,MuOnline/Data/Item/BuffEffect.txt L148,,12,8
+MuServer/Data/Effect.txt,136,修改,Greater Life Mastered,情绪高涨,情绪高涨,MuOnline/Data/Item/BuffEffect.txt L149,,12,8
+MuServer/Data/Effect.txt,137,修改,Death Stab Enhanced,出血,出血,MuOnline/Data/Item/BuffEffect.txt L150,,6,4
+MuServer/Data/Effect.txt,138,修改,Magic Circle Improved,魔力增强,魔力增强,MuOnline/Data/Item/BuffEffect.txt L151,,12,8
+MuServer/Data/Effect.txt,139,修改,Magic Circle Enhanced,魔力增强,魔力增强,MuOnline/Data/Item/BuffEffect.txt L152,,12,8
+MuServer/Data/Effect.txt,140,修改,Mana Shield Mastered,灵魂之盾,灵魂之盾,MuOnline/Data/Item/BuffEffect.txt L153,,12,8
+MuServer/Data/Effect.txt,141,修改,Frozen Stab Mastered,破坏一击,破坏一击,MuOnline/Data/Item/BuffEffect.txt L154,,12,8
+MuServer/Data/Effect.txt,142,修改,Bless,祝福,祝福,MuOnline/Data/Item/BuffEffect.txt L155,,6,4
+MuServer/Data/Effect.txt,143,修改,Infinity Arrrow Improved,无限之箭,无限之箭,MuOnline/Data/Item/BuffEffect.txt L156,,12,8
+MuServer/Data/Effect.txt,144,修改,Blind Improved,失明,失明,MuOnline/Data/Item/BuffEffect.txt L157,,6,4
+MuServer/Data/Effect.txt,145,修改,Drain Life Enhanced,吸血,吸血,MuOnline/Data/Item/BuffEffect.txt L158,,6,4
+MuServer/Data/Effect.txt,146,修改,Ice Storm Enhanced,冻结,冻结,MuOnline/Data/Item/BuffEffect.txt L159,,6,4
+MuServer/Data/Effect.txt,147,修改,Earth Prison,大地束缚,大地束缚,MuOnline/Data/Item/BuffEffect.txt L160,,12,8
+MuServer/Data/Effect.txt,148,修改,Greater Critical D. Mastered,提高致命一击伤害,提高致命一击伤害,MuOnline/Data/Item/BuffEffect.txt L161,,24,16
+MuServer/Data/Effect.txt,149,修改,Greater Critical D. Extended,提高致命一击伤害,提高致命一击伤害,MuOnline/Data/Item/BuffEffect.txt L162,,24,16
 MuServer/Data/Effect.txt,150,待核,Sword Power Improved,狂暴,Sword Power Improved,MuOnline/Data/Item/BuffEffect.txt L163,跨版本状态效果类型待核,20,4
 MuServer/Data/Effect.txt,151,待核,Sword Power Enhanced,狂暴,Sword Power Enhanced,MuOnline/Data/Item/BuffEffect.txt L164,跨版本状态效果类型待核,20,4
 MuServer/Data/Effect.txt,152,待核,Sword Power Mastered,狂暴,Sword Power Mastered,MuOnline/Data/Item/BuffEffect.txt L165,跨版本状态效果类型待核,20,4
-MuServer/Data/Effect.txt,153,待核,Greater D. S. Rate Improved,提高防御成功率,Greater D. S. Rate Improved,MuOnline/Data/Item/BuffEffect.txt L166,跨版本状态效果类型待核,27,14
-MuServer/Data/Effect.txt,154,待核,Greater D. S. Rate Enhanced,提高防御成功率,Greater D. S. Rate Enhanced,MuOnline/Data/Item/BuffEffect.txt L167,跨版本状态效果类型待核,27,14
-MuServer/Data/Effect.txt,155,待核,Fitness Improved,提高体力,Fitness Improved,MuOnline/Data/Item/BuffEffect.txt L168,跨版本状态效果类型待核,16,8
-MuServer/Data/Effect.txt,157,待核,Dragon Lore Enhanced,火焰,Dragon Lore Enhanced,MuOnline/Data/Item/BuffEffect.txt L171,跨版本状态效果类型待核,20,4
-MuServer/Data/Effect.txt,158,待核,Chain Driver Enhanced,寒气,Chain Driver Enhanced,MuOnline/Data/Item/BuffEffect.txt L172,跨版本状态效果类型待核,21,4
-MuServer/Data/Effect.txt,159,待核,Poison Arrow,猛毒,Poison Arrow,MuOnline/Data/Item/BuffEffect.txt L173,跨版本状态效果类型待核,12,4
-MuServer/Data/Effect.txt,160,待核,Poison Arrow Improved,猛毒,Poison Arrow Improved,MuOnline/Data/Item/BuffEffect.txt L174,跨版本状态效果类型待核,21,4
+MuServer/Data/Effect.txt,153,修改,Greater D. S. Rate Improved,提高防御成功率,提高防御成功率,MuOnline/Data/Item/BuffEffect.txt L166,,21,14
+MuServer/Data/Effect.txt,154,修改,Greater D. S. Rate Enhanced,提高防御成功率,提高防御成功率,MuOnline/Data/Item/BuffEffect.txt L167,,21,14
+MuServer/Data/Effect.txt,155,修改,Fitness Improved,提高体力,提高体力,MuOnline/Data/Item/BuffEffect.txt L168,,12,8
+MuServer/Data/Effect.txt,157,修改,Dragon Lore Enhanced,火焰,火焰,MuOnline/Data/Item/BuffEffect.txt L171,,6,4
+MuServer/Data/Effect.txt,158,修改,Chain Driver Enhanced,寒气,寒气,MuOnline/Data/Item/BuffEffect.txt L172,,6,4
+MuServer/Data/Effect.txt,159,修改,Poison Arrow,猛毒,猛毒,MuOnline/Data/Item/BuffEffect.txt L173,,6,4
+MuServer/Data/Effect.txt,160,修改,Poison Arrow Improved,猛毒,猛毒,MuOnline/Data/Item/BuffEffect.txt L174,,6,4
 MuServer/Data/Effect.txt,161,待核,Bless Improved,,Bless Improved,,无同键参考,14,0
-MuServer/Data/Effect.txt,162,待核,Lesser Damage Improved,虚弱阵,Lesser Damage Improved,MuOnline/Data/Item/BuffEffect.txt L176,跨版本状态效果类型待核,22,6
-MuServer/Data/Effect.txt,163,待核,Lesser Defense Improved,破御阵,Lesser Defense Improved,MuOnline/Data/Item/BuffEffect.txt L177,跨版本状态效果类型待核,23,6
-MuServer/Data/Effect.txt,164,待核,Fire Slash Enhanced,鲜血攻击,Fire Slash Enhanced,MuOnline/Data/Item/BuffEffect.txt L178,跨版本状态效果类型待核,19,8
-MuServer/Data/Effect.txt,165,待核,Iron Defense Improved,钢铁防御,Iron Defense Improved,MuOnline/Data/Item/BuffEffect.txt L179,跨版本状态效果类型待核,21,8
-MuServer/Data/Effect.txt,166,待核,Blood Howling,鲜血咆哮,Blood Howling,MuOnline/Data/Item/BuffEffect.txt L180,跨版本状态效果类型待核,13,8
-MuServer/Data/Effect.txt,167,待核,Blood Howling Improved,鲜血咆哮,Blood Howling Improved,MuOnline/Data/Item/BuffEffect.txt L181,跨版本状态效果类型待核,22,8
-MuServer/Data/Effect.txt,174,待核,Pentagram Jewel Half SD,火焰,Pentagram Jewel Half SD,MuOnline/Data/Item/BuffEffect.txt L190,跨版本状态效果类型待核,23,4
-MuServer/Data/Effect.txt,175,待核,Pentagram Jewel Half MP,寒气,Pentagram Jewel Half MP,MuOnline/Data/Item/BuffEffect.txt L191,跨版本状态效果类型待核,23,4
-MuServer/Data/Effect.txt,176,待核,Pentagram Jewel Half Speed,台风,Pentagram Jewel Half Speed,MuOnline/Data/Item/BuffEffect.txt L192,跨版本状态效果类型待核,26,4
-MuServer/Data/Effect.txt,177,待核,Pentagram Jewel Half HP,约束,Pentagram Jewel Half HP,MuOnline/Data/Item/BuffEffect.txt L193,跨版本状态效果类型待核,23,4
-MuServer/Data/Effect.txt,178,待核,Pentagram Jewel Stun,黑暗,Pentagram Jewel Stun,MuOnline/Data/Item/BuffEffect.txt L194,跨版本状态效果类型待核,20,4
-MuServer/Data/Effect.txt,186,待核,Pentagram Jewel Slow,混乱,Pentagram Jewel Slow,MuOnline/Data/Item/BuffEffect.txt L204,跨版本状态效果类型待核,20,4
+MuServer/Data/Effect.txt,162,修改,Lesser Damage Improved,虚弱阵,虚弱阵,MuOnline/Data/Item/BuffEffect.txt L176,,9,6
+MuServer/Data/Effect.txt,163,修改,Lesser Defense Improved,破御阵,破御阵,MuOnline/Data/Item/BuffEffect.txt L177,,9,6
+MuServer/Data/Effect.txt,164,修改,Fire Slash Enhanced,鲜血攻击,鲜血攻击,MuOnline/Data/Item/BuffEffect.txt L178,,12,8
+MuServer/Data/Effect.txt,165,修改,Iron Defense Improved,钢铁防御,钢铁防御,MuOnline/Data/Item/BuffEffect.txt L179,,12,8
+MuServer/Data/Effect.txt,166,修改,Blood Howling,鲜血咆哮,鲜血咆哮,MuOnline/Data/Item/BuffEffect.txt L180,,12,8
+MuServer/Data/Effect.txt,167,修改,Blood Howling Improved,鲜血咆哮,鲜血咆哮,MuOnline/Data/Item/BuffEffect.txt L181,,12,8
+MuServer/Data/Effect.txt,174,修改,Pentagram Jewel Half SD,火焰,火焰,MuOnline/Data/Item/BuffEffect.txt L190,,6,4
+MuServer/Data/Effect.txt,175,修改,Pentagram Jewel Half MP,寒气,寒气,MuOnline/Data/Item/BuffEffect.txt L191,,6,4
+MuServer/Data/Effect.txt,176,修改,Pentagram Jewel Half Speed,台风,台风,MuOnline/Data/Item/BuffEffect.txt L192,,6,4
+MuServer/Data/Effect.txt,177,修改,Pentagram Jewel Half HP,约束,约束,MuOnline/Data/Item/BuffEffect.txt L193,,6,4
+MuServer/Data/Effect.txt,178,修改,Pentagram Jewel Stun,黑暗,黑暗,MuOnline/Data/Item/BuffEffect.txt L194,,6,4
+MuServer/Data/Effect.txt,186,修改,Pentagram Jewel Slow,混乱,混乱,MuOnline/Data/Item/BuffEffect.txt L204,,6,4
 MuServer/Data/Effect.txt,190,待核,Talisman of Ascension 1,,Talisman of Ascension 1,,无同键参考,23,0
 MuServer/Data/Effect.txt,191,待核,Talisman of Ascension 2,,Talisman of Ascension 2,,无同键参考,23,0
 MuServer/Data/Effect.txt,192,待核,Talisman of Ascension 3,,Talisman of Ascension 3,,无同键参考,23,0

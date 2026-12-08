@@ -1,251 +1,251 @@
-﻿脚本,行,实际语言表,键,当前文本,MuOnline参考,结论
-MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,32,AUTO_POST_MESSAGES,1,[系统] 自动喊话已关闭。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,33,AUTO_POST_MESSAGES,2,[系统] 你已经在使用命令 %s,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,34,AUTO_POST_MESSAGES,3,[系统] 使用自动喊话需要等级高于 %d,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,35,AUTO_POST_MESSAGES,4,[系统] 使用自动喊话需要 %d 金币,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,36,AUTO_POST_MESSAGES,5,[系统] 只有会员可以使用此命令！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,37,AUTO_POST_MESSAGES,6,[系统] 使用自动喊话需要 %d 次重置,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,38,AUTO_POST_MESSAGES,7,[系统] 使用自动喊话需要 %d 次大师重置,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,46,CHANGE_CLASS_MESSAGES,1,[系统] 请先关闭其他窗口。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,47,CHANGE_CLASS_MESSAGES,2,[系统] 等级需要高于 %d。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,48,CHANGE_CLASS_MESSAGES,3,[系统] 需要 %d 金币。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,49,CHANGE_CLASS_MESSAGES,4,[系统] 只有会员可以使用此命令！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,50,CHANGE_CLASS_MESSAGES,5,[系统] 需要 %d 次重置。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,51,CHANGE_CLASS_MESSAGES,6,[系统] 需要 %d 次大师重置。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,52,CHANGE_CLASS_MESSAGES,7,[系统] 请先卸下装备！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,53,CHANGE_CLASS_MESSAGES,8,你需要先卸下已装备的物品，才能使用此命令。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,54,CHANGE_CLASS_MESSAGES,9,[系统] 你已经是魔法师,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,55,CHANGE_CLASS_MESSAGES,10,[系统] 你已转职为 [ 魔法师 ]！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,56,CHANGE_CLASS_MESSAGES,11,[系统] 你已经是剑士,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,57,CHANGE_CLASS_MESSAGES,12,[系统] 你已转职为 [ 骑士 ]！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,58,CHANGE_CLASS_MESSAGES,13,[系统] 你已经是弓箭手,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,59,CHANGE_CLASS_MESSAGES,14,[系统] 你已转职为 [ 弓箭手 ]！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,60,CHANGE_CLASS_MESSAGES,15,[系统] 你已经是魔剑士,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,61,CHANGE_CLASS_MESSAGES,16,[系统] 你已转职为 [ 魔剑士 ]！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,62,CHANGE_CLASS_MESSAGES,17,[系统] 你已经是圣导师,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,63,CHANGE_CLASS_MESSAGES,18,[系统] 你已转职为 [ 圣导师 ]！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,64,CHANGE_CLASS_MESSAGES,19,[系统] 你已经是召唤师,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,65,CHANGE_CLASS_MESSAGES,20,[系统] 你已转职为 [ 召唤师 ]！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,32,CHANGE_NICK_MESSAGE,1,使用此命令需要等级高于 %d,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,33,CHANGE_NICK_MESSAGE,2,使用此命令需要 %d 金币,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,34,CHANGE_NICK_MESSAGE,3,此命令仅限会员使用,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,35,CHANGE_NICK_MESSAGE,4,使用此命令需要 %d 次重置,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,36,CHANGE_NICK_MESSAGE,5,使用此命令需要 %d 次大师重置,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,37,CHANGE_NICK_MESSAGE,6,请输入有效的角色名,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,38,CHANGE_NICK_MESSAGE,7,修改角色名至少需要 %d 个字符,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,39,CHANGE_NICK_MESSAGE,8,角色名包含不允许的字符！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,40,CHANGE_NICK_MESSAGE,9,你要更换的角色名已经存在！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,41,CHANGE_NICK_MESSAGE,10,角色名修改成功，正在重新登录角色,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,42,CHANGE_NICK_MESSAGE,11,修改角色名时出现问题！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,43,CHANGE_NICK_MESSAGE,12,更换角色名前请先退出战盟！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,44,CHANGE_NICK_MESSAGE,13,你在交易市场还有在售物品！请先取回再更换角色名。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,38,CUSTOM_MOVE_MESSAGES,1,你没有权限使用此命令。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,39,CUSTOM_MOVE_MESSAGES,2,你的等级（%d）不能使用此传送（%s ~ %s）。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,40,CUSTOM_MOVE_MESSAGES,3,此传送需要会员或账号等级 %d 以上。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,41,CUSTOM_MOVE_MESSAGES,4,PK 等级 6 及以上的玩家不能使用此传送。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,42,CUSTOM_MOVE_MESSAGES,5,自定义传送已关闭。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,43,CUSTOM_MOVE_MESSAGES,6,已传送到 %s（%d，%d）,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,44,CUSTOM_MOVE_MESSAGES,8,命令无效或尚未配置。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,31,EVO_MESSAGE,1,[系统] 请先关闭其他窗口。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,32,EVO_MESSAGE,2,[系统] 等级需要高于 %d。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,33,EVO_MESSAGE,3,[系统] 需要 %d 金币。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,34,EVO_MESSAGE,4,[系统] 只有会员可以使用此命令！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,35,EVO_MESSAGE,5,[系统] 需要 %d 次重置。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,36,EVO_MESSAGE,6,[系统] 需要 %d 次大师重置。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,37,EVO_MESSAGE,7,[系统] 你已经完成转生！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,38,EVO_MESSAGE,8,祝贺您晋级.,MuOnline/Data/lang/Message.txt L752 ID 3470,存在逐字相同参考
-MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,20,SETPK_MESSAGES,1,你没有权限使用此命令。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,21,SETPK_MESSAGES,2,正确用法：/setpk 角色名 pk,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,22,SETPK_MESSAGES,3,找不到该玩家。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,23,SETPK_MESSAGES,4,已成功修改 %s 的 PK（PK：%d）。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,24,SETPK_MESSAGES,5,管理员已将你的 PK 等级改为 %d。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,73,PT_TRACE_MESSAGES,1,你不是队伍队长。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,74,PT_TRACE_MESSAGES,2,你的会员等级不足，不能使用此命令。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,75,PT_TRACE_MESSAGES,3,正在召集队伍成员。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,76,PT_TRACE_MESSAGES,4,正在把你传送到队长身边。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,77,PT_TRACE_MESSAGES,5,你不在任何队伍中。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,78,PT_TRACE_MESSAGES,6,你是队伍队长。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,79,PT_TRACE_MESSAGES,7,你不能前往该地图。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,80,PT_TRACE_MESSAGES,8,不能把队员召集到该地图。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,68,TRANSFER_COIN_MESSAGES,1,[系统] 正在把 %d - %s 发送给 %s。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,69,TRANSFER_COIN_MESSAGES,2,[系统] 正在把 %d - %s 发送给 %s，手续费：%d - %s。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,70,TRANSFER_COIN_MESSAGES,3,[系统] 输入 %s 确认，或输入 %s 取消。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,71,TRANSFER_COIN_MESSAGES,4,[系统] 错误：角色 %s 不在线。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,72,TRANSFER_COIN_MESSAGES,5,[系统] 找不到收款人资料。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,73,TRANSFER_COIN_MESSAGES,6,[系统] 角色 %s 已收到你发送的 %d %s。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,74,TRANSFER_COIN_MESSAGES,7,[系统] 已从你的账户扣除 %s - %d……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,75,TRANSFER_COIN_MESSAGES,8,[系统] 已扣除转账手续费 %s - %d……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,76,TRANSFER_COIN_MESSAGES,9,[系统] 你收到了 %d %s，来自 %s。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,77,TRANSFER_COIN_MESSAGES,10,[系统] 正在重新登录角色……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,78,TRANSFER_COIN_MESSAGES,11,[系统] 最低转账数量为 %d。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,79,TRANSFER_COIN_MESSAGES,12,[系统] 货币无效或未启用。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,80,TRANSFER_COIN_MESSAGES,13,[系统] 余额不足，无法转账。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,81,TRANSFER_COIN_MESSAGES,14,[系统] 余额不足，无法支付手续费。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,82,TRANSFER_COIN_MESSAGES,15,[系统] 转账已取消。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,83,TRANSFER_COIN_MESSAGES,16,[系统] 因断线，转账已取消。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,84,TRANSFER_COIN_MESSAGES,17,[系统] 你还有一笔未完成的转账。请先确认或取消，再发起新的转账。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,85,TRANSFER_COIN_MESSAGES,18,[系统] 只有会员可以使用此命令。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,41,VKSETSTATS_COMMAND_MESSAGES,1,[系统] 你没有权限使用此命令。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,42,VKSETSTATS_COMMAND_MESSAGES,2,[系统] 此命令未开启。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,43,VKSETSTATS_COMMAND_MESSAGES,3,[系统] 请输入玩家名字,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,44,VKSETSTATS_COMMAND_MESSAGES,4,[系统] 玩家 %s 离线或不存在。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,45,VKSETSTATS_COMMAND_MESSAGES,5,[系统] 请输入有效的数值！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,46,VKSETSTATS_COMMAND_MESSAGES,6,[系统] 你的力量已更新。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,47,VKSETSTATS_COMMAND_MESSAGES,7,[系统] 你的敏捷已更新。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,48,VKSETSTATS_COMMAND_MESSAGES,8,[系统] 你的体力已更新。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,49,VKSETSTATS_COMMAND_MESSAGES,9,[系统] 你的智力已更新。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,50,VKSETSTATS_COMMAND_MESSAGES,10,[系统] 你的统率已更新。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,51,VKSETSTATS_COMMAND_MESSAGES,11,[系统] 该角色不是圣导师。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,52,VKSETSTATS_COMMAND_MESSAGES,12,[系统] 你的全部属性已更新。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,53,VKSETSTATS_COMMAND_MESSAGES,13,[系统] 请输入有效的属性。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,54,VKSETSTATS_COMMAND_MESSAGES,14,[系统] 已成功更新 %s 属性。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,36,CUSTOM_RANKING_TEXTS,1,排行,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,37,CUSTOM_RANKING_TEXTS,2,名次,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,38,CUSTOM_RANKING_TEXTS,3,角色,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,39,CUSTOM_RANKING_TEXTS,4,等级,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,40,CUSTOM_RANKING_TEXTS,5,职业,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,41,CUSTOM_RANKING_TEXTS,6,在线,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,42,CUSTOM_RANKING_TEXTS,7,分数,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,43,CUSTOM_RANKING_TEXTS,8,系统未开启,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,45,JewelBank_Messages,1,%s余额不足。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,46,JewelBank_Messages,2,背包空间不足。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,24,ABRIREVENTO_MESSAGES,1,你没有权限开启活动。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,25,ABRIREVENTO_MESSAGES,2,已经有活动开启！剩余时间：%d 秒。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,26,ABRIREVENTO_MESSAGES,3,%s 开启了活动！输入 /participar 参加。将在 %d 秒后关闭。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,27,ABRIREVENTO_MESSAGES,4,活动已关闭！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,28,ABRIREVENTO_MESSAGES,5,你已被传送到管理员身边，PK 已清除。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,29,ABRIREVENTO_MESSAGES,6,你已经参加过这次活动。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,30,ABRIREVENTO_MESSAGES,7,当前没有开启的活动。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,31,ABRIREVENTO_MESSAGES,8,/participar - 活动将在 %d 秒后关闭,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,32,ABRIREVENTO_MESSAGES,9,活动已由管理员结束。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,33,ABRIREVENTO_MESSAGES,10,/participar - 活动已关闭！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,34,ABRIREVENTO_MESSAGES,11,玩家 %s 已加入活动！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,25,ESCESC_MESSAGES,1,[捉迷藏] 已有活动进行中！剩余时间：%d 分钟。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,26,ESCESC_MESSAGES,2,[捉迷藏] %s 开启了捉迷藏！找到管理员并交易即可获胜！剩余时间：%d 分钟。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,27,ESCESC_MESSAGES,3,[捉迷藏] 管理员已藏好！找到管理员并交易！剩余时间：%d 分钟。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,28,ESCESC_MESSAGES,4,[捉迷藏] 恭喜！%s 找到了管理员并获胜！坐标：X:%d Y:%d,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,29,ESCESC_MESSAGES,5,你找到了管理员！交易已接受，你获胜了！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,30,ESCESC_MESSAGES,6,[捉迷藏] 活动已取消！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,31,ESCESC_MESSAGES,7,捉迷藏已经结束，或当前没有进行。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,32,ESCESC_MESSAGES,8,[捉迷藏] 时间到！没有人找到管理员。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,38,EVENTVELOZ_MESSAGES,1,[极速活动] 活动仍在进行！到 %s 的 %s 寻找（X:%d Y:%d）,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,39,EVENTVELOZ_MESSAGES,2,[极速活动] 活动结束，没有获胜者。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,40,EVENTVELOZ_MESSAGES,3,[极速活动] 恭喜！%s 是最快找到宝藏的人！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,41,EVENTVELOZ_MESSAGES,4,你找到了极速活动！正在传送到管理员身边……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,42,EVENTVELOZ_MESSAGES,5,[极速活动] 当前已有极速活动在进行！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,43,EVENTVELOZ_MESSAGES,6,[极速活动] 已由管理员手动开启。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,44,EVENTVELOZ_MESSAGES,7,[极速活动] 极速活动将在 %d 分钟后开始！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,45,EVENTVELOZ_MESSAGES,8,极速活动已经结束，或当前没有进行。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,46,EVENTVELOZ_MESSAGES,9,[极速活动] 时间到！没有人找到宝藏。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,47,EVENTVELOZ_MESSAGES,10,[极速活动] 获胜者 %s 已被传送到管理员身边。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,48,EVENTVELOZ_MESSAGES,11,[极速活动] 极速活动已由管理员结束。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,74,MININGSTONE_MESSAGES,1,[挖矿] 活动已在 %s 开始！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,75,MININGSTONE_MESSAGES,2,[挖矿] 活动结束了！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,76,MININGSTONE_MESSAGES,3,[挖矿] %s 正在挖一块矿石！（%s - X:%d Y:%d）,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,77,MININGSTONE_MESSAGES,4,[挖矿] 玩家 %s 成功挖到了矿石！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,78,MININGSTONE_MESSAGES,5,你正在尝试挖矿……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,79,MININGSTONE_MESSAGES,6,你成功挖到了矿石！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,80,MININGSTONE_MESSAGES,7,这块矿石已经被挖过了。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,81,MININGSTONE_MESSAGES,8,挖矿已取消！你死亡了。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,82,MININGSTONE_MESSAGES,9,挖矿已中断！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,83,MININGSTONE_MESSAGES,10,挖矿已取消！你离矿石太远了。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,84,MININGSTONE_MESSAGES,11,[挖矿] 挖矿活动将在 %d 分钟后开始！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,85,MININGSTONE_MESSAGES,12,[挖矿] 挖矿活动将在 1 分钟后开始！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,86,MININGSTONE_MESSAGES,13,[挖矿] 挖矿活动开始了！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,87,MININGSTONE_MESSAGES,14,[挖矿] 当前已有挖矿活动在进行！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,88,MININGSTONE_MESSAGES,15,[挖矿] 还剩 %d / %d 块矿石！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,68,CATCH_MESSAGE,1,传送 %s 已关闭！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,69,CATCH_MESSAGE,2,传送 %s 将在 %d 秒后关闭,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,70,CATCH_MESSAGE,3,[系统] %s 离开了游戏。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,71,CATCH_MESSAGE,4,[系统] %s 离开了抓人活动。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,72,CATCH_MESSAGE,5,[系统] %s 因携带不允许的物品离开了抓人活动！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,73,CATCH_MESSAGE,6,[系统] 你携带了本活动不允许的物品。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,74,CATCH_MESSAGE,7,抓人活动开始了！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,75,CATCH_MESSAGE,8,快跑！！！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,76,CATCH_MESSAGE,9,抓人活动将在 %d 秒后开始,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,77,CATCH_MESSAGE,10,[系统] 已经有抓人活动在进行！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,78,CATCH_MESSAGE,11,[系统] 用法 %s <时间>,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,79,CATCH_MESSAGE,12,[系统] %s 开启了 %s,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,80,CATCH_MESSAGE,13,抓人活动结果：,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,81,CATCH_MESSAGE,14,第一名：%s,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,82,CATCH_MESSAGE,15,第二名：%s,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,83,CATCH_MESSAGE,16,第三名：%s,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,84,CATCH_MESSAGE,17,抓人活动结束！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,85,CATCH_MESSAGE,18,[系统] 当前没有开启的 %s！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,86,CATCH_MESSAGE,19,[系统] 等级需要高于 %d。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,87,CATCH_MESSAGE,20,[系统] 只有会员可以使用此命令！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,88,CATCH_MESSAGE,21,[系统] 需要 %d 次重置。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,89,CATCH_MESSAGE,22,[系统] 需要 %d 次大师重置。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,90,CATCH_MESSAGE,23,[系统] 请先卸下装备！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,91,CATCH_MESSAGE,24,只允许靴子、戒指和项链。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,92,CATCH_MESSAGE,25,[系统] 你将在几秒后被传送……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,93,CATCH_MESSAGE,26,不要重新登录，也不要移动，否则会被淘汰,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,94,CATCH_MESSAGE,27,[系统] 你不在活动区域，已被传送！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,95,CATCH_MESSAGE,28,[系统] 你被 %s 抓住了,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,96,CATCH_MESSAGE,29,[系统] 你抓住了 %s,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,97,CATCH_MESSAGE,30,%s 被 %s 抓住,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,98,CATCH_MESSAGE,31,（第三名）,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,99,CATCH_MESSAGE,32,%s 被 %s 抓住,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,100,CATCH_MESSAGE,33,（第二名）,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,101,CATCH_MESSAGE,34,%s 被 %s 抓住,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,102,CATCH_MESSAGE,35,%s 获胜！！！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,49,RoletaRussa_Messages,1,==== 俄罗斯轮盘 ====,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,50,RoletaRussa_Messages,2,参加命令：%s,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,51,RoletaRussa_Messages,3,玩家 [%d] %s 已加入！（%d/%d）,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,52,RoletaRussa_Messages,4,报名结束！共有 %d 名玩家参加。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,53,RoletaRussa_Messages,5,玩家人数不足。活动取消。（最少 %d 人）,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,54,RoletaRussa_Messages,6,玩家 [%d] %s 被选中了！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,55,RoletaRussa_Messages,7,正在把子弹装进弹巢……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,56,RoletaRussa_Messages,8,正在转动弹巢……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,57,RoletaRussa_Messages,9,正在扣下扳机……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,58,RoletaRussa_Messages,10,砰！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,59,RoletaRussa_Messages,11,玩家 [%d] %s 毫发无伤！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,60,RoletaRussa_Messages,12,玩家 [%d] %s 死亡！淘汰！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,61,RoletaRussa_Messages,13,恭喜！%s 是俄罗斯轮盘冠军！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,62,RoletaRussa_Messages,14,俄罗斯轮盘已开启！报名时间 %d 秒。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,63,RoletaRussa_Messages,15,入场剩余时间：%d 秒……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,64,RoletaRussa_Messages,16,你已经在参加了！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,65,RoletaRussa_Messages,17,活动已经开始，或报名已关闭。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,66,RoletaRussa_Messages,18,欢迎来到俄罗斯轮盘！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,36,SOBRE_MESSAGES,1,传送 %s 已关闭！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,37,SOBRE_MESSAGES,2,传送 %s 将在 %d 秒后关闭,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,38,SOBRE_MESSAGES,3,[系统] 用法 %s 时间,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,39,SOBRE_MESSAGES,4,[系统] %s 开启了 %s,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,40,SOBRE_MESSAGES,5,[系统] 当前没有开启的 %s！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,41,SOBRE_MESSAGES,6,[系统] 等级需要高于 %d。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,42,SOBRE_MESSAGES,7,[系统] 只有会员可以使用此命令！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,43,SOBRE_MESSAGES,8,[系统] 需要 %d 次重置。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,44,SOBRE_MESSAGES,9,[系统] 需要 %d 次大师重置。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,45,SOBRE_MESSAGES,10,[系统] 你将在几秒后被传送……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,46,SOBRE_MESSAGES,11,不要重新登录，也不要移动，否则会被淘汰,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,115,WarTeam_Messages,1,[团队战] 报名开始了！去亚特兰蒂斯找 NPC。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,116,WarTeam_Messages,2,[团队战] 报名结束，正在分队,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,117,WarTeam_Messages,3,[团队战] %s 击杀了一名敌人！+%d 分，队伍 %s。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,118,WarTeam_Messages,4,[团队战] 活动开始了！祝你好运！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,119,WarTeam_Messages,5,[团队战] 队伍 %s 以 %d 分赢得活动！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,120,WarTeam_Messages,6,报名成功！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,121,WarTeam_Messages,7,团队战结束！获胜者：队伍 %s。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,122,WarTeam_Messages,8,你已经报名，不能退出活动。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,123,WarTeam_Messages,9,没有达到最少人数（%d/%d）。活动取消。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,124,WarTeam_Messages,10,你已经有一个角色报名了这次活动。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,125,WarTeam_Messages,11,这个账号已经有角色报名。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,126,WarTeam_Messages,12,活动已达到人数上限。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,127,WarTeam_Messages,13,你没有参加这次活动。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,128,WarTeam_Messages,14,[团队战] 已经有团队战在进行！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,129,WarTeam_Messages,15,你不能攻击队友！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,130,WarTeam_Messages,16,你的基地已被占领。请先夺回自己的基地，再攻击敌方基地。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,131,WarTeam_Messages,17,你的基地是安全的。你应该去攻击敌方基地。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,132,WarTeam_Messages,18,这座基地已经属于你的队伍。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,133,WarTeam_Messages,19,[团队战] %s 分已加给队伍 %s，因为占据了敌方基地。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,134,WarTeam_Messages,20,[团队战] 队伍 %s 正在占领基地 %s……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,135,WarTeam_Messages,21,占领基地已取消！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,136,WarTeam_Messages,22,[团队战] 队伍 %s 成功占领了基地 %s！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,137,WarTeam_Messages,23,你的基地被队伍 %s 占领了！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,138,WarTeam_Messages,24,你已经在占领一座基地！,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,139,WarTeam_Messages,25,你离基地太远，占领中断。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,140,WarTeam_Messages,26,你死亡了，占领已取消。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,141,WarTeam_Messages,27,夺回完成！基地 %s 回到了队伍 %s。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,142,WarTeam_Messages,28,活动结束，占领已中断。,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,143,WarTeam_Messages,29,[团队战] 基地 %s 正在夺回……,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,144,WarTeam_Messages,30,[团队战] 蓝队 %d 人 / 红队 %d 人,,无确定的同一指令/触发条件和参数配对
-MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,145,WarTeam_Messages,31,团队战期间不能使用 /pk 命令！,,无确定的同一指令/触发条件和参数配对
+﻿脚本,行,实际语言表,键,当前文本,MuOnline参考,结论,已查显式消费点
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,32,AUTO_POST_MESSAGES,1,[系统] 自动喊话已关闭。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/AutoPost.lua:19
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,33,AUTO_POST_MESSAGES,2,[系统] 你已经在使用命令 %s,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/AutoPost.lua:27
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,34,AUTO_POST_MESSAGES,3,[系统] 使用自动喊话需要等级高于 %d,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/AutoPost.lua:33
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,35,AUTO_POST_MESSAGES,4,[系统] 使用自动喊话需要 %d 金币,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/AutoPost.lua:41
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,36,AUTO_POST_MESSAGES,5,[系统] 只有会员可以使用此命令！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/AutoPost.lua:47
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,37,AUTO_POST_MESSAGES,6,[系统] 使用自动喊话需要 %d 次重置,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/AutoPost.lua:53
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,38,AUTO_POST_MESSAGES,7,[系统] 使用自动喊话需要 %d 次大师重置,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/AutoPost.lua:59
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,46,CHANGE_CLASS_MESSAGES,1,[系统] 请先关闭其他窗口。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:13
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,47,CHANGE_CLASS_MESSAGES,2,[系统] 等级需要高于 %d。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:18
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,48,CHANGE_CLASS_MESSAGES,3,[系统] 需要 %d 金币。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:24
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,49,CHANGE_CLASS_MESSAGES,4,[系统] 只有会员可以使用此命令！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:29
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,50,CHANGE_CLASS_MESSAGES,5,[系统] 需要 %d 次重置。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:34
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,51,CHANGE_CLASS_MESSAGES,6,[系统] 需要 %d 次大师重置。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:39
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,52,CHANGE_CLASS_MESSAGES,7,[系统] 请先卸下装备！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:46
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,53,CHANGE_CLASS_MESSAGES,8,你需要先卸下已装备的物品，才能使用此命令。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:47
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,54,CHANGE_CLASS_MESSAGES,9,[系统] 你已经是魔法师,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:58
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,55,CHANGE_CLASS_MESSAGES,10,[系统] 你已转职为 [ 魔法师 ]！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:64
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,56,CHANGE_CLASS_MESSAGES,11,[系统] 你已经是剑士,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:68
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,57,CHANGE_CLASS_MESSAGES,12,[系统] 你已转职为 [ 骑士 ]！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:74
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,58,CHANGE_CLASS_MESSAGES,13,[系统] 你已经是弓箭手,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:78
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,59,CHANGE_CLASS_MESSAGES,14,[系统] 你已转职为 [ 弓箭手 ]！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:84
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,60,CHANGE_CLASS_MESSAGES,15,[系统] 你已经是魔剑士,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:88
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,61,CHANGE_CLASS_MESSAGES,16,[系统] 你已转职为 [ 魔剑士 ]！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:94
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,62,CHANGE_CLASS_MESSAGES,17,[系统] 你已经是圣导师,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:98
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,63,CHANGE_CLASS_MESSAGES,18,[系统] 你已转职为 [ 圣导师 ]！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:104
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,64,CHANGE_CLASS_MESSAGES,19,[系统] 你已经是召唤师,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:108
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,65,CHANGE_CLASS_MESSAGES,20,[系统] 你已转职为 [ 召唤师 ]！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeClass.lua:114
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,32,CHANGE_NICK_MESSAGE,1,使用此命令需要等级高于 %d,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:158
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,33,CHANGE_NICK_MESSAGE,2,使用此命令需要 %d 金币,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:166
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,34,CHANGE_NICK_MESSAGE,3,此命令仅限会员使用,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:172
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,35,CHANGE_NICK_MESSAGE,4,使用此命令需要 %d 次重置,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:186
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,36,CHANGE_NICK_MESSAGE,5,使用此命令需要 %d 次大师重置,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:192
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,37,CHANGE_NICK_MESSAGE,6,请输入有效的角色名,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:206
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,38,CHANGE_NICK_MESSAGE,7,修改角色名至少需要 %d 个字符,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:212
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,39,CHANGE_NICK_MESSAGE,8,角色名包含不允许的字符！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:218
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,40,CHANGE_NICK_MESSAGE,9,你要更换的角色名已经存在！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:224
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,41,CHANGE_NICK_MESSAGE,10,角色名修改成功，正在重新登录角色,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:244
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,42,CHANGE_NICK_MESSAGE,11,修改角色名时出现问题！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:232
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,43,CHANGE_NICK_MESSAGE,12,更换角色名前请先退出战盟！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:178
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,44,CHANGE_NICK_MESSAGE,13,你在交易市场还有在售物品！请先取回再更换角色名。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/ChangeNick.lua:198
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,38,CUSTOM_MOVE_MESSAGES,1,你没有权限使用此命令。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,39,CUSTOM_MOVE_MESSAGES,2,你的等级（%d）不能使用此传送（%s ~ %s）。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,40,CUSTOM_MOVE_MESSAGES,3,此传送需要会员或账号等级 %d 以上。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,41,CUSTOM_MOVE_MESSAGES,4,PK 等级 6 及以上的玩家不能使用此传送。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,42,CUSTOM_MOVE_MESSAGES,5,自定义传送已关闭。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,43,CUSTOM_MOVE_MESSAGES,6,已传送到 %s（%d，%d）,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,44,CUSTOM_MOVE_MESSAGES,8,命令无效或尚未配置。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,31,EVO_MESSAGE,1,[系统] 请先关闭其他窗口。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/Evo.lua:17
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,32,EVO_MESSAGE,2,[系统] 等级需要高于 %d。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/Evo.lua:23
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,33,EVO_MESSAGE,3,[系统] 需要 %d 金币。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/Evo.lua:31
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,34,EVO_MESSAGE,4,[系统] 只有会员可以使用此命令！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/Evo.lua:37
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,35,EVO_MESSAGE,5,[系统] 需要 %d 次重置。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/Evo.lua:45
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,36,EVO_MESSAGE,6,[系统] 需要 %d 次大师重置。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/Evo.lua:51
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,37,EVO_MESSAGE,7,[系统] 你已经完成转生！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/Evo.lua:64
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,38,EVO_MESSAGE,8,祝贺您晋级.,MuOnline/Data/lang/Message.txt L752 ID 3470,存在逐字相同参考,Commands/Systems/Evo.lua:99
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,20,SETPK_MESSAGES,1,你没有权限使用此命令。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,21,SETPK_MESSAGES,2,正确用法：/setpk 角色名 pk,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,22,SETPK_MESSAGES,3,找不到该玩家。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,23,SETPK_MESSAGES,4,已成功修改 %s 的 PK（PK：%d）。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,24,SETPK_MESSAGES,5,管理员已将你的 PK 等级改为 %d。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,73,PT_TRACE_MESSAGES,1,你不是队伍队长。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TraceParty.lua:23
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,74,PT_TRACE_MESSAGES,2,你的会员等级不足，不能使用此命令。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TraceParty.lua:12 | Commands/Systems/TraceParty.lua:58
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,75,PT_TRACE_MESSAGES,3,正在召集队伍成员。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TraceParty.lua:34
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,76,PT_TRACE_MESSAGES,4,正在把你传送到队长身边。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TraceParty.lua:88
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,77,PT_TRACE_MESSAGES,5,你不在任何队伍中。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TraceParty.lua:18 | Commands/Systems/TraceParty.lua:64
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,78,PT_TRACE_MESSAGES,6,你是队伍队长。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TraceParty.lua:69
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,79,PT_TRACE_MESSAGES,7,你不能前往该地图。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TraceParty.lua:80
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,80,PT_TRACE_MESSAGES,8,不能把队员召集到该地图。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TraceParty.lua:30
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,68,TRANSFER_COIN_MESSAGES,1,[系统] 正在把 %d - %s 发送给 %s。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:63 | Commands/Systems/TranferCoin.lua:112
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,69,TRANSFER_COIN_MESSAGES,2,[系统] 正在把 %d - %s 发送给 %s，手续费：%d - %s。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:110
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,70,TRANSFER_COIN_MESSAGES,3,[系统] 输入 %s 确认，或输入 %s 取消。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:114
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,71,TRANSFER_COIN_MESSAGES,4,[系统] 错误：角色 %s 不在线。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:80 | Commands/Systems/TranferCoin.lua:129
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,72,TRANSFER_COIN_MESSAGES,5,[系统] 找不到收款人资料。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:87
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,73,TRANSFER_COIN_MESSAGES,6,[系统] 角色 %s 已收到你发送的 %d %s。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:155
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,74,TRANSFER_COIN_MESSAGES,7,[系统] 已从你的账户扣除 %s - %d……,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,75,TRANSFER_COIN_MESSAGES,8,[系统] 已扣除转账手续费 %s - %d……,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:151
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,76,TRANSFER_COIN_MESSAGES,9,[系统] 你收到了 %d %s，来自 %s。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,77,TRANSFER_COIN_MESSAGES,10,[系统] 正在重新登录角色……,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:159
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,78,TRANSFER_COIN_MESSAGES,11,[系统] 最低转账数量为 %d。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:68
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,79,TRANSFER_COIN_MESSAGES,12,[系统] 货币无效或未启用。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:74
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,80,TRANSFER_COIN_MESSAGES,13,[系统] 余额不足，无法转账。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:92 | Commands/Systems/TranferCoin.lua:135
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,81,TRANSFER_COIN_MESSAGES,14,[系统] 余额不足，无法支付手续费。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:97 | Commands/Systems/TranferCoin.lua:141
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,82,TRANSFER_COIN_MESSAGES,15,[系统] 转账已取消。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:172
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,83,TRANSFER_COIN_MESSAGES,16,[系统] 因断线，转账已取消。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:181
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,84,TRANSFER_COIN_MESSAGES,17,[系统] 你还有一笔未完成的转账。请先确认或取消，再发起新的转账。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:54
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,85,TRANSFER_COIN_MESSAGES,18,[系统] 只有会员可以使用此命令。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Commands/Systems/TranferCoin.lua:49
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,41,VKSETSTATS_COMMAND_MESSAGES,1,[系统] 你没有权限使用此命令。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,42,VKSETSTATS_COMMAND_MESSAGES,2,[系统] 此命令未开启。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,43,VKSETSTATS_COMMAND_MESSAGES,3,[系统] 请输入玩家名字,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,44,VKSETSTATS_COMMAND_MESSAGES,4,[系统] 玩家 %s 离线或不存在。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,45,VKSETSTATS_COMMAND_MESSAGES,5,[系统] 请输入有效的数值！,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,46,VKSETSTATS_COMMAND_MESSAGES,6,[系统] 你的力量已更新。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,47,VKSETSTATS_COMMAND_MESSAGES,7,[系统] 你的敏捷已更新。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,48,VKSETSTATS_COMMAND_MESSAGES,8,[系统] 你的体力已更新。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,49,VKSETSTATS_COMMAND_MESSAGES,9,[系统] 你的智力已更新。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,50,VKSETSTATS_COMMAND_MESSAGES,10,[系统] 你的统率已更新。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,51,VKSETSTATS_COMMAND_MESSAGES,11,[系统] 该角色不是圣导师。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,52,VKSETSTATS_COMMAND_MESSAGES,12,[系统] 你的全部属性已更新。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,53,VKSETSTATS_COMMAND_MESSAGES,13,[系统] 请输入有效的属性。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,54,VKSETSTATS_COMMAND_MESSAGES,14,[系统] 已成功更新 %s 属性。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,36,CUSTOM_RANKING_TEXTS,1,排行,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,37,CUSTOM_RANKING_TEXTS,2,名次,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,38,CUSTOM_RANKING_TEXTS,3,角色,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,39,CUSTOM_RANKING_TEXTS,4,等级,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,40,CUSTOM_RANKING_TEXTS,5,职业,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,41,CUSTOM_RANKING_TEXTS,6,在线,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,42,CUSTOM_RANKING_TEXTS,7,分数,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua,43,CUSTOM_RANKING_TEXTS,8,系统未开启,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,45,JewelBank_Messages,1,%s余额不足。,,本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Configs/Systems/JewelBank.lua:191
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,46,JewelBank_Messages,2,库存空间不足,MuOnline/Data/lang/Message.txt L384 ID 1260,物品实际入包检查失败，Withdraw/L194–197,Configs/Systems/JewelBank.lua:196
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,24,ABRIREVENTO_MESSAGES,1,你没有权限开启活动。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,25,ABRIREVENTO_MESSAGES,2,已经有活动开启！剩余时间：%d 秒。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,26,ABRIREVENTO_MESSAGES,3,%s 开启了活动！输入 /participar 参加。将在 %d 秒后关闭。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,27,ABRIREVENTO_MESSAGES,4,活动已关闭！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,28,ABRIREVENTO_MESSAGES,5,你已被传送到管理员身边，PK 已清除。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,29,ABRIREVENTO_MESSAGES,6,你已经参加过这次活动。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,30,ABRIREVENTO_MESSAGES,7,当前没有开启的活动。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,31,ABRIREVENTO_MESSAGES,8,/participar - 活动将在 %d 秒后关闭,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,32,ABRIREVENTO_MESSAGES,9,活动已由管理员结束。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,33,ABRIREVENTO_MESSAGES,10,/participar - 活动已关闭！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua,34,ABRIREVENTO_MESSAGES,11,玩家 %s 已加入活动！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,25,ESCESC_MESSAGES,1,[捉迷藏] 已有活动进行中！剩余时间：%d 分钟。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,26,ESCESC_MESSAGES,2,[捉迷藏] %s 开启了捉迷藏！找到管理员并交易即可获胜！剩余时间：%d 分钟。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,27,ESCESC_MESSAGES,3,[捉迷藏] 管理员已藏好！找到管理员并交易！剩余时间：%d 分钟。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,28,ESCESC_MESSAGES,4,[捉迷藏] 恭喜！%s 找到了管理员并获胜！坐标：X:%d Y:%d,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,29,ESCESC_MESSAGES,5,你找到了管理员！交易已接受，你获胜了！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,30,ESCESC_MESSAGES,6,[捉迷藏] 活动已取消！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,31,ESCESC_MESSAGES,7,捉迷藏已经结束，或当前没有进行。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,32,ESCESC_MESSAGES,8,[捉迷藏] 时间到！没有人找到管理员。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,38,EVENTVELOZ_MESSAGES,1,[极速活动] 活动仍在进行！到 %s 的 %s 寻找（X:%d Y:%d）,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,39,EVENTVELOZ_MESSAGES,2,[极速活动] 活动结束，没有获胜者。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,40,EVENTVELOZ_MESSAGES,3,[极速活动] 恭喜！%s 是最快找到宝藏的人！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,41,EVENTVELOZ_MESSAGES,4,你找到了极速活动！正在传送到管理员身边……,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,42,EVENTVELOZ_MESSAGES,5,[极速活动] 当前已有极速活动在进行！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,43,EVENTVELOZ_MESSAGES,6,[极速活动] 已由管理员手动开启。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,44,EVENTVELOZ_MESSAGES,7,[极速活动] 极速活动将在 %d 分钟后开始！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,45,EVENTVELOZ_MESSAGES,8,极速活动已经结束，或当前没有进行。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,46,EVENTVELOZ_MESSAGES,9,[极速活动] 时间到！没有人找到宝藏。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,47,EVENTVELOZ_MESSAGES,10,[极速活动] 获胜者 %s 已被传送到管理员身边。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,48,EVENTVELOZ_MESSAGES,11,[极速活动] 极速活动已由管理员结束。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,74,MININGSTONE_MESSAGES,1,[挖矿] 活动已在 %s 开始！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,75,MININGSTONE_MESSAGES,2,[挖矿] 活动结束了！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,76,MININGSTONE_MESSAGES,3,[挖矿] %s 正在挖一块矿石！（%s - X:%d Y:%d）,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,77,MININGSTONE_MESSAGES,4,[挖矿] 玩家 %s 成功挖到了矿石！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,78,MININGSTONE_MESSAGES,5,你正在尝试挖矿……,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,79,MININGSTONE_MESSAGES,6,你成功挖到了矿石！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,80,MININGSTONE_MESSAGES,7,这块矿石已经被挖过了。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,81,MININGSTONE_MESSAGES,8,挖矿已取消！你死亡了。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,82,MININGSTONE_MESSAGES,9,挖矿已中断！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,83,MININGSTONE_MESSAGES,10,挖矿已取消！你离矿石太远了。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,84,MININGSTONE_MESSAGES,11,[挖矿] 挖矿活动将在 %d 分钟后开始！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,85,MININGSTONE_MESSAGES,12,[挖矿] 挖矿活动将在 1 分钟后开始！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,86,MININGSTONE_MESSAGES,13,[挖矿] 挖矿活动开始了！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,87,MININGSTONE_MESSAGES,14,[挖矿] 当前已有挖矿活动在进行！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,88,MININGSTONE_MESSAGES,15,[挖矿] 还剩 %d / %d 块矿石！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,68,CATCH_MESSAGE,1,传送 %s 已关闭！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,69,CATCH_MESSAGE,2,传送 %s 将在 %d 秒后关闭,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,70,CATCH_MESSAGE,3,[系统] %s 离开了游戏。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,71,CATCH_MESSAGE,4,[系统] %s 离开了抓人活动。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,72,CATCH_MESSAGE,5,[系统] %s 因携带不允许的物品离开了抓人活动！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,73,CATCH_MESSAGE,6,[系统] 你携带了本活动不允许的物品。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:78 | Events/Systems/PegaPega.lua:91
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,74,CATCH_MESSAGE,7,抓人活动开始了！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,75,CATCH_MESSAGE,8,快跑！！！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,76,CATCH_MESSAGE,9,抓人活动将在 %d 秒后开始,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,77,CATCH_MESSAGE,10,[系统] 已经有抓人活动在进行！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:138
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,78,CATCH_MESSAGE,11,[系统] 用法 %s <时间>,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:167
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,79,CATCH_MESSAGE,12,[系统] %s 开启了 %s,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:181
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,80,CATCH_MESSAGE,13,抓人活动结果：,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,81,CATCH_MESSAGE,14,第一名：%s,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,82,CATCH_MESSAGE,15,第二名：%s,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,83,CATCH_MESSAGE,16,第三名：%s,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,84,CATCH_MESSAGE,17,抓人活动结束！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,85,CATCH_MESSAGE,18,[系统] 当前没有开启的 %s！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:242
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,86,CATCH_MESSAGE,19,[系统] 等级需要高于 %d。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:248
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,87,CATCH_MESSAGE,20,[系统] 只有会员可以使用此命令！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:254
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,88,CATCH_MESSAGE,21,[系统] 需要 %d 次重置。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:262
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,89,CATCH_MESSAGE,22,[系统] 需要 %d 次大师重置。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:268
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,90,CATCH_MESSAGE,23,[系统] 请先卸下装备！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:279 | Events/Systems/PegaPega.lua:289
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,91,CATCH_MESSAGE,24,只允许靴子、戒指和项链。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:280 | Events/Systems/PegaPega.lua:290
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,92,CATCH_MESSAGE,25,[系统] 你将在几秒后被传送……,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:305 | Events/Systems/PegaPega.lua:308
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,93,CATCH_MESSAGE,26,不要重新登录，也不要移动，否则会被淘汰,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:306
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,94,CATCH_MESSAGE,27,[系统] 你不在活动区域，已被传送！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:328
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,95,CATCH_MESSAGE,28,[系统] 你被 %s 抓住了,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,96,CATCH_MESSAGE,29,[系统] 你抓住了 %s,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/PegaPega.lua:374
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,97,CATCH_MESSAGE,30,%s 被 %s 抓住,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,98,CATCH_MESSAGE,31,（第三名）,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,99,CATCH_MESSAGE,32,%s 被 %s 抓住,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,100,CATCH_MESSAGE,33,（第二名）,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,101,CATCH_MESSAGE,34,%s 被 %s 抓住,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,102,CATCH_MESSAGE,35,%s 获胜！！！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,49,RoletaRussa_Messages,1,==== 俄罗斯轮盘 ====,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,50,RoletaRussa_Messages,2,参加命令：%s,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,51,RoletaRussa_Messages,3,玩家 [%d] %s 已加入！（%d/%d）,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,52,RoletaRussa_Messages,4,报名结束！共有 %d 名玩家参加。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,53,RoletaRussa_Messages,5,玩家人数不足。活动取消。（最少 %d 人）,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,54,RoletaRussa_Messages,6,玩家 [%d] %s 被选中了！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,55,RoletaRussa_Messages,7,正在把子弹装进弹巢……,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,56,RoletaRussa_Messages,8,正在转动弹巢……,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,57,RoletaRussa_Messages,9,正在扣下扳机……,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,58,RoletaRussa_Messages,10,砰！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,59,RoletaRussa_Messages,11,玩家 [%d] %s 毫发无伤！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,60,RoletaRussa_Messages,12,玩家 [%d] %s 死亡！淘汰！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,61,RoletaRussa_Messages,13,恭喜！%s 是俄罗斯轮盘冠军！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,62,RoletaRussa_Messages,14,俄罗斯轮盘已开启！报名时间 %d 秒。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,63,RoletaRussa_Messages,15,入场剩余时间：%d 秒……,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,64,RoletaRussa_Messages,16,你已经在参加了！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,65,RoletaRussa_Messages,17,活动已经开始，或报名已关闭。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,66,RoletaRussa_Messages,18,欢迎来到俄罗斯轮盘！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,36,SOBRE_MESSAGES,1,传送 %s 已关闭！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,37,SOBRE_MESSAGES,2,传送 %s 将在 %d 秒后关闭,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,38,SOBRE_MESSAGES,3,[系统] 用法 %s 时间,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/Sobre.lua:56
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,39,SOBRE_MESSAGES,4,[系统] %s 开启了 %s,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,40,SOBRE_MESSAGES,5,[系统] 当前没有开启的 %s！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/Sobre.lua:75
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,41,SOBRE_MESSAGES,6,[系统] 等级需要高于 %d。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/Sobre.lua:81
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,42,SOBRE_MESSAGES,7,[系统] 只有会员可以使用此命令！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/Sobre.lua:87
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,43,SOBRE_MESSAGES,8,[系统] 需要 %d 次重置。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/Sobre.lua:95
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,44,SOBRE_MESSAGES,9,[系统] 需要 %d 次大师重置。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/Sobre.lua:101
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,45,SOBRE_MESSAGES,10,[系统] 你将在几秒后被传送……,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/Sobre.lua:111 | Events/Systems/Sobre.lua:114
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,46,SOBRE_MESSAGES,11,不要重新登录，也不要移动，否则会被淘汰,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,Events/Systems/Sobre.lua:112
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,115,WarTeam_Messages,1,[团队战] 报名开始了！去亚特兰蒂斯找 NPC。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,116,WarTeam_Messages,2,[团队战] 报名结束，正在分队,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,117,WarTeam_Messages,3,[团队战] %s 击杀了一名敌人！+%d 分，队伍 %s。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,118,WarTeam_Messages,4,[团队战] 活动开始了！祝你好运！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,119,WarTeam_Messages,5,[团队战] 队伍 %s 以 %d 分赢得活动！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,120,WarTeam_Messages,6,报名成功！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,121,WarTeam_Messages,7,团队战结束！获胜者：队伍 %s。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,122,WarTeam_Messages,8,你已经报名，不能退出活动。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,123,WarTeam_Messages,9,没有达到最少人数（%d/%d）。活动取消。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,124,WarTeam_Messages,10,你已经有一个角色报名了这次活动。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,125,WarTeam_Messages,11,这个账号已经有角色报名。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,126,WarTeam_Messages,12,活动已达到人数上限。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,127,WarTeam_Messages,13,你没有参加这次活动。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,128,WarTeam_Messages,14,[团队战] 已经有团队战在进行！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,129,WarTeam_Messages,15,你不能攻击队友！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,130,WarTeam_Messages,16,你的基地已被占领。请先夺回自己的基地，再攻击敌方基地。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,131,WarTeam_Messages,17,你的基地是安全的。你应该去攻击敌方基地。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,132,WarTeam_Messages,18,这座基地已经属于你的队伍。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,133,WarTeam_Messages,19,[团队战] %s 分已加给队伍 %s，因为占据了敌方基地。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,134,WarTeam_Messages,20,[团队战] 队伍 %s 正在占领基地 %s……,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,135,WarTeam_Messages,21,占领基地已取消！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,136,WarTeam_Messages,22,[团队战] 队伍 %s 成功占领了基地 %s！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,137,WarTeam_Messages,23,你的基地被队伍 %s 占领了！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,138,WarTeam_Messages,24,你已经在占领一座基地！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,139,WarTeam_Messages,25,你离基地太远，占领中断。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,140,WarTeam_Messages,26,你死亡了，占领已取消。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,141,WarTeam_Messages,27,夺回完成！基地 %s 回到了队伍 %s。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,142,WarTeam_Messages,28,活动结束，占领已中断。,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,143,WarTeam_Messages,29,[团队战] 基地 %s 正在夺回……,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,144,WarTeam_Messages,30,[团队战] 蓝队 %d 人 / 红队 %d 人,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,145,WarTeam_Messages,31,团队战期间不能使用 /pk 命令！,,本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文,按变量选键或间接取表，静态索引未定位

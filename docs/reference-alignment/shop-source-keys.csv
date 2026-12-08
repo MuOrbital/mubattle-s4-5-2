@@ -1,0 +1,101 @@
+﻿GameShop 源文件,行,GlobalText,目标文案,MuEx 原文,配对状态
+InGameShopSystem.cpp,144,3029,道具商铺信息下载失败!##请重新连接#Version %d.%d.%d#%s,道具商铺信息下载失败!##请重新连接#Version %d.%d.%d#%s,相同
+InGameShopSystem.cpp,147,3028,错误,错误,相同
+InGameShopSystem.cpp,225,3030,背景下载失败!##Version %d.%d.%d#%s,背景下载失败!##Version %d.%d.%d#%s,相同
+InGameShopSystem.cpp,228,3028,错误,错误,相同
+InGameShopSystem.cpp,638,2298,天,天,相同
+InGameShopSystem.cpp,643,2299,小时,小时,相同
+InGameShopSystem.cpp,648,2300,分,分,相同
+InGameShopSystem.cpp,652,2301,秒,秒,相同
+InGameShopSystem.cpp,660,2298,天,天,相同
+InGameShopSystem.cpp,665,2299,小时,小时,相同
+InGameShopSystem.cpp,669,2300,分,分,相同
+InGameShopSystem.cpp,677,2298,天,天,相同
+InGameShopSystem.cpp,681,2299,小时,小时,相同
+MsgBoxIGSBuyConfirm.cpp,55,3037,物品名 : %s,物品名 : %s,相同
+MsgBoxIGSBuyConfirm.cpp,56,3038,价格 : %s,价格 : %s,相同
+MsgBoxIGSBuyConfirm.cpp,57,3039,期间 : %s,期间 : %s,相同
+MsgBoxIGSBuyConfirm.cpp,60,2898,购买后从储存盒取出或已使用的物品无法取消或退款.,购买后从储存盒取出或已使用的物品无法取消或退款.,相同
+MsgBoxIGSBuyConfirm.cpp,141,228,确认,确认,相同
+MsgBoxIGSBuyConfirm.cpp,144,229,取消,取消,相同
+MsgBoxIGSBuyConfirm.cpp,170,2896,确认购买,确认购买,相同
+MsgBoxIGSBuyConfirm.cpp,172,2897,确认购买以下物品吗?,确认购买以下物品吗?,相同
+MsgBoxIGSBuyPackageItem.cpp,157,2891,购买,购买,相同
+MsgBoxIGSBuyPackageItem.cpp,161,2892,礼物,礼物,相同
+MsgBoxIGSBuyPackageItem.cpp,165,229,取消,取消,相同
+MsgBoxIGSBuyPackageItem.cpp,174,2890,购买窗,购买窗,相同
+MsgBoxIGSBuySelectItem.cpp,139,2890,购买窗,购买窗,相同
+MsgBoxIGSBuySelectItem.cpp,272,2891,购买,购买,相同
+MsgBoxIGSBuySelectItem.cpp,276,2892,礼物,礼物,相同
+MsgBoxIGSBuySelectItem.cpp,280,229,取消,取消,相同
+MsgBoxIGSBuySelectItem.cpp,362,3045,数量 %d 个 / 期间 : %s,数量 %d 个 / 期间 : %s,相同
+MsgBoxIGSBuySelectItem.cpp,366,3039,期间 : %s,期间 : %s,相同
+MsgBoxIGSCommon.cpp,120,228,确认,确认,相同
+MsgBoxIGSDeleteItemConfirm.cpp,63,2931,将删除所选的物品.##删除的物品无法退款或恢复. 确定要删除吗?,将删除所选的物品.##删除的物品无法退款或恢复. 确定要删除吗?,相同
+MsgBoxIGSDeleteItemConfirm.cpp,166,2932,删除,删除,相同
+MsgBoxIGSDeleteItemConfirm.cpp,171,229,取消,取消,相同
+MsgBoxIGSDeleteItemConfirm.cpp,204,2930,物品 删除,物品 删除,相同
+MsgBoxIGSGiftStorageItemInfo.cpp,97,3040,数量 : %s,数量 : %s,相同
+MsgBoxIGSGiftStorageItemInfo.cpp,100,3039,期间 : %s,期间 : %s,相同
+MsgBoxIGSGiftStorageItemInfo.cpp,104,3041,'%s' 送的礼物.,'%s' 送的礼物.,相同
+MsgBoxIGSGiftStorageItemInfo.cpp,230,228,确认,确认,相同
+MsgBoxIGSGiftStorageItemInfo.cpp,236,229,取消,取消,相同
+MsgBoxIGSGiftStorageItemInfo.cpp,255,3048,礼物信息窗,礼物信息窗,相同
+MsgBoxIGSSendGift.cpp,88,3037,物品名 : %s,物品名 : %s,相同
+MsgBoxIGSSendGift.cpp,89,3038,价格 : %s,价格 : %s,相同
+MsgBoxIGSSendGift.cpp,90,3039,期间 : %s,期间 : %s,相同
+MsgBoxIGSSendGift.cpp,92,2920,赠送的物品无法取消或退款. 确定要赠送吗?,赠送的物品无法取消或退款. 确定要赠送吗?,相同
+MsgBoxIGSSendGift.cpp,178,3028,错误,错误,相同
+MsgBoxIGSSendGift.cpp,178,3031,无受此礼物的角色 ID.,无受此礼物的角色 ID.,相同
+MsgBoxIGSSendGift.cpp,184,3028,错误,错误,相同
+MsgBoxIGSSendGift.cpp,184,3032,无法送礼物给自己.,无法送礼物给自己.,相同
+MsgBoxIGSSendGift.cpp,209,228,确认,确认,相同
+MsgBoxIGSSendGift.cpp,213,229,取消,取消,相同
+MsgBoxIGSSendGift.cpp,229,2916,物品赠送,物品赠送,相同
+MsgBoxIGSSendGift.cpp,231,2918,收物品的角色名,收物品的角色名,相同
+MsgBoxIGSSendGift.cpp,234,2919,<发送留言>,<发送留言>,相同
+MsgBoxIGSSendGiftConfirm.cpp,64,2898,购买后从储存盒取出或已使用的物品无法取消或退款.,购买后从储存盒取出或已使用的物品无法取消或退款.,相同
+MsgBoxIGSSendGiftConfirm.cpp,150,228,确认,确认,相同
+MsgBoxIGSSendGiftConfirm.cpp,154,229,取消,取消,相同
+MsgBoxIGSSendGiftConfirm.cpp,181,2907,确认礼物,确认礼物,相同
+MsgBoxIGSSendGiftConfirm.cpp,185,2908,确认赠送以下物品吗?,确认赠送以下物品吗?,相同
+MsgBoxIGSStorageItemInfo.cpp,61,3040,数量 : %s,数量 : %s,相同
+MsgBoxIGSStorageItemInfo.cpp,62,3039,期间 : %s,期间 : %s,相同
+MsgBoxIGSStorageItemInfo.cpp,157,228,确认,确认,相同
+MsgBoxIGSStorageItemInfo.cpp,160,229,取消,取消,相同
+MsgBoxIGSStorageItemInfo.cpp,177,3049,物品信息窗,物品信息窗,相同
+MsgBoxIGSUseBuffConfirm.cpp,55,3047,"使用 '%s'时, 现在的 '%s'BUFF将消失. 确定使用##'%s' 吗?","使用 '%s'时, 现在的 '%s'BUFF将消失. 确定使用##'%s' 吗?",相同
+MsgBoxIGSUseBuffConfirm.cpp,140,228,确认,确认,相同
+MsgBoxIGSUseBuffConfirm.cpp,144,229,取消,取消,相同
+MsgBoxIGSUseBuffConfirm.cpp,172,3046,BUFF物品使用确认,BUFF物品使用确认,相同
+MsgBoxIGSUseItemConfirm.cpp,71,2923,确定要使用%s吗? ##*印章类与卷轴类除外其他物品都将移动到物品栏.##从储存箱/礼物箱取出的物品无法退款或恢复.,确定要使用%s吗? ##*印章类与卷轴类除外其他物品都将移动到物品栏.##从储存箱/礼物箱取出的物品无法退款或恢复.,相同
+MsgBoxIGSUseItemConfirm.cpp,197,228,确认,确认,相同
+MsgBoxIGSUseItemConfirm.cpp,203,229,取消,取消,相同
+MsgBoxIGSUseItemConfirm.cpp,237,2922,确认 使用,确认 使用,相同
+NewUIInGameShop.cpp,156,2883,积分数量 : %s,积分数量 : %s,修改
+NewUIInGameShop.cpp,162,3145,元宝 : %s,My W Coin(P) : %s,待核
+NewUIInGameShop.cpp,167,2884,哥布林点数 : %s,元宝数量 : %s,待核
+NewUIInGameShop.cpp,174,2951,物品名,物品名,相同
+NewUIInGameShop.cpp,176,2952,期间,期间,相同
+NewUIInGameShop.cpp,406,2937,功能被限制,功能被限制,相同
+NewUIInGameShop.cpp,406,2938,在游戏内商铺无法使用该功能.##请通过网页使用.,在游戏内商铺无法使用该功能.##请通过网页使用.,相同
+NewUIInGameShop.cpp,414,2937,功能被限制,功能被限制,相同
+NewUIInGameShop.cpp,414,2938,在游戏内商铺无法使用该功能.##请通过网页使用.,在游戏内商铺无法使用该功能.##请通过网页使用.,相同
+NewUIInGameShop.cpp,431,3028,错误,错误,相同
+NewUIInGameShop.cpp,431,3033,无可以使用的物品.,无可以使用的物品.,相同
+NewUIInGameShop.cpp,503,1002,关闭,关闭,相同
+NewUIInGameShop.cpp,513,2888,储存盒,储存盒,相同
+NewUIInGameShop.cpp,515,2889,礼物盒,礼物盒,相同
+NewUIInGameShop.cpp,526,2886,购买,购买,相同
+NewUIInGameShop.cpp,531,2939,赠送点数,赠送点数,相同
+NewUIInGameShop.cpp,534,2940,点数充值,点数充值,相同
+NewUIInGameShop.cpp,538,2941,修改信息,修改信息,相同
+NewUIInGameShop.cpp,543,2887,使用,使用,相同
+NewUIInGameShop.cpp,628,3028,错误,错误,相同
+NewUIInGameShop.cpp,628,3051,只能在安全区域打开道具商铺.,只能在安全区域打开道具商铺.,相同
+NewUIInGameShop.cpp,629,3051,只能在安全区域打开道具商铺.,只能在安全区域打开道具商铺.,相同
+NewUIInGameShop.cpp,637,3028,错误,错误,相同
+NewUIInGameShop.cpp,637,3035,无法打开商铺.#请重新连接游戏.,无法打开商铺.#请重新连接游戏.,相同
+NewUIInGameShop.cpp,638,3035,无法打开商铺.#请重新连接游戏.,无法打开商铺.#请重新连接游戏.,相同
+NewUIInGameShop.cpp,799,3050, %s点, %s点,相同
+NewUIInGameShop.cpp,802,3043,%s 点,%s 点,相同

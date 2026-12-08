@@ -1,0 +1,22 @@
+﻿目标,行,字段,原值,参考原文,同端位置,UTF8,GBK
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,19,item 6159,玛雅之石,玛雅之石,MuEx/Data/Local/item.bmd #1281 +528,12,8
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,20,item 7181,祝福宝石,祝福宝石,MuEx/Data/Local/item.bmd #1618 +528,12,8
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,21,item 7182,灵魂宝石,灵魂宝石,MuEx/Data/Local/item.bmd #1619 +528,12,8
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,22,item 7184,生命宝石,生命宝石,MuEx/Data/Local/item.bmd #1621 +528,12,8
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,23,item 7190,创造宝石,创造宝石,MuEx/Data/Local/item.bmd #1627 +528,12,8
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,24,item 7199,守护宝石,守护宝石,MuEx/Data/Local/item.bmd #1634 +528,12,8
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,25,item 7209,原石,再生原石,MuEx/Data/Local/item.bmd #1644 +528,12,8
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,26,item 7210,再生宝石,再生宝石,MuEx/Data/Local/item.bmd #1645 +528,12,8
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,27,item 7211,低级进化宝石,初级进化宝石,MuEx/Data/Local/item.bmd #1646 +528,18,12
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,28,item 7212,高级进化宝石,高级进化宝石,MuEx/Data/Local/item.bmd #1647 +528,18,12
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,19,item 6159,玛雅之石,玛雅之石,MuOnline/Data/lang/kor/item(Kor).txt L1897,12,8
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,20,item 7181,祝福宝石,祝福宝石,MuOnline/Data/lang/kor/item(Kor).txt L1658,12,8
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,21,item 7182,灵魂宝石,灵魂宝石,MuOnline/Data/lang/kor/item(Kor).txt L1659,12,8
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,22,item 7184,生命宝石,生命宝石,MuOnline/Data/lang/kor/item(Kor).txt L1661,12,8
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,23,item 7190,创造宝石,创造宝石,MuOnline/Data/lang/kor/item(Kor).txt L1667,12,8
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,24,item 7199,守护宝石,守护宝石,MuOnline/Data/lang/kor/item(Kor).txt L1676,12,8
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,25,item 7209,原石,再生原石,MuOnline/Data/lang/kor/item(Kor).txt L1686,12,8
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,26,item 7210,再生宝石,再生宝石,MuOnline/Data/lang/kor/item(Kor).txt L1687,12,8
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,27,item 7211,低级进化宝石,初级进化宝石,MuOnline/Data/lang/kor/item(Kor).txt L1688,18,12
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,28,item 7212,高级进化宝石,高级进化宝石,MuOnline/Data/lang/kor/item(Kor).txt L1689,18,12
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,46,Eng/2,背包空间不足。,库存空间不足,MuOnline/Data/lang/Message.txt L384 ID 1260,18,12

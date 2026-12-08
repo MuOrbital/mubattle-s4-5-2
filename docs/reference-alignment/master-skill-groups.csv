@@ -2,8 +2,8 @@
 300,304,Add Attack Success Rate 1,0,325,攻击成功率提高,攻击成功率提高,已核，五级的关联技能及替换链一致
 305,309,Add Attack Success Rate PvP 1,0,347,PVP攻击率提高,PVP攻击率提高,已核，五级的关联技能及替换链一致
 310,314,Add Defense Success Rate PvP 1,0,301,PVP防御率提高,PVP防御率提高,已核，五级的关联技能及替换链一致
-315,319,Add Item Durability Rate 1,0,,,,同端同职业的效果/分支未唯一配对
-320,324,Add Jewelry Durability Rate 1,0,,,,同端同职业的效果/分支未唯一配对
+315,319,Add Item Durability Rate 1,0,300,减少耐久 (1),减少耐久 (1),已核，本版新旧分支效果字段或基础技能与参考职业树一致
+320,324,Add Jewelry Durability Rate 1,0,305,减少耐久 (2),减少耐久 (2),已核，本版新旧分支效果字段或基础技能与参考职业树一致
 325,329,Add Poison Resistance 1,0,304,毒抵抗力提高,毒抵抗力提高,已核，五级的关联技能及替换链一致
 330,334,Add Lightning Resistance 1,0,308,雷抵抗力提高,雷抵抗力提高,已核，五级的关联技能及替换链一致
 335,339,Add Ice Resistance 1,0,311,冰抵抗力提高,冰抵抗力提高,已核，五级的关联技能及替换链一致
@@ -23,7 +23,7 @@
 405,409,Add MP Consumption Rate 1,0,357,魔法值减少,魔法值减少,已核，五级的关联技能及替换链一致
 410,414,Add Max Magic Damage 1,0,,,,同端同职业的效果/分支未唯一配对
 415,419,Add Min Magic Damage 1,0,405,最小魔法攻击力提高,最小魔法攻击力提高,已核，五级的关联技能及替换链一致
-420,424,Add Pet Durability Rate 1,0,,,,同端同职业的效果/分支未唯一配对
+420,424,Add Pet Durability Rate 1,0,535,宠物生命值强化,宠物生命值强化,已核，本版新旧分支效果字段或基础技能与参考职业树一致
 425,429,Add Max Damage 1,0,,,,同端同职业的效果/分支未唯一配对
 430,434,Add Min Damage 1,0,,,,同端同职业的效果/分支未唯一配对
 435,439,Add Mana Shield Improved 1,16,403,守护之魂强化,守护之魂强化,已核，五级的关联技能及替换链一致
@@ -45,7 +45,7 @@
 515,519,Add Earthquake Improved 1,62,512,地裂强化,地裂强化,已核，五级的关联技能及替换链一致
 520,524,Add Fire Burst Improved 1,61,508,星云火链强化,星云火链强化,已核，五级的关联技能及替换链一致
 525,529,Add Fire Scream Improved 1,78,518,火舞旋风强化,火舞旋风强化,已核，五级的关联技能及替换链一致
-530,534,Add Evil Spirit Improved 1,9,,,,同端同职业的效果/分支未唯一配对
+530,534,Add Evil Spirit Improved 1,9,487,黑龙波强化,黑龙波强化,已核，本版新旧分支效果字段或基础技能与参考职业树一致
 535,539,Add Sleep Improved 1,219,454,昏睡术强化,昏睡术强化,已核，五级的关联技能及替换链一致
 540,544,Add Chain Lightning Improved 1,215,455,链雷咒强化,链雷咒强化,已核，五级的关联技能及替换链一致
 545,549,Add Red Storm Improved 1,230,456,烈光闪强化,烈光闪强化,已核，五级的关联技能及替换链一致

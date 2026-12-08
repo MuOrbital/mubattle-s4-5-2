@@ -22,9 +22,9 @@ JewelBank_Jewels = {
 {ListID = 4, Index = GET_ITEM(14, 16), Nome = "生命宝石",			Position = {X = 2, Y =  0, W = 13, H = 13}},
 {ListID = 5, Index = GET_ITEM(14, 22), Nome = "创造宝石",		Position = {X = 2, Y =  0, W = 13, H = 13}},
 {ListID = 6, Index = GET_ITEM(14, 31), Nome = "守护宝石",		Position = {X = 2, Y = -1, W = 13, H = 13}},
-{ListID = 7, Index = GET_ITEM(14, 41), Nome = "原石",			Position = {X = 2, Y =  2, W = 13, H = 13}},
+{ListID = 7, Index = GET_ITEM(14, 41), Nome = "再生原石",			Position = {X = 2, Y =  2, W = 13, H = 13}},
 {ListID = 8, Index = GET_ITEM(14, 42), Nome = "再生宝石",		Position = {X = 2, Y =  2, W = 13, H = 13}},
-{ListID = 9, Index = GET_ITEM(14, 43), Nome = "低级进化宝石",		Position = {X = 0, Y =  0, W = 13, H = 13}},
+{ListID = 9, Index = GET_ITEM(14, 43), Nome = "初级进化宝石",		Position = {X = 0, Y =  0, W = 13, H = 13}},
 {ListID = 10, Index = GET_ITEM(14, 44), Nome = "高级进化宝石",		Position = {X = 0, Y =  0, W = 13, H = 13}},
 
 {ListID = 11, Index = GET_ITEM(14, 244), Nome = "技能宝石",			Position = {X = 2, Y = -3, W = 13, H = 13}},

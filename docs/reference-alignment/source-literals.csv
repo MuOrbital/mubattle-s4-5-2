@@ -1,0 +1,4 @@
+﻿目标文件,行,冻结值,参考原文,参考键,匹配依据,UTF8,GBK
+Source/Main/source/Reconnect.cpp,100,正在重新连接…,"与服务器连接中断,游戏重新连接中...",8155,Socket 关闭、重连状态、首次建立连接,49,34
+Source/Main/source/NewUICustomMessageBox.cpp,5884,幸运装备兑换,幸运道具交换,3288,eLuckyItemType_Trade；同一窗口标题取 3288,18,12
+Source/Main/source/NewUICustomMessageBox.cpp,5888,幸运装备提炼,幸运道具提炼,3289,eLuckyItemType_Refinery；同一窗口标题取 3289,18,12

@@ -97,7 +97,7 @@ void CReconnect::ReconnectDrawInterface()
 	switch (s_Data.ReconnectProgress)
 	{
 	case RECONNECT_PROGRESS_NONE:
-		g_pRenderText->RenderText((int)StartX, (int)StartY, u8"正在重新连接…", 0, 0, RT3_WRITE_CENTER);
+		g_pRenderText->RenderText((int)StartX, (int)StartY, u8"与服务器连接中断,游戏重新连接中...", 0, 0, RT3_WRITE_CENTER);
 		break;
 	case RECONNECT_PROGRESS_CONNECTED:
 		g_pRenderText->RenderText((int)StartX, (int)StartY, u8"正在登录…", 0, 0, RT3_WRITE_CENTER);

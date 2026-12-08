@@ -22,9 +22,9 @@ JewelBank_Jewels = {
 [4]	= 	{Index = 7184,	BundleIndex = 6280,  Nome = "生命宝石",	     Coluna = "LifePoints",        CacheName = "LifePoints"},
 [5]	= 	{Index = 7190,	BundleIndex = 6281,  Nome = "创造宝石",     Coluna = "CreationPoints",    CacheName = "CreationPoints"},
 [6]	= 	{Index = 7199,	BundleIndex = 6282,  Nome = "守护宝石",     Coluna = "GuardianPoints",    CacheName = "GuardianPoints"},
-[7]	= 	{Index = 7209,	BundleIndex = 6283,  Nome = "原石",		     Coluna = "GemstonePoints",    CacheName = "GemstonePoints"},
+[7]	= 	{Index = 7209,	BundleIndex = 6283,  Nome = "再生原石",		     Coluna = "GemstonePoints",    CacheName = "GemstonePoints"},
 [8]	= 	{Index = 7210,	BundleIndex = 6284,  Nome = "再生宝石",	     Coluna = "HarmonyPoints",     CacheName = "HarmonyPoints"},
-[9]	= 	{Index = 7211,	BundleIndex = 6286,  Nome = "低级进化宝石",  Coluna = "LRefiningPoints",   CacheName = "LRefiningPoints"},
+[9]	= 	{Index = 7211,	BundleIndex = 6286,  Nome = "初级进化宝石",  Coluna = "LRefiningPoints",   CacheName = "LRefiningPoints"},
 [10] 	=	{Index = 7212,	BundleIndex = 6287,  Nome = "高级进化宝石", Coluna = "HRefiningPoints",   CacheName = "HRefiningPoints"},
 }
 
@@ -43,7 +43,7 @@ JewelBank_Messages["Por"] = {
 
 JewelBank_Messages["Eng"] = {
 [1] = "%s余额不足。",
-[2] = "背包空间不足。",
+[2] = "库存空间不足",
 }
 
 JewelBank_Messages["Spn"] = {
