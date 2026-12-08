@@ -211,6 +211,40 @@ end
 --#endregion
 
 --#region INTERFACE AFTER
+local itemAlertText = {[0] = 22, [1] = 17, [2] = 18, [3] = 24}
+
+local function drawAlert()
+	local config = GuardiaoBrindes_Config
+	local alert = config.AlertWindow
+	local texts = config.Texts[GetLanguage()]
+	local center = 302 + 2 * GetWideX()
+	RenderImage2(31136, center - 92, 70, 220, 90, 0, 0, 0.83, 1, 1, 1, 1)
+	SetFontType(0)
+	SetTextBg(0, 0, 0, 0)
+	SetTextColor(255, 255, 255, 255)
+	local message
+	if config.Page == 2 then
+		message = itemAlertText[alert.Type]
+	elseif alert.Type == 0 then
+		RenderText3(center, 86, texts[20], 165, 8)
+		message = 21
+	elseif alert.Type == 1 then
+		message = 23
+	else
+		message = 19
+	end
+	RenderText3(center, 101, texts[message], 165, 8)
+	local ok = config.ButtonID.ok
+	GuardiaoBrindes.CreateButton(ok, center - 24, 120, 48, 20)
+	local hover = GuardiaoBrindes.ButtonMouseOver(ok, MousePosX(), MousePosY())
+	if texts.Confirm then
+		RenderImage2(31323, center - 24, 120, 58, 20, 0, hover and 0.2264566 or 0, 1, 0.2245212, 1, 1, 1)
+		RenderText3(center, 124, texts.Confirm, 46, 8)
+	else
+		RenderImage2(hover and 31497 or 31496, center - 24, 120, 50, 20, 0, 0, 1, 1, 1, 1, 1)
+	end
+end
+
 function GuardiaoBrindes.AfterInterface()
 	if not GuardiaoBrindes.CheckOpen() then return end
 	
@@ -245,42 +279,6 @@ function GuardiaoBrindes.AfterInterface()
 
 	EnableAlphaTest()
 
-	--#region PAGINA INICIAL E CODIGOS
-	if GuardiaoBrindes_Config.Page == 0 or GuardiaoBrindes_Config.Page == 1 then
-		if GuardiaoBrindes_Config.AlertWindow.Show then
-			if GuardiaoBrindes_Config.AlertWindow.Type == 0 then
-				RenderImage2(31136, 210  + 2*GetWideX(), 70, 220, 90, 0, 0, 0.83, 1, 1, 1, 1.0)
-				GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.ok, 278 + GetWideX()*2, 120, 40, 20)			
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, MousePosX(), MousePosY()) then
-					RenderImage2(31497, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				else
-					RenderImage2(31496, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				end
-				SetFontType(0)			
-				SetTextBg(0, 0, 0, 0)				
-				SetTextColor(255, 255, 255, 255)
-				RenderText3(302 + 2*GetWideX(), 90, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][20]), 200, 8)
-				RenderText3(302 + 2*GetWideX(), 100, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][21]), 200, 8)
-			end
-
-			if GuardiaoBrindes_Config.AlertWindow.Type == 1 then
-				RenderImage2(31136, 210 + (2*GetWideX()), 70, 220, 90, 0, 0, 0.83, 1, 1, 1, 1.0)
-				GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.ok, 278 + GetWideX()*2, 120, 40, 20)			
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, MousePosX(), MousePosY()) then
-					RenderImage2(31497, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				else
-					RenderImage2(31496, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				end
-				SetFontType(0)			
-				SetTextBg(0, 0, 0, 0)				
-				SetTextColor(255, 255, 255, 255)
-				RenderText3(302 + 2*GetWideX(), 100, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][23]), 200, 8)
-			end
-		end
-	end
-	--#endregion
-	DisableAlphaBlend()
-
 	--#region PAGINA ITENS
 	if GuardiaoBrindes_Config.Page == 2 then
 		DisableAlphaBlend()
@@ -298,38 +296,14 @@ function GuardiaoBrindes.AfterInterface()
 				end
 			end
 		end
-		EnableAlphaTest()
-
-
-		if GuardiaoBrindes_Config.AlertWindow.Show then
-			if GuardiaoBrindes_Config.AlertWindow.Type >= 0 then
-				RenderImage2(31136, 210 + 2*GetWideX(), 70, 220, 90, 0, 0, 0.83, 1, 1, 1, 1.0)
-				GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.ok, 278 + GetWideX()*2, 120, 40, 20)			
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, MousePosX(), MousePosY()) then
-					RenderImage2(31497, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				else
-					RenderImage2(31496, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				end
-				SetFontType(0)			
-				SetTextBg(0, 0, 0, 0)				
-				SetTextColor(255, 255, 255, 255)
-				
-				if 	GuardiaoBrindes_Config.AlertWindow.Type < 2 then
-					RenderText3(302 + 2*GetWideX(), 100, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][17]), 200, 8)
-				end
-
-				if GuardiaoBrindes_Config.AlertWindow.Type == 2 then
-					RenderText3(302 + 2*GetWideX(), 100, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][18]), 200, 8)
-				end
-
-				if GuardiaoBrindes_Config.AlertWindow.Type == 3 then
-					RenderText3(302 + 2*GetWideX(), 100, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][24]), 200, 8)
-				end
-			end
-		end
-		DisableAlphaBlend()
 	end
 	--#endregion
+
+	if GuardiaoBrindes_Config.AlertWindow.Show then
+		EnableAlphaTest()
+		drawAlert()
+	end
+	DisableAlphaBlend()
 
 end
 --#endregion
@@ -380,7 +354,7 @@ function GuardiaoBrindes.Interface()
 	SetTextColor(255, 255, 255, 240)
 	RenderText3(355 + (2*GetWideX())-GuardiaoBrindes_Config.WindowOffset, 12, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][1]), 80, 8)
 	
-	GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.fechar,470 + GetWideX()*3, 395, 24, 24)
+	GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.fechar,426 + GetWideX()*2, 3, 20, 20)
 
 	DisableAlphaBlend()
 	--#endregion
@@ -438,14 +412,14 @@ function GuardiaoBrindes.Interface()
 		SetFontType(1)			
 		SetTextBg(0, 0, 0, 0)			
 		SetTextColor(255, 255, 255, 255)
-		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 220, GuardiaoBrindes_Config.Texts[GetLanguage()][3], 150, 8)
-		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 230, GuardiaoBrindes_Config.Texts[GetLanguage()][4], 150, 8)
-		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 240, GuardiaoBrindes_Config.Texts[GetLanguage()][5], 150, 8)
+		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 214, GuardiaoBrindes_Config.Texts[GetLanguage()][3], 150, 8)
+		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 229, GuardiaoBrindes_Config.Texts[GetLanguage()][4], 150, 8)
+		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 244, GuardiaoBrindes_Config.Texts[GetLanguage()][5], 150, 8)
 		
-		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 260, GuardiaoBrindes_Config.Texts[GetLanguage()][6], 150, 8)
-		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 270, GuardiaoBrindes_Config.Texts[GetLanguage()][7], 150, 8)
+		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 263, GuardiaoBrindes_Config.Texts[GetLanguage()][6], 150, 8)
+		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 278, GuardiaoBrindes_Config.Texts[GetLanguage()][7], 150, 8)
 		
-		RenderText3(315-GuardiaoBrindes_Config.WindowOffset, 296, "                   ", 80, 1)
+		RenderText3(315+2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 296, "                   ", 80, 1)
 		SetTextColor(255, 255, 255, 255)
 		if GuardiaoBrindes_Config.TextArea.onFocus then
 			if GuardiaoBrindes_Config.TextArea.timer >= 8 then
@@ -741,7 +715,7 @@ function GuardiaoBrindes.KeyListener(key)
 	end
 
 	if GuardiaoBrindes_Config.Page == 0 then
-		if GuardiaoBrindes_Config.TextArea.onFocus then
+		if GuardiaoBrindes_Config.TextArea.onFocus and not GuardiaoBrindes_Config.AlertWindow.Show then
 			if CheckWindowOpen(UIChatWindow) ~= 1 then
 				if GuardiaoBrindes_Config.Alfabeto[key] ~= nil then
 					if string.len(GuardiaoBrindes_Config.Codigo) < 16 then
@@ -756,7 +730,7 @@ function GuardiaoBrindes.KeyListener(key)
 				if string.len(GuardiaoBrindes_Config.Codigo) ~= 16 then
 					--GuardiaoBrindes_Config.TextArea.onFocus = false
 					GuardiaoBrindes_Config.Codigo = ""
-					SendMessageClient(GuardiaoBrindes_Config.Texts[GetLanguage()][19])
+					GuardiaoBrindes_Config.AlertWindow = {Show = true, Type = 2}
 					return true
 				end
 				GuardiaoBrindes.RequestItens()
@@ -778,19 +752,19 @@ function GuardiaoBrindes.ClickEvent()
 		return true
 	end
 
-	if GuardiaoBrindes_Config.Page == 0 then
-		if GuardiaoBrindes_Config.AlertWindow.Show then
-			if GuardiaoBrindes_Config.AlertWindow.Type <= 1 then
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, x, y) then
-					GuardiaoBrindes_Config.Codigo = ""
-					GuardiaoBrindes_Config.AlertWindow.Show = false
-					GuardiaoBrindes_Config.AlertWindow.Type = 0			
-					return true
-				end
+	if GuardiaoBrindes_Config.AlertWindow.Show then
+		if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, x, y) then
+			if GuardiaoBrindes_Config.Page == 2 and (GuardiaoBrindes_Config.AlertWindow.Type == 0 or #GuardiaoBrindes_Config.Lista.Item == 0) then
+				GuardiaoBrindes.Define()
+			else
+				if GuardiaoBrindes_Config.Page ~= 2 then GuardiaoBrindes_Config.Codigo = "" end
+				GuardiaoBrindes_Config.AlertWindow = {Show = false, Type = 0}
 			end
-			
-			return true
 		end
+		return true
+	end
+
+	if GuardiaoBrindes_Config.Page == 0 then
 
 		if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.acessar, x, y) then
 			if GuardiaoBrindes_Config.TextArea.onFocus then
@@ -799,7 +773,7 @@ function GuardiaoBrindes.ClickEvent()
 			GuardiaoBrindes_Config.Button[GuardiaoBrindes_Config.ButtonID.acessar].clicked = true
 			if string.len(GuardiaoBrindes_Config.Codigo) ~= 16 then
 				GuardiaoBrindes_Config.Codigo = ""
-				LogDebug(GuardiaoBrindes_Config.Texts[GetLanguage()][19])
+				GuardiaoBrindes_Config.AlertWindow = {Show = true, Type = 2}
 				return true
 			end
 			GuardiaoBrindes.RequestItens()
@@ -828,16 +802,6 @@ function GuardiaoBrindes.ClickEvent()
 	end
 
 	if GuardiaoBrindes_Config.Page == 1 then
-		if GuardiaoBrindes_Config.AlertWindow.Show then
-			if GuardiaoBrindes_Config.AlertWindow.Type == 0 then
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, x, y) then
-					GuardiaoBrindes_Config.Codigo = ""
-					GuardiaoBrindes_Config.AlertWindow.Show = false
-					GuardiaoBrindes_Config.AlertWindow.Type = 0
-				end
-			end
-			return true
-		end
 
 		if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.acessar, x, y) then
 			if GuardiaoBrindes_Config.ShortListaConfig.Codigo.Selected.ListID ~= nil then
@@ -861,23 +825,6 @@ function GuardiaoBrindes.ClickEvent()
 	end
 
 	if GuardiaoBrindes_Config.Page == 2 then
-		if GuardiaoBrindes_Config.AlertWindow.Show then
-			if GuardiaoBrindes_Config.AlertWindow.Type > 0 then
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, x, y) then
-					GuardiaoBrindes_Config.AlertWindow.Show = false
-					GuardiaoBrindes_Config.AlertWindow.Type = 0
-					return true
-				end
-			end
-
-			if GuardiaoBrindes_Config.AlertWindow.Type == 0 then
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, x, y) then
-					GuardiaoBrindes.Define()
-					return true
-				end
-			end
-			return true
-		end
 
 		if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.acessar, x, y) then
 			if GuardiaoBrindes_Config.ShortListaConfig.Item.Selected.ListID ~= nil then
@@ -971,7 +918,7 @@ function GuardiaoBrindes.Protocol(Packet, PacketName)
 				local lenNome = GetBytePacket(PacketName, -1)
 				local nomecodigo = GetCharPacketLength(PacketName, -1, lenNome)
 				local temvalidade = GetBytePacket(PacketName, -1)
-				local data = os.date("%d/%m/%Y %X", GetDwordPacket(PacketName, -1))
+				local data = os.date(GetLanguage() == "Eng" and "%Y-%m-%d %H:%M" or "%d/%m/%Y %X", GetDwordPacket(PacketName, -1))
 				table.insert(GuardiaoBrindes_Config.Lista.Codigo, {ListID = l, Codigo = codigo, Nome = nomecodigo, TemValidade = temvalidade, Data = data})
 			end
 			ClearPacket(PacketName)
