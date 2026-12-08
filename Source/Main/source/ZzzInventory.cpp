@@ -486,7 +486,7 @@ static void RenderItemTipBorder(float left, float top, float w, float h, float r
 	glEnd();
 }
 
-static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG, bool itemTip, int equipmentNameLine)
+static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG, bool itemTip, int equipmentNameLine, float inventoryBottom = 0.f)
 {
 	// An explicit line break in a translated equipment name belongs to the title.
 	char name[sizeof(TextList[0])];
@@ -549,15 +549,18 @@ static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int
 	const float screenHeight = WindowHeight / g_fScreenRate_y;
 	float spacing = 1.1f;
 	float emptyLineHeight = 0.5f;
-	if (equipmentNameLine >= 0 && lineHeight > 0 && TextLine > 0)
+	const int teamLine = equipmentNameLine >= 0 ? equipmentNameLine + 1 : -1;
+	float teamPadding = 0.f;
+	if (teamLine >= 0 && teamLine < TextNum && lineHeight > 0 && TextLine > 0)
 	{
-		// Use the inter-section gaps first when a dense tooltip nearly fills the screen.
-		const float availableLines = screenHeight / lineHeight;
+		// Reserve space on both sides of the label only while the text itself fits.
+		teamPadding = min(0.4f * lineHeight, max(0.f, (screenHeight - TextLine * lineHeight) * 0.5f));
+		const float availableLines = (screenHeight - 2.f * teamPadding) / lineHeight;
 		if (EmptyLine > 0)
 			emptyLineHeight = max(0.0f, min(0.5f, (availableLines / spacing - TextLine) / EmptyLine));
 		spacing = max(1.0f, min(spacing, availableLines / (TextLine + EmptyLine * emptyLineHeight)));
 	}
-	fHeight = lineHeight * (TextLine + EmptyLine * emptyLineHeight) * spacing;
+	fHeight = lineHeight * (TextLine + EmptyLine * emptyLineHeight) * spacing + 2.f * teamPadding;
 	EnableAlphaTest();
 	fWidth /= g_fScreenRate_x;
 	if (Tab > 0)
@@ -588,7 +591,8 @@ static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int
 
 	if (equipmentNameLine >= 0)
 	{
-		fsy = max(0.0f, min(fsy, screenHeight - fHeight));
+		const float bottom = inventoryBottom > 0.f ? min(screenHeight, inventoryBottom) : screenHeight;
+		fsy = max(0.0f, min(fsy, bottom - fHeight));
 	}
 
 	if (bUseBG == TRUE && TextNum > 0)
@@ -770,7 +774,11 @@ static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int
 				}
 				continue;
 			}
+			if (i == teamLine)
+				fsy += teamPadding;
 			g_pRenderText->RenderText(fsx, fsy, TextList[i], (fWidth - 2), 0, iSort, &TextSize);
+			if (i == teamLine)
+				fsy += teamPadding;
 			fHeight = TextSize.cy;
 		}
 		fsy += fHeight * spacing;
@@ -2408,8 +2416,8 @@ void GetSpecialOptionText(int Type, char* Text, BYTE Option, BYTE Value, int iMa
 
 void SetEquipmentTeamLine(int line)
 {
-	strcpy_s(TextList[line], u8"\u706b\u9f99\u738b\u56e2\u961f");
-	TextListColor[line] = TEXT_COLOR_WHITE;
+	strcpy_s(TextList[line], u8"\u2308\u706b\u9f99\u738b\u56e2\u961f\u230b");
+	TextListColor[line] = TEXT_COLOR_YELLOW;
 	TextBold[line] = false;
 }
 
@@ -6185,6 +6193,13 @@ void RenderItemInfo(int sx, int sy, ITEM* ip, bool Sell, int Inventype, bool bIt
 		TextNum = g_csItemOption.RenderSetOptionListInItem(ip, TextNum, bThisisEquippedItem);
 
 		TextNum = g_SocketItemMgr.AttachToolTipForSocketItem(ip, TextNum);
+
+		if (equipmentNameLine >= 0)
+		{
+			// Keep the inventory HUD clear using the final height, including wrapped names and label padding.
+			DrawTipTextList(sx, sy + INVENTORY_SCALE, TextNum, 0, RT3_SORT_CENTER, STRP_NONE, TRUE, true, equipmentNameLine, 420.f);
+			return;
+		}
 
 		SIZE TextSize = { 0, 0 };
 		float fRateY = g_fScreenRate_y;
