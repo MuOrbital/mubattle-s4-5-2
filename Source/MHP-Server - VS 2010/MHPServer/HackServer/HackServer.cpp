@@ -19,8 +19,8 @@
 #include "HelperPlayers.h"
 
 HINSTANCE hInst;
-TCHAR szTitle[MAX_LOADSTRING];
-TCHAR szWindowClass[MAX_LOADSTRING];
+WCHAR szTitle[MAX_LOADSTRING];
+WCHAR szWindowClass[MAX_LOADSTRING];
 TCHAR szChildTitle[MAX_LOADSTRING];
 TCHAR szChildClass[MAX_LOADSTRING];
 HWND hWnd;
@@ -37,8 +37,8 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 	GdiplusStartup(&gdiplusToken, &gdiplusStartupInput, nullptr);
 	CMiniDump::Start();
 
-	LoadString(hInstance,IDS_APP_TITLE,szTitle,MAX_LOADSTRING);
-	LoadString(hInstance,IDC_HACKSERVER,szWindowClass,MAX_LOADSTRING);
+	LoadStringW(hInstance,IDS_APP_TITLE,szTitle,MAX_LOADSTRING);
+	LoadStringW(hInstance,IDC_HACKSERVER,szWindowClass,MAX_LOADSTRING);
 
 	MyRegisterClass(hInstance);
 
@@ -57,13 +57,7 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 	gProtection.Auth(hInst, hWnd);
 
-	char buff[256];
-
-	wsprintf(buff, "Antihack Server (Version: %s)  (Usuarios : %d)", HACKSERVER_VERSION, GetUserCount());
-
-	SetWindowText(hWnd,buff);
-
-	gServerDisplayer.Init(hWnd);
+	gServerDisplayer.Init(hWnd,hInstance);
 
 	WSADATA wsa;
 
@@ -71,6 +65,7 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 	{
 		if(gSocketManager.Start(gServerInfo.m_HackServerPort) != 0)
 		{
+			gServerDisplayer.SetRunning();
 			gServerInfo.ReadInit();
 
 			SetTimer(hWnd,TIMER_1000,1000,nullptr);
@@ -82,10 +77,10 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 	}
 	else
 	{
-		LogAdd(LOG_RED,"WSAStartup() falló con el error: %d",WSAGetLastError());
+		LogAdd(LOG_RED,u8"WSAStartup() \u521d\u59cb\u5316\u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 	}
 
-	gServerDisplayer.PaintAllInfo();
+	gServerDisplayer.Run();
 
 	SetTimer(hWnd,TIMER_2000,2000,nullptr);
 
@@ -93,12 +88,12 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 	MSG msg;
 
-	while(GetMessage(&msg,nullptr,0,0) != 0)
+	while(GetMessageW(&msg,nullptr,0,0) != 0)
 	{
 		if(TranslateAccelerator(msg.hwnd,h_accel_table,&msg) == 0)
 		{
 			TranslateMessage(&msg);
-			DispatchMessageA(&msg);
+			DispatchMessageW(&msg);
 		}
 	}
 
@@ -109,9 +104,9 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 ATOM MyRegisterClass(HINSTANCE hInstance) // OK
 {
-	WNDCLASSEX wcex;
+	WNDCLASSEXW wcex;
 
-	wcex.cbSize = sizeof(WNDCLASSEX);
+	wcex.cbSize = sizeof(WNDCLASSEXW);
 
 	wcex.style = CS_HREDRAW | CS_VREDRAW;
 	wcex.lpfnWndProc = (WNDPROC)wnd_proc;
@@ -120,20 +115,20 @@ ATOM MyRegisterClass(HINSTANCE hInstance) // OK
 	wcex.hInstance = hInstance;
 	wcex.hIcon = LoadIcon(hInstance,(LPCTSTR)IDI_ICON1);
 	wcex.hCursor = LoadCursor(nullptr,IDC_ARROW);
-	wcex.hbrBackground = (HBRUSH)(COLOR_WINDOW+1);
-	wcex.lpszMenuName = (LPCSTR)IDC_HACKSERVER;
+	wcex.hbrBackground = nullptr;
+	wcex.lpszMenuName = MAKEINTRESOURCEW(IDC_HACKSERVER);
 	wcex.lpszClassName = szWindowClass;
 	wcex.hIconSm = LoadIcon(wcex.hInstance,(LPCTSTR)IDI_ICON1);
 
-	return RegisterClassEx(&wcex);
+	return RegisterClassExW(&wcex);
 }
 
 BOOL InitInstance(const HINSTANCE h_instance, const int n_cmd_show) // OK
 {
 	hInst = h_instance;
 
-	hWnd = CreateWindowEx(0,szWindowClass,szTitle, WS_OVERLAPPED + WS_CAPTION + 
-		WS_SYSMENU + WS_VISIBLE + WS_MINIMIZEBOX,CW_USEDEFAULT,0,
+	hWnd = CreateWindowExW(0,szWindowClass,szTitle,WS_OVERLAPPEDWINDOW,
+		CW_USEDEFAULT,0,
 		600,600,nullptr,nullptr,h_instance,nullptr);
 
 	if(hWnd == nullptr)
@@ -155,6 +150,24 @@ LRESULT CALLBACK wnd_proc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) //
 				gScreenShow.hInst = hInst;
 			}
 		break;
+		case WM_GETMINMAXINFO:
+			{
+				MINMAXINFO* limits = reinterpret_cast<MINMAXINFO*>(lParam);
+				limits->ptMinTrackSize.x = 360;
+				limits->ptMinTrackSize.y = 280;
+			}
+			return 0;
+		case WM_SIZE:
+			InvalidateRect(hWnd,nullptr,FALSE);
+			return 0;
+		case WM_PAINT:
+			{
+				PAINTSTRUCT ps;
+				HDC hdc = BeginPaint(hWnd,&ps);
+				gServerDisplayer.Paint(hWnd,hdc);
+				EndPaint(hWnd,&ps);
+			}
+			return 0;
 		case WM_COMMAND:
 			switch(LOWORD(wParam))
 			{
@@ -171,7 +184,7 @@ LRESULT CALLBACK wnd_proc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) //
 					gHidManager.DeleteAllHardwareId();
 					break;
 				case IDM_EXIT:
-					if(MessageBox(nullptr,"¿Estás seguro de terminar MHPServer? "," Preguntar terminar servidor",MB_YESNO | MB_ICONQUESTION) == IDYES)
+					if(MessageBoxW(nullptr, L"\u786e\u5b9a\u8981\u5173\u95ed\u53cd\u5916\u6302\u670d\u52a1\u5417\uff1f", L"\u786e\u8ba4\u5173\u95ed\u670d\u52a1", MB_YESNO | MB_ICONQUESTION) == IDYES)
 					{
 						DestroyWindow(hWnd);
 					}
@@ -195,7 +208,7 @@ LRESULT CALLBACK wnd_proc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) //
 					gReadFiles.UpdateInternalList();
 					break;
 				default:
-					return DefWindowProc(hWnd,message,wParam,lParam);
+					return DefWindowProcW(hWnd,message,wParam,lParam);
 			}
 			break;
 		case WM_TIMER:
@@ -221,7 +234,7 @@ LRESULT CALLBACK wnd_proc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) //
 			}
 			break;
 		default:
-			return DefWindowProc(hWnd,message,wParam,lParam);
+			return DefWindowProcW(hWnd,message,wParam,lParam);
 	}
 
 	return 0;
@@ -337,7 +350,7 @@ LRESULT CALLBACK Screen(HWND hDlg,UINT message,WPARAM wParam,LPARAM lParam) // O
 			break;
 		case WM_INITDIALOG:
 			{
-				SetWindowText(hDlg, "SCREEN");
+				SetWindowTextW(hDlg, L"\u5c4f\u5e55");
 			}
 			break;
 		case WM_PAINT:
@@ -465,8 +478,8 @@ LRESULT CALLBACK ProcessList(HWND hDlg, UINT message, WPARAM wParam, LPARAM lPar
 
 				if (iSelect == -1) // no items
 				{
-					MessageBox(hWnd, "No hay elementos en ListView",
-						"Error", MB_OK | MB_ICONINFORMATION);
+					MessageBoxW(hWnd, L"\u5217\u8868\u4e2d\u6ca1\u6709\u9879\u76ee",
+						L"\u9519\u8bef", MB_OK | MB_ICONINFORMATION);
 					break;
 				}
 
@@ -493,7 +506,7 @@ LRESULT CALLBACK ProcessList(HWND hDlg, UINT message, WPARAM wParam, LPARAM lPar
 		{
 			if ((hWndLV = CreateListView(hDlg, IDC_LISTVIEW)) == NULL)
 			{
-				MessageBox(nullptr, "No se puede crear el elemento ListView", "Error", MB_OK);
+				MessageBoxW(nullptr, L"\u65e0\u6cd5\u521b\u5efa\u5217\u8868\u63a7\u4ef6", L"\u9519\u8bef", MB_OK);
 			}
 
 			gProcessListInfo.hWndLV = hWndLV;
@@ -503,7 +516,7 @@ LRESULT CALLBACK ProcessList(HWND hDlg, UINT message, WPARAM wParam, LPARAM lPar
 
 			ShowWindow(hWndLV, SW_SHOWDEFAULT);
 
-			SetWindowText(hDlg, "Lista de procesos");
+			SetWindowTextW(hDlg, L"\u8fdb\u7a0b\u5217\u8868");
 		}
 		break;
 	case WM_CLOSE:

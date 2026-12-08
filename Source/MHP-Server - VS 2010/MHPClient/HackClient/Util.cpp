@@ -354,10 +354,10 @@ void SplashScreen(CSplash* ClassInst, int SplashType, bool TextSwitch, char Disp
     // Não carrega o splash, exibe MessageBox diretamente e encerra
     if (SplashType == 1)
     {
-        MessageBox(
+        MessageBoxW(
             NULL,
-            TEXT("Este computador está bloqueado"),
-            TEXT("Acesso Negado"),
+            L"\u6B64\u7535\u8111\u5DF2\u88AB\u5C01\u7981",
+            L"\u62D2\u7EDD\u8BBF\u95EE",
             MB_OK | MB_ICONSTOP | MB_TOPMOST | MB_SETFOREGROUND
         );
 

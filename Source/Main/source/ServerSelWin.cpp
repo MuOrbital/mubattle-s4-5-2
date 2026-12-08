@@ -41,6 +41,7 @@ void CServerSelWin::Create()
 	CWin::Create(0, 0, -2);
 
 	m_iSelectServerBtnIndex = -1;
+	m_bAutoConnectSent = false;
 
 	int i;
 
@@ -398,6 +399,50 @@ bool CServerSelWin::CursorInWin(int nArea)
 	}
 
 	return CWin::CursorInWin(nArea);
+}
+
+void CServerSelWin::UpdateWhileShow(double dDeltaTick)
+{
+	if (m_bAutoConnectSent || !CWin::m_bShow)
+		return;
+	if (GetPrivateProfileInt("AutoLogin", "AutoLoginEnable", 0, ".\\Data\\Custom\\config.ini") != 1)
+		return;
+	if (g_ServerListManager->GetServerGroupSize() < 1)
+		return;
+
+	if (m_pSelectServerGroup == NULL)
+	{
+		CServerGroup* pGroup = NULL;
+		g_ServerListManager->SetFirst();
+		if (g_ServerListManager->GetNext(pGroup) == false || pGroup == NULL)
+			return;
+		m_iSelectServerBtnIndex = pGroup->m_iBtnPos;
+		UpdateDisplay();
+	}
+
+	if (m_pSelectServerGroup == NULL || m_icntServer < 1)
+		return;
+
+	for (int i = 0; i < m_icntServer; ++i)
+	{
+		CServerInfo* pServerInfo = m_pSelectServerGroup->GetServerInfo(i);
+		if (pServerInfo == NULL || pServerInfo->m_iPercent >= 100)
+			continue;
+
+		m_bAutoConnectSent = true;
+		CUIMng::Instance().HideWin(this);
+		SendRequestServerAddress(pServerInfo->m_iConnectIndex);
+
+		int iCensorshipIndex = CGameCensorship::STATE_12;
+		if (m_pSelectServerGroup->m_bPvPServer == true)
+			iCensorshipIndex = CGameCensorship::STATE_18;
+		else if (0x01 & pServerInfo->m_byNonPvP)
+			iCensorshipIndex = CGameCensorship::STATE_15;
+
+		bool bTestServer = (m_pSelectServerGroup->m_iSequence == 0);
+		g_ServerListManager->SetSelectServerInfo(m_pSelectServerGroup->m_szName, pServerInfo->m_iIndex, iCensorshipIndex, pServerInfo->m_byNonPvP, bTestServer);
+		return;
+	}
 }
 
 void CServerSelWin::UpdateWhileActive(double dDeltaTick)

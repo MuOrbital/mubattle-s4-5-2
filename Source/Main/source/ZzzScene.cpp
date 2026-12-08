@@ -290,6 +290,34 @@ bool CheckName()
 	return false;
 }
 
+bool IsReservedCharacterName(const wchar_t* name)
+{
+    if (wcsstr(name, L" ") || wcsstr(name, L"\u3000") || wcsstr(name, L".") ||
+        wcsstr(name, L"Webzen") || wcsstr(name, L"WebZen") ||
+        wcsstr(name, L"webzen") || wcsstr(name, L"WEBZEN"))
+        return true;
+
+    const auto contains = [name](const char* token)
+    {
+        const std::wstring decoded = DecodeDisplayText(token);
+        return !decoded.empty() && wcsstr(name, decoded.c_str()) != nullptr;
+    };
+    if (contains(GlobalText[457]) || contains(GlobalText[458]))
+        return true;
+
+    for (int i = 0; i < AbuseNameFilterNumber; ++i)
+    {
+        if (contains(AbuseNameFilter[i]))
+            return true;
+    }
+    for (int i = 0; i < AbuseFilterNumber; ++i)
+    {
+        if (contains(AbuseFilter[i]))
+            return true;
+    }
+    return false;
+}
+
 #ifdef MOVIE_DIRECTSHOW
 void MovieScene(HDC hDC)
 {
@@ -427,7 +455,7 @@ void WebzenScene(HDC hDC)
 	else
 	{
 		float pct = 100.f;
-		InGameUpdate_SetLoadingProgress(pct, "Carregando recursos do jogo...");
+		InGameUpdate_SetLoadingProgress(pct, u8"\u6b63\u5728\u52a0\u8f7d\u6e38\u620f\u8d44\u6e90\u2026");
 		InGameUpdate_RenderScreen(hDC);
 		::SwapBuffers(hDC);
 	}
@@ -491,16 +519,28 @@ int SeparateTextIntoLines(const char* lpszText, char* lpszSeparated, int iMaxLin
 	const char* lpLineStart = lpszText;
 	char* lpDst = lpszSeparated;
 	const char* lpSpace = NULL;
+	const bool isUtf8 = g_pMultiLanguage && g_pMultiLanguage->IsCharUTF8(lpszText);
+	const auto characterBytes = [isUtf8](const char* text) -> int
+	{
+		if (!isUtf8)
+			return _mbclen(reinterpret_cast<const unsigned char*>(text));
+
+		int count = 1;
+		while ((static_cast<unsigned char>(text[count]) & 0xC0) == 0x80)
+			++count;
+		return count;
+	};
 	int iMbclen = 0;
 	for (const char* lpSeek = lpszText; *lpSeek; lpSeek += iMbclen, lpDst += iMbclen)
 	{
-		iMbclen = _mbclen((unsigned char*)lpSeek);
+		iMbclen = characterBytes(lpSeek);
 		if (iMbclen + (int)(lpSeek - lpLineStart) >= iLineSize)
 		{
 			if (lpSpace && (int)(lpSeek - lpSpace) < min(10, iLineSize / 2))
 			{
 				lpDst -= (lpSeek - lpSpace - 1);
 				lpSeek = lpSpace + 1;
+				iMbclen = characterBytes(lpSeek);
 			}
 
 			lpLineStart = lpSeek;

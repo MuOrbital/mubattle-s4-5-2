@@ -20,7 +20,7 @@ local function GetLang(aIndex)
 end
 local function Msg(aIndex, id)
     local lang = GetLang(aIndex)
-    SendMessage(string.format("[LockSystem] %s", AccountLock_Config.Messages[lang][id]), aIndex, 1)
+    SendMessage(string.format("[账号锁] %s", AccountLock_Config.Messages[lang][id]), aIndex, 1)
 end
 local function Clean(str)
     if str == nil then return "" end
@@ -227,7 +227,7 @@ end
 
 function AccountLock.PlayerOpenPersonalShop(aIndex)
     if LockStore.IsBlocked(aIndex) == 1 then
-        SendMessage(string.format("[Sistema] Loja pessoal bloqueada."), aIndex, 1)
+        SendMessage(string.format("[账号锁] 个人商店已锁定。"), aIndex, 1)
         return 1
     end
     return 0

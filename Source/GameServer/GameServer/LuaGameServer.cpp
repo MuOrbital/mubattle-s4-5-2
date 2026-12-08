@@ -33,7 +33,7 @@ void CLuaGameServer::Init()
 
 	this->m_Reloading = false;
 
-	LogAdd(LOG_BLUE, "[ServerInfo] Lua loaded successfully");
+	LogAdd(LOG_BLUE, u8"[\u670d\u52a1\u914d\u7f6e] Lua \u811a\u672c\u52a0\u8f7d\u6210\u529f");
 }
 
 void CLuaGameServer::InitReload()
@@ -43,7 +43,7 @@ void CLuaGameServer::InitReload()
 	LuaManager.StartLua();
 
 	this->m_Reloading = false;
-	LogAdd(LOG_BLUE, "[ServerInfo] Lua reloaded successfully");
+	LogAdd(LOG_BLUE, u8"[\u670d\u52a1\u914d\u7f6e] Lua \u811a\u672c\u91cd\u65b0\u52a0\u8f7d\u6210\u529f");
 }
 
 int CLuaGameServer::PlayerCheckDamage(int aIndex, int TargetIndex, int Damage, int ShieldDamage, int Effect)

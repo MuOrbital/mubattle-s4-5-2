@@ -284,10 +284,10 @@ function DailyReward.DeliverItem(aIndex, item, hwid, month, day, isBonus)
 
     if isBonus then
         DailyReward.DBInsertCollected(accountID, hwid, month, 0)
-        SendMessage(aIndex, 3, string.format(DailyReward_Messages["Por"][8], item.Name))
+        SendMessagePlayer(aIndex, 3, string.format(DailyReward_Messages["Por"][8], item.Name))
     else
         DailyReward.DBInsertCollected(accountID, hwid, month, day)
-        SendMessage(aIndex, 3, string.format(DailyReward_Messages["Por"][1], day, item.Name))
+        SendMessagePlayer(aIndex, 3, string.format(DailyReward_Messages["Por"][1], day, item.Name))
     end
 
     local bonusReady = 0
@@ -332,7 +332,7 @@ function DailyReward.OnHWIDResponse(aIndex, rawHwid)
  
     if isBonus then
         if DailyReward.DBHasCollectedByHWID(hwid, month, 0) then
-            SendMessage(aIndex, 3, DailyReward_Messages["Por"][3])
+            SendMessagePlayer(aIndex, 3, DailyReward_Messages["Por"][3])
             return
         end
         local bonus = DailyReward.GetBonusReward(month)
@@ -340,7 +340,7 @@ function DailyReward.OnHWIDResponse(aIndex, rawHwid)
         DailyReward.DeliverItem(aIndex, bonus, hwid, month, 0, true)
     else
         if DailyReward.HasCollectedToday(hwid, accountID, month, day) then
-            SendMessage(aIndex, 3, DailyReward_Messages["Por"][3])
+            SendMessagePlayer(aIndex, 3, DailyReward_Messages["Por"][3])
             return
         end
         local item = pending.item
@@ -426,12 +426,12 @@ function DailyReward.Protocol(aIndex, Packet, PacketName)
             item = DailyReward.GetBonusReward(month)
         else
             if DailyReward.DBHasCollected(accountID, month, day) then
-                SendMessage(aIndex, 3, DailyReward_Messages["Por"][3])
+                SendMessagePlayer(aIndex, 3, DailyReward_Messages["Por"][3])
                 return true
             end
 	    item = DailyReward.GetItemReward(month, day, aIndex)
             if not item then
-                SendMessage(aIndex, 3, DailyReward_Messages["Por"][12])
+                SendMessagePlayer(aIndex, 3, DailyReward_Messages["Por"][12])
                 return true
             end
         end
@@ -439,7 +439,7 @@ function DailyReward.Protocol(aIndex, Packet, PacketName)
         local timerID = Timer.TimeOut(DR_HWID_TIMEOUT, function()
             if DR_PendingCollect[aIndex] and DR_PendingCollect[aIndex].type == "collect" then
                 DR_PendingCollect[aIndex] = nil
-                SendMessage(aIndex, 3, DailyReward_Messages["Por"][12])
+                SendMessagePlayer(aIndex, 3, DailyReward_Messages["Por"][12])
             end
         end)
  

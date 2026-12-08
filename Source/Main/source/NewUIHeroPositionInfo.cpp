@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "Local.h"
 #include "NewUIHeroPositionInfo.h"
 #include "NewUISystem.h"
 #include "CAIController.h"
@@ -200,7 +201,7 @@ void ShowInfoTitleWindow()
 
 	int ServerCode = CServerListManager::GetInstance()->GetSelectServerIndex();
 
-	std::string windowName = gProtect->m_MainInfo.WindowName;
+	std::wstring windowName = DecodeDisplayText(gProtect->m_MainInfo.WindowName);
 
 	//if (ServerCode >= 0 && ServerCode <= 19)
 	//{
@@ -213,13 +214,13 @@ void ShowInfoTitleWindow()
 
 	if (Hero)
 	{
-		windowName += " || Personagem: " + std::string(CharacterAttribute->Name) + " ||";
-		windowName += " Level: " + std::to_string(CharacterAttribute->Level) + " ||";
-		windowName += " Resets: " + std::to_string(CharacterAttribute->ViewResets) + " ";
+		windowName += L" || 角色：" + DecodeCharacterName(CharacterAttribute->Name) + L" ||";
+		windowName += L" 等级：" + std::to_wstring(CharacterAttribute->Level) + L" ||";
+		windowName += L" 转生：" + std::to_wstring(CharacterAttribute->ViewResets) + L" ";
 
 		if (gProtect->m_MainInfo.ShowFPSWindow != 0)
 		{
-			windowName += "|| FPS: " + std::to_string((int)FPS_AVG) + " ";
+			windowName += L"|| FPS: " + std::to_wstring((int)FPS_AVG) + L" ";
 		}
 
 		if (gProtect->m_MainInfo.m_GetHWID != 0 && gProtect->m_MainInfo.m_ShowHWID != 0)
@@ -228,12 +229,12 @@ void ShowInfoTitleWindow()
 
 			if (GetLocalComputerHardwareId(LocalHardwareID, sizeof(LocalHardwareID)))
 			{
-				windowName += "|| HWID: " + std::string(LocalHardwareID);
+				windowName += L"|| HWID: " + DecodeDisplayText(LocalHardwareID);
 			}
 		}
 	}
 
-	SetWindowText(g_hWnd, windowName.c_str());
+	SetWindowTextW(g_hWnd, windowName.c_str());
 }
 
 bool CNewUIHeroPositionInfo::Render()
@@ -339,7 +340,7 @@ void CNewUIHeroPositionInfo::SetHelperButtonInfo()
 {
 	// Match the Season 5.2 Helper button geometry and tooltips.
 	m_BtnSetup.ChangeButtonImgState(1, IMAGE_MUHELPER_SETUP, true, false, true);
-	m_BtnSetup.ChangeButtonInfo(m_Pos.x + 121, m_Pos.y, 18, 13);
+	m_BtnSetup.ChangeButtonInfo(m_Pos.x + MUHELPER_SETUP_BUTTON_X, m_Pos.y, 18, 13);
 	m_BtnSetup.ChangeToolTipText(GlobalText[3561], false);
 
 	m_BtnStart.ChangeButtonImgState(1, IMAGE_MUHELPER_START, true, false, true);
@@ -361,15 +362,29 @@ void CNewUIHeroPositionInfo::RenderHelperFrame()
 		0.1f, 0.f, 22.4f / 32.f, 25.f / 32.f);
 	RenderImage(IMAGE_MUHELPER_POSITION_C,
 		m_Pos.x + MUHELPER_POSITION_A_WIDTH + MUHELPER_POSITION_B_WIDTH,
-		m_Pos.y, (float)MUHELPER_POSITION_C_WIDTH, 20.f);
+		m_Pos.y, (float)MUHELPER_POSITION_C_WIDTH, (float)MUHELPER_POSITION_HEIGHT);
 
-	unicode::_sprintf(text, "%s (%d , %d)",
+	unicode::_sprintf(text, "%s %d,%d",
 		gMapManager.GetMapName(gMapManager.WorldActive),
 		m_CurHeroPosition.x, m_CurHeroPosition.y);
-	g_pRenderText->SetFont(g_hFont);
+	g_pRenderText->SetFont(g_hFontBold);
 	g_pRenderText->SetTextColor(255, 255, 255, 255);
 	g_pRenderText->SetBgColor(0, 0, 0, 0);
-	g_pRenderText->RenderText(m_Pos.x + 10, m_Pos.y + 5, text, 100, 9, RT3_SORT_CENTER);
+
+	const int textWidth = MUHELPER_SETUP_BUTTON_X - MUHELPER_POSITION_A_WIDTH;
+	const int textLength = lstrlen(text);
+	SIZE textSize = { 0, 0 };
+	g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), text, textLength, &textSize);
+	if (textSize.cx > textWidth * g_fScreenRate_x)
+	{
+		g_pRenderText->SetFont(g_hFontCompact);
+	}
+
+	// Keep the text origin at the same height in the frame for every resolution.
+	constexpr int textOffsetY = 7;
+	const int textY = m_Pos.y + textOffsetY;
+	g_pRenderText->RenderText(m_Pos.x + MUHELPER_POSITION_A_WIDTH, textY, text,
+		textWidth, 0, RT3_SORT_CENTER);
 }
 
 void CNewUIHeroPositionInfo::RenderHelperButtons()

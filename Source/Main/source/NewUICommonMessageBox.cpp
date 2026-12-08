@@ -366,7 +366,8 @@ void SEASON3B::CNewUICommonMessageBox::SetPos(int x, int y)
 	CNewUIMessageBoxBase::SetPos(x, y);
 
 	float fx, fy;
-	fx = GetPos().x + (((GetSize().cx / 2) - MSGBOX_BTN_WIDTH) / 2);
+	const float halfWidth = GetSize().cx / 2.f;
+	fx = GetPos().x + (m_dwType == MSGBOX_COMMON_TYPE_OK ? halfWidth : halfWidth / 2.f) - MSGBOX_BTN_WIDTH / 2.f;
 	fy = GetPos().y + GetSize().cy - (MSGBOX_BTN_HEIGHT + MSGBOX_BTN_BOTTOM_BLANK);
 	m_BtnOk.SetPos(fx, fy);
 	fx = GetPos().x + (GetSize().cx / 2) + (((GetSize().cx / 2) - MSGBOX_BTN_WIDTH) / 2);
@@ -405,32 +406,23 @@ void SEASON3B::CNewUICommonMessageBox::SetButtonInfo()
 		y = GetPos().y + GetSize().cy - (MSGBOX_BTN_HEIGHT + MSGBOX_BTN_BOTTOM_BLANK);
 		width = MSGBOX_BTN_WIDTH;
 		height = MSGBOX_BTN_HEIGHT;
-#ifdef KJH_ADD_INGAMESHOP_UI_SYSTEM
-		m_BtnOk.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_OK, x, y, width, height, CNewUIMessageBoxButton::MSGBOX_BTN_SIZE_OK);
-#else // KJH_ADD_INGAMESHOP_UI_SYSTEM
-		m_BtnOk.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_OK, x, y, width, height);
-#endif // KJH_ADD_INGAMESHOP_UI_SYSTEM
+		m_BtnOk.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_EMPTY_SMALL, x, y, width, height, CNewUIMessageBoxButton::MSGBOX_BTN_SIZE_EMPTY_SMALL);
+		m_BtnOk.SetText(GlobalText[228]);
 		break;
 	case MSGBOX_COMMON_TYPE_OKCANCEL:
 		x = GetPos().x + (((GetSize().cx / 2) - MSGBOX_BTN_WIDTH) / 2);
 		y = GetPos().y + GetSize().cy - (MSGBOX_BTN_HEIGHT + MSGBOX_BTN_BOTTOM_BLANK);
 		width = MSGBOX_BTN_WIDTH;
 		height = MSGBOX_BTN_HEIGHT;
-#ifdef KJH_ADD_INGAMESHOP_UI_SYSTEM
-		m_BtnOk.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_OK, x, y, width, height, CNewUIMessageBoxButton::MSGBOX_BTN_SIZE_OK);
-#else // KJH_ADD_INGAMESHOP_UI_SYSTEM
-		m_BtnOk.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_OK, x, y, width, height);
-#endif // KJH_ADD_INGAMESHOP_UI_SYSTEM
+		m_BtnOk.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_EMPTY_SMALL, x, y, width, height, CNewUIMessageBoxButton::MSGBOX_BTN_SIZE_EMPTY_SMALL);
+		m_BtnOk.SetText(GlobalText[228]);
 
 		x = GetPos().x + (GetSize().cx / 2) + (((GetSize().cx / 2) - MSGBOX_BTN_WIDTH) / 2);
 		y = GetPos().y + GetSize().cy - (MSGBOX_BTN_HEIGHT + MSGBOX_BTN_BOTTOM_BLANK);
 		width = MSGBOX_BTN_WIDTH;
 		height = MSGBOX_BTN_HEIGHT;
-#ifdef KJH_ADD_INGAMESHOP_UI_SYSTEM
-	m_BtnCancel.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_CANCEL, x, y, width, height, CNewUIMessageBoxButton::MSGBOX_BTN_SIZE_OK);
-#else // KJH_ADD_INGAMESHOP_UI_SYSTEM
-		m_BtnCancel.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_CANCEL, x, y, width, height);
-#endif // KJH_ADD_INGAMESHOP_UI_SYSTEM
+		m_BtnCancel.SetInfo(CNewUIMessageBoxMng::IMAGE_MSGBOX_BTN_EMPTY_SMALL, x, y, width, height, CNewUIMessageBoxButton::MSGBOX_BTN_SIZE_EMPTY_SMALL);
+		m_BtnCancel.SetText(GlobalText[229]);
 		break;
 	}	
 }
@@ -440,11 +432,11 @@ void SEASON3B::CNewUICommonMessageBox::AddButtonBlank(int iAddLine)
 	switch(m_dwType)
 	{
 	case MSGBOX_COMMON_TYPE_OK:
-		m_BtnOk.AddBlank(iAddLine * MSGBOX_MIDDLE_HEIGHT);
+		m_BtnOk.AddBlank(iAddLine * MESSAGE_LINE_HEIGHT);
 		break;
 	case MSGBOX_COMMON_TYPE_OKCANCEL:
-		m_BtnOk.AddBlank(iAddLine * MSGBOX_MIDDLE_HEIGHT);
-		m_BtnCancel.AddBlank(iAddLine * MSGBOX_MIDDLE_HEIGHT);
+		m_BtnOk.AddBlank(iAddLine * MESSAGE_LINE_HEIGHT);
+		m_BtnCancel.AddBlank(iAddLine * MESSAGE_LINE_HEIGHT);
 		break;
 	}
 }
@@ -478,7 +470,7 @@ void SEASON3B::CNewUICommonMessageBox::AddMsg(const type_string& strMsg, DWORD d
 			iLine = iLine + iOrigSize - 2;			
 		}
 		
-		height += (MSGBOX_MIDDLE_HEIGHT * iLine);
+		height += (MESSAGE_LINE_HEIGHT * iLine);
 		SetSize(GetSize().cx, height);
 		AddButtonBlank(iLine);
 	}
@@ -486,76 +478,37 @@ void SEASON3B::CNewUICommonMessageBox::AddMsg(const type_string& strMsg, DWORD d
 
 int SEASON3B::CNewUICommonMessageBox::SeparateText(const type_string& strMsg, DWORD dwColor, BYTE byFontType, int _TextSize)
 {
-	SIZE TextSize;
-	size_t TextExtentWidth;
-	int iLine = 0;
+	const HDC fontDC = g_pRenderText->GetFontDC();
+	const HGDIOBJ previousFont = SelectObject(fontDC, byFontType == MSGBOX_FONT_BOLD ? g_hFontBold : g_hFont);
+	const int maxWidth = static_cast<int>(_TextSize * g_fScreenRate_x);
 
-	g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), strMsg.c_str(), strMsg.size(), &TextSize);
-	TextExtentWidth = (size_t)(TextSize.cx / g_fScreenRate_x);
-
-	if(TextExtentWidth <= (DWORD)_TextSize)
+	std::wstring remaining;
+	g_pMultiLanguage->ConvertCharToWideStr(remaining, strMsg.c_str());
+	int lineCount = 0;
+	do
 	{
-		MSGBOX_TEXTDATA *pMsg = new MSGBOX_TEXTDATA;
-		pMsg->strMsg = strMsg;
-		pMsg->dwColor = dwColor;
-		pMsg->byFontType = byFontType;
-		m_MsgDataList.push_back(pMsg);
-		
-		iLine = 1;
-		return iLine;
-	}
-
-	type_string strCutText, strRemainText;
-	strRemainText = strMsg;
-
-	bool bLoop = true;
-	while(bLoop)
-	{
-		int prev_offset = 0;
-		for(int cur_offset = 0; cur_offset<(int)strRemainText.size(); )
+		int fitting = static_cast<int>(remaining.size());
+		if (!remaining.empty())
 		{
-			prev_offset = cur_offset;
-			size_t offset = _mbclen((const unsigned char*)(strRemainText.c_str()+cur_offset));
-			cur_offset += offset;
-
-			type_string strTemp(strRemainText, 0, cur_offset/* size */);
-			g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), strTemp.c_str(), strTemp.size(), &TextSize);
-			TextExtentWidth = (size_t)(TextSize.cx / g_fScreenRate_x);
-
-			if(TextExtentWidth > (DWORD)_TextSize && cur_offset != 0)
-			{
-				strCutText = type_string(strRemainText, 0, prev_offset/* size */);
-				strRemainText = type_string(strRemainText, prev_offset, strRemainText.size()-prev_offset/* size */);
-
-				MSGBOX_TEXTDATA* pMsg = new MSGBOX_TEXTDATA;
-				pMsg->strMsg = strCutText;
-				pMsg->dwColor = dwColor;
-				pMsg->byFontType = byFontType;
-				m_MsgDataList.push_back(pMsg);
-				iLine++;
-
-				g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), strRemainText.c_str(), strRemainText.size(), &TextSize);
-				TextExtentWidth = (size_t)(TextSize.cx / g_fScreenRate_x);
-
-				if(TextExtentWidth <= (DWORD)_TextSize)
-				{
-					MSGBOX_TEXTDATA* pMsg = new MSGBOX_TEXTDATA;
-					pMsg->strMsg = strRemainText;
-					pMsg->dwColor = dwColor;
-					pMsg->byFontType = byFontType;
-					m_MsgDataList.push_back(pMsg);
-					iLine++;
-
-					bLoop = false;
-					break;
-				}
-				
-				break;
-			}
+			SIZE extent = {};
+			GetTextExtentExPointW(fontDC, remaining.c_str(), fitting, maxWidth, &fitting, nullptr, &extent);
+			if (fitting > 0 && fitting < static_cast<int>(remaining.size()) && IS_LOW_SURROGATE(remaining[fitting]))
+				--fitting;
+			if (fitting == 0)
+				fitting = remaining.size() >= 2 && IS_SURROGATE_PAIR(remaining[0], remaining[1]) ? 2 : 1;
 		}
-	}
 
-	return iLine;
+		MSGBOX_TEXTDATA* line = new MSGBOX_TEXTDATA;
+		g_pMultiLanguage->ConvertWideCharToStr(line->strMsg, remaining.substr(0, fitting).c_str(), CP_UTF8);
+		line->dwColor = dwColor;
+		line->byFontType = byFontType;
+		m_MsgDataList.push_back(line);
+		remaining.erase(0, fitting);
+		++lineCount;
+	} while (!remaining.empty());
+
+	SelectObject(fontDC, previousFont);
+	return lineCount;
 }
 
 bool SEASON3B::CNewUICommonMessageBox::Update()
@@ -595,7 +548,7 @@ void SEASON3B::CNewUICommonMessageBox::RenderFrame()
 	x = GetPos().x; y = GetPos().y, width = MSGBOX_WIDTH; height = MSGBOX_TOP_HEIGHT;
 	RenderImage(CNewUIMessageBoxMng::IMAGE_MSGBOX_TOP, x, y, width, height);
 	
-	x = GetPos().x; y += MSGBOX_TOP_HEIGHT; width = MSGBOX_WIDTH; height = MSGBOX_MIDDLE_HEIGHT;
+	x = GetPos().x; y += MSGBOX_TOP_HEIGHT; width = MSGBOX_WIDTH; height = MESSAGE_LINE_HEIGHT;
 	if(m_MsgDataList.size() > 2)
 	{
 		int iCount = m_MsgDataList.size() - 2;
@@ -614,7 +567,7 @@ void SEASON3B::CNewUICommonMessageBox::RenderTexts()
 {
 	float x, y;
 
-	x = GetPos().x; y = GetPos().y + MSGBOX_TEXT_TOP_BLANK;
+	x = GetPos().x; y = GetPos().y + (MSGBOX_TEXT_TOP_BLANK - 5);
 	type_vector_msgdata::iterator vi = m_MsgDataList.begin();
 	for(; vi != m_MsgDataList.end(); vi++)
 	{
@@ -639,7 +592,7 @@ void SEASON3B::CNewUICommonMessageBox::RenderTexts()
 
 		x = GetPos().x + (MSGBOX_WIDTH / 2) - (TextExtentWidth / 2);
 		g_pRenderText->RenderText((int)x, (int)y, (*vi)->strMsg.c_str());
-		y += (TextExtentHeight + 4);
+		y += max(static_cast<int>(TextExtentHeight) + 3, static_cast<int>(MESSAGE_LINE_HEIGHT));
 	}
 }
 

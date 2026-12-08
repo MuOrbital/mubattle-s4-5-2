@@ -452,7 +452,7 @@ void CCrywolf::SetState(int state) // OK
 
 void CCrywolf::SetState_NONE() // OK
 {
-	LogAdd(LOG_BLUE,"[ Crywolf ] State (%d) -> NONE",this->m_CrywolfState);
+	LogAdd(LOG_BLUE,u8"[\u72fc\u9b42\u8981\u585e] \u72b6\u6001 %d \u2192 \u5f85\u673a",this->m_CrywolfState);
 
 	this->SetCrywolfState(CRYWOLF_STATE_NONE);
 
@@ -463,7 +463,7 @@ void CCrywolf::SetState_NOTIFY1() // OK
 {
 	gCrywolfUtil.SendMapServerGroupMsg(gMessage.GetMessage(368));
 
-	LogAdd(LOG_BLUE,"[ Crywolf ] State (%d) -> NOTIFY1",this->m_CrywolfState);
+	LogAdd(LOG_BLUE,u8"[\u72fc\u9b42\u8981\u585e] \u72b6\u6001 %d \u2192 \u7b2c\u4e00\u6b21\u9884\u544a",this->m_CrywolfState);
 
 	this->SetCrywolfState(CRYWOLF_STATE_NOTIFY1);
 
@@ -476,7 +476,7 @@ void CCrywolf::SetState_NOTIFY2() // OK
 {
 	gCrywolfUtil.SendMapServerGroupMsg(gMessage.GetMessage(369));
 
-	LogAdd(LOG_BLUE,"[ Crywolf ] State (%d) -> NOTIFY2",this->m_CrywolfState);
+	LogAdd(LOG_BLUE,u8"[\u72fc\u9b42\u8981\u585e] \u72b6\u6001 %d \u2192 \u7b2c\u4e8c\u6b21\u9884\u544a",this->m_CrywolfState);
 
 	this->SetCrywolfState(CRYWOLF_STATE_NOTIFY2);
 
@@ -497,7 +497,7 @@ void CCrywolf::SetState_READY() // OK
 {
 	gCrywolfUtil.SendMapServerGroupMsg(gMessage.GetMessage(370));
 
-	LogAdd(LOG_BLUE,"[ Crywolf ] State (%d) -> READY",this->m_CrywolfState);
+	LogAdd(LOG_BLUE,u8"[\u72fc\u9b42\u8981\u585e] \u72b6\u6001 %d \u2192 \u51c6\u5907\u4e2d",this->m_CrywolfState);
 
 	this->SetCrywolfState(CRYWOLF_STATE_READY);
 
@@ -529,7 +529,7 @@ void CCrywolf::SetState_START() // OK
 {
 	gCrywolfUtil.SendMapServerGroupMsg(gMessage.GetMessage(371));
 
-	LogAdd(LOG_BLUE,"[ Crywolf ] State (%d) -> START",this->m_CrywolfState);
+	LogAdd(LOG_BLUE,u8"[\u72fc\u9b42\u8981\u585e] \u72b6\u6001 %d \u2192 \u6218\u6597\u5f00\u59cb",this->m_CrywolfState);
 
 	this->SetCrywolfState(CRYWOLF_STATE_START);
 
@@ -554,7 +554,7 @@ void CCrywolf::SetState_START() // OK
 
 void CCrywolf::SetState_END()
 {
-	LogAdd(LOG_BLUE,"[ Crywolf ] State (%d) -> END",this->m_CrywolfState);
+	LogAdd(LOG_BLUE,u8"[\u72fc\u9b42\u8981\u585e] \u72b6\u6001 %d \u2192 \u6218\u6597\u7ed3\u675f",this->m_CrywolfState);
 
 	if(this->m_TurnUpBoss != 0 && OBJECT_RANGE(this->m_BossIndex) != 0 && gObj[this->m_BossIndex].Live != 0)
 	{
@@ -607,7 +607,7 @@ void CCrywolf::SetState_END()
 
 void CCrywolf::SetState_ENDCYCLE() // OK
 {
-	LogAdd(LOG_BLUE,"[ Crywolf ] State (%d) -> ENDCYCLE",this->m_CrywolfState);
+	LogAdd(LOG_BLUE,u8"[\u72fc\u9b42\u8981\u585e] \u72b6\u6001 %d \u2192 \u6d3b\u52a8\u5468\u671f\u7ed3\u675f",this->m_CrywolfState);
 
 	this->SetCrywolfState(CRYWOLF_STATE_ENDCYCLE);
 
@@ -639,7 +639,7 @@ void CCrywolf::CheckStateTimeSync() // OK
 		{
 			if(this->m_StartTimeInfo[n].CheckScheduleTime() != 0)
 			{
-				LogAdd(LOG_BLACK,"[ Crywolf ] Start Crywolf");
+				LogAdd(LOG_BLACK,u8"[\u72fc\u9b42\u8981\u585e] \u6d3b\u52a8\u5f00\u542f");
 				this->SetState(this->m_StartTimeInfo[n].m_StateNumber);
 			}
 		}
@@ -717,7 +717,7 @@ void CCrywolf::ApplyCrywolfDBInfo(int state) // OK
 
 	this->SetCrywolfMapAttr(state);
 
-	LogAdd(LOG_BLACK,"[ Crywolf ][ ApplyDBInfo] OccupationState : %d",state);
+	LogAdd(LOG_BLACK,u8"[\u72fc\u9b42\u8981\u585e] \u5df2\u4ece\u6570\u636e\u5e93\u52a0\u8f7d\u5360\u9886\u72b6\u6001 %d",state);
 }
 
 void CCrywolf::ResetAllUserMVPScore() // OK
@@ -837,7 +837,7 @@ void CCrywolf::NotifyCrywolfCurrentState() // OK
 
 	gCrywolfUtil.SendCrywolfUserAnyData((BYTE*)&pMsg,sizeof(pMsg));
 
-	LogAdd(LOG_BLACK,"[ Crywolf ] SetState - StateInfo : Occupation/%d, State/%d",pMsg.OccupationState,pMsg.CrywolfState);
+	LogAdd(LOG_BLACK,u8"[\u72fc\u9b42\u8981\u585e] \u5360\u9886\u72b6\u6001 %d\uff0c\u6d3b\u52a8\u9636\u6bb5 %d",pMsg.OccupationState,pMsg.CrywolfState);
 }
 
 void CCrywolf::NotifyCrywolfStateLeftTime() // OK
@@ -861,7 +861,7 @@ void CCrywolf::NotifyCrywolfStateLeftTime() // OK
 
 	gCrywolfUtil.SendCrywolfUserAnyData((BYTE*)&pMsg,sizeof(pMsg));
 
-	LogAdd(LOG_BLACK,"[ Crywolf ] War LeftTime - (%02d:%02d)",pMsg.hour,pMsg.minute);
+	LogAdd(LOG_BLACK,u8"[\u72fc\u9b42\u8981\u585e] \u6218\u6597\u5269\u4f59 %02d:%02d",pMsg.hour,pMsg.minute);
 }
 
 void CCrywolf::NotifyCrywolfStatueAndAltarInfo() // OK
@@ -1382,6 +1382,6 @@ void CCrywolf::StartCW()
 
 	this->CheckSync();
 
-	LogAdd(LOG_EVENT, "[Set CryWolf Start] At %2d:%2d:00", hour, minute);
+	LogAdd(LOG_EVENT, u8"[\u72fc\u9b42\u8981\u585e] \u6d3b\u52a8\u5f00\u59cb\u65f6\u95f4 %2d:%2d:00", hour, minute);
 #endif
 }

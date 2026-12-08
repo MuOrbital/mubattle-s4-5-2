@@ -9,25 +9,25 @@ SETPK_CONFIG = {
 SETPK_MESSAGES = {}
 
 SETPK_MESSAGES["Por"] = {
-    [1] = "Você não tem permissão para usar este comando.",
-    [2] = "Uso correto: /setpk nome pk",
-    [3] = "Jogador não encontrado.",
-    [4] = "PK alterado com sucesso para %s (PK: %d).",
-    [5] = "Seu nível PK foi alterado para %d por um GM.",
+    [1] = "你没有权限使用此命令。",
+    [2] = "正确用法：/setpk 角色名 pk",
+    [3] = "找不到该玩家。",
+    [4] = "已成功修改 %s 的 PK（PK：%d）。",
+    [5] = "管理员已将你的 PK 等级改为 %d。",
 }
 
 SETPK_MESSAGES["Eng"] = {
-    [1] = "You do not have permission to use this command.",
-    [2] = "Correct usage: /setpk name pk",
-    [3] = "Player not found.",
-    [4] = "PK successfully changed for %s (PK: %d).",
-    [5] = "Your PK level has been changed to %d by a GM.",
+    [1] = "你没有权限使用此命令。",
+    [2] = "正确用法：/setpk 角色名 pk",
+    [3] = "找不到该玩家。",
+    [4] = "已成功修改 %s 的 PK（PK：%d）。",
+    [5] = "管理员已将你的 PK 等级改为 %d。",
 }
 
 SETPK_MESSAGES["Spn"] = {
-    [1] = "No tienes permiso para usar este comando.",
-    [2] = "Uso correcto: /setpk nombre pk",
-    [3] = "Jugador no encontrado.",
-    [4] = "PK cambiado correctamente para %s (PK: %d).",
-    [5] = "Tu nivel PK ha sido cambiado a %d por un GM.",
+    [1] = "你没有权限使用此命令。",
+    [2] = "正确用法：/setpk 角色名 pk",
+    [3] = "找不到该玩家。",
+    [4] = "已成功修改 %s 的 PK（PK：%d）。",
+    [5] = "管理员已将你的 PK 等级改为 %d。",
 }

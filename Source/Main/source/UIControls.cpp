@@ -3078,6 +3078,12 @@ LRESULT CALLBACK EditWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam)
 		break;
 	case WM_CHAR:
 		pTextInputBox->m_iCaretBlinkTemp = 0;
+		if (pTextInputBox->CheckOption(UIOPTION_CHARACTER_NAME) && (wParam == VK_RETURN || wParam == VK_ESCAPE))
+		{
+			if (!pTextInputBox->m_bIMEComposing && !(lParam & (1L << 30)))
+				pTextInputBox->m_editCommand = static_cast<UINT>(wParam);
+			return 0;
+		}
         switch(wParam)
         {			
 		case VK_ESCAPE:
@@ -3148,6 +3154,10 @@ LRESULT CALLBACK EditWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam)
 	case WM_IME_STARTCOMPOSITION:
 	case WM_IME_ENDCOMPOSITION:
 	case WM_IME_NOTIFY:
+		if (msg == WM_IME_STARTCOMPOSITION)
+			pTextInputBox->m_bIMEComposing = true;
+		else if (msg == WM_IME_ENDCOMPOSITION)
+			pTextInputBox->m_bIMEComposing = false;
 		pTextInputBox->SetIMEPosition();
 
 		SendMessage(pTextInputBox->GetParentHandle(), msg, wParam, lParam);
@@ -3170,6 +3180,13 @@ LRESULT CALLBACK EditWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam)
 		break;
 	}
 	return CallWindowProcW(pTextInputBox->m_hOldProc, hWnd, msg, wParam, lParam );
+}
+
+UINT CUITextInputBox::TakeEditCommand()
+{
+	const UINT command = m_editCommand;
+	m_editCommand = 0;
+	return command;
 }
 
 void CUITextInputBox::SetIMEPosition()
@@ -3348,7 +3365,11 @@ void CUITextInputBox::SetState(int iState)
 	if (m_hEditWnd == NULL) return;
 	m_iState = iState;
 	if (m_iState == UISTATE_HIDE)
+	{
 		ShowWindow(m_hEditWnd, SW_HIDE);
+		m_bIMEComposing = false;
+		m_editCommand = 0;
+	}
 	else
 	{
 		ShowWindow(m_hEditWnd, SW_SHOW);
@@ -6159,7 +6180,8 @@ void CUIBuyingListBox::AddText(const char* pszExplanationText)
 
 	static IGS_BuyList sIGS_Buying;
 	sIGS_Buying.m_bIsSelected = FALSE;
-	strncpy(sIGS_Buying.m_pszItemExplanation, pszExplanationText, LINE_TEXTMAX);
+	strncpy(sIGS_Buying.m_pszItemExplanation, pszExplanationText, LINE_TEXTMAX - 1);
+	sIGS_Buying.m_pszItemExplanation[LINE_TEXTMAX - 1] = '\0';
 	m_TextList.push_front(sIGS_Buying);
 
 	RemoveText();

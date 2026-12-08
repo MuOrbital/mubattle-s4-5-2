@@ -3,6 +3,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "Local.h"
 #include "NewUICommandWindow.h"
 #include "NewUISystem.h"
 #include "wsclientinline.h"
@@ -258,7 +259,7 @@ bool SEASON3B::CNewUICommandWindow::Render()
 				g_pRenderText->SetTextColor(255, 0, 0, 255);
 			}
 			g_pRenderText->SetBgColor(20, 20, 20, 0);
-			g_pRenderText->RenderText(MouseX+5+64, MouseY+12, c->ID, 0, 0, RT3_WRITE_CENTER);
+			g_pRenderText->RenderText(MouseX+5+64, MouseY+12, CharacterNameToUtf8(c->ID).c_str(), 0, 0, RT3_WRITE_CENTER);
 			
 			g_pRenderText->SetFont( g_hFont );
         }

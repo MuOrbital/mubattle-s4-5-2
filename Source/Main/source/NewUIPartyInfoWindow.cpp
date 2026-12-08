@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "Local.h"
 
 #include "NewUIPartyInfoWindow.h"
 #include "NewUISystem.h"
@@ -256,14 +257,14 @@ void CNewUIPartyInfoWindow::RenderMemberStatue(int iIndex, PARTY_t* pMember, boo
 	{
 		g_pRenderText->SetFont(g_hFontBold);
 		g_pRenderText->SetTextColor(0, 255, 0, 255);
-		g_pRenderText->RenderText(iPosX, iPosY + 8, pMember->Name, 70, 0, RT3_SORT_CENTER);
+		g_pRenderText->RenderText(iPosX, iPosY + 8, CharacterNameToUtf8(pMember->Name).c_str(), 70, 0, RT3_SORT_CENTER);
 		RenderImage(IMAGE_PARTY_FLAG, m_Pos.x + 146, iPosY + 23, 10, 12);
 	}
 	else
 	{
 		g_pRenderText->SetFont(g_hFontBold);
 		g_pRenderText->SetTextColor(255, 255, 255, 255);
-		g_pRenderText->RenderText(iPosX, iPosY + 8, pMember->Name, 70, 0, RT3_SORT_CENTER);
+		g_pRenderText->RenderText(iPosX, iPosY + 8, CharacterNameToUtf8(pMember->Name).c_str(), 70, 0, RT3_SORT_CENTER);
 	}
 
 	g_pRenderText->SetFont(g_hFont);

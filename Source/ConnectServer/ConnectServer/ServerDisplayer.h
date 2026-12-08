@@ -4,18 +4,9 @@
 
 #pragma once
 
-#define MAX_LOG_TEXT_LINE 28
-#define MAX_LOG_TEXT_SIZE 80
-#define	CLRREF_BLACK									RGB(0, 0, 0)
-#define	CLRREF_RED										RGB(255, 0, 0)
-#define	CLRREF_GREEN									RGB(0, 190, 0)
-#define	CLRREF_BLUE										RGB(0,  102, 204)
-#define	CLRREF_WHITE									RGB(255, 255, 255)
-#define LOG_INACTIVE_BRUSH								0
-#define LOG_ACTIVE_BRUSH								1
-#define LOG_NAME_BRUSH									2
-#define LOG_CONTAINER_BRUSH								3
-#define LOG_MAIN_BRUSH									3
+#include "../../Util/ServerDisplayText.h"
+
+#include "CriticalSection.h"
 
 enum eLogColor
 {
@@ -25,12 +16,6 @@ enum eLogColor
 	LOG_BLUE = 3,
 };
 
-struct LOG_DISPLAY_INFO
-{
-	char text[MAX_LOG_TEXT_SIZE];
-	eLogColor color;
-};
-
 class CServerDisplayer
 {
 public:
@@ -38,20 +23,38 @@ public:
 	virtual ~CServerDisplayer();
 	void Init(HWND hWnd);
 	void Run();
-	void SetWindowName();
-	void PaintAllInfo();
-	void LogTextPaint();
-	void PaintName();
+	void SetStartupStatus(WORD tcpPort, bool tcpStarted, bool udpStarted);
+	void Paint(HDC dc, const RECT& client, const RECT& dirty);
 	void LogAddText(eLogColor color, char* text, int size);
-private:
-	HWND m_hwnd;
-	HFONT m_font;
-	HBRUSH m_brush[4];
-	HBITMAP m_hBitmap;
 
-	LOG_DISPLAY_INFO m_log[MAX_LOG_TEXT_LINE];
+private:
+	enum { LogLineCount = 28, LogTextSize = 1024 };
+
+	struct LogEntry
+	{
+		char text[LogTextSize];
+		eLogColor color;
+	};
+
+	int GetBannerHeight(const RECT& client) const;
+	void PaintClient(HDC dc, const RECT& client, const RECT& dirty);
+	void PaintBanner(HDC dc, const RECT& banner);
+	void PaintLog(HDC dc, const RECT& log);
+	void PaintStatus(HDC dc, const RECT& footer);
+
+	HWND m_hwnd;
+	ServerDisplayFonts m_fonts;
+	HBITMAP m_bitmap;
+	BITMAP m_bitmapInfo;
+
+	bool m_startupFinished;
+	bool m_tcpStarted;
+	bool m_udpStarted;
+	WORD m_tcpPort;
+
+	CCriticalSection m_logLock;
+	LogEntry m_log[LogLineCount];
 	int m_count;
-	char m_DisplayerText[2][64];
 };
 
 extern CServerDisplayer gServerDisplayer;

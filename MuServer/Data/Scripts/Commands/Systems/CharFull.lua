@@ -12,7 +12,7 @@ function CharFull.Command(aIndex, Arguments)
 	
 	if DataBase.GetValue(CHARFULL_TABLE, CHARFULL_COLUMN, CHARFULL_WHERE, player:getAccountID()) >= CHARFULL_MAX_USE 
 	then
-		SendMessage(string.format("[Sistema] Voce atingiu o limite de uso do comando."), aIndex, 1)
+		SendMessage(string.format("[系统] 你已达到此命令的使用上限。"), aIndex, 1)
 		return
 	end
 	
@@ -28,10 +28,10 @@ function CharFull.Command(aIndex, Arguments)
 	
 	LevelUpSend(aIndex)
 	DataBase.SetAddValue(CHARFULL_TABLE, CHARFULL_COLUMN, 1, CHARFULL_WHERE, player:getAccountID())
-	SendMessage(string.format("[Sistema] Char Full recebido com sucesso."), aIndex, 1)
+	SendMessage(string.format("[系统] 已成功领取满级角色。"), aIndex, 1)
 	
 	CloseChar(aIndex, 1)
-	SendMessage(string.format("Desconectando Personagem"), aIndex, 1)
+	SendMessage(string.format("正在断开角色连接"), aIndex, 1)
 	return
 
 end

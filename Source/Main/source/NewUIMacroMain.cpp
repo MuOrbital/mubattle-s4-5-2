@@ -996,7 +996,7 @@ void SEASON3B::CNewUIMacroMain::RenderFrame()
 
 	m_iTab.Render();
 
-	g_pRenderText->SetFont(g_hFont);
+	g_pRenderText->SetFont(g_hFontCompact);
 
 #if MAIN_UPDATE > 603
 	int addx = ((WIN_WINDOW_SIZEX - 168) / 2) - 12;
@@ -1072,6 +1072,7 @@ void SEASON3B::CNewUIMacroMain::InitButtons()
 
 	m_iTab.CreateRadioGroup(3, BITMAP_GUILDINFO_BEGIN);
 	m_iTab.ChangeRadioText(ltext);
+	m_iTab.SetFont(g_hFontCompact);
 
 	m_iTab.ChangeFrame(m_iNumCurOpenTab);
 
@@ -1284,9 +1285,9 @@ void SEASON3B::CNewUIMacroMain::InitInputBoxs()
 	RenderFrameY -= 23.f;
 #endif
 
-	this->AddTextInputMap(RenderFrameX + 142, RenderFrameY + 141, 30, 14, 3, 1, "", 0);
-	this->AddTextInputMap(RenderFrameX + 142, RenderFrameY + 178, 30, 14, 3, 1, "", 1);
-	this->AddTextInputMap(RenderFrameX + 142, RenderFrameY + 230, 30, 14, 3, 1, "", 2);
+	this->AddTextInputMap(RenderFrameX + 135, RenderFrameY + 141 - 2, 25, 17, 3, 1, "", 0);
+	this->AddTextInputMap(RenderFrameX + 135, RenderFrameY + 178 - 2, 25, 17, 3, 1, "", 1);
+	this->AddTextInputMap(RenderFrameX + 135, RenderFrameY + 230 - 2, 25, 17, 3, 1, "", 2);
 	this->AddTextInputMap(RenderFrameX + 40, RenderFrameY + 219, 100, 14, 16, 0, "", 3);
 
 	this->AddTextInputMapByClass(-1, 0);
@@ -1396,9 +1397,9 @@ void SEASON3B::CNewUIMacroMain::InitTexts()
 	this->AddTextMap(RenderFrameX + 113, RenderFrameY + 141, GlobalText[3527], 3);
 	this->AddTextMap(RenderFrameX + 162, RenderFrameY + 141, GlobalText[3528], 4);
 	this->AddTextMap(RenderFrameX + 18, RenderFrameY + 160, GlobalText[3529], 5);
-	this->AddTextMap(RenderFrameX + 59, RenderFrameY + 160, GlobalText[3530], 7);
+	this->AddTextMap(RenderFrameX + 64, RenderFrameY + 160, GlobalText[3530], 7);
 	this->AddTextMap(RenderFrameX + 162, RenderFrameY + 178, GlobalText[3528], 8);
-	this->AddTextMap(RenderFrameX + 59, RenderFrameY + 212, GlobalText[3531], 9);
+	this->AddTextMap(RenderFrameX + 64, RenderFrameY + 212, GlobalText[3531], 9);
 	this->AddTextMap(RenderFrameX + 162, RenderFrameY + 230, GlobalText[3528], 10);
 
 	this->AddTextMap(RenderFrameX + 18, RenderFrameY + 78, GlobalText[3532], 11);
@@ -1843,7 +1844,7 @@ void SEASON3B::CNewUIMacroMain::AddTextInputMap(int x, int y, int width, int hei
 	temp_inputbox->SetText(text);
 	temp_inputbox->SetTextColor(255, 0, 0, 0);
 	temp_inputbox->SetBackColor(0, 0, 0, 0);
-	temp_inputbox->SetFont(g_hFont);
+	temp_inputbox->SetFont(g_hFontCompact);
 	temp_inputbox->SetOption(iOption);
 	temp_inputbox->SetState(UISTATE_NORMAL);
 
@@ -1887,6 +1888,7 @@ void SEASON3B::CNewUIMacroMain::AddButtonMap(int imgindex, int x, int y, int sx,
 #endif
 	temp_button->ChangeButtonInfo(x, y, sx, sy);
 	temp_button->ChangeText(btname);
+	temp_button->SetFont(g_hFontCompact);
 	temp_button->ChangeToolTipText(tooltiptext);
 
 	if (MoveTxt)

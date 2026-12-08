@@ -98,7 +98,7 @@
 
 #define WM_TRAYICON (WM_USER + 100)
 #define ID_TRAYICON 1001
-NOTIFYICONDATA g_nid = { 0 };
+NOTIFYICONDATAW g_nid = { 0 };
 HICON g_hTrayIcon = NULL;
 bool g_bInTray = false;
 DWORD g_dwLastTrayFrameTime = 0;
@@ -126,6 +126,7 @@ HDC       g_hDC = NULL;
 HGLRC     g_hRC = NULL;
 HFONT     g_hFont = NULL;
 HFONT     g_hFontBold = NULL;
+HFONT     g_hFontCompact = NULL;
 HFONT     g_hFontBig = NULL;
 HFONT     g_hFixFont = NULL;
 CTimer* g_pTimer = NULL;
@@ -341,20 +342,17 @@ void PlayMp3(char* Name, BOOL bEnforce)
 {
 	if (Destroy) return;
 	if (!m_MusicOnOff && !bEnforce) return;
+	// m_Music is the ini switch. 1 means play. The old check only played when it was 0.
+	if (g_pOption != NULL && g_pOption->m_Music == false && !bEnforce) return;
 
-	if (strcmp(Name, Mp3FileName) == 0)
+	if (g_pOption == NULL || strcmp(Name, Mp3FileName) == 0)
 	{
 		return;
 	}
-	else
-	{
-		if (g_pOption->m_Music == false)
-		{
-			SendMusicHelperCommand(MUSIC_HELPER_VOLUME, g_pOption->GetMusicVolumeLevel(), NULL);
-			SendMusicHelperCommand(MUSIC_HELPER_PLAY, 0, Name);
-			strcpy(Mp3FileName, Name);
-		}
-	}
+
+	SendMusicHelperCommand(MUSIC_HELPER_VOLUME, g_pOption->GetMusicVolumeLevel(), NULL);
+	SendMusicHelperCommand(MUSIC_HELPER_PLAY, 0, Name);
+	strcpy(Mp3FileName, Name);
 }
 
 bool IsEndMp3()
@@ -393,13 +391,13 @@ GLvoid KillGLWindow(GLvoid)
 		if (!wglMakeCurrent(NULL, NULL))
 		{
 			g_ErrorReport.Write("GL - Release Of DC And RC Failed\r\n");
-			MessageBox(NULL, "Release Of DC And RC Failed.", "Error", MB_OK | MB_ICONINFORMATION);
+			MessageBoxW(NULL, L"\u65e0\u6cd5\u91ca\u653e\u56fe\u5f62\u8bbe\u5907\u4e0e\u6e32\u67d3\u4e0a\u4e0b\u6587\u3002", L"\u9519\u8bef", MB_OK | MB_ICONINFORMATION);
 		}
 
 		if (!wglDeleteContext(g_hRC))
 		{
 			g_ErrorReport.Write("GL - Release Rendering Context Failed\r\n");
-			MessageBox(NULL, "Release Rendering Context Failed.", "Error", MB_OK | MB_ICONINFORMATION);
+			MessageBoxW(NULL, L"\u65e0\u6cd5\u91ca\u653e\u6e32\u67d3\u4e0a\u4e0b\u6587\u3002", L"\u9519\u8bef", MB_OK | MB_ICONINFORMATION);
 		}
 
 		g_hRC = NULL;
@@ -408,7 +406,7 @@ GLvoid KillGLWindow(GLvoid)
 	if (g_hDC && !ReleaseDC(g_hWnd, g_hDC))
 	{
 		g_ErrorReport.Write("GL - OpenGL Release Error\r\n");
-		MessageBox(NULL, "OpenGL Release Error.", "Error", MB_OK | MB_ICONINFORMATION);
+		MessageBoxW(NULL, L"\u65e0\u6cd5\u91ca\u653e OpenGL \u8d44\u6e90\u3002", L"\u9519\u8bef", MB_OK | MB_ICONINFORMATION);
 		g_hDC = NULL;
 	}
 
@@ -616,6 +614,9 @@ void DestroyWindow()
 	if (g_hFontBold)
 		DeleteObject((HGDIOBJ)g_hFontBold);
 
+	if (g_hFontCompact)
+		DeleteObject(g_hFontCompact);
+
 	if (g_hFontBig)
 		DeleteObject((HGDIOBJ)g_hFontBig);
 
@@ -723,104 +724,104 @@ void TrayAddIcon(HWND hWnd)
 		g_hTrayIcon = LoadIcon(g_hInst, MAKEINTRESOURCE(IDI_ICON1));
 
 	ZeroMemory(&g_nid, sizeof(g_nid));
-	g_nid.cbSize = sizeof(NOTIFYICONDATA);
+	g_nid.cbSize = sizeof(g_nid);
 	g_nid.hWnd = hWnd;
 	g_nid.uID = ID_TRAYICON;
 	g_nid.uCallbackMessage = WM_TRAYICON;
 	g_nid.hIcon = g_hTrayIcon;
 
-	std::string tooltip = std::string(gProtect->m_MainInfo.WindowName) + "\r\n";
+	std::wstring tooltip = DecodeDisplayText(gProtect->m_MainInfo.WindowName) + L"\r\n";
 
 	if (Hero && CharacterAttribute && CharacterAttribute->Name[0] != '\0')
 	{
-		tooltip += std::string("Personagem: ") + CharacterAttribute->Name + "\r\n";
-		tooltip += std::string("Level: ") + std::to_string(CharacterAttribute->Level) + "\r\n";
-		tooltip += std::string("Resets: ") + std::to_string(CharacterAttribute->ViewResets) + "\r\n";
+		tooltip += L"\u89d2\u8272\uff1a" + DecodeCharacterName(CharacterAttribute->Name) + L"\r\n";
+		tooltip += L"\u7b49\u7ea7\uff1a" + std::to_wstring(CharacterAttribute->Level) + L"\r\n";
+		tooltip += L"\u8f6c\u751f\uff1a" + std::to_wstring(CharacterAttribute->ViewResets) + L"\r\n";
 
 		if (gProtect->m_MainInfo.m_GetHWID != 0 && gProtect->m_MainInfo.m_ShowHWID != 0)
 		{
 			char LocalHardwareID[36] = { 0 };
 			if (GetLocalComputerHardwareId(LocalHardwareID, sizeof(LocalHardwareID)))
 			{
-				tooltip += std::string("HWID: ") + LocalHardwareID + "\r\n";
+				tooltip += L"HWID: " + DecodeDisplayText(LocalHardwareID) + L"\r\n";
 			}
 		}
 	}
 	else
 	{
-		tooltip += "Aguardando login...\r\n";
+		tooltip += L"\u7b49\u5f85\u767b\u5f55\u2026\r\n";
 	}
 
-	strncpy_s(g_nid.szTip, sizeof(g_nid.szTip), tooltip.c_str(), _TRUNCATE);
+	wcsncpy_s(g_nid.szTip, tooltip.c_str(), _TRUNCATE);
 
-	std::string balloon = "";
+	std::wstring balloon;
 
 	if (Hero && CharacterAttribute && CharacterAttribute->Name[0] != '\0')
 	{
-		balloon += std::string("Personagem: ") + CharacterAttribute->Name + "\r\n";
-		balloon += std::string("Level: ") + std::to_string(CharacterAttribute->Level) + "\r\n";
-		balloon += std::string("Resets: ") + std::to_string(CharacterAttribute->ViewResets) + "\r\n";
+		balloon += L"\u89d2\u8272\uff1a" + DecodeCharacterName(CharacterAttribute->Name) + L"\r\n";
+		balloon += L"\u7b49\u7ea7\uff1a" + std::to_wstring(CharacterAttribute->Level) + L"\r\n";
+		balloon += L"\u8f6c\u751f\uff1a" + std::to_wstring(CharacterAttribute->ViewResets) + L"\r\n";
 
 		if (gProtect->m_MainInfo.m_GetHWID != 0 && gProtect->m_MainInfo.m_ShowHWID != 0)
 		{
 			char LocalHardwareID[36] = { 0 };
 			if (GetLocalComputerHardwareId(LocalHardwareID, sizeof(LocalHardwareID)))
 			{
-				balloon += std::string("HWID: ") + LocalHardwareID + "\r\n";
+				balloon += L"HWID: " + DecodeDisplayText(LocalHardwareID) + L"\r\n";
 			}
 		}
 	}
 	else
 	{
-		balloon = "Aguardando login...";
+		balloon = L"\u7b49\u5f85\u767b\u5f55\u2026";
 	}
 
-	strncpy_s(g_nid.szInfoTitle, sizeof(g_nid.szInfoTitle), gProtect->m_MainInfo.WindowName, _TRUNCATE);
-	strncpy_s(g_nid.szInfo, sizeof(g_nid.szInfo), balloon.c_str(), _TRUNCATE);
+	wcsncpy_s(g_nid.szInfoTitle, DecodeDisplayText(gProtect->m_MainInfo.WindowName).c_str(), _TRUNCATE);
+	wcsncpy_s(g_nid.szInfo, balloon.c_str(), _TRUNCATE);
 
 	g_nid.uTimeout = 7000;
 	g_nid.dwInfoFlags = NIIF_INFO;
 	g_nid.uFlags = NIF_ICON | NIF_MESSAGE | NIF_TIP | NIF_INFO;
 
-	Shell_NotifyIcon(NIM_ADD, &g_nid);
+	Shell_NotifyIconW(NIM_ADD, &g_nid);
 }
 
 void TrayRemoveIcon()
 {
 	if (g_nid.hWnd)
-		Shell_NotifyIcon(NIM_DELETE, &g_nid);
+		Shell_NotifyIconW(NIM_DELETE, &g_nid);
 }
 
 void TrayUpdateTooltip()
 {
 	if (!g_bInTray) return;
 
-	std::string tooltip = std::string(gProtect->m_MainInfo.WindowName) + "\r\n";
+	std::wstring tooltip = DecodeDisplayText(gProtect->m_MainInfo.WindowName) + L"\r\n";
 
 	if (Hero && CharacterAttribute && CharacterAttribute->Name[0] != '\0')
 	{
-		tooltip += std::string("Personagem: ") + CharacterAttribute->Name + "\r\n";
-		tooltip += std::string("Level: ") + std::to_string(CharacterAttribute->Level) + "\r\n";
-		tooltip += std::string("Resets: ") + std::to_string(CharacterAttribute->ViewResets) + "\r\n";
+		tooltip += L"\u89d2\u8272\uff1a" + DecodeCharacterName(CharacterAttribute->Name) + L"\r\n";
+		tooltip += L"\u7b49\u7ea7\uff1a" + std::to_wstring(CharacterAttribute->Level) + L"\r\n";
+		tooltip += L"\u8f6c\u751f\uff1a" + std::to_wstring(CharacterAttribute->ViewResets) + L"\r\n";
 
 		if (gProtect->m_MainInfo.m_GetHWID != 0 && gProtect->m_MainInfo.m_ShowHWID != 0)
 		{
 			char LocalHardwareID[36] = { 0 };
 			if (GetLocalComputerHardwareId(LocalHardwareID, sizeof(LocalHardwareID)))
 			{
-				tooltip += std::string("HWID: ") + LocalHardwareID + "\r\n";
+				tooltip += L"HWID: " + DecodeDisplayText(LocalHardwareID) + L"\r\n";
 			}
 		}
 	}
 	else
 	{
-		tooltip += "Aguardando login...\r\n";
+		tooltip += L"\u7b49\u5f85\u767b\u5f55\u2026\r\n";
 	}
 
-	strncpy_s(g_nid.szTip, sizeof(g_nid.szTip), tooltip.c_str(), _TRUNCATE);
+	wcsncpy_s(g_nid.szTip, tooltip.c_str(), _TRUNCATE);
 	g_nid.uFlags = NIF_ICON | NIF_MESSAGE | NIF_TIP | NIF_INFO;
 
-	Shell_NotifyIcon(NIM_MODIFY, &g_nid);
+	Shell_NotifyIconW(NIM_MODIFY, &g_nid);
 }
 LONG FAR PASCAL WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
 {
@@ -994,7 +995,7 @@ LONG FAR PASCAL WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
 	case WM_NPROTECT_EXIT_TWO:
 		SendHackingChecked(0x04, 0);
 		SetTimer(g_hWnd, WINDOWMINIMIZED_TIMER, 1 * 1000, NULL);
-		MessageBox(NULL, GlobalText[16], "Error", MB_OK);
+		MessageBoxW(NULL, DecodeDisplayText(GlobalText[16]).c_str(), L"\u9519\u8bef", MB_OK);
 		break;
 	case WM_ASYNCSELECTMSG:
 		switch (WSAGETSELECTEVENT(lParam))
@@ -1298,7 +1299,7 @@ bool CreateOpenglWindow()
 	{
 		g_ErrorReport.Write("OpenGL Get DC Error - ErrorCode : %d\r\n", GetLastError());
 		KillGLWindow();
-		MessageBox(NULL, GlobalText[4], "OpenGL Get DC Error.", MB_OK | MB_ICONEXCLAMATION);
+		MessageBoxW(NULL, DecodeDisplayText(GlobalText[4]).c_str(), L"\u65e0\u6cd5\u83b7\u53d6 OpenGL \u8bbe\u5907\u4e0a\u4e0b\u6587", MB_OK | MB_ICONEXCLAMATION);
 		return FALSE;
 	}
 
@@ -1308,7 +1309,7 @@ bool CreateOpenglWindow()
 	{
 		g_ErrorReport.Write("OpenGL Choose Pixel Format Error - ErrorCode : %d\r\n", GetLastError());
 		KillGLWindow();
-		MessageBox(NULL, GlobalText[4], "OpenGL Choose Pixel Format Error.", MB_OK | MB_ICONEXCLAMATION);
+		MessageBoxW(NULL, DecodeDisplayText(GlobalText[4]).c_str(), L"\u65e0\u6cd5\u9009\u62e9 OpenGL \u50cf\u7d20\u683c\u5f0f", MB_OK | MB_ICONEXCLAMATION);
 		return FALSE;
 	}
 
@@ -1316,7 +1317,7 @@ bool CreateOpenglWindow()
 	{
 		g_ErrorReport.Write("OpenGL Set Pixel Format Error - ErrorCode : %d\r\n", GetLastError());
 		KillGLWindow();
-		MessageBox(NULL, GlobalText[4], "OpenGL Set Pixel Format Error.", MB_OK | MB_ICONEXCLAMATION);
+		MessageBoxW(NULL, DecodeDisplayText(GlobalText[4]).c_str(), L"\u65e0\u6cd5\u8bbe\u7f6e OpenGL \u50cf\u7d20\u683c\u5f0f", MB_OK | MB_ICONEXCLAMATION);
 		return FALSE;
 	}
 
@@ -1340,7 +1341,7 @@ bool CreateOpenglWindow()
 	{
 		wglMakeCurrent(NULL, NULL);
 		wglDeleteContext(bootstrapContext);
-		MessageBox(NULL, "OpenGL 3.3 Core nao e suportado por este computador.", "OpenGL 3.3 Core", MB_OK | MB_ICONERROR);
+		MessageBoxW(NULL, L"\u6b64\u7535\u8111\u4e0d\u652f\u6301 OpenGL 3.3 Core\u3002", L"OpenGL 3.3 Core", MB_OK | MB_ICONERROR);
 		return FALSE;
 	}
 
@@ -1358,21 +1359,21 @@ bool CreateOpenglWindow()
 	if (g_hRC == NULL || !wglMakeCurrent(g_hDC, g_hRC))
 	{
 		g_ErrorReport.Write("OpenGL 3.3 Core context error - ErrorCode : %d\r\n", GetLastError());
-		MessageBox(NULL, "Falha ao criar o contexto OpenGL 3.3 Core.", "OpenGL 3.3 Core", MB_OK | MB_ICONERROR);
+		MessageBoxW(NULL, L"\u65e0\u6cd5\u521b\u5efa OpenGL 3.3 Core \u4e0a\u4e0b\u6587\u3002", L"OpenGL 3.3 Core", MB_OK | MB_ICONERROR);
 		return FALSE;
 	}
 
 	glewExperimental = GL_TRUE;
 	if (glewInit() != GLEW_OK)
 	{
-		MessageBox(NULL, "Erro ao inicializar o OpenGL 3.3 Core.", "Erro", MB_OK | MB_ICONERROR);
+		MessageBoxW(NULL, L"\u65e0\u6cd5\u521d\u59cb\u5316 OpenGL 3.3 Core\u3002", L"\u9519\u8bef", MB_OK | MB_ICONERROR);
 		return false;
 	}
 	glGetError();
 
 	if (!CoreGLCompat::Initialize())
 	{
-		MessageBox(NULL, "Falha ao inicializar o backend OpenGL 3.3 Core.", "Erro", MB_OK | MB_ICONERROR);
+		MessageBoxW(NULL, L"\u65e0\u6cd5\u521d\u59cb\u5316 OpenGL 3.3 Core \u6e32\u67d3\u540e\u7aef\u3002", L"\u9519\u8bef", MB_OK | MB_ICONERROR);
 		return false;
 	}
 
@@ -2022,11 +2023,11 @@ static void SD_CreateResources()
 	if (g_sdResourcesCreated) return;
 	g_sdResourcesCreated = TRUE;
 	g_sdFontTitle = CreateFontA(20, 0, 0, 0, FW_BOLD, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS,
-		CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY, DEFAULT_PITCH | FF_DONTCARE, "Tahoma");
+		CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY, DEFAULT_PITCH | FF_DONTCARE, "Microsoft YaHei");
 	g_sdFontNormal = CreateFontA(13, 0, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS,
-		CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY, DEFAULT_PITCH | FF_DONTCARE, "Segoe UI");
+		CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY, DEFAULT_PITCH | FF_DONTCARE, "Microsoft YaHei");
 	g_sdFontSmall = CreateFontA(11, 0, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS,
-		CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY, DEFAULT_PITCH | FF_DONTCARE, "Consolas");
+		CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY, DEFAULT_PITCH | FF_DONTCARE, "Microsoft YaHei");
 	g_sdBrushBg = CreateSolidBrush(RGB(10, 10, 14));
 	g_sdBrushPanel = CreateSolidBrush(RGB(5, 5, 22));
 	g_sdBrushRed = CreateSolidBrush(RGB(20, 20, 160));
@@ -2049,12 +2050,12 @@ static void SD_DestroyResources()
 }
 
 // Pinta um label branco com fundo transparente
-static void SD_PaintLabel(HDC hdc, const RECT& rc, const char* text, HFONT hf, COLORREF color = RGB(220, 220, 220))
+static void SD_PaintLabel(HDC hdc, const RECT& rc, const wchar_t* text, HFONT hf, COLORREF color = RGB(220, 220, 220))
 {
 	HFONT old = (HFONT)SelectObject(hdc, hf);
 	SetBkMode(hdc, TRANSPARENT);
 	SetTextColor(hdc, color);
-	DrawTextA(hdc, text, -1, (RECT*)&rc, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+	DrawTextW(hdc, text, -1, (RECT*)&rc, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
 	SelectObject(hdc, old);
 }
 
@@ -2113,7 +2114,7 @@ LRESULT CALLBACK StartupDlgProc(HWND hDlg, UINT msg, WPARAM wParam, LPARAM lPara
 		SendMessage(hCombo, CB_SETCURSEL, sel, 0);
 
 		// Sons y=78
-		HWND hChkS = CreateWindowA("BUTTON", "Sons e Efeitos",
+		HWND hChkS = CreateWindowW(L"BUTTON", L"\u6e38\u620f\u97f3\u6548",
 			WS_CHILD | WS_VISIBLE | BS_CHECKBOX | BS_FLAT | WS_TABSTOP,
 			cx, 76, cw, 20, hDlg, (HMENU)IDC_SD_CHK_SOUND, g_hInst, NULL);
 		SendMessage(hChkS, WM_SETFONT, (WPARAM)g_sdFontNormal, TRUE);
@@ -2127,7 +2128,7 @@ LRESULT CALLBACK StartupDlgProc(HWND hDlg, UINT msg, WPARAM wParam, LPARAM lPara
 		SendMessage(hSliderVol, TBM_SETPOS, TRUE, g_sdData.volumeLevel);
 
 		// Música y=128
-		HWND hChkM = CreateWindowA("BUTTON", "Músicas",
+		HWND hChkM = CreateWindowW(L"BUTTON", L"\u80cc\u666f\u97f3\u4e50",
 			WS_CHILD | WS_VISIBLE | BS_CHECKBOX | BS_FLAT | WS_TABSTOP,
 			cx, 126, cw, 20, hDlg, (HMENU)IDC_SD_CHK_MUSIC, g_hInst, NULL);
 		SendMessage(hChkM, WM_SETFONT, (WPARAM)g_sdFontNormal, TRUE);
@@ -2154,7 +2155,7 @@ LRESULT CALLBACK StartupDlgProc(HWND hDlg, UINT msg, WPARAM wParam, LPARAM lPara
 		SendMessage(hEditP, EM_SETLIMITTEXT, 10, 0);
 
 		// Auto Login y=224
-		HWND hChkA = CreateWindowA("BUTTON", "Auto Login",
+		HWND hChkA = CreateWindowW(L"BUTTON", L"\u81ea\u52a8\u767b\u5f55",
 			WS_CHILD | WS_VISIBLE | BS_CHECKBOX | BS_FLAT | WS_TABSTOP,
 			cx, 222, cw, 20, hDlg, (HMENU)IDC_SD_CHK_AUTOLOGIN, g_hInst, NULL);
 		SendMessage(hChkA, WM_SETFONT, (WPARAM)g_sdFontNormal, TRUE);
@@ -2174,12 +2175,12 @@ LRESULT CALLBACK StartupDlgProc(HWND hDlg, UINT msg, WPARAM wParam, LPARAM lPara
 		SendMessage(hLblFps, WM_SETFONT, (WPARAM)g_sdFontSmall, TRUE);
 
 		// Botões y=302
-		HWND hBtnSave = CreateWindowA("BUTTON", "JOGAR",
+		HWND hBtnSave = CreateWindowW(L"BUTTON", L"\u8fdb\u5165\u6e38\u620f",
 			WS_CHILD | WS_VISIBLE | BS_PUSHBUTTON | BS_FLAT | WS_TABSTOP,
 			30, 300, 168, 30, hDlg, (HMENU)IDC_SD_BTN_SAVE, g_hInst, NULL);
 		SendMessage(hBtnSave, WM_SETFONT, (WPARAM)g_sdFontTitle, TRUE);
 
-		HWND hBtnClose = CreateWindowA("BUTTON", "FECHAR",
+		HWND hBtnClose = CreateWindowW(L"BUTTON", L"\u9000\u51fa",
 			WS_CHILD | WS_VISIBLE | BS_PUSHBUTTON | BS_FLAT | WS_TABSTOP,
 			222, 300, 168, 30, hDlg, (HMENU)IDC_SD_BTN_CLOSE, g_hInst, NULL);
 		SendMessage(hBtnClose, WM_SETFONT, (WPARAM)g_sdFontTitle, TRUE);
@@ -2210,36 +2211,36 @@ LRESULT CALLBACK StartupDlgProc(HWND hDlg, UINT msg, WPARAM wParam, LPARAM lPara
 		HFONT oldF = (HFONT)SelectObject(hdc, g_sdFontNormal);
 		SetBkMode(hdc, TRANSPARENT);
 		SetTextColor(hdc, RGB(255, 255, 255));
-		DrawTextA(hdc, "CONFIGURAÇÕES DE INÍCIO", -1, &rcTitle, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+		DrawTextW(hdc, L"\u542f\u52a8\u8bbe\u7f6e", -1, &rcTitle, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
 		SelectObject(hdc, oldF);
 
 		// Botão X manual no canto (informativo)
 		RECT rcX = { 386, 6, 412, 28 };
-		SD_PaintLabel(hdc, rcX, "[X]", g_sdFontSmall, RGB(40, 40, 120));
+		SD_PaintLabel(hdc, rcX, L"[X]", g_sdFontSmall, RGB(40, 40, 120));
 
 		// Labels dos campos
 		int lx = 14;
-		RECT rRes = { lx, 40, 126, 62 };  SD_PaintLabel(hdc, rRes, "Resolução", g_sdFontNormal, RGB(180, 180, 200));
-		RECT rSnd = { lx, 72, 126, 94 };  SD_PaintLabel(hdc, rSnd, "Sons", g_sdFontNormal, RGB(180, 180, 200));
-		RECT rVol = { lx, 98, 126, 120 }; SD_PaintLabel(hdc, rVol, "Volume (0-9)", g_sdFontNormal, RGB(180, 180, 200));
-		RECT rMus = { lx,122, 126, 144 }; SD_PaintLabel(hdc, rMus, "Música", g_sdFontNormal, RGB(180, 180, 200));
-		RECT rMusVol = { lx,146, 126, 168 }; SD_PaintLabel(hdc, rMusVol, "Vol. Música (0-10)", g_sdFontNormal, RGB(180, 180, 200));
+		RECT rRes = { lx, 40, 126, 62 };  SD_PaintLabel(hdc, rRes, L"\u5206\u8fa8\u7387", g_sdFontNormal, RGB(180, 180, 200));
+		RECT rSnd = { lx, 72, 126, 94 };  SD_PaintLabel(hdc, rSnd, L"\u97f3\u6548", g_sdFontNormal, RGB(180, 180, 200));
+		RECT rVol = { lx, 98, 126, 120 }; SD_PaintLabel(hdc, rVol, L"\u97f3\u91cf\uff080\u20139\uff09", g_sdFontNormal, RGB(180, 180, 200));
+		RECT rMus = { lx,122, 126, 144 }; SD_PaintLabel(hdc, rMus, L"\u97f3\u4e50", g_sdFontNormal, RGB(180, 180, 200));
+		RECT rMusVol = { lx,146, 126, 168 }; SD_PaintLabel(hdc, rMusVol, L"\u97f3\u4e50\u97f3\u91cf\uff080\u201310\uff09", g_sdFontNormal, RGB(180, 180, 200));
 
 		SD_DrawLine(hdc, 14, 170, 406, 170);
 
-		RECT rLog = { lx,170, 126, 192 }; SD_PaintLabel(hdc, rLog, "Login", g_sdFontNormal, RGB(180, 180, 200));
-		RECT rPas = { lx,194, 126, 216 }; SD_PaintLabel(hdc, rPas, "Senha", g_sdFontNormal, RGB(180, 180, 200));
-		RECT rAut = { lx,218, 126, 240 }; SD_PaintLabel(hdc, rAut, "Auto Login", g_sdFontNormal, RGB(180, 180, 200));
+		RECT rLog = { lx,170, 126, 192 }; SD_PaintLabel(hdc, rLog, L"\u8d26\u53f7", g_sdFontNormal, RGB(180, 180, 200));
+		RECT rPas = { lx,194, 126, 216 }; SD_PaintLabel(hdc, rPas, L"\u5bc6\u7801", g_sdFontNormal, RGB(180, 180, 200));
+		RECT rAut = { lx,218, 126, 240 }; SD_PaintLabel(hdc, rAut, L"\u81ea\u52a8\u767b\u5f55", g_sdFontNormal, RGB(180, 180, 200));
 
 		SD_DrawLine(hdc, 14, 244, 406, 244);
 
-		RECT rFps = { lx,246, 126, 268 }; SD_PaintLabel(hdc, rFps, "Limite de FPS", g_sdFontNormal, RGB(180, 180, 200));
+		RECT rFps = { lx,246, 126, 268 }; SD_PaintLabel(hdc, rFps, L"\u5e27\u7387\u4e0a\u9650", g_sdFontNormal, RGB(180, 180, 200));
 
 		// Rodapé discreto
 		RECT rFoot = { 0, 334, 420, 370 };
 		FillRect(hdc, &rFoot, g_sdBrushPanel);
 		RECT rNote = { 14, 338, 406, 358 };
-		SD_PaintLabel(hdc, rNote, "FECHAR cancela e encerra o jogo.", g_sdFontSmall, RGB(40, 40, 90));
+		SD_PaintLabel(hdc, rNote, L"\u70b9\u51fb\u300c\u9000\u51fa\u300d\u5173\u95ed\u5ba2\u6237\u7aef\u3002", g_sdFontSmall, RGB(40, 40, 90));
 
 		return 1;
 	}
@@ -2512,7 +2513,7 @@ void RestartAsAdmin()
 		execInfo.nShow = SW_SHOWNORMAL;
 
 		if (!ShellExecuteEx(&execInfo)) {
-			MessageBox(NULL, "Falha ao iniciar o programa como Administrador.", "Erro", MB_OK | MB_ICONERROR);
+			MessageBoxW(NULL, L"\u65e0\u6cd5\u4ee5\u7ba1\u7406\u5458\u8eab\u4efd\u542f\u52a8\u5ba2\u6237\u7aef\u3002", L"\u9519\u8bef", MB_OK | MB_ICONERROR);
 		}
 		ExitProcess(0);
 	}
@@ -2641,14 +2642,14 @@ bool CheckSystemRequirements()
 		}
 
 		if (majorVersion < gProtect->m_MainInfo.m_CheckWindowsVersion) {
-			char msg[256];
-			wsprintf(msg, "Your operating system is not compatible with the game. Minimum requirement: Windows %d or higher.", gProtect->m_MainInfo.m_CheckWindowsVersion);
-			MessageBox(NULL, msg, "Compatibility Error", MB_OK | MB_ICONERROR);
+			wchar_t msg[256];
+			wsprintfW(msg, L"\u6e38\u620f\u8981\u6c42 Windows %d \u6216\u66f4\u9ad8\u7248\u672c\u3002", gProtect->m_MainInfo.m_CheckWindowsVersion);
+			MessageBoxW(NULL, msg, L"\u517c\u5bb9\u6027\u9519\u8bef", MB_OK | MB_ICONERROR);
 			return false;
 		}
 
 		if (IsWindowsServer()) {
-			MessageBox(NULL, "Windows Server editions are not supported by the game.", "Compatibility Error", MB_OK | MB_ICONERROR);
+			MessageBoxW(NULL, L"\u6e38\u620f\u4e0d\u652f\u6301 Windows Server\u3002", L"\u517c\u5bb9\u6027\u9519\u8bef", MB_OK | MB_ICONERROR);
 			return false;
 		}
 
@@ -2660,9 +2661,9 @@ bool CheckSystemRequirements()
 
 		if (totalPhysMem < (DWORDLONG)(gProtect->m_MainInfo.m_MinMemoryRAM - 1) * 1024ULL * 1024ULL * 1024ULL)
 		{
-			char ramMsg[256];
-			wsprintf(ramMsg, "Your system does not meet the minimum requirements to run the game. Minimum Requirement %d GB RAM.", gProtect->m_MainInfo.m_MinMemoryRAM);
-			MessageBox(NULL, ramMsg, "Minimum Requirements Error", MB_OK | MB_ICONERROR);
+			wchar_t ramMsg[256];
+			wsprintfW(ramMsg, L"\u6e38\u620f\u81f3\u5c11\u9700\u8981 %d GB \u5185\u5b58\u3002", gProtect->m_MainInfo.m_MinMemoryRAM);
+			MessageBoxW(NULL, ramMsg, L"\u672a\u8fbe\u5230\u6700\u4f4e\u914d\u7f6e\u8981\u6c42", MB_OK | MB_ICONERROR);
 			return false;
 		}
 
@@ -2671,29 +2672,9 @@ bool CheckSystemRequirements()
 
 		if (sysInfo.dwNumberOfProcessors < gProtect->m_MainInfo.m_MinCPUCore) {
 
-			const char* coreType;
-
-			switch (gProtect->m_MainInfo.m_MinCPUCore) {
-			case 1: coreType = "1 core"; break;
-			case 2: coreType = "dual-core"; break;
-			case 3: coreType = "tri-core"; break;
-			case 4: coreType = "quad-core"; break;
-			case 6: coreType = "hexa-core"; break;
-			case 8: coreType = "octa-core"; break;
-			case 12: coreType = "dodeca-core"; break;
-			case 16: coreType = "hexadeca-core"; break;
-			case 24: coreType = "24 cores"; break;
-			case 32: coreType = "32 cores"; break;
-			default:
-				char tempCore[32];
-				wsprintf(tempCore, "%d cores", gProtect->m_MainInfo.m_MinCPUCore);
-				coreType = tempCore;
-				break;
-			}
-
-			char cpuMsg[256];
-			wsprintf(cpuMsg, "Your system does not meet the minimum requirements to run the game. A %s or higher processor is required.", coreType);
-			MessageBox(NULL, cpuMsg, "Minimum Requirements Error", MB_OK | MB_ICONERROR);
+			wchar_t cpuMsg[256];
+			wsprintfW(cpuMsg, L"\u6e38\u620f\u81f3\u5c11\u9700\u8981 %d \u6838\u5904\u7406\u5668\u3002", gProtect->m_MainInfo.m_MinCPUCore);
+			MessageBoxW(NULL, cpuMsg, L"\u672a\u8fbe\u5230\u6700\u4f4e\u914d\u7f6e\u8981\u6c42", MB_OK | MB_ICONERROR);
 			return false;
 		}
 
@@ -2745,9 +2726,9 @@ bool CheckSystemRequirements()
 		}
 
 		if (!gpuValid) {
-			char gpuMsg[256];
-			wsprintf(gpuMsg, "Your system does not meet the minimum requirements to run the game. %d GB or more of VRAM is required.", gProtect->m_MainInfo.m_MinVideoMemory);
-			MessageBox(NULL, gpuMsg, "Minimum Requirements Error", MB_OK | MB_ICONERROR);
+			wchar_t gpuMsg[256];
+			wsprintfW(gpuMsg, L"\u6e38\u620f\u81f3\u5c11\u9700\u8981 %d GB \u663e\u5b58\u3002", gProtect->m_MainInfo.m_MinVideoMemory);
+			MessageBoxW(NULL, gpuMsg, L"\u672a\u8fbe\u5230\u6700\u4f4e\u914d\u7f6e\u8981\u6c42", MB_OK | MB_ICONERROR);
 			return false;
 		}
 	}
@@ -3012,7 +2993,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 
 	if (gProtect->ReadMainFile("Data//Local//info.bmd") == 0)
 	{
-		MessageBox(0, "Erro de configuração. Consulte o suporte! #1", "Erro de inicialização!", MB_OK | MB_ICONERROR);
+		MessageBoxW(0, L"\u5ba2\u6237\u7aef\u914d\u7f6e\u9519\u8bef\uff0c\u8bf7\u8054\u7cfb\u6280\u672f\u652f\u6301\u3002\uff08#1\uff09", L"\u521d\u59cb\u5316\u5931\u8d25", MB_OK | MB_ICONERROR);
 		delete gProtect;
 		gProtect = nullptr;
 		ExitProcess(0);
@@ -3039,10 +3020,10 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 		{
 			if (gProtect->m_MainInfo.m_RequireAdminMessage != 0)
 			{
-				int resposta = MessageBoxA(NULL,
-					"Este jogo requer execução de Administrador.\n\n"
-					"Deseja reiniciar e executar como administrador?",
-					"Requer Execução como Administrador",
+				int resposta = MessageBoxW(NULL,
+					L"\u6b64\u6e38\u620f\u9700\u8981\u7ba1\u7406\u5458\u6743\u9650\u3002\n\n"
+					L"\u662f\u5426\u4ee5\u7ba1\u7406\u5458\u8eab\u4efd\u91cd\u65b0\u542f\u52a8\uff1f",
+					L"\u9700\u8981\u7ba1\u7406\u5458\u6743\u9650",
 					MB_YESNO | MB_ICONQUESTION);
 
 				if (resposta == IDYES)
@@ -3065,7 +3046,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 	{
 		if (gProtect->m_MainInfo.m_BlockVirtualMachine != 0)
 		{
-			MessageBox(NULL, "The game cannot be run inside a virtual machine.", "Security Error", MB_OK | MB_ICONERROR);
+			MessageBoxW(NULL, L"\u65e0\u6cd5\u5728\u865a\u62df\u673a\u4e2d\u8fd0\u884c\u6e38\u620f\u3002", L"\u5b89\u5168\u63d0\u793a", MB_OK | MB_ICONERROR);
 			return false;
 		}
 	}
@@ -3081,19 +3062,19 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 
 	if (g_hLimitSemaphore == NULL)
 	{
-		MessageBoxA(NULL, "Erro ao criar limitador de instâncias.", "Erro Fatal", MB_OK | MB_ICONERROR);
+		MessageBoxW(NULL, L"\u65e0\u6cd5\u521d\u59cb\u5316\u5ba2\u6237\u7aef\u6570\u91cf\u9650\u5236\u3002", L"\u81f4\u547d\u9519\u8bef", MB_OK | MB_ICONERROR);
 		return 0;
 	}
 
 	if (WaitForSingleObject(g_hLimitSemaphore, 0) != WAIT_OBJECT_0)
 	{
-		char msg[256];
-		wsprintfA(msg,
-			"Você já atingiu o limite máximo de clientes abertos!\n\n"
-			"Máximo permitido: %d clientes simultâneos.",
+		wchar_t msg[256];
+		wsprintfW(msg,
+			L"\u5df2\u8fbe\u5230\u5ba2\u6237\u7aef\u540c\u65f6\u8fd0\u884c\u6570\u91cf\u4e0a\u9650\u3002\n\n"
+			L"\u6700\u591a\u53ef\u540c\u65f6\u8fd0\u884c %d \u4e2a\u5ba2\u6237\u7aef\u3002",
 			MaxInstances);
 
-		MessageBoxA(NULL, msg, "Limite de Instâncias", MB_OK | MB_ICONWARNING);
+		MessageBoxW(NULL, msg, L"\u5ba2\u6237\u7aef\u6570\u91cf\u9650\u5236", MB_OK | MB_ICONWARNING);
 
 		CloseHandle(g_hLimitSemaphore);
 		g_hLimitSemaphore = NULL;
@@ -3131,11 +3112,11 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 		{
 			if (IsHardwareIdBlocked(gProtect->m_MainInfo.m_CheckBlockHWID, LocalHardwareID))
 			{
-				MessageBoxA(
+				MessageBoxW(
 					NULL,
-					"Este computador foi BLOQUEADO pela Administração.\n\n"
-					"e não pode ser usado para acessar o Servidor!\n",
-					"Aviso da Administração",
+					L"\u6b64\u7535\u8111\u5df2\u88ab\u7ba1\u7406\u5458\u5c01\u7981\u3002\n\n"
+					L"\u65e0\u6cd5\u4f7f\u7528\u6b64\u7535\u8111\u8fde\u63a5\u670d\u52a1\u5668\u3002\n",
+					L"\u7ba1\u7406\u5458\u901a\u77e5",
 					MB_OK | MB_ICONERROR
 				);
 
@@ -3277,10 +3258,8 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 		return false;
 	}
 	g_hInst = hInstance;
-	if (gProtect->m_MainInfo.m_AutoUpdateCpanel != 0)
-	{
-		ShowStartupDialog();
-	}
+	// åˆ†è¾¨çŽ‡ã€éŸ³æ•ˆã€è´¦å·å’Œå¸§çŽ‡ç”±å¯åŠ¨å™¨å†™å…¥æ³¨å†Œè¡¨ä¸Ž Data\Custom\config.iniã€‚
+	// ä¸å†å¼¹å‡º Main.exe è‡ªå·±çš„å¯åŠ¨è®¾ç½®ï¼Œé¿å…å’Œå¯åŠ¨å™¨å„å†™ä¸€ä»½ã€‚
 
 	if (gProtect->m_MainInfo.m_WideScreenType != 0)
 	{
@@ -3336,14 +3315,26 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 	if (g_bUseWindowMode == FALSE)
 #endif	// USER_WINDOW_MODE
 	{
+		DEVMODE* matchedMode = NULL;
 		for (int n2 = 0; n2 < nModes; n2++)
 		{
-			if (pDevmodes[n2].dmPelsWidth == WindowWidth && pDevmodes[n2].dmPelsHeight == WindowHeight && pDevmodes[n2].dmBitsPerPel == dwBitsPerPel)
+			if (pDevmodes[n2].dmPelsWidth != WindowWidth || pDevmodes[n2].dmPelsHeight != WindowHeight)
+				continue;
+
+			if (pDevmodes[n2].dmBitsPerPel == 32)
 			{
-				g_ErrorReport.Write("> Change display setting %dx%d.\r\n", pDevmodes[n2].dmPelsWidth, pDevmodes[n2].dmPelsHeight);
-				ChangeDisplaySettings(&pDevmodes[n2], 0);
+				matchedMode = &pDevmodes[n2];
 				break;
 			}
+
+			if (matchedMode == NULL && pDevmodes[n2].dmBitsPerPel == dwBitsPerPel)
+				matchedMode = &pDevmodes[n2];
+		}
+
+		if (matchedMode != NULL)
+		{
+			g_ErrorReport.Write("> Change display setting %dx%d.\r\n", matchedMode->dmPelsWidth, matchedMode->dmPelsHeight);
+			ChangeDisplaySettings(matchedMode, 0);
 		}
 	}
 #endif //ENABLE_FULLSCREEN
@@ -3357,7 +3348,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 	g_hWnd = StartWindow(hInstance, nCmdShow);
 	if (!g_hWnd)
 	{
-		MessageBox(NULL, "Falha ao criar a janela principal.", "Erro", MB_OK | MB_ICONERROR);
+		MessageBoxW(NULL, L"\u65e0\u6cd5\u521b\u5efa\u6e38\u620f\u4e3b\u7a97\u53e3\u3002", L"\u9519\u8bef", MB_OK | MB_ICONERROR);
 		return FALSE;
 	}
 
@@ -3435,37 +3426,44 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 	//g_ErrorReport.WriteImeInfo( g_hWnd);
 	g_ErrorReport.AddSeparator();
 
+	// Season 5 selects the body font height by window width.
+	int uiFontSize;
 	switch (WindowWidth)
 	{
-	case 800:  FontHeight = 13; break;
-	case 1024: FontHeight = 13; break;
-	case 1200: FontHeight = 14; break;
-	case 1280: FontHeight = 14; break;
-	case 1366: FontHeight = 15; break;
-	case 1400: FontHeight = 15; break;
-	case 1600: FontHeight = 16; break;
-	case 1910: FontHeight = 16; break;
-	case 1920: FontHeight = 16; break;
-	case 2560: FontHeight = 16; break;
-	default: FontHeight = 15; break;
+	case 640:
+		uiFontSize = 11;
+		break;
+	case 800:
+	case 1024:
+		uiFontSize = 12;
+		break;
+	case 1280:
+		uiFontSize = 13;
+		break;
+	case 1600:
+	case 1680:
+	case 1910:
+	case 1920:
+	case 2560:
+		uiFontSize = 15;
+		break;
+	default:
+		uiFontSize = 14;
+		break;
 	}
-
-	int nFixFontHeight = FontHeight;
-	int nFixFontSize;
-	int iFontSize;
-
-	iFontSize = FontHeight - 1;
-	nFixFontSize = nFixFontHeight - 1;
+	FontHeight = uiFontSize + 4;
 
 	if (g_hFont) DeleteObject(g_hFont);
 	if (g_hFontBold) DeleteObject(g_hFontBold);
+	if (g_hFontCompact) DeleteObject(g_hFontCompact);
 	if (g_hFontBig) DeleteObject(g_hFontBig);
 	if (g_hFixFont) DeleteObject(g_hFixFont);
 
-	g_hFont = CreateFont(iFontSize, 0, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, NONANTIALIASED_QUALITY, DEFAULT_PITCH | FF_DONTCARE, GlobalText[0][0] ? GlobalText[0] : NULL);
-	g_hFontBold = CreateFont(iFontSize, 0, 0, 0, FW_BOLD, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, NONANTIALIASED_QUALITY, DEFAULT_PITCH | FF_DONTCARE, GlobalText[0][0] ? GlobalText[0] : NULL);
-	g_hFontBig = CreateFont(iFontSize * 2, 0, 0, 0, FW_BOLD, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, NONANTIALIASED_QUALITY, DEFAULT_PITCH | FF_DONTCARE, GlobalText[0][0] ? GlobalText[0] : NULL);
-	g_hFixFont = CreateFont(nFixFontSize, 0, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, NONANTIALIASED_QUALITY, DEFAULT_PITCH | FF_DONTCARE, GlobalText[18][0] ? GlobalText[18] : NULL);
+	g_hFont = CreateFont(-uiFontSize, 0, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, NONANTIALIASED_QUALITY, DEFAULT_PITCH | FF_DONTCARE, GlobalText[0][0] ? GlobalText[0] : NULL);
+	g_hFontCompact = CreateFont(-(uiFontSize - 2), 0, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, NONANTIALIASED_QUALITY, DEFAULT_PITCH | FF_DONTCARE, GlobalText[0][0] ? GlobalText[0] : NULL);
+	g_hFontBold = CreateFont(-uiFontSize, 0, 0, 0, FW_BOLD, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, NONANTIALIASED_QUALITY, DEFAULT_PITCH | FF_DONTCARE, GlobalText[0][0] ? GlobalText[0] : NULL);
+	g_hFontBig = CreateFont(28, 0, 0, 0, FW_BOLD, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, NONANTIALIASED_QUALITY, DEFAULT_PITCH | FF_DONTCARE, GlobalText[0][0] ? GlobalText[0] : NULL);
+	g_hFixFont = CreateFont(-uiFontSize, 0, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, NONANTIALIASED_QUALITY, DEFAULT_PITCH | FF_DONTCARE, GlobalText[18][0] ? GlobalText[18] : NULL);
 
 	if (g_pMercenaryInputBox) g_pMercenaryInputBox->SetFont(g_hFont);
 	if (g_pSingleTextInputBox) g_pSingleTextInputBox->SetFont(g_hFont);
@@ -3631,16 +3629,16 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 
 	while (1)
 	{
-		if (PeekMessage(&msg, NULL, 0, 0, PM_NOREMOVE))
+		if (PeekMessageW(&msg, NULL, 0, 0, PM_NOREMOVE))
 		{
-			if (!GetMessage(&msg, NULL, 0, 0))
+			if (!GetMessageW(&msg, NULL, 0, 0))
 			{
 				break;
 			}
 			else
 			{
 				TranslateMessage(&msg);
-				DispatchMessage(&msg);
+				DispatchMessageW(&msg);
 			}
 		}
 		else

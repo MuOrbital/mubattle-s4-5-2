@@ -65,6 +65,7 @@ extern HDC       g_hDC;
 extern HGLRC     g_hRC;
 extern HFONT     g_hFont;
 extern HFONT     g_hFontBold;
+extern HFONT     g_hFontCompact;
 extern HFONT     g_hFontBig;
 extern HFONT     g_hFixFont;
 extern bool      Destroy;

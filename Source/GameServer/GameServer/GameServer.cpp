@@ -23,13 +23,40 @@
 #include "Crywolf.h"
 #include "CastleDeep.h"
 #include "InvasionManager.h"
-#include "CastleSiege.h"
+
+#pragma comment(lib, "Comctl32.lib")
 
 HINSTANCE hInst;
-TCHAR szTitle[MAX_LOADSTRING];
-TCHAR szWindowClass[MAX_LOADSTRING];
+WCHAR szTitle[MAX_LOADSTRING];
+WCHAR szWindowClass[MAX_LOADSTRING];
 HWND hWnd;
 int Conectar = 0;
+
+namespace
+{
+	bool ConfirmServerAction(HWND window, const wchar_t* prompt)
+	{
+		return MessageBoxW(window, prompt, L"\u786e\u8ba4\u670d\u52a1\u5668\u64cd\u4f5c",
+			MB_YESNO | MB_ICONWARNING | MB_DEFBUTTON2) == IDYES;
+	}
+
+	void ScheduleServerClose(HWND window, int minutes, int notice)
+	{
+		if (gCloseMsg != 0)
+		{
+			return;
+		}
+
+		wchar_t prompt[96];
+		swprintf_s(prompt, L"\u786e\u5b9a\u8981\u5728 %d \u5206\u949f\u540e\u5173\u95ed\u670d\u52a1\u5668\u5417\uff1f", minutes);
+		if (ConfirmServerAction(window, prompt) && gCloseMsg == 0 && IsWindow(window))
+		{
+			gCloseMsg = 1;
+			gCloseMsgTime = minutes * 60;
+			gNotice.GCNoticeSendToAll(0,0,0,0,0,0,gMessage.GetMessage(notice));
+		}
+	}
+}
 
 int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine,int nCmdShow) // OK
 {
@@ -37,8 +64,8 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 	CMiniDump::Start();
 
-	LoadString(hInstance,IDS_APP_TITLE,szTitle,MAX_LOADSTRING);
-	LoadString(hInstance,IDC_GAMESERVER,szWindowClass,MAX_LOADSTRING);
+	LoadStringW(hInstance,IDS_APP_TITLE,szTitle,MAX_LOADSTRING);
+	LoadStringW(hInstance,IDC_GAMESERVER,szWindowClass,MAX_LOADSTRING);
 
 	MyRegisterClass(hInstance);
 
@@ -54,11 +81,13 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 #if(PROTECT_STATE==1)
 	gProtect.StartAuthProc(AUTH_SERVER_TYPE_S5_GAME_SERVER);
 #endif
-	char buff[256];
+	wchar_t buff[256];
 
-	wsprintf(buff,"[%s] %s (PlayerCount : %d/%d) (MonsterCount : %d/%d)",GAMESERVER_VERSION,gServerInfo.m_ServerName,gObjTotalUser,gServerInfo.m_ServerMaxUserNumber,gObjTotalMonster,MAX_OBJECT_MONSTER);
+	const auto serverName = GetGameServerDisplayName();
+	swprintf_s(buff, L"[\u6e38\u620f\u670d\u52a1] %ls\uff08\u73a9\u5bb6\uff1a%d/%d\uff09\uff08\u602a\u7269\uff1a%d/%d\uff09 \u5947\u8ff9 MU %ls",
+		serverName.c_str(), gObjTotalUser, gServerInfo.m_ServerMaxUserNumber, gObjTotalMonster, MAX_OBJECT_MONSTER, GAMESERVER_SEASON);
 
-	SetWindowText(hWnd,buff);
+	SetWindowTextW(hWnd, buff);
 
 	gServerDisplayer.Init(hWnd);
 
@@ -68,7 +97,7 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 	{
 		if(gSocketManager.Start((WORD)gServerInfo.m_ServerPort) == 0)
 		{
-			LogAdd(LOG_RED,"Could not start GameServer");
+			LogAdd(LOG_RED,u8"\u65e0\u6cd5\u542f\u52a8\u6e38\u620f\u670d\u52a1\u7aef");
 		}
 		else
 		{
@@ -113,10 +142,10 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 	}
 	else
 	{
-		LogAdd(LOG_RED,"WSAStartup() failed with error: %d",WSAGetLastError());
+		LogAdd(LOG_RED,u8"WSAStartup() \u521d\u59cb\u5316\u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 	}
 
-	gServerDisplayer.PaintAllInfo();
+	gServerDisplayer.Run();
 
 	SetTimer(hWnd,WM_TIMER_2000,2000,0);
 
@@ -124,12 +153,12 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 	MSG msg;
 
-	while(GetMessage(&msg,0,0,0) != 0)
+	while(GetMessageW(&msg,0,0,0) != 0)
 	{
 		if(TranslateAccelerator(msg.hwnd,hAccelTable,&msg) == 0)
 		{
 			TranslateMessage(&msg);
-			DispatchMessageA(&msg);
+			DispatchMessageW(&msg);
 		}
 	}
 
@@ -142,9 +171,9 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 ATOM MyRegisterClass(HINSTANCE hInstance) // OK
 {
-	WNDCLASSEX wcex;
+	WNDCLASSEXW wcex;
 
-	wcex.cbSize = sizeof(WNDCLASSEX);
+	wcex.cbSize = sizeof(WNDCLASSEXW);
 
 	wcex.style = CS_HREDRAW | CS_VREDRAW;
 	wcex.lpfnWndProc = (WNDPROC)WndProc;
@@ -153,19 +182,22 @@ ATOM MyRegisterClass(HINSTANCE hInstance) // OK
 	wcex.hInstance = hInstance;
 	wcex.hIcon = LoadIcon(hInstance,(LPCTSTR)IDI_GAMESERVER);
 	wcex.hCursor = LoadCursor(0,IDC_ARROW);
-	wcex.hbrBackground = (HBRUSH)(COLOR_WINDOW+1);
-	wcex.lpszMenuName = (LPCSTR)IDC_GAMESERVER;
+	wcex.hbrBackground = nullptr;
+	wcex.lpszMenuName = MAKEINTRESOURCEW(IDC_GAMESERVER);
 	wcex.lpszClassName = szWindowClass;
 	wcex.hIconSm = LoadIcon(wcex.hInstance,(LPCTSTR)IDI_SMALL);
 
-	return RegisterClassEx(&wcex);
+	return RegisterClassExW(&wcex);
 }
 
 BOOL InitInstance(HINSTANCE hInstance,int nCmdShow) // OK
 {
 	hInst = hInstance;
 
-	hWnd = CreateWindow(szWindowClass, szTitle, WS_OVERLAPPEDWINDOW | WS_THICKFRAME, CW_USEDEFAULT, 0, 1050, 750, 0, 0, hInstance, 0);
+	INITCOMMONCONTROLSEX controls = {sizeof(controls), ICC_BAR_CLASSES};
+	InitCommonControlsEx(&controls);
+
+	hWnd = CreateWindowW(szWindowClass, szTitle, WS_OVERLAPPEDWINDOW | WS_CLIPCHILDREN, CW_USEDEFAULT, 0, 1050, 750, 0, 0, hInstance, 0);
 
 	if(hWnd == 0)
 	{
@@ -179,74 +211,45 @@ BOOL InitInstance(HINSTANCE hInstance,int nCmdShow) // OK
 
 LRESULT CALLBACK WndProc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) // OK
 {
-	const char ClassName[] = "MainWindowClass";
-
-	HWND hWndStatusBar;
-
 	switch(message)
 	{
-	case WM_CREATE:
-
-	{
-
-		hWndStatusBar = CreateWindowEx(
-
-			0,
-
-			STATUSCLASSNAME,
-
-			NULL,
-
-			WS_CHILD | WS_VISIBLE | WS_CLIPSIBLINGS | CCS_BOTTOM,
-
-			0,
-
-			0,
-
-			0,
-
-			0,
-
-			hWnd,
-
-			(HMENU)IDC_STATUSBAR,
-
-			(HINSTANCE)GetWindowLong(hWnd, GWL_HINSTANCE),
-
-			NULL);
-
-		int iStatusWidths[] = { 190,270,360,450,580, -1 };
-
-		char text[256];
-
-		SendMessage(hWndStatusBar, SB_SETPARTS, 6, (LPARAM)iStatusWidths);
-
-		wsprintf(text, "Gameserver %s - Update %d ", GAMESERVER_NAME, UPDATE_GAMING);
-
-		SendMessage(hWndStatusBar, SB_SETTEXT, 0, (LPARAM)text);
-
-		wsprintf(text, "OffStore: %d", gObjOffStore);
-
-		SendMessage(hWndStatusBar, SB_SETTEXT, 1, (LPARAM)text);
-
-		wsprintf(text, "OffAttack: %d", gObjOffAttack);
-
-		SendMessage(hWndStatusBar, SB_SETTEXT, 2, (LPARAM)text);
-
-		wsprintf(text, "Bots Buffer: %d", gObjTotalBot);
-
-		SendMessage(hWndStatusBar, SB_SETTEXT, 3, (LPARAM)text);
-
-		wsprintf(text, "Monsters: %d/%d", gObjTotalMonster, MAX_OBJECT_MONSTER);
-
-		SendMessage(hWndStatusBar, SB_SETTEXT, 4, (LPARAM)text);
-
-		SendMessage(hWndStatusBar, SB_SETTEXT, 5, (LPARAM)NULL);
-
-		ShowWindow(hWndStatusBar, SW_SHOW);
-
-	}
-
+		case WM_CREATE:
+			gServerDisplayer.Create(hWnd);
+			gServerDisplayer.Resize();
+			return 0;
+		case WM_SIZE:
+			if (wParam != SIZE_MINIMIZED)
+			{
+				gServerDisplayer.Resize();
+			}
+			return 0;
+		case WM_GETMINMAXINFO:
+		{
+			MINMAXINFO* limits = reinterpret_cast<MINMAXINFO*>(lParam);
+			limits->ptMinTrackSize.x = 760;
+			limits->ptMinTrackSize.y = 560;
+			return 0;
+		}
+		case WM_ERASEBKGND:
+			return 1;
+		case WM_PAINT:
+		{
+			PAINTSTRUCT paint;
+			HDC dc = BeginPaint(hWnd, &paint);
+			if (dc)
+			{
+				gServerDisplayer.Paint(dc, paint.rcPaint);
+			}
+			EndPaint(hWnd, &paint);
+			return 0;
+		}
+		case WM_CLOSE:
+			if (ConfirmServerAction(hWnd, L"\u786e\u5b9a\u8981\u9000\u51fa\u6e38\u620f\u670d\u52a1\u7aef\u5e76\u65ad\u5f00\u6240\u6709\u73a9\u5bb6\u8fde\u63a5\u5417\uff1f"))
+			{
+				gObjAllDisconnect();
+				DestroyWindow(hWnd);
+			}
+			return 0;
 		case WM_COMMAND:
 			switch(LOWORD(wParam))
 			{
@@ -254,41 +257,28 @@ LRESULT CALLBACK WndProc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) // 
 					DialogBox(hInst,(LPCTSTR)IDD_ABOUTBOX,hWnd,(DLGPROC)About);
 					break;
 				case IDM_EXIT:
-					if(MessageBox(0,"Are you sure to terminate GameServer?","Ask terminate server",MB_YESNO | MB_ICONQUESTION) == IDYES)
-					{
-						gObjAllDisconnect();
-						DestroyWindow(hWnd);
-					}
+					SendMessageW(hWnd, WM_CLOSE, 0, 0);
 					break;
 				case IDM_FILE_ALLUSERLOGOUT:
-					gObjAllLogOut();
+					if (ConfirmServerAction(hWnd, L"\u786e\u5b9a\u8981\u8ba9\u6240\u6709\u73a9\u5bb6\u767b\u51fa\u5417\uff1f"))
+					{
+						gObjAllLogOut();
+					}
 					break;
 				case IDM_FILE_ALLUSERDISCONNECT:
-					gObjAllDisconnect();
+					if (ConfirmServerAction(hWnd, L"\u786e\u5b9a\u8981\u65ad\u5f00\u6240\u6709\u73a9\u5bb6\u8fde\u63a5\u5417\uff1f"))
+					{
+						gObjAllDisconnect();
+					}
 					break;
 				case IDM_FILE_1MINUTESERVERCLOSE:
-					if(gCloseMsg == 0)
-					{
-						gCloseMsg = 1;
-						gCloseMsgTime = 60;
-						gNotice.GCNoticeSendToAll(0,0,0,0,0,0,gMessage.GetMessage(487));
-					}
+					ScheduleServerClose(hWnd, 1, 487);
 					break;
 				case IDM_FILE_3MINUTESERVERCLOSE:
-					if(gCloseMsg == 0)
-					{
-						gCloseMsg = 1;
-						gCloseMsgTime = 180;
-						gNotice.GCNoticeSendToAll(0,0,0,0,0,0,gMessage.GetMessage(488));
-					}
+					ScheduleServerClose(hWnd, 3, 488);
 					break;
 				case IDM_FILE_5MINUTESERVERCLOSE:
-					if(gCloseMsg == 0)
-					{
-						gCloseMsg = 1;
-						gCloseMsgTime = 300;
-						gNotice.GCNoticeSendToAll(0,0,0,0,0,0,gMessage.GetMessage(489));
-					}
+					ScheduleServerClose(hWnd, 5, 489);
 					break;
 				case IDM_RELOAD_RELOADCASHSHOP:
 					gServerInfo.ReadCashShopInfo();
@@ -364,9 +354,6 @@ LRESULT CALLBACK WndProc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) // 
 					gCustomEventDrop.StartDrop();
 					break;
 				case IDM_STARTCS:
-					//#if(GAMESERVER_TYPE==1)
-					//gCastleSiege.StartCS();
-					//#endif
 					break;
 				case IDM_STARTCW:
 					gCrywolf.StartCW();
@@ -419,7 +406,7 @@ LRESULT CALLBACK WndProc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) // 
 					break;
 
 				default:
-					return DefWindowProc(hWnd,message,wParam,lParam);
+					return DefWindowProcW(hWnd,message,wParam,lParam);
 			}
 			break;
 		case WM_TIMER:
@@ -449,7 +436,7 @@ LRESULT CALLBACK WndProc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) // 
 			PostQuitMessage(0);
 			break;
 		default:
-			return DefWindowProc(hWnd,message,wParam,lParam);
+			return DefWindowProcW(hWnd,message,wParam,lParam);
 	}
 
 	return 0;

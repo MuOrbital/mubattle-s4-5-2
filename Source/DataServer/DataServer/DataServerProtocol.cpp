@@ -59,13 +59,16 @@ void DataServerProtocolCore(int index,BYTE head,BYTE* lpMsg,int size) // OK
 			GDCharacterListRecv((SDHP_CHARACTER_LIST_RECV*)lpMsg,index);
 			break;
 		case 0x02:
-			GDCharacterCreateRecv((SDHP_CHARACTER_CREATE_RECV*)lpMsg,index);
+			if (size == sizeof(SDHP_CHARACTER_CREATE_RECV))
+				GDCharacterCreateRecv((SDHP_CHARACTER_CREATE_RECV*)lpMsg,index);
 			break;
 		case 0x03:
-			GDCharacterDeleteRecv((SDHP_CHARACTER_DELETE_RECV*)lpMsg,index);
+			if (size == sizeof(SDHP_CHARACTER_DELETE_RECV))
+				GDCharacterDeleteRecv((SDHP_CHARACTER_DELETE_RECV*)lpMsg,index);
 			break;
 		case 0x04:
-			GDCharacterInfoRecv((SDHP_CHARACTER_INFO_RECV*)lpMsg,index);
+			if (size == sizeof(SDHP_CHARACTER_INFO_RECV))
+				GDCharacterInfoRecv((SDHP_CHARACTER_INFO_RECV*)lpMsg,index);
 			break;
 		case 0x05:
 			switch(((lpMsg[0]==0xC1)?lpMsg[3]:lpMsg[4]))
@@ -89,12 +92,14 @@ void DataServerProtocolCore(int index,BYTE head,BYTE* lpMsg,int size) // OK
 			break;
 		case 0x0A:
 			#if(DATASERVER_UPDATE>=401)
-			GDCharacterNameCheckRecv((SDHP_CHARACTER_NAME_CHECK_RECV*)lpMsg,index);
+			if (size == sizeof(SDHP_CHARACTER_NAME_CHECK_RECV))
+				GDCharacterNameCheckRecv((SDHP_CHARACTER_NAME_CHECK_RECV*)lpMsg,index);
 			#endif
 			break;
 		case 0x0B:
 			#if(DATASERVER_UPDATE>=401)
-			GDCharacterNameChangeRecv((SDHP_CHARACTER_NAME_CHANGE_RECV*)lpMsg,index);
+			if (size == sizeof(SDHP_CHARACTER_NAME_CHANGE_RECV))
+				GDCharacterNameChangeRecv((SDHP_CHARACTER_NAME_CHANGE_RECV*)lpMsg,index);
 			#endif
 			break;
 		case 0x0C:
@@ -1086,7 +1091,7 @@ void GDCharacterCreateRecv(SDHP_CHARACTER_CREATE_RECV* lpMsg,int index) // OK
 
 	memcpy(pMsg.name,lpMsg->name,sizeof(pMsg.name));
 
-	if(CheckTextSyntax(lpMsg->name,sizeof(lpMsg->name)) == 0 || gBadSyntax.CheckSyntax(lpMsg->name) == 0)
+	if(CheckCharacterName(lpMsg->name,sizeof(lpMsg->name)) == 0 || gBadSyntax.CheckSyntax(lpMsg->name) == 0)
 	{
 		pMsg.result = 0;
 	}
@@ -1160,7 +1165,7 @@ void GDCharacterDeleteRecv(SDHP_CHARACTER_DELETE_RECV* lpMsg,int index) // OK
 
 	memcpy(pMsg.account,lpMsg->account,sizeof(pMsg.account));
 
-	if(CheckTextSyntax(lpMsg->name,sizeof(lpMsg->name)) == 0)
+	if(CheckCharacterName(lpMsg->name,sizeof(lpMsg->name)) == 0)
 	{
 		pMsg.result = 0;
 	}
@@ -1226,7 +1231,7 @@ void GDCharacterInfoRecv(SDHP_CHARACTER_INFO_RECV* lpMsg,int index) // OK
 
 	memcpy(pMsg.name,lpMsg->name,sizeof(pMsg.name));
 
-	pMsg.result = ((CheckTextSyntax(lpMsg->name,sizeof(lpMsg->name))==0)?0:1);
+	pMsg.result = ((CheckCharacterName(lpMsg->name,sizeof(lpMsg->name))==0)?0:1);
 
 	if(pMsg.result == 0 || gQueryManager.ExecQuery("SELECT * FROM Character WHERE AccountID='%s' AND Name='%s'",lpMsg->account,lpMsg->name) == 0 || gQueryManager.Fetch() == SQL_NO_DATA)
 	{
@@ -1236,6 +1241,8 @@ void GDCharacterInfoRecv(SDHP_CHARACTER_INFO_RECV* lpMsg,int index) // OK
 	}
 	else
 	{
+		gQueryManager.GetAsString("Name",pMsg.name,sizeof(pMsg.name));
+
 		pMsg.Level = (WORD)gQueryManager.GetAsInteger("cLevel");
 
 		pMsg.Class = (BYTE)gQueryManager.GetAsInteger("Class");
@@ -1555,7 +1562,7 @@ void GDCharacterNameCheckRecv(SDHP_CHARACTER_NAME_CHECK_RECV* lpMsg,int index) /
 
 	memcpy(pMsg.name,lpMsg->name,sizeof(pMsg.name));
 
-	if(CheckTextSyntax(lpMsg->name,sizeof(lpMsg->name)) == 0 || gBadSyntax.CheckSyntax(lpMsg->name) == 0)
+	if(CheckCharacterName(lpMsg->name,sizeof(lpMsg->name)) == 0 || gBadSyntax.CheckSyntax(lpMsg->name) == 0)
 	{
 		pMsg.result = 1;
 	}
@@ -1585,7 +1592,7 @@ void GDCharacterNameChangeRecv(SDHP_CHARACTER_NAME_CHANGE_RECV* lpMsg,int index)
 
 	memcpy(pMsg.NewName,lpMsg->NewName,sizeof(pMsg.NewName));
 
-	if(CheckTextSyntax(lpMsg->NewName,sizeof(lpMsg->NewName)) == 0 || gBadSyntax.CheckSyntax(lpMsg->NewName) == 0)
+	if(!CheckCharacterName(lpMsg->OldName,sizeof(lpMsg->OldName)) || CheckCharacterName(lpMsg->NewName,sizeof(lpMsg->NewName)) == 0 || gBadSyntax.CheckSyntax(lpMsg->NewName) == 0)
 	{
 		pMsg.result = 1;
 	}

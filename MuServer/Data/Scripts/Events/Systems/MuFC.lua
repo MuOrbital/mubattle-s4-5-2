@@ -18,15 +18,15 @@ local initMessage = nil
 
 function MuFC.GetClassName(classId)
     local classes = {
-        [0] = "Grand Master",
-        [1] = "Blade Knight",
-        [2] = "Hight Elf",
-        [3] = "Duel Master",
-        [4] = "Lord Emperor",
-        [5] = "Dimension Master",
-        [6] = "Fish Master"
+        [0] = "魔导师",
+        [1] = "骑士",
+        [2] = "圣射手",
+        [3] = "决斗大师",
+        [4] = "帝王",
+        [5] = "次元导师",
+        [6] = "格斗大师"
     }
-    return classes[classId] or "Todas as Classes"
+    return classes[classId] or "全职业"
 end
 
 function MuFC.GetEventData(eventIndex)
@@ -55,7 +55,7 @@ function MuFC.GiveReward(aIndex)
             ItemSerialCreate(aIndex, 236, 0, 0, GET_ITEM(randomReward.Section, randomReward.ID), 0, 0, 0, 0, 0, 0)
         end
         
-        local itemName = randomReward.ItemName or "Item de Recompensa"
+        local itemName = randomReward.ItemName or "奖励物品"
         SendMessageGlobal(string.format(config.MESSAGES.REWARD_MESSAGE, eventData.NAME, player:getName(), itemName), 0)
         return
     end
@@ -66,7 +66,7 @@ function MuFC.GiveReward(aIndex)
     ItemCreate(aIndex, randomItem.Type, randomItem.Index, randomItem.Level, randomItem.Dur, randomItem.Opt, randomItem.Exc, randomItem.Anc)
     
     local player = User.new(aIndex)
-    SendMessageGlobal(string.format(config.MESSAGES.REWARD_MESSAGE, eventData.NAME, player:getName(), "Item de Recompensa"), 0)
+    SendMessageGlobal(string.format(config.MESSAGES.REWARD_MESSAGE, eventData.NAME, player:getName(), "奖励物品"), 0)
 end
 
 function MuFC.Init()
@@ -154,7 +154,7 @@ function MuFC.PlayerAttack(aIndex, bIndex)
     
     if eventRunning and currentFighters[aIndex] and currentFighters[bIndex] then
         if not pvpOn then
-            SendMessage("[Event] Aguarde a contagem para atacar!", aIndex, 1)
+            SendMessage("[活动] 请等待倒数结束后再攻击！", aIndex, 1)
             return 1
         end
         return 0
@@ -170,7 +170,7 @@ function MuFC.PlayerCanEquipItem(aIndex, SourceSlot, TargetSlot)
     if participants[aIndex] and User.new(aIndex):getClass() == 1 and config.BK_DISABLED_SHIELD == 1 then
         local pInv = Inventory.new(aIndex)
         if pInv:isItem(SourceSlot) ~= 0 and TargetSlot == 1 then
-            SendMessage("[Event] Blade Knights não podem equipar escudos durante o evento!", aIndex, 1)
+            SendMessage("[活动] 骑士在活动中不能装备盾牌！", aIndex, 1)
             return 1
         end
     end
@@ -185,18 +185,18 @@ function MuFC.OpenCommand(aIndex, args)
     
     local player = User.new(aIndex)
     if player:getAuthority() ~= 32 and CheckGameMasterLevel(player:getAccountID(), player:getName(), EVENT_PVP_GAME_MASTER_LEVEL) == 0 then
-        SendMessage("[Event] Você não tem permissão para abrir o evento", aIndex, 1)
+        SendMessage("[活动] 你没有权限开启活动", aIndex, 1)
         return
     end
 
     if not args or args == "" then
-        local msg = "[Event] Eventos disponíveis:"
+        local msg = "[活动] 可开启的活动："
         for _, event in ipairs(config.AUTO_START) do
-            msg = msg .. string.format("\n%d - %s (Classe: %s)", 
+            msg = msg .. string.format("\n%d - %s（职业：%s）", 
                   event.INDEX, event.NAME, MuFC.GetClassName(event.CLASS))
         end
         SendMessage(msg, aIndex, 1)
-        SendMessage("Uso: "..config.COMMAND_OPEN.." [índice]", aIndex, 1)
+        SendMessage("用法："..config.COMMAND_OPEN.." [序号]", aIndex, 1)
         return
     end
 
@@ -206,18 +206,18 @@ function MuFC.OpenCommand(aIndex, args)
     elseif type(args) == "string" then
         eventIndex = tonumber(args:match("%d+"))
     else
-        SendMessage("[Event] Índice inválido. Use um número (ex.: 1, 2, 3).", aIndex, 1)
+        SendMessage("[活动] 序号无效。请输入数字（例如：1、2、3）。", aIndex, 1)
         return
     end
 
     if not eventIndex then
-        SendMessage("[Event] Índice inválido. Use um número (ex.: 1, 2, 3).", aIndex, 1)
+        SendMessage("[活动] 序号无效。请输入数字（例如：1、2、3）。", aIndex, 1)
         return
     end
 
     local eventData = MuFC.GetEventData(eventIndex)
     if not eventData then
-        SendMessage(string.format("[Event] Evento com índice %d não encontrado.", eventIndex), aIndex, 1)
+        SendMessage(string.format("[活动] 找不到序号为 %d 的活动。", eventIndex), aIndex, 1)
         return
     end
 
@@ -289,7 +289,7 @@ function MuFC.JoinCommand(aIndex, args)
     end
     
     if participants[aIndex] then
-        SendMessage("[Event] Você já está no evento", aIndex, 1)
+        SendMessage("[活动] 你已经在活动中", aIndex, 1)
         return
     end
     
@@ -298,7 +298,7 @@ function MuFC.JoinCommand(aIndex, args)
     if config.BLOCK_ITEM_VISUAL == 1 then
         for slot = 240, 247 do
             if pInv:isItem(slot) ~= 0 then
-                SendMessage("[Event] Não é permitido participar usando itens visuais!", aIndex, 1)
+                SendMessage("[活动] 不能带着幻化物品参加！", aIndex, 1)
                 return
             end
         end
@@ -306,7 +306,7 @@ function MuFC.JoinCommand(aIndex, args)
     
     if player:getClass() == 1 and config.BK_DISABLED_SHIELD == 1 and pInv:getIndex(1) >= GET_ITEM(6,0) and pInv:getIndex(1) <= GET_ITEM(7,0) then
         if pInv:isItem(1) ~= 0 then
-            SendMessage("[Event] Classe BK não pode entrar no evento com shield!", aIndex, 1)
+            SendMessage("[活动] 骑士不能带盾进入活动！", aIndex, 1)
             return
         end
     end
@@ -333,7 +333,7 @@ function MuFC.JoinCommand(aIndex, args)
     end
 
     Teleport(aIndex, config.WAITING_ROOM.MAP, config.WAITING_ROOM.X, config.WAITING_ROOM.Y)
-    SendMessage("[Event] Você entrou no evento. Aguarde o início.", aIndex, 1)
+    SendMessage("[活动] 你已进入活动。请等待开始。", aIndex, 1)
     SendMessageGlobal(string.format(config.MESSAGES.JOIN_PLAYER, eventData.NAME, player:getName()), 0)
 end
 
@@ -345,7 +345,7 @@ function MuFC.CancelCommand(aIndex)
     
     local player = User.new(aIndex)
     if player:getAuthority() ~= 32 and CheckGameMasterLevel(player:getAccountID(), player:getName(), EVENT_PVP_GAME_MASTER_LEVEL) == 0 then
-        SendMessage("[Event] Você não tem permissão para cancelar o evento", aIndex, 1)
+        SendMessage("[活动] 你没有权限取消活动", aIndex, 1)
         return
     end
 
@@ -433,8 +433,8 @@ function MuFC.MonitorInventory()
             for slot = 240, 247 do
                 if pInv:isItem(slot) ~= 0 then
                     disqualified = true
-                    reason = string.format("equipar itens visuais no evento")
-                    SendMessage("[Event] Você foi desclassificado por equipar itens visuais na sala de espera ou durante o evento!", aIndex, 1)
+                    reason = string.format("在活动中装备幻化物品")
+                    SendMessage("[活动] 你因在等待室或活动中装备幻化物品被取消资格！", aIndex, 1)
                     break
                 end
             end
@@ -443,8 +443,8 @@ function MuFC.MonitorInventory()
         if not disqualified and player:getClass() == 1 and config.BK_DISABLED_SHIELD == 1 and pInv:getIndex(1) >= GET_ITEM(6,0) and pInv:getIndex(1) <= GET_ITEM(7,0) then
             if pInv:isItem(1) ~= 0 then
                 disqualified = true
-                reason = "equipar um Shield no evento"
-                SendMessage("[Event] Você foi desclassificado por equipar um escudo na sala de espera ou durante o evento!", aIndex, 1)
+                reason = "在活动中装备盾牌"
+                SendMessage("[活动] 你因在等待室或活动中装备盾牌被取消资格！", aIndex, 1)
             end
         end
                 -- Checagem de saída do mapa do evento (mapa 6)
@@ -452,14 +452,14 @@ function MuFC.MonitorInventory()
             local map = player:getMapNumber()
             if map ~= 6 then
                 disqualified = true
-                reason = "sair do mapa do evento"
-                SendMessage("[Event] Você foi desclassificado por sair do mapa do evento!", aIndex, 1)
+                reason = "离开活动地图"
+                SendMessage("[活动] 你因离开活动地图被取消资格！", aIndex, 1)
             end
         end 
 	 
         if disqualified then
             Teleport(aIndex, 0, 125, 125)
-            SendMessageGlobal(string.format("[Event] %s foi desclassificado por %s!", player:getName(), reason), 0)
+            SendMessageGlobal(string.format("[活动] %s 因%s被取消资格！", player:getName(), reason), 0)
             Timer.TimeOut(5, function()
                 CloseChar(aIndex, 1)
             end)
@@ -561,7 +561,7 @@ function MuFC.StartNextPhase()
     end
     phaseParticipants = {}
     
-    SendMessageGlobal(string.format("[Event] Iniciando Fase %d do %s!", currentPhase, eventData.NAME), 0)
+    SendMessageGlobal(string.format("[活动] 第 %d 阶段开始：%s！", currentPhase, eventData.NAME), 0)
     MuFC.StartNextFight()
 end
 
@@ -708,7 +708,7 @@ function MuFC.StartFight()
     end
     
     for index in pairs(currentFighters) do
-        SendMessage(string.format("[ %s ] - Round %d: Ataquem-se! GOOOOOOOOOOOOOOO!", eventData.NAME, currentRound), index, 0)
+        SendMessage(string.format("[ %s ] - 第 %d 回合：开始攻击！冲啊！", eventData.NAME, currentRound), index, 0)
     end
     
     pvpOn = true
@@ -785,7 +785,7 @@ function MuFC.EndFight(winnerIndex, loserIndex)
             for index, participant in pairs(participants) do
                 phaseParticipants[index] = participant
                 participants[index] = nil
-                SendMessageGlobal(string.format("[Event] %s avança automaticamente para a próxima fase!", participant.name), 0)
+                SendMessageGlobal(string.format("[活动] %s 自动晋级到下一阶段！", participant.name), 0)
                 Teleport(index, config.WAITING_ROOM.MAP, config.WAITING_ROOM.X, config.WAITING_ROOM.Y)
             end
             
@@ -909,7 +909,7 @@ function MuFC.OnPlayerLogout(aIndex)
     
     if participants[aIndex] then
         local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
-        SendMessageGlobal(string.format("[Event] %s foi desclassificado por sair do jogo.", participants[aIndex].name), 0)
+        SendMessageGlobal(string.format("[活动] %s 因退出游戏被取消资格。", participants[aIndex].name), 0)
         participants[aIndex] = nil
         defeatedOpponents[aIndex] = nil
     end
@@ -940,7 +940,7 @@ function MuFC.OnPlayerLogout(aIndex)
             
             remainingFighterData.roundWins = 2
             
-            SendMessageGlobal(string.format("[Event] %s venceu a partida pois %s deslogou.", 
+            SendMessageGlobal(string.format("[活动] %s 获胜，因为 %s 已下线。", 
                 remainingFighterData.name, User.new(aIndex):getName()), 0)
             
             defeatedOpponents[winnerIndex] = (defeatedOpponents[winnerIndex] or 0) + 1
@@ -962,7 +962,7 @@ function MuFC.OnPlayerLogout(aIndex)
                 for index, participant in pairs(participants) do
                     phaseParticipants[index] = participant
                     participants[index] = nil
-                    SendMessageGlobal(string.format("[Event] %s avança automaticamente para a próxima fase!", participant.name), 0)
+                    SendMessageGlobal(string.format("[活动] %s 自动晋级到下一阶段！", participant.name), 0)
                     Teleport(index, config.WAITING_ROOM.MAP, config.WAITING_ROOM.X, config.WAITING_ROOM.Y)
                 end
                 
@@ -1013,7 +1013,7 @@ function MuFC.OnPlayerEnterGame(aIndex)
     if map == duelMap and math.abs(x - duelX) <= 10 and math.abs(y - duelY) <= 10 then
 	player:setPKLevel(3)
         Teleport(aIndex, 0, 125, 125)
-        SendMessage("[Event] Movido para fora do evento!", aIndex, 1)
+        SendMessage("[活动] 你已被移出活动！", aIndex, 1)
     end
 end
 

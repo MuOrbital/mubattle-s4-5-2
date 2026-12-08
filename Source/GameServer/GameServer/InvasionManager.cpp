@@ -627,7 +627,7 @@ void CInvasionManager::SetMonster(INVASION_INFO* lpInfo, INVASION_RESPWAN_INFO* 
 		}
 
 		lpObj->MaxRegenTime = ((lpMonsterInfo->RegenType == 0) ? (lpInfo->InvasionTime * 1000) : lpMonsterInfo->RegenTime);
-		LogAdd(LOG_BLACK, "[Invasion Manager] Index(%d) Boss Position (Map: %d X: %d Y: %d)", lpInfo->Index, lpObj->Map, lpObj->X, lpObj->Y);
+		LogAdd(LOG_BLACK, u8"[\u602a\u7269\u5165\u4fb5] \u6d3b\u52a8 %d \u9996\u9886\u4f4d\u7f6e\uff08\u5730\u56fe %d\uff0cX %d\uff0cY %d\uff09", lpInfo->Index, lpObj->Map, lpObj->X, lpObj->Y);
 
 		if (this->AddMonster(lpInfo, index) == 0)
 		{
@@ -739,7 +739,7 @@ void CInvasionManager::StartInvasion(int index)
 
 	this->m_InvasionInfo[index].StartTime.push_back(info);
 
-	LogAdd(LOG_EVENT, "[Set Invasion Start] Index %d At %2d:%2d:00", index, hour, minute);
+	LogAdd(LOG_EVENT, u8"[\u602a\u7269\u5165\u4fb5] \u6d3b\u52a8 %d \u5f00\u59cb\u65f6\u95f4 %2d:%2d:00", index, hour, minute);
 
 	this->SetState(&this->m_InvasionInfo[index], INVASION_STATE_EMPTY);
 }

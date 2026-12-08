@@ -7,14 +7,14 @@ local CONFIG = {
     BLOCK_COMMAND = "/block",
     ADMIN_ACCOUNTS = { "admin" },
     ADMIN_CHARACTERS = { "Admin" },
-    MSG_TIMEOUT = "DETECTADO AÇÕES SUSPEITAS NO CLIENTE",
-    MSG_HWID_BLOCKED = "Este computador está bloqueado permanentemente.",
-    MSG_COMMAND_SUCCESS = "Jogador %s bloqueado por HWID com sucesso.",
-    MSG_COMMAND_USAGE = "Uso: %s <nome do personagem>",
-    MSG_NO_PERMISSION = "Você não tem permissão para usar este comando.",
-    MSG_PLAYER_NOT_FOUND = "Jogador não encontrado ou não está online.",
-    MSG_WAITING_HWID = "Solicitando HWID do jogador... aguarde.",
-    MSG_HWID_TIMEOUT = "Falha ao obter HWID do jogador (timeout). Jogador desconectado por suspeita."
+    MSG_TIMEOUT = "检测到客户端存在可疑行为",
+    MSG_HWID_BLOCKED = "这台电脑已被永久封禁。",
+    MSG_COMMAND_SUCCESS = "已成功按硬件标识封禁玩家 %s。",
+    MSG_COMMAND_USAGE = "用法：%s <角色名>",
+    MSG_NO_PERMISSION = "你没有权限使用此命令。",
+    MSG_PLAYER_NOT_FOUND = "找不到该玩家，或不在线。",
+    MSG_WAITING_HWID = "正在获取硬件标识，请稍候。",
+    MSG_HWID_TIMEOUT = "获取硬件标识失败（超时）。该玩家因可疑行为已被断开。"
 }
 local PendingRequests = {}
 local PlayerHWID = {}
@@ -34,7 +34,7 @@ local function IsPlayerAdmin(aIndex)
 end
 local function KickPlayer(aIndex, reason)
     if not gObjIsConnectedGP(aIndex) then return end
-    SendMessage(reason or "Você foi desconectado.", aIndex, 0)
+    SendMessage(reason or "你已被断开连接。", aIndex, 0)
     Timer.TimeOut(1, function()
         if gObjIsConnectedGP(aIndex) then
             CloseChar(aIndex, 0)

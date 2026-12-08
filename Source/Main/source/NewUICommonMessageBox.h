@@ -181,6 +181,7 @@ namespace SEASON3B
 		void RenderTexts();
 		void RenderButtons();
 
+		enum { MESSAGE_LINE_HEIGHT = 20 };
 		DWORD m_dwType;
 		type_vector_msgdata m_MsgDataList;
 

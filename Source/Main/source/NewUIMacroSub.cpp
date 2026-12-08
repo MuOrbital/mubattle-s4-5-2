@@ -126,7 +126,7 @@ bool SEASON3B::CNewUIMacroSub::Render()
 	g_pRenderText->SetTextColor(-1);
 	g_pRenderText->SetFont(g_hFontBold);
 	g_pRenderText->RenderText(RenderFrameX + WIN_WINDOW_SIZEX / 2.f, RenderFrameY + 14, m_Name.c_str(), 190, 0, RT3_WRITE_CENTER, NULL);
-	g_pRenderText->SetFont(g_hFont);
+	g_pRenderText->SetFont(g_hFontCompact);
 
 	switch (m_WindowsType)
 	{
@@ -138,7 +138,7 @@ bool SEASON3B::CNewUIMacroSub::Render()
 
 		g_pRenderText->SetFont(g_hFontBold);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 61, GlobalText[3543], 0, 0, 3, 0);
-		g_pRenderText->SetFont(g_hFont);
+		g_pRenderText->SetFont(g_hFontCompact);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 120, GlobalText[3544], 0, 0, 3, 0);
 		break;
 	case 2:
@@ -150,7 +150,7 @@ bool SEASON3B::CNewUIMacroSub::Render()
 
 		g_pRenderText->SetFont(g_hFontBold);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 61, GlobalText[3543], 0, 0, 3, 0);
-		g_pRenderText->SetFont(g_hFont);
+		g_pRenderText->SetFont(g_hFontCompact);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 120, GlobalText[3544], 0, 0, 3, 0);
 		break;
 	case 3:
@@ -159,7 +159,7 @@ bool SEASON3B::CNewUIMacroSub::Render()
 
 		g_pRenderText->SetFont(g_hFontBold);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 61, GlobalText[3545], 0, 0, 3, 0);
-		g_pRenderText->SetFont(g_hFont);
+		g_pRenderText->SetFont(g_hFontCompact);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 122, GlobalText[3546], 0, 0, 3, 0);
 		g_pRenderText->RenderText(RenderFrameX + 77, RenderFrameY + 98, GlobalText[3547], 0, 0, 3, 0);
 		g_pRenderText->RenderText(RenderFrameX + 77, RenderFrameY + 160, GlobalText[3547], 0, 0, 3, 0);
@@ -173,7 +173,7 @@ bool SEASON3B::CNewUIMacroSub::Render()
 
 		g_pRenderText->SetFont(g_hFontBold);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 61, GlobalText[3545], 0, 0, 3, 0);
-		g_pRenderText->SetFont(g_hFont);
+		g_pRenderText->SetFont(g_hFontCompact);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 122, GlobalText[3517], 0, 0, 3, 0);
 		g_pRenderText->RenderText(RenderFrameX + 77, RenderFrameY + 98, GlobalText[3547], 0, 0, 3, 0);
 		g_pRenderText->RenderText(RenderFrameX + 77, RenderFrameY + 160, GlobalText[3547], 0, 0, 3, 0);
@@ -186,7 +186,7 @@ bool SEASON3B::CNewUIMacroSub::Render()
 		g_pRenderText->SetFont(g_hFontBold);
 		g_pRenderText->SetFont(g_hFontBold);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 61, GlobalText[3545], 0, 0, 3, 0);
-		g_pRenderText->SetFont(g_hFont);
+		g_pRenderText->SetFont(g_hFontCompact);
 		g_pRenderText->RenderText(RenderFrameX + 77, RenderFrameY + 98, GlobalText[3547], 0, 0, 3, 0);
 
 		m_hp_Potion.Render();
@@ -198,7 +198,7 @@ bool SEASON3B::CNewUIMacroSub::Render()
 
 		g_pRenderText->SetFont(g_hFontBold);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 61, GlobalText[3548], 0, 0, 3, 0);
-		g_pRenderText->SetFont(g_hFont);
+		g_pRenderText->SetFont(g_hFontCompact);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 153, GlobalText[3549], 0, 0, 3, 0);
 		g_pRenderText->RenderText(RenderFrameX + 66, RenderFrameY + 123, GlobalText[3550], 0, 0, 3, 0);
 		g_pRenderText->RenderText(RenderFrameX + 40, RenderFrameY + 190, GlobalText[3551], 0, 0, 3, 0);
@@ -213,7 +213,7 @@ bool SEASON3B::CNewUIMacroSub::Render()
 		RenderImage(Image_InputNumber, RenderFrameX + 109, RenderFrameY + 96, 28.0, 15.0);
 		g_pRenderText->SetFont(g_hFontBold);
 		g_pRenderText->RenderText(RenderFrameX + 24, RenderFrameY + 63, GlobalText[3549], 0, 0, 3, 0);
-		g_pRenderText->SetFont(g_hFont);
+		g_pRenderText->SetFont(g_hFontCompact);
 		g_pRenderText->RenderText(RenderFrameX + 40, RenderFrameY + 100, GlobalText[3551], 0, 0, 3, 0);
 		g_pRenderText->RenderText(RenderFrameX + 136, RenderFrameY + 100, GlobalText[3528], 0, 0, 3, 0);
 		m_durationParty[1].Render();
@@ -452,7 +452,7 @@ void SEASON3B::CNewUIMacroSub::AddTextInputBox(CUITextInputBox* Input, int x, in
 	Input->SetText(text);
 	Input->SetTextColor(255, 0, 0, 0);
 	Input->SetBackColor(0, 0, 0, 0);
-	Input->SetFont(g_hFont);
+	Input->SetFont(g_hFontCompact);
 	Input->SetOption(1);
 	Input->SetState(UISTATE_NORMAL);
 }

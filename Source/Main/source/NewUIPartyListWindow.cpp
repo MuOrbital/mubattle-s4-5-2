@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "Local.h"
 
 #include "NewUIPartyListWindow.h"
 #include "NewUISystem.h"
@@ -257,7 +258,7 @@ bool CNewUIPartyListWindow::Render()
 			}
 
 			RenderImage(IMAGE_PARTY_LIST_FLAG, m_Pos.x + 53, m_Pos.y + 3, 9, 10);
-			g_pRenderText->RenderText(m_Pos.x + 4, m_Pos.y + 4 + iVal, Party[i].Name, m_iLimitUserIDHeight[0], 0, RT3_SORT_LEFT);
+			g_pRenderText->RenderText(m_Pos.x + 4, m_Pos.y + 4 + iVal, CharacterNameToUtf8(Party[i].Name).c_str(), m_iLimitUserIDHeight[0], 0, RT3_SORT_LEFT);
 		}
 		else
 		{
@@ -269,7 +270,7 @@ bool CNewUIPartyListWindow::Render()
 			{
 				g_pRenderText->SetTextColor(RGBA(255, 255, 255, 255));
 			}
-			g_pRenderText->RenderText(m_Pos.x + 4, m_Pos.y + 4 + iVal, Party[i].Name, m_iLimitUserIDHeight[1], 0, RT3_SORT_LEFT);
+			g_pRenderText->RenderText(m_Pos.x + 4, m_Pos.y + 4 + iVal, CharacterNameToUtf8(Party[i].Name).c_str(), m_iLimitUserIDHeight[1], 0, RT3_SORT_LEFT);
 		}
 
 		int iStepHP = min(10, Party[i].stepHP);

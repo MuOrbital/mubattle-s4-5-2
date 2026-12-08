@@ -6,9 +6,6 @@
 #include "CharacterManager.h"
 #include "ServerManager.h"
 #include "Util.h"
-#include <algorithm>
-
-
 CCharacterManager gCharacterManager;
 //////////////////////////////////////////////////////////////////////
 // Construction/Destruction
@@ -46,9 +43,7 @@ bool CCharacterManager::GetCharacterInfo(CHARACTER_INFO* lpCharacterInfo,char* n
 {
 	this->m_critical.lock();
 
-	std::string nme(name);
-
-	std::transform(nme.begin(),nme.end(),nme.begin(),tolower);
+	const std::string nme = CharacterLookupKey(name);
 
 	std::map<std::string,CHARACTER_INFO>::iterator it = this->m_CharacterInfo.find(nme);
 
@@ -67,9 +62,7 @@ void CCharacterManager::InsertCharacterInfo(CHARACTER_INFO CharacterInfo) // OK
 {
 	this->m_critical.lock();
 
-	std::string nme(CharacterInfo.Name);
-
-	std::transform(nme.begin(),nme.end(),nme.begin(),tolower);
+	const std::string nme = CharacterLookupKey(CharacterInfo.Name);
 
 	std::map<std::string,CHARACTER_INFO>::iterator it = this->m_CharacterInfo.find(nme);
 
@@ -89,9 +82,7 @@ void CCharacterManager::RemoveCharacterInfo(CHARACTER_INFO CharacterInfo) // OK
 {
 	this->m_critical.lock();
 
-	std::string nme(CharacterInfo.Name);
-
-	std::transform(nme.begin(),nme.end(),nme.begin(),tolower);
+	const std::string nme = CharacterLookupKey(CharacterInfo.Name);
 
 	std::map<std::string,CHARACTER_INFO>::iterator it = this->m_CharacterInfo.find(nme);
 

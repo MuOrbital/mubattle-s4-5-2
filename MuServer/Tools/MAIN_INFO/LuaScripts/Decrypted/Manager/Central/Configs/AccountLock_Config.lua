@@ -6,27 +6,27 @@ ACCOUNT_LOCK_PACKET_SAVE = 123
 ACCOUNT_LOCK_PACKET_LOAD = 124
 
 AccountLock_Config = {
-    Title = "Block System",
-    RegisterTitle = "Cadastra Senha (NÚMEROS)",
-    RegisterPasswordLabel = "Senha:",
-    RegisterRepeatLabel = "Repetir Senha:",
-    RegisterButton = "CADASTRAR",
-    LoginTitle = "Digite sua Senha",
-    LoginPasswordLabel = "Senha:",
-    LoginButton = "LOGIN",
-    SettingsTitle = "Configurações de Bloqueio (beta)",
-    SaveButton = "SALVAR",
-    CloseText = "ESC para fechar sem salvar",
+    Title = "账号锁",
+    RegisterTitle = "设置数字密码",
+    RegisterPasswordLabel = "密码：",
+    RegisterRepeatLabel = "再次输入密码：",
+    RegisterButton = "设置密码",
+    LoginTitle = "请输入密码",
+    LoginPasswordLabel = "密码：",
+    LoginButton = "解锁",
+    SettingsTitle = "锁定设置（测试版）",
+    SaveButton = "保存",
+    CloseText = "按 Esc 关闭，放弃本次修改",
     Options = {
-        "Bloquear Trade",
-        "Bloquear Npcs e Bau",
-        "Bloquear Move",
-        "Bloquear PvP",
-        "Bloquear Store",
-        "Bloquear Itens",
-        "Bloquear Drop",
-        "Bloquear Pick Item",
-        "Bloquear Party",
-        "Bloquear Comandos"
+        "锁定交易",
+        "锁定 NPC 和仓库",
+        "锁定传送",
+        "锁定 PvP",
+        "锁定个人商店",
+        "锁定物品操作",
+        "锁定丢弃",
+        "锁定拾取",
+        "锁定组队",
+        "锁定命令"
     }
 }

@@ -3,192 +3,222 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "../../../Util/ServerDisplayText.h"
 #include "ServerDisplayer.h"
-#include "ClientManager.h"
 #include "Log.h"
 #include "Util.h"
-#include "Protection.h"
+#include "resource.h"
+
+namespace
+{
+	const COLORREF LogBackground = RGB(21,23,26);
+	const COLORREF LogText = RGB(230,232,236);
+	const COLORREF LogTimestamp = RGB(172,178,184);
+	const COLORREF LogSuccess = RGB(137,212,165);
+	const COLORREF LogWarning = RGB(237,194,134);
+	const COLORREF LogInfo = RGB(171,196,222);
+
+	COLORREF GetLogColor(eLogColor color)
+	{
+		switch(color)
+		{
+			case LOG_RED:
+			case LOG_ORANGE:
+				return LogWarning;
+			case LOG_GREEN:
+				return LogSuccess;
+			case LOG_BLUE:
+				return LogInfo;
+			default:
+				return LogText;
+		}
+	}
+}
 
 CServerDisplayer gServerDisplayer;
-//////////////////////////////////////////////////////////////////////
-// Construction/Destruction
-//////////////////////////////////////////////////////////////////////
 
-CServerDisplayer::CServerDisplayer() // OK
+CServerDisplayer::CServerDisplayer()
+	: m_hwnd(nullptr), m_banner(nullptr), m_bannerSize(), m_running(false), m_online(0), m_log(), m_count(0)
 {
-	for(int n=0;n < MAX_LOG_TEXT_LINE;n++)
+}
+
+CServerDisplayer::~CServerDisplayer()
+{
+	if(this->m_banner != nullptr)
 	{
-		memset(&this->m_log[n],0,sizeof(this->m_log[n]));
+		DeleteObject(this->m_banner);
 	}
-
-	this->m_font = CreateFontA(40,0,0,0,FW_REGULAR,0,0,0,ANSI_CHARSET,OUT_DEFAULT_PRECIS,CLIP_DEFAULT_PRECIS,DEFAULT_QUALITY,DEFAULT_PITCH | FF_DONTCARE,"Times");
-
-	this->m_brush[0] = CreateSolidBrush(RGB(49,50,48,255));
-	this->m_brush[1] = CreateSolidBrush(RGB(0,134,174,255));
-	this->m_brush[2] = CreateSolidBrush(RGB(25,25,25));
-	this->m_brush[3] = CreateSolidBrush(RGB(0,134,174,255));
-
-	strcpy_s(this->m_DisplayerText[0],"Anti-Hack OffLine");
-	strcpy_s(this->m_DisplayerText[1],"Anti-Hack Online");
 }
 
-CServerDisplayer::~CServerDisplayer() // OK
-{
-	DeleteObject(this->m_font);
-	DeleteObject(this->m_brush[0]);
-	DeleteObject(this->m_brush[1]);
-	DeleteObject(this->m_brush[2]);
-}
-
-void CServerDisplayer::Init(HWND hWnd) // OK
+void CServerDisplayer::Init(HWND hWnd,HINSTANCE instance)
 {
 	this->m_hwnd = hWnd;
+	this->m_banner = LoadBitmapW(instance,MAKEINTRESOURCEW(IDB_HACKSERVER_BANNER));
 
-	this->Interface(this->m_hwnd);
+	if(this->m_banner != nullptr)
+	{
+		GetObjectW(this->m_banner,sizeof(this->m_bannerSize),&this->m_bannerSize);
+	}
 
 	gLog.AddLog(1,"LOG");
-
 	gLog.AddLog(1,"LOG\\HACK_LOG");
 }
 
-void CServerDisplayer::Run() // OK
+void CServerDisplayer::SetRunning()
 {
-	this->Interface(this->m_hwnd);
-	this->SetWindowName();
-	this->LogTextPaint();
-	this->PaintAllInfo();
+	this->m_running = true;
 }
 
-void CServerDisplayer::SetWindowName() // OK
+void CServerDisplayer::Run()
 {
-	char buff[256];
-
-	wsprintf(buff,"Antihack Server (Version: %s)  (UserON : %d)",HACKSERVER_VERSION,GetUserCount());
-
-	SetWindowText(this->m_hwnd,buff);
+	this->m_online = GetUserCount();
+	InvalidateRect(this->m_hwnd,nullptr,FALSE);
 }
 
-void CServerDisplayer::PaintAllInfo() // OK
+void CServerDisplayer::Paint(HWND hWnd,HDC hdc)
 {
-	RECT rect;
-
-	GetClientRect(this->m_hwnd,&rect);
-
-	rect.top = 0;
-	rect.bottom = 70;
-
-	HDC hdc = GetDC(this->m_hwnd);
-
-	int OldBkMode = SetBkMode(hdc,TRANSPARENT);
-
-	HFONT OldFont = (HFONT)SelectObject(hdc,this->m_font);
-
-	int state = 0;
-
-	for(int n=0;n < MAX_CLIENT;n++)
+	RECT client;
+	if(hdc == nullptr || !GetClientRect(hWnd,&client) || IsRectEmpty(&client))
 	{
-		if(gClientManager[n].CheckState() == 0)
+		return;
+	}
+
+	HDC buffer = CreateCompatibleDC(hdc);
+	if(buffer != nullptr)
+	{
+		HBITMAP frame = CreateCompatibleBitmap(hdc,client.right,client.bottom);
+		if(frame != nullptr)
 		{
-			continue;
+			HGDIOBJ previous = SelectObject(buffer,frame);
+			if(previous != nullptr)
+			{
+				this->PaintClient(buffer,client);
+				BitBlt(hdc,0,0,client.right,client.bottom,buffer,0,0,SRCCOPY);
+				SelectObject(buffer,previous);
+				DeleteObject(frame);
+				DeleteDC(buffer);
+				return;
+			}
+			DeleteObject(frame);
 		}
-
-		if((GetTickCount()-gClientManager[n].m_PacketTime) <= 60000)
-		{
-			state = 1;
-			break;
-		}
+		DeleteDC(buffer);
 	}
 
-	if(state == 0)
-	{
-		SetTextColor(hdc,RGB(200,200,200));
-		FillRect(hdc,&rect,this->m_brush[0]);
-		TextOut(hdc,160,20,this->m_DisplayerText[0],strlen(this->m_DisplayerText[0]));
-	}
-	else
-	{
-		SetTextColor(hdc,RGB(250,250,250));
-		FillRect(hdc,&rect,this->m_brush[1]);
-		TextOut(hdc,160,20,this->m_DisplayerText[1],strlen(this->m_DisplayerText[1]));
-	}
-
-	SelectObject(hdc,OldFont);
-	SetBkMode(hdc,OldBkMode);
-	ReleaseDC(this->m_hwnd,hdc);
+	this->PaintClient(hdc,client);
 }
 
-void CServerDisplayer::LogTextPaint() // OK
-{ 
-    HDC hdc = GetDC(this->m_hwnd);
-	
-	this->Interface(this->m_hwnd);
- 
-    int line = MAX_LOG_TEXT_LINE;
- 
-    int count = (((this->m_count-1)>=0)?(this->m_count-1):(MAX_LOG_TEXT_LINE-1));
-
-	SetBkColor(hdc, BACKCOLOR);
- 
-    for(int n=0;n < MAX_LOG_TEXT_LINE;n++)
-    {
-        switch(this->m_log[count].color)
-        {
-            case LOG_BLACK:
-                //SetTextColor(hdc, RGB(0, 0, 0));
-                SetTextColor(hdc, RGB(127, 255, 212));
-                SetBkColor(hdc, BACKCOLOR);
-                break;
-            case LOG_RED:
-                SetTextColor(hdc, RGB(255, 0, 0));
-                SetBkColor(hdc, BACKCOLOR);
-                break;
-            case LOG_GREEN:
-                SetTextColor(hdc, RGB(0, 255, 0));
-                SetBkColor(hdc, BACKCOLOR);
-                break;
-            case LOG_BLUE:
-                SetTextColor(hdc, RGB(0, 100, 255));
-                SetBkColor(hdc, BACKCOLOR);
-                break;
-            default: ;
-        }
- 
-        int size = strlen(this->m_log[count].text);
- 
-        if(size > 1)
-        {
-            TextOut(hdc,0,(65+(line*15)),this->m_log[count].text,size);
-            line--;
-        }
- 
-        count = (((--count)>=0)?count:(MAX_LOG_TEXT_LINE-1));
-    }
- 
-    ReleaseDC(this->m_hwnd,hdc);
-}
-
-void CServerDisplayer::LogAddText(eLogColor color,char* text,int size) // OK
+void CServerDisplayer::PaintClient(HDC hdc,const RECT& client)
 {
-	size = ((size>=MAX_LOG_TEXT_SIZE)?(MAX_LOG_TEXT_SIZE-1):size);
+	const int padding = 10;
+	HGDIOBJ previousFont = SelectObject(hdc,m_fonts.body ? m_fonts.body : GetStockObject(DEFAULT_GUI_FONT));
+	SetBkMode(hdc,TRANSPARENT);
 
-	memset(&this->m_log[this->m_count].text,0,sizeof(this->m_log[this->m_count].text));
+	TEXTMETRICW metrics = {};
+	GetTextMetricsW(hdc,&metrics);
+	const int rowHeight = max(16,metrics.tmHeight+metrics.tmExternalLeading+3);
 
-	memcpy(&this->m_log[this->m_count].text,text,size);
+	RECT footer = client;
+	footer.top = max(0,footer.bottom-32);
 
-	this->m_log[this->m_count].color = color;
+	RECT log = client;
+	log.bottom = footer.top;
 
-	this->m_count = (((++this->m_count)>=MAX_LOG_TEXT_LINE)?0:this->m_count);
+	HBRUSH logBrush = static_cast<HBRUSH>(GetStockObject(DC_BRUSH));
+	SetDCBrushColor(hdc,LogBackground);
+	FillRect(hdc,&client,logBrush);
+
+	if(this->m_bannerSize.bmWidth > 0 && this->m_bannerSize.bmHeight > 0)
+	{
+		const int scaledHeight = MulDiv(client.right,this->m_bannerSize.bmHeight,this->m_bannerSize.bmWidth);
+		log.top = min(scaledHeight,max(0,log.bottom-3*rowHeight-36));
+		if(log.top > 0)
+		{
+			HDC source = CreateCompatibleDC(hdc);
+			if(source != nullptr)
+			{
+				HGDIOBJ previousBitmap = SelectObject(source,this->m_banner);
+				if(previousBitmap != nullptr)
+				{
+					SetStretchBltMode(hdc,HALFTONE);
+					SetBrushOrgEx(hdc,0,0,nullptr);
+					// Center the crop when a wide, short window needs space for log rows.
+					StretchBlt(hdc,0,(log.top-scaledHeight)/2,client.right,scaledHeight,source,0,0,
+						this->m_bannerSize.bmWidth,this->m_bannerSize.bmHeight,SRCCOPY);
+					SelectObject(source,previousBitmap);
+				}
+				DeleteDC(source);
+			}
+		}
+	}
+
+	FillRect(hdc,&log,logBrush);
+	if(!IsRectEmpty(&log))
+	{
+		this->PaintLog(hdc,log,rowHeight);
+	}
+
+	FillRect(hdc,&footer,GetSysColorBrush(COLOR_BTNFACE));
+	InflateRect(&footer,-padding,0);
+	wchar_t details[96];
+	swprintf_s(details, L"\u7248\u672c %hs    \u5728\u7ebf %d", HACKSERVER_VERSION, this->m_online);
+	const LONG split = footer.right * 3 / 4;
+	DrawServerDisplayLine(hdc, {footer.left, footer.top, split - padding, footer.bottom},
+		details, GetSysColor(COLOR_BTNTEXT));
+	DrawServerDisplayLine(hdc, {split, footer.top, footer.right, footer.bottom},
+		this->m_running ? L"\u8fd0\u884c\u4e2d" : L"\u672a\u8fd0\u884c",
+		this->m_running ? RGB(36, 101, 63) : GetSysColor(COLOR_BTNTEXT), m_fonts.status);
+	SelectObject(hdc,previousFont);
+}
+
+void CServerDisplayer::PaintLog(HDC hdc,const RECT& bounds,int rowHeight)
+{
+	const int TimestampLength = 8;
+	const int MessageOffset = TimestampLength + 1;
+	LOG_DISPLAY_INFO entries[MAX_LOG_TEXT_LINE];
+	int next;
+	{
+		std::lock_guard<std::mutex> lock(this->m_logMutex);
+		memcpy(entries, this->m_log, sizeof(entries));
+		next = this->m_count;
+	}
+
+	RECT heading = {12, bounds.top + 4, bounds.right - 12, bounds.top + 29};
+	DrawServerDisplayLine(hdc, heading, L"\u8fd0\u884c\u65e5\u5fd7", RGB(230, 232, 236), m_fonts.heading);
+	const int firstRow = heading.bottom + 2;
+	const int capacity = min(MAX_LOG_TEXT_LINE, max(0L, (bounds.bottom - firstRow - 5) / rowHeight));
+	const int messageLeft = 12 + ServerDisplayTimeWidth(hdc, m_fonts.time) + 12;
+	int count = 0;
+	while (count < capacity && entries[(next + MAX_LOG_TEXT_LINE - 1 - count) % MAX_LOG_TEXT_LINE].text[0])
+		++count;
+
+	for (int i = 0; i < count; ++i)
+	{
+		const auto& entry = entries[(next + MAX_LOG_TEXT_LINE - count + i) % MAX_LOG_TEXT_LINE];
+		const std::wstring line = DecodeServerDisplayText(entry.text);
+		const int y = firstRow + i * rowHeight;
+		const bool hasTimestamp = line.size() >= MessageOffset;
+		if (hasTimestamp)
+		{
+			const std::wstring time = line.substr(0, TimestampLength);
+			DrawServerDisplayLine(hdc, {12, y, messageLeft - 4, y + rowHeight}, time.c_str(), LogTimestamp, m_fonts.time);
+		}
+		const auto message = LocalizeServerDisplayLog(line.substr(hasTimestamp ? MessageOffset : 0));
+		DrawServerDisplayLine(hdc, {hasTimestamp ? messageLeft : 12, y, bounds.right - 12, y + rowHeight},
+			message.c_str(), GetLogColor(entry.color));
+	}
+}
+
+void CServerDisplayer::LogAddText(eLogColor color,char* text,int size)
+{
+	{
+		std::lock_guard<std::mutex> lock(this->m_logMutex);
+		LOG_DISPLAY_INFO& entry = this->m_log[this->m_count];
+		const int length = min(size,MAX_LOG_TEXT_SIZE-1);
+		memcpy(entry.text,text,length);
+		entry.text[length] = '\0';
+		entry.color = color;
+		this->m_count = (this->m_count+1)%MAX_LOG_TEXT_LINE;
+	}
 
 	gLog.Output(LOG_GENERAL,"%s",&text[9]);
-}
-
-void CServerDisplayer::Interface(HWND hWnd)
-{
-    HDC hDC = GetDC(this->m_hwnd);
-    RECT rect;
-    // ----
-    GetClientRect(this->m_hwnd, &rect);
-    FillRect(hDC, &rect, this->m_brush[2]);
-    SetBkMode(hDC, TRANSPARENT);
-    ReleaseDC(this->m_hwnd, hDC);
 }

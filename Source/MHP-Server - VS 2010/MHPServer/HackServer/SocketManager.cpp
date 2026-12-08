@@ -86,7 +86,7 @@ bool CSocketManager::Start(WORD port) // OK
 		return 0;
 	}
 
-	LogAdd(LOG_BLACK,"El servidor [SocketManager] se inició en el puerto [%d]",this->m_port);
+	LogAdd(LOG_BLACK,u8"[\u7f51\u7edc\u670d\u52a1] \u5df2\u542f\u52a8\uff0c\u7aef\u53e3 [%d]",this->m_port);
 	return 1;
 }
 

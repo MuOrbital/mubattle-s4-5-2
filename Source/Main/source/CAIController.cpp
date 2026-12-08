@@ -95,7 +95,9 @@ bool CAIController::CanUseAIController()
 	{
 		char Src[255];
 		sprintf_s(Src, GlobalText[3573], gProtect->m_MainInfo.m_HelperActiveLevel);
-		SEASON3B::CreateOkMessageBox(Src, -1);
+		auto* messageBox = g_MessageBox->NewMessageBox(MSGBOX_CLASS(SEASON3B::CNewUICommonMessageBox));
+		if (messageBox)
+			messageBox->Create(SEASON3B::MSGBOX_COMMON_TYPE_OK, Src, -1, SEASON3B::MSGBOX_FONT_BOLD);
 		success = false;
 	}
 	return success;

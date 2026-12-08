@@ -37,7 +37,8 @@ enum UIOPTIONS
 	UIOPTION_SERIALNUMBER = 2,
 	UIOPTION_ENTERIMECHKOFF = 4,
 	UIOPTION_PAINTBACK = 8,
-	UIOPTION_NOLOCALIZEDCHARACTERS = 16
+	UIOPTION_NOLOCALIZEDCHARACTERS = 16,
+	UIOPTION_CHARACTER_NAME = 32
 };
 
 typedef struct
@@ -843,6 +844,8 @@ public:
 	BOOL IsPassword() { return m_bPasswordInput; }
 
 	virtual void SetIMEPosition();
+	bool IsIMEComposing() const { return m_bIMEComposing; }
+	UINT TakeEditCommand();
 #ifdef PBG_ADD_INGAMESHOPMSGBOX
 	bool GetUseScrollbar() { return m_bUseScrollbarRender; }
 	void SetUseScrollbar(bool _scrollbar = TRUE) { m_bUseScrollbarRender = _scrollbar; }
@@ -856,12 +859,15 @@ protected:
 	void UploadText(int sx,int sy,int Width,int Height);
 
 public:
+	friend LRESULT CALLBACK EditWndProc(HWND, UINT, WPARAM, LPARAM);
 	WNDPROC m_hOldProc;
 	int m_iCaretBlinkTemp;
 
 protected:
 	HWND m_hParentWnd;
 	HWND m_hEditWnd;
+	bool m_bIMEComposing = false;
+	UINT m_editCommand = 0;
 	HDC m_hMemDC;
 	HBITMAP m_hBitmap;
 	BYTE* m_pFontBuffer;

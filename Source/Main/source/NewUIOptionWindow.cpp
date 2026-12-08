@@ -1,4 +1,4 @@
-// NewUIOptionWindow.cpp: implementation of the CNewUIOptionWindow class.
+﻿// NewUIOptionWindow.cpp: implementation of the CNewUIOptionWindow class.
 //
 //////////////////////////////////////////////////////////////////////
 
@@ -185,20 +185,11 @@ bool SEASON3B::CNewUIOptionWindow::Create(CNewUIManager* pNewUIMng, int x, int y
 
 	int currentFps = ReadFpsLimitFromIni();
 	m_Fps30 = (currentFps <= 32);
-	m_Fps60 = (currentFps > 32 && currentFps <= 64);
-	m_Fps120 = (currentFps > 64);
-
-	if (m_Fps30 && currentFps != 30)
+	m_Fps60 = (currentFps > 32 && currentFps <= 90);
+	m_Fps120 = (currentFps > 90);
+	if (gsteady_clock != NULL)
 	{
-		UpdateFpsLimitInIni(30);
-	}
-	else if (m_Fps60 && currentFps != 60)
-	{
-		UpdateFpsLimitInIni(60);
-	}
-	else if (m_Fps120 && currentFps != 120)
-	{
-		UpdateFpsLimitInIni(120);
+		gsteady_clock->SetLimitFps(currentFps);
 	}
 
 	m_bAutoAttack = ReadOptionFromIni("AutoAttack", 1) != 0;
@@ -257,7 +248,7 @@ bool SEASON3B::CNewUIOptionWindow::Create(CNewUIManager* pNewUIMng, int x, int y
 	SaveOptionToIni("HideInterface", m_HideInterface ? 1 : 0);
 	SaveOptionToIni("FogSystem", m_FogSystem ? 1 : 0);
 	SaveOptionToIni("DisableSkill", m_DisableSkill ? 1 : 0);
-	SaveOptionToIni("NShadows", m_DisableSkill ? 1 : 0);
+	SaveOptionToIni("NShadows", m_NShadows ? 1 : 0);
 	SaveOptionToIni("MonsterHPBar", m_MonsterHPBar ? 1 : 0);
 
 	return true;
@@ -711,19 +702,19 @@ void SEASON3B::CNewUIOptionWindow::RenderTabs()
 		g_pRenderText->SetTextColor(255, 255, 0, 255);
 	else
 		g_pRenderText->SetTextColor(255, 255, 255, 255);
-	g_pRenderText->RenderText(m_Pos.x - 5, m_Pos.y + 35, "Game", 80, 20, RT3_SORT_CENTER);
+	g_pRenderText->RenderText(m_Pos.x - 5, m_Pos.y + 35, u8"游戏", 80, 20, RT3_SORT_CENTER);
 
 	if (m_ActiveTab == TAB_GRAPHICS)
 		g_pRenderText->SetTextColor(255, 255, 0, 255);
 	else
 		g_pRenderText->SetTextColor(255, 255, 255, 255);
-	g_pRenderText->RenderText(m_Pos.x + 60, m_Pos.y + 35, "Graphics", 80, 20, RT3_SORT_CENTER);
+	g_pRenderText->RenderText(m_Pos.x + 60, m_Pos.y + 35, u8"画面", 80, 20, RT3_SORT_CENTER);
 
 	if (m_ActiveTab == TAB_PERFORMANCE)
 		g_pRenderText->SetTextColor(255, 255, 0, 255);
 	else
 		g_pRenderText->SetTextColor(255, 255, 255, 255);
-	g_pRenderText->RenderText(m_Pos.x + 127, m_Pos.y + 35, "Interface", 80, 20, RT3_SORT_CENTER);
+	g_pRenderText->RenderText(m_Pos.x + 127, m_Pos.y + 35, u8"界面", 80, 20, RT3_SORT_CENTER);
 }
 
 void SEASON3B::CNewUIOptionWindow::LoadImages()
@@ -777,44 +768,44 @@ void SEASON3B::CNewUIOptionWindow::RenderContents()
 
 	if (m_ActiveTab == TAB_GAME)
 	{
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 26 + m_NewY, m_bAutoAttack ? "Attack Disable" : "Attack Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 44 + m_NewY, m_bWhisperSound ? "WisperSound Disable" : "WisperSound Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 62 + m_NewY, m_bSlideHelp ? "Slide Disable" : "Slide");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 80 + m_NewY, m_Music ? "Music Disable" : "Music Enable");
-		RenderOptionSliderText(m_Pos.x + 50, m_Pos.y + 100 + m_NewY, "Music Volume", m_iMusicVolumeLevel, 10);
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 26 + m_NewY, m_bAutoAttack ? u8"关闭自动攻击" : u8"开启自动攻击");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 44 + m_NewY, m_bWhisperSound ? u8"关闭私聊提示音" : u8"开启私聊提示音");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 62 + m_NewY, m_bSlideHelp ? u8"关闭滚动提示" : u8"开启滚动提示");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 80 + m_NewY, m_Music ? u8"关闭背景音乐" : u8"开启背景音乐");
+		RenderOptionSliderText(m_Pos.x + 50, m_Pos.y + 100 + m_NewY, u8"音乐音量", m_iMusicVolumeLevel, 10);
 		RenderOptionSliderText(m_Pos.x + 50, m_Pos.y + 135 + m_NewY, GlobalText[389], m_iVolumeLevel, 9);
 		RenderOptionSliderText(m_Pos.x + 50, m_Pos.y + 170 + m_NewY, GlobalText[1840], m_iRenderLevel, 4);
 	}
 
 	if (m_ActiveTab == TAB_GRAPHICS)
 	{
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 23 + m_NewY, m_EffectSprite ? "Static Disable" : "Static Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 39 + m_NewY, m_EffectParticle ? "Dynamic Disable" : "Dynamic Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 55 + m_NewY, m_Terrain ? "Terrain Disable" : "Terrain Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 71 + m_NewY, m_Wings ? "Wings Disable" : "Wings Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 87 + m_NewY, m_Swords ? "Armas Disable" : "Armas Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 103 + m_NewY, m_Equipments ? "Sets Disable" : "Sets Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 119 + m_NewY, m_Object ? "Objects Disable" : "Objects Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 135 + m_NewY, m_Shadows ? "Sombras Disable" : "Sombras Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 151 + m_NewY, m_DefaultItem ? "Default Item Enable" : "Default Item Disable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 167 + m_NewY, m_Monsters ? "Monsters Disable" : "Monsters Enable");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 183 + m_NewY, m_Players ? "Players Disable" : "Players Enable");
-		g_pRenderText->RenderText(m_Pos.x + 130, m_Pos.y + 23 + m_NewY, m_FogSystem ? "Fog Enable" : "Fog Disable");
-		g_pRenderText->RenderText(m_Pos.x + 130, m_Pos.y + 39 + m_NewY, m_DisableSkill ? "Skill Enable" : "Skill Disable");
-		g_pRenderText->RenderText(m_Pos.x + 130, m_Pos.y + 55 + m_NewY, m_NShadows ? "NewShadow" : "NewShadow");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 23 + m_NewY, m_EffectSprite ? u8"静态特效已隐藏" : u8"静态特效已显示");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 39 + m_NewY, m_EffectParticle ? u8"粒子特效已隐藏" : u8"粒子特效已显示");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 55 + m_NewY, m_Terrain ? u8"地形已隐藏" : u8"地形已显示");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 71 + m_NewY, m_Wings ? u8"翅膀已隐藏" : u8"翅膀已显示");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 87 + m_NewY, m_Swords ? u8"武器已隐藏" : u8"武器已显示");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 103 + m_NewY, m_Equipments ? u8"套装已隐藏" : u8"套装已显示");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 119 + m_NewY, m_Object ? u8"场景物体已隐藏" : u8"场景物体已显示");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 135 + m_NewY, m_Shadows ? u8"阴影已关闭" : u8"阴影已开启");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 151 + m_NewY, m_DefaultItem ? u8"二代翅膀外观已开启" : u8"二代翅膀外观已关闭");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 167 + m_NewY, m_Monsters ? u8"怪物已隐藏" : u8"怪物已显示");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 183 + m_NewY, m_Players ? u8"玩家已隐藏" : u8"玩家已显示");
+		g_pRenderText->RenderText(m_Pos.x + 130, m_Pos.y + 23 + m_NewY, m_FogSystem ? u8"雾效已开启" : u8"雾效已关闭");
+		g_pRenderText->RenderText(m_Pos.x + 130, m_Pos.y + 39 + m_NewY, m_DisableSkill ? u8"技能特效已关闭" : u8"技能特效已开启");
+		g_pRenderText->RenderText(m_Pos.x + 130, m_Pos.y + 55 + m_NewY, u8"新版阴影");
 	}
 
 	if (m_ActiveTab == TAB_PERFORMANCE)
 	{
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 23 + m_NewY, "Borderlles");
-		g_pRenderText->RenderText(m_Pos.x + 89, m_Pos.y + 23 + m_NewY, "Interface");
-		g_pRenderText->RenderText(m_Pos.x + 148, m_Pos.y + 23 + m_NewY, "Remake Skill");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 23 + m_NewY, u8"无边框");
+		g_pRenderText->RenderText(m_Pos.x + 89, m_Pos.y + 23 + m_NewY, u8"隐藏界面");
+		g_pRenderText->RenderText(m_Pos.x + 148, m_Pos.y + 23 + m_NewY, u8"新版技能特效");
 
-		g_pRenderText->RenderText(m_Pos.x + 89, m_Pos.y + 39 + m_NewY, "MonsterHPBar");
+		g_pRenderText->RenderText(m_Pos.x + 89, m_Pos.y + 39 + m_NewY, u8"怪物血条");
 
 		if (gProtect && gProtect->m_MainInfo.m_MountMiniSafeZone != 0)
 		{
-			g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 39 + m_NewY, "MiniMounts");
+			g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 39 + m_NewY, u8"缩小坐骑");
 		}
 
 		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 179 + m_NewY, "30 FPS");
@@ -825,7 +816,7 @@ void SEASON3B::CNewUIOptionWindow::RenderContents()
 	char nameWindow[128];
 	g_pRenderText->SetFont(g_hFont);
 	g_pRenderText->SetBgColor(10, 10, 10, 0);
-	snprintf(nameWindow, sizeof(nameWindow), "%s Options", gProtect->m_MainInfo.WindowName);
+	snprintf(nameWindow, sizeof(nameWindow), u8"%s 设置", gProtect->m_MainInfo.WindowName);
 	g_pRenderText->SetTextColor(200, 200, 0, 255);
 	g_pRenderText->RenderText(m_Pos.x - 45, m_Pos.y + m_NewY - 13, nameWindow, 299, 0, RT3_SORT_CENTER);
 	g_pRenderText->SetBgColor(0, 0, 0, 0);
@@ -865,11 +856,11 @@ void SEASON3B::CNewUIOptionWindow::RenderButtons()
 		if (m_Music)
 		{
 			RenderImage(IMAGE_OPTION_BTN_CHECK, m_Pos.x + 12, m_Pos.y + 77 + m_NewY, 15, 15, 0, 0);
-			StopMusic();
 		}
 		else
 		{
 			RenderImage(IMAGE_OPTION_BTN_CHECK, m_Pos.x + 12, m_Pos.y + 77 + m_NewY, 15, 15, 0, 15.f);
+			StopMusic();
 		}
 
 		RenderOptionSlider(m_Pos.x + 50, m_Pos.y + 115 + m_NewY, m_iMusicVolumeLevel, 10);

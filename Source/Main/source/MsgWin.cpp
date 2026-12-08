@@ -3,6 +3,7 @@
 //*****************************************************************************
 
 #include "stdafx.h"
+#include "Local.h"
 #include "MsgWin.h"
 #include "Input.h"
 #include "UIMng.h"
@@ -26,6 +27,7 @@ extern float g_fScreenRate_x;
 extern float g_fScreenRate_y;
 extern int g_iChatInputType;
 extern CUITextInputBox* g_pSinglePasswdInputBox;
+extern CUITextInputBox* g_pSingleTextInputBox;
 
 CMsgWin::CMsgWin()
 {
@@ -392,7 +394,7 @@ void CMsgWin::PopUp(int nMsgCode, char* pszMsg)
 		lpszMsg = szTempMsg;
 		break;
 	case MESSAGE_DELETE_CHARACTER_CONFIRM:
-		sprintf(szTempMsg, GlobalText[1712], CharactersClient[SelectedHero].ID);
+		sprintf(szTempMsg, GlobalText[1712], CharacterNameToUtf8(CharactersClient[SelectedHero].ID).c_str());
 		lpszMsg = szTempMsg;
 		eType = MWT_BTN_BOTH;
 		break;
@@ -418,6 +420,11 @@ void CMsgWin::PopUp(int nMsgCode, char* pszMsg)
 	case MESSAGE_BLOCKED_CHARACTER:
 		lpszMsg = GlobalText[434];
 		break;
+	case MESSAGE_CHARACTER_NAME_LENGTH:
+		lpszMsg = PRIMARYLANGID(LANGIDFROMLCID(GetUserDefaultLCID())) == LANG_CHINESE
+			? u8"\u89d2\u8272\u540d\u79f0\u987b\u4e3a 2-10 \u5b57\u8282\u3002"
+			: "Character name must be 2-10 bytes.";
+		break;
 	case MESSAGE_MIN_LENGTH:
 		lpszMsg = GlobalText[390];
 		break;
@@ -442,6 +449,8 @@ void CMsgWin::PopUp(int nMsgCode, char* pszMsg)
 
 	SetMsg(eType, lpszMsg, lpszMsg2);
 	rUIMng.ShowWin(this);
+	if (rUIMng.m_CharMakeWin.IsShow() && g_iChatInputType == 1 && g_pSingleTextInputBox->HaveFocus())
+		SetFocus(g_hWnd);
 }
 
 
@@ -486,6 +495,14 @@ void CMsgWin::ManageOKClick()
 		rUIMng.ShowWin(&rUIMng.m_LoginWin);
 		CUIMng::Instance().m_LoginWin.GetPassInputBox()->GiveFocus(TRUE);
 		CurrentProtocolState = RECEIVE_JOIN_SERVER_SUCCESS;
+		break;
+	case MESSAGE_CHARACTER_NAME_LENGTH:
+	case MESSAGE_ID_SPACE_ERROR:
+	case MESSAGE_SPECIAL_NAME:
+	case RECEIVE_CREATE_CHARACTER_FAIL:
+	case RECEIVE_CREATE_CHARACTER_FAIL2:
+		if (rUIMng.m_CharMakeWin.IsShow() && g_iChatInputType == 1)
+			g_pSingleTextInputBox->GiveFocus();
 		break;
 	case MESSAGE_DELETE_CHARACTER_CONFIRM:
 		PopUp(MESSAGE_DELETE_CHARACTER_RESIDENT);

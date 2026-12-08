@@ -59,34 +59,34 @@ NO_TRACE_MAPS[39] = false --Kanturu 3 (Maya e Torre de Refinaria)
 
 PT_TRACE_MESSAGES = {}
 PT_TRACE_MESSAGES["Por"] = {
-    [1] = "Você não é o Líder da Party.",
-    [2] = "Você não tem o VIP necessário para usar este comando.",
-    [3] = "Puxando membros da Party.",
-    [4] = "Movendo você até o Líder da Party.",
-    [5] = "Você não está em nenhuma Party.",
-    [6] = "Você é o Lider da Party.",
-    [7] = "Você não pode ir até este mapa.",
-    [8] = "Você não pode puxar para este mapa."
+    [1] = "你不是队伍队长。",
+    [2] = "你的会员等级不足，不能使用此命令。",
+    [3] = "正在召集队伍成员。",
+    [4] = "正在把你传送到队长身边。",
+    [5] = "你不在任何队伍中。",
+    [6] = "你是队伍队长。",
+    [7] = "你不能前往该地图。",
+    [8] = "不能把队员召集到该地图。"
 }
 
 PT_TRACE_MESSAGES["Eng"] = {
-    [1] = "You are not the Party Leader.",
-    [2] = "You do not have the required VIP to use this command.",
-    [3] = "Pulling Party members.",
-    [4] = "Moving you to the Party Leader.",
-    [5] = "You are not in any Party.",
-    [6] = "You are the Party Leader.",
-    [7] = "You cannot go to this map.",
-    [8] = "You cannot pull to this map."
+    [1] = "你不是队伍队长。",
+    [2] = "你的会员等级不足，不能使用此命令。",
+    [3] = "正在召集队伍成员。",
+    [4] = "正在把你传送到队长身边。",
+    [5] = "你不在任何队伍中。",
+    [6] = "你是队伍队长。",
+    [7] = "你不能前往该地图。",
+    [8] = "不能把队员召集到该地图。"
 }
 
 PT_TRACE_MESSAGES["Spn"] = {
-    [1] = "No eres el Líder del Party.",
-    [2] = "No tienes el VIP necesario para usar este comando.",
-    [3] = "Trayendo a los miembros del Party.",
-    [4] = "Moviendo hacia el Líder del Party.",
-    [5] = "No estás en ningún Party.",
-    [6] = "Tú eres el líder del partido.",
-    [7] = "No puedes ir a este mapa.",
-    [8] = "No puedes traer al party a este mapa."
+    [1] = "你不是队伍队长。",
+    [2] = "你的会员等级不足，不能使用此命令。",
+    [3] = "正在召集队伍成员。",
+    [4] = "正在把你传送到队长身边。",
+    [5] = "你不在任何队伍中。",
+    [6] = "你是队伍队长。",
+    [7] = "你不能前往该地图。",
+    [8] = "不能把队员召集到该地图。"
 }

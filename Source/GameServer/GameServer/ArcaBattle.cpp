@@ -221,7 +221,7 @@ void CArcaBattle::ProcState_EMPTY() // OK
 
 	if(this->m_RemainTime <= 0)
 	{
-		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,"[ArcaBattle] SIGN1");
+		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,u8"[\u963f\u5c14\u5361\u6218\u5f79] \u5f00\u653e\u6218\u76df\u62a5\u540d");
 
 		this->SetState(AB_STATE_SIGN1);
 	}
@@ -237,7 +237,7 @@ void CArcaBattle::ProcState_SIGN1() // OK
 
 	if(this->m_RemainTime <= 0)
 	{
-		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,"[ArcaBattle] SIGN2");
+		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,u8"[\u963f\u5c14\u5361\u6218\u5f79] \u5f00\u653e\u6210\u5458\u62a5\u540d");
 
 		this->SetState(AB_STATE_SIGN2);
 	}
@@ -253,7 +253,7 @@ void CArcaBattle::ProcState_SIGN2() // OK
 
 	if(this->m_RemainTime <= 0)
 	{
-		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,"[ArcaBattle] READY");
+		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,u8"[\u963f\u5c14\u5361\u6218\u5f79] \u51c6\u5907\u4e2d");
 
 		this->SetState(AB_STATE_READY);
 	}
@@ -269,7 +269,7 @@ void CArcaBattle::ProcState_READY() // OK
 
 	if(this->m_RemainTime <= 0)
 	{
-		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,"[ArcaBattle] PARTY");
+		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,u8"[\u963f\u5c14\u5361\u6218\u5f79] \u7ec4\u961f\u51c6\u5907");
 
 		this->SetState(AB_STATE_PARTY);
 	}
@@ -285,7 +285,7 @@ void CArcaBattle::ProcState_PARTY() // OK
 
 	if(this->m_RemainTime <= 0)
 	{
-		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,"[ArcaBattle] START");
+		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,u8"[\u963f\u5c14\u5361\u6218\u5f79] \u6218\u5f79\u5f00\u59cb");
 
 		this->SetState(AB_STATE_START);
 	}
@@ -305,7 +305,7 @@ void CArcaBattle::ProcState_START() // OK
 
 	if(this->m_RemainTime <= 0)
 	{
-		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,"[ArcaBattle] CLOSE");
+		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,u8"[\u963f\u5c14\u5361\u6218\u5f79] \u6218\u5f79\u7ed3\u675f");
 
 		this->SetState(AB_STATE_CLOSE);
 	}
@@ -321,7 +321,7 @@ void CArcaBattle::ProcState_CLOSE() // OK
 
 	if(this->m_RemainTime <= 0)
 	{
-		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,"[ArcaBattle] CLEAN");
+		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,u8"[\u963f\u5c14\u5361\u6218\u5f79] \u6e05\u7406\u6218\u573a");
 
 		this->SetState(AB_STATE_CLEAN);
 	}
@@ -337,7 +337,7 @@ void CArcaBattle::ProcState_CLEAN() // OK
 
 	if(this->m_RemainTime <= 0)
 	{
-		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,"[ArcaBattle] CLEAR");
+		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,u8"[\u963f\u5c14\u5361\u6218\u5f79] \u5df2\u91cd\u7f6e\u6218\u573a");
 
 		this->SetState(AB_STATE_CLEAR);
 	}
@@ -351,7 +351,7 @@ void CArcaBattle::ProcState_CLEAR() // OK
 
 	if(this->m_RemainTime <= 0)
 	{
-		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,"[ArcaBattle] EMPTY");
+		gNotice.GCNoticeSendToAll(0,0,0,0,0,0,u8"[\u963f\u5c14\u5361\u6218\u5f79] \u7b49\u5f85\u4e0b\u4e00\u573a\u6218\u5f79");
 
 		this->SetState(AB_STATE_EMPTY);
 	}

@@ -163,9 +163,10 @@ void CCharMakeWin::Show(bool bShow)
         if (g_iChatInputType == 1)
         {
             g_pSingleTextInputBox->SetState(UISTATE_NORMAL);
-            g_pSingleTextInputBox->SetOption(UIOPTION_NULL);
+            g_pSingleTextInputBox->SetOption(UIOPTION_CHARACTER_NAME);
             g_pSingleTextInputBox->SetBackColor(0, 0, 0, 0);
-            g_pSingleTextInputBox->SetTextLimit(10);
+            // Keep one extra code unit so an overlong paste cannot become a valid prefix.
+            g_pSingleTextInputBox->SetTextLimit(MAX_ID_SIZE + 1);
             g_pSingleTextInputBox->GiveFocus();
         }
     }
@@ -175,6 +176,7 @@ void CCharMakeWin::Show(bool bShow)
         {
             g_pSingleTextInputBox->SetText(NULL);
             g_pSingleTextInputBox->SetState(UISTATE_HIDE);
+            g_pSingleTextInputBox->SetOption(UIOPTION_NULL);
         }
     }
 }
@@ -263,6 +265,8 @@ void CCharMakeWin::UpdateWhileActive(double dDeltaTick)
         }
     }
     {
+        const bool useEdit = g_iChatInputType == 1 && g_pSingleTextInputBox->HaveFocus();
+        const UINT editCommand = g_iChatInputType == 1 ? g_pSingleTextInputBox->TakeEditCommand() : 0;
         if (m_aBtn[CMW_OK].IsClick())
         {
             RequestCreateCharacter();
@@ -271,12 +275,12 @@ void CCharMakeWin::UpdateWhileActive(double dDeltaTick)
         {
             CUIMng::Instance().HideWin(this);
         }
-        else if (CInput::Instance().IsKeyDown(VK_RETURN))
+        else if (editCommand == VK_RETURN || (!useEdit && CInput::Instance().IsKeyDown(VK_RETURN)))
         {
             ::PlayBuffer(SOUND_CLICK01);
             RequestCreateCharacter();
         }
-        else if (CInput::Instance().IsKeyDown(VK_ESCAPE))
+        else if (editCommand == VK_ESCAPE || (!useEdit && CInput::Instance().IsKeyDown(VK_ESCAPE)))
         {
             ::PlayBuffer(SOUND_CLICK01);
             CUIMng::Instance().HideWin(this);
@@ -288,18 +292,31 @@ void CCharMakeWin::UpdateWhileActive(double dDeltaTick)
 
 void CCharMakeWin::RequestCreateCharacter()
 {
+    wchar_t name[MAX_ID_SIZE + 2] = {};
     if (g_iChatInputType == 1)
-        g_pSingleTextInputBox->GetText(InputText[0]);
+    {
+        if (g_pSingleTextInputBox->IsIMEComposing())
+            return;
+        g_pSingleTextInputBox->GetText(name, _countof(name));
+    }
+    else if (MultiByteToWideChar(CharacterNameCodePage, MB_ERR_INVALID_CHARS, InputText[0], -1, name, _countof(name)) == 0)
+    {
+        CUIMng::Instance().PopUpMsgWin(MESSAGE_SPECIAL_NAME);
+        return;
+    }
+
+    char wireName[MAX_ID_SIZE];
+    const CharacterNameResult result = EncodeCharacterName(name, wireName);
     CUIMng& rUIMng = CUIMng::Instance();
-    if (::strlen(InputText[0]) < 4)
-        rUIMng.PopUpMsgWin(MESSAGE_MIN_LENGTH);
-    else if (::CheckName())
+    if (result == CharacterNameResult::InvalidLength)
+        rUIMng.PopUpMsgWin(MESSAGE_CHARACTER_NAME_LENGTH);
+    else if (IsReservedCharacterName(name))
         rUIMng.PopUpMsgWin(MESSAGE_ID_SPACE_ERROR);
-    else if (CheckSpecialText(InputText[0]))
+    else if (result == CharacterNameResult::InvalidCharacter)
         rUIMng.PopUpMsgWin(MESSAGE_SPECIAL_NAME);
     else
     {
-        SendRequestCreateCharacter(InputText[0], CharacterView.Class, CharacterView.Skin);
+        SendRequestCreateCharacter(wireName, CharacterView.Class, CharacterView.Skin);
         rUIMng.HideWin(this);
         rUIMng.PopUpMsgWin(MESSAGE_WAIT);
     }

@@ -1226,7 +1226,7 @@ short gObjAdd(SOCKET socket,char* IpAddress,int aIndex) // OK
 
 	gIpManager.InsertIpAddress(lpObj->IpAddr);
 
-	LogAddConnect(LOG_GREEN, "[Obj][%d] AddClient (%s)", aIndex, lpObj->IpAddr);
+	LogAddConnect(LOG_GREEN, u8"[\u73a9\u5bb6\u8fde\u63a5][%d] \u63a5\u5165 %s", aIndex, lpObj->IpAddr);
 
 	return aIndex;
 }
@@ -1262,7 +1262,7 @@ short gObjDel(int aIndex) // OK
 
 		if(lpObj->Account[0] != 0){ LogAddConnect(LOG_RED,"[ObjectManager][%d] DelAccountInfo (%s)",aIndex,lpObj->Account);}
 
-		LogAddConnect(LOG_RED,"[ObjectManager][%d] DelClient (%s)",aIndex,lpObj->IpAddr);
+		LogAddConnect(LOG_RED,u8"[\u73a9\u5bb6\u8fde\u63a5][%d] \u65ad\u5f00 %s",aIndex,lpObj->IpAddr);
 
 		memset(lpObj->Account,0,sizeof(lpObj->Account));
 

@@ -1,4 +1,4 @@
-#include "stdafx.h"
+﻿#include "stdafx.h"
 #include "Reconnect.h"
 #include "NewUICommon.h"
 #include "wsclientinline.h"
@@ -97,16 +97,16 @@ void CReconnect::ReconnectDrawInterface()
 	switch (s_Data.ReconnectProgress)
 	{
 	case RECONNECT_PROGRESS_NONE:
-		g_pRenderText->RenderText((int)StartX, (int)StartY, "Reconnecting...", 0, 0, RT3_WRITE_CENTER);
+		g_pRenderText->RenderText((int)StartX, (int)StartY, u8"正在重新连接…", 0, 0, RT3_WRITE_CENTER);
 		break;
 	case RECONNECT_PROGRESS_CONNECTED:
-		g_pRenderText->RenderText((int)StartX, (int)StartY, "Logging in...", 0, 0, RT3_WRITE_CENTER);
+		g_pRenderText->RenderText((int)StartX, (int)StartY, u8"正在登录…", 0, 0, RT3_WRITE_CENTER);
 		break;
 	case RECONNECT_PROGRESS_JOINED:
-		g_pRenderText->RenderText((int)StartX, (int)StartY, "Waiting character list...", 0, 0, RT3_WRITE_CENTER);
+		g_pRenderText->RenderText((int)StartX, (int)StartY, u8"正在获取角色列表…", 0, 0, RT3_WRITE_CENTER);
 		break;
 	case RECONNECT_PROGRESS_CHAR_LIST:
-		g_pRenderText->RenderText((int)StartX, (int)StartY, "Waiting character info...", 0, 0, RT3_WRITE_CENTER);
+		g_pRenderText->RenderText((int)StartX, (int)StartY, u8"正在获取角色信息…", 0, 0, RT3_WRITE_CENTER);
 		break;
 	}
 }

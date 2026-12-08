@@ -7,7 +7,7 @@
 
 #define QM_MAX_ND_ANSWER	10
 #define QM_MAX_ANSWER		5
-#define QM_MAX_REQUEST_REWARD_TEXT_LEN	64
+#define QM_MAX_REQUEST_REWARD_TEXT_LEN	96
 
 struct SNPCDialogue
 {

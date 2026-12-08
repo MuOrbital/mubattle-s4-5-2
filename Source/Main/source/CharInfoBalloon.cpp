@@ -3,6 +3,7 @@
 //*****************************************************************************
 
 #include "stdafx.h"
+#include "Local.h"
 #include "CharInfoBalloon.h"
 #include "ZzzOpenglUtil.h"
 #include "ZzzInterface.h"
@@ -108,7 +109,7 @@ void CCharInfoBalloon::SetInfo()
 	else
 		m_dwNameColor = CLRDW_WHITE;
 
-	strcpy(m_szName, m_pCharInfo->ID);
+	strcpy_s(m_szName, CharacterNameToUtf8(m_pCharInfo->ID).c_str());
 
 	int nText = 0;
 	switch (m_pCharInfo->GuildStatus)

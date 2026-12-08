@@ -75,7 +75,7 @@ void CQueryManager::Diagnostic() // OK
 
 	while (SQLGetDiagRec(SQL_HANDLE_STMT, this->m_STMT, (RecNumber++), SqlState, &NativeError, MessageText, sizeof(MessageText), &BufferLength) != SQL_NO_DATA)
 	{
-		LogAdd(LOG_RED, "[QueryManager] State (%s), Diagnostic: %s", SqlState, MessageText);
+		LogAdd(LOG_RED, u8"[QueryManager] \u72b6\u6001\uff08%s\uff09\uff0c\u8bca\u65ad\uff1a%s", SqlState, MessageText);
 	}
 
 	if (strcmp((char*)SqlState, "08S01") == 0)

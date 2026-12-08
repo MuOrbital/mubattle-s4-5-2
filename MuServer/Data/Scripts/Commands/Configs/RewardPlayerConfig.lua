@@ -21,46 +21,46 @@ Command Message
 REWARD_PLAYERS_GLOBAL_MESSAGES = { }
 
 REWARD_PLAYERS_GLOBAL_MESSAGES['Por'] = {
-[1] = '[ %s ] Premiou',
-[2] = '[ %s ] com [%d %s]',
+[1] = '[ %s ] 奖励了',
+[2] = '[ %s ] 获得 [%d %s]',
 }
 
 REWARD_PLAYERS_GLOBAL_MESSAGES['Eng'] = {
-[1] = '[ %s ] Premiou',
-[2] = '[ %s ] com [%d %s]',
+[1] = '[ %s ] 奖励了',
+[2] = '[ %s ] 获得 [%d %s]',
 }
 
 REWARD_PLAYERS_GLOBAL_MESSAGES['Spn'] = {
-[1] = '[ %s ] Premiou',
-[2] = '[ %s ] com [%d %s]',
+[1] = '[ %s ] 奖励了',
+[2] = '[ %s ] 获得 [%d %s]',
 }
 
 --Staff message
 REWARD_PLAYERS_MESSAGES = {}
 
 REWARD_PLAYERS_MESSAGES['Por'] = {
-[1] = 'Uso incorreto do comando: <nick> <valor do premio> <quantidade>',
-[2] = 'O numero dessa premia��o n�o foi encontrado!',
-[3] = 'Ocorreu algum problema ao identificar a premia��o',
-[4] = 'O limite de moedas a ser adiciona � %d',
-[5] = 'O jogador %s n�o est� online ou n�o existe',
-[6] = 'Sua premia��o %d %s, foi adicionada',
+[1] = '命令用法错误：<角色名> <奖励编号> <数量>',
+[2] = '找不到该奖励编号！',
+[3] = '识别奖励时出现问题',
+[4] = '可添加的货币上限是 %d',
+[5] = '玩家 %s 不在线或不存在',
+[6] = '你的奖励 %d %s 已到账',
 }
 
 REWARD_PLAYERS_MESSAGES['Eng'] = {
-[1] = 'Uso incorreto do comando: <nick> <valor do premio> <quantidade>',
-[2] = 'O numero dessa premia��o n�o foi encontrado!',
-[3] = 'Ocorreu algum problema ao identificar a premia��o',
-[4] = 'O limite de moedas a ser adiciona � %d',
-[5] = 'O jogador %s n�o est� online ou n�o existe',
-[6] = 'Sua premia��o %d %s, foi adicionada',
+[1] = '命令用法错误：<角色名> <奖励编号> <数量>',
+[2] = '找不到该奖励编号！',
+[3] = '识别奖励时出现问题',
+[4] = '可添加的货币上限是 %d',
+[5] = '玩家 %s 不在线或不存在',
+[6] = '你的奖励 %d %s 已到账',
 }
 
 REWARD_PLAYERS_MESSAGES['Spn'] = {
-[1] = 'Uso incorreto do comando: <nick> <valor do premio> <quantidade>',
-[2] = 'O numero dessa premia��o n�o foi encontrado!',
-[3] = 'Ocorreu algum problema ao identificar a premia��o',
-[4] = 'O limite de moedas a ser adiciona � %d',
-[5] = 'O jogador %s n�o est� online ou n�o existe',
-[6] = 'Sua premia��o %d %s, foi adicionada',
+[1] = '命令用法错误：<角色名> <奖励编号> <数量>',
+[2] = '找不到该奖励编号！',
+[3] = '识别奖励时出现问题',
+[4] = '可添加的货币上限是 %d',
+[5] = '玩家 %s 不在线或不存在',
+[6] = '你的奖励 %d %s 已到账',
 }

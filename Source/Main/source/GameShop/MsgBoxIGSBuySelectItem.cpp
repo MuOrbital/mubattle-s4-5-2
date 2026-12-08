@@ -72,7 +72,8 @@ void CMsgBoxIGSBuySelectItem::Initialize(CShopPackage* pPackage)
 		m_BtnPresent.SetEnable(false);
 	}
 	
-	strncpy(m_szPackageName, pPackage->PackageProductName, MAX_TEXT_LENGTH);
+	strncpy(m_szPackageName, pPackage->PackageProductName, MAX_TEXT_LENGTH - 1);
+	m_szPackageName[MAX_TEXT_LENGTH - 1] = '\0';
 
 	ZeroMemory(m_szDescription, sizeof(unicode::t_char)*UIMAX_TEXT_LINE*MAX_TEXT_LENGTH);
 	

@@ -260,11 +260,11 @@ LuckyWheel_Wheels = {
 
 LuckyWheel_Text = {
     ["Por"] = {
-        [1] = "Lucky Wheel",
-        [2] = "Girar",
-        [3] = "Fechar",
-        [4] = "Coletar",
-        [5] = "Custo:",
-        [6] = "Seus Saldos",
+        [1] = "幸运转盘",
+        [2] = "旋转",
+        [3] = "关闭",
+        [4] = "领奖",
+        [5] = "花费：",
+        [6] = "可用余额",
     },
 }

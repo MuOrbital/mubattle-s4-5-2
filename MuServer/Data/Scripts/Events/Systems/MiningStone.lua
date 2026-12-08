@@ -102,7 +102,7 @@ function MiningStone.Start()
     Timer.TimeOut(1, function()
         if MiningStone_Config.ShowMapInStartMessage == 1 and #mapList == 1 and MiningStone_Config.MapType == 1 then
             local mapNumber = mapList[1]
-            local mapName = MiningStone_Config.Maps[mapNumber] or "Mapa Desconhecido"
+            local mapName = MiningStone_Config.Maps[mapNumber] or "未知地图"
             MS_Global(1, mapName)
         else
             MS_Global(13)
@@ -230,12 +230,12 @@ function MiningStone.NpcTalk(npc, aIndex)
     end
 
     if not Active then
-        SendMessage("O evento n�o est� ativo no momento.", aIndex, 1)
+        SendMessage("活动当前没有进行。", aIndex, 1)
         return 1
     end
 
     if MiningStone.Player[aIndex] then
-        SendMessage("Voc� j� est� minerando uma pedra!", aIndex, 1)
+        SendMessage("你已经在挖一块矿石了！", aIndex, 1)
         return 1
     end
 
@@ -251,7 +251,7 @@ function MiningStone.NpcTalk(npc, aIndex)
         name = player:getName()
     }
 
-    local baseMsg = "[MiningStone] %s est� minerando uma Stone!"
+    local baseMsg = "[挖矿] %s 正在挖一块矿石！"
     local extra = ""
     local mapName = MiningStone_Config.Maps[player:getMapNumber()] or "Desconhecido"
     local show = MiningStone_Config.ShowLocationInMiningMessage or 0
@@ -362,7 +362,7 @@ end
 function MiningStone.Command(aIndex)
     local p = User.new(aIndex)
     if CheckGameMasterLevel(p:getAccountID(), p:getName(), MiningStone_Config.GMLevel) == 0 then
-        SendMessage("Sem permiss�o.", aIndex, 1)
+        SendMessage("你没有权限使用此命令。", aIndex, 1)
         return
     end
     if Active then
@@ -371,10 +371,10 @@ function MiningStone.Command(aIndex)
             TimerId = nil
         end
         MiningStone.End()
-        SendMessage("Evento MiningStone finalizado manualmente.", aIndex, 1)
+        SendMessage("挖矿活动已手动结束。", aIndex, 1)
     else
         MiningStone.Start()
-        SendMessage("Evento MiningStone iniciado manualmente.", aIndex, 1)
+        SendMessage("挖矿活动已手动开启。", aIndex, 1)
     end
 end
 

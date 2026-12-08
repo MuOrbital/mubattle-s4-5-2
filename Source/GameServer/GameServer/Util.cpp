@@ -1,4 +1,5 @@
 #include "stdafx.h"
+#include "../../Util/ServerDisplayText.h"
 #include "Util.h"
 #include "GameMain.h"
 #include "HackCheck.h"
@@ -121,7 +122,7 @@ void ErrorMessageBox(char* message,...) // OK
 	vsprintf_s(buff,message,arg);
 	va_end(arg);
 
-	MessageBox(0,buff,"Error",MB_OK | MB_ICONERROR);
+	MessageBoxW(0, DecodeServerDisplayText(buff).c_str(), L"\u9519\u8bef", MB_OK | MB_ICONERROR);
 
 	VM_END
 
@@ -447,7 +448,7 @@ void PostMessage4(char* name,char* message,char* text) // OK
 	#endif
 }
 
-void PostMessageUserON(char* name, char* message) // OK
+void PostMessageUserON(const char* name, char* message) // OK
 {
 #if(GAMESERVER_UPDATE>=701)
 

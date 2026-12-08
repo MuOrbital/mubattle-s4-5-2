@@ -95,7 +95,7 @@ void CServerList::Load(char* path) // OK
 		ErrorMessageBox(lpMemScript->GetLastError());
 	}
 
-	LogAdd(LOG_BLUE,"[ServerList] ServerList loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u5668\u5217\u8868] \u5df2\u52a0\u8f7d");
 
 	delete lpMemScript;
 }
@@ -106,7 +106,7 @@ void CServerList::MainProc() // OK
 	{
 		this->m_JoinServerState = 0;
 		this->m_JoinServerStateTime = 0;
-		LogAdd(LOG_RED,"[ServerList] JoinServer offline");
+		LogAdd(LOG_RED,u8"[\u670d\u52a1\u5668\u5217\u8868] \u767b\u5f55\u670d\u52a1\u79bb\u7ebf");
 	}
 
 	for(std::map<int,SERVER_LIST_INFO>::iterator it=this->m_ServerListInfo.begin();it != this->m_ServerListInfo.end();it++)
@@ -115,7 +115,7 @@ void CServerList::MainProc() // OK
 		{
 			it->second.ServerState = 0;
 			it->second.ServerStateTime = 0;
-			LogAdd(LOG_BLACK,"[ServerList] GameServer offline (%s) (%d)",it->second.ServerName,it->second.ServerCode);
+			LogAdd(LOG_BLACK,u8"[\u670d\u52a1\u5668\u5217\u8868] \u6e38\u620f\u670d\u52a1\u79bb\u7ebf\uff08%s\uff0c\u7f16\u53f7 %d\uff09",it->second.ServerName,it->second.ServerCode);
 		}
 	}
 }
@@ -202,7 +202,7 @@ void CServerList::GCGameServerLiveRecv(SDHP_GAME_SERVER_LIVE_RECV* lpMsg) // OK
 
 	if(lpServerListInfo->ServerState == 0)
 	{
-		LogAdd(LOG_BLACK,"[ServerList] GameServer online (%s) (%d)",lpServerListInfo->ServerName,lpServerListInfo->ServerCode);
+		LogAdd(LOG_BLACK,u8"[\u670d\u52a1\u5668\u5217\u8868] \u6e38\u620f\u670d\u52a1\u4e0a\u7ebf\uff08%s\uff0c\u7f16\u53f7 %d\uff09",lpServerListInfo->ServerName,lpServerListInfo->ServerCode);
 	}
 
 	lpServerListInfo->ServerState = 1;
@@ -224,7 +224,7 @@ void CServerList::JCJoinServerLiveRecv(SDHP_JOIN_SERVER_LIVE_RECV* lpMsg) // OK
 {
 	if(this->m_JoinServerState == 0)
 	{
-		LogAdd(LOG_GREEN,"[ServerList] JoinServer online");
+		LogAdd(LOG_GREEN,u8"[\u670d\u52a1\u5668\u5217\u8868] \u767b\u5f55\u670d\u52a1\u4e0a\u7ebf");
 	}
 
 	this->m_JoinServerState = 1;

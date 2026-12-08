@@ -19,6 +19,7 @@
 #define IDD_DIALOG2                     137
 #define IDD_LICENSE_BOX                 137
 #define IDM_PROCESS_LIST                138
+#define IDB_HACKSERVER_BANNER           140
 #define IDC_LIST1                       1000
 #define IDC_LIST_IP                     1002
 #define ID_RELOAD                       1003
@@ -87,7 +88,7 @@
 // 
 #ifdef APSTUDIO_INVOKED
 #ifndef APSTUDIO_READONLY_SYMBOLS
-#define _APS_NEXT_RESOURCE_VALUE        140
+#define _APS_NEXT_RESOURCE_VALUE        141
 #define _APS_NEXT_COMMAND_VALUE         32791
 #define _APS_NEXT_CONTROL_VALUE         1016
 #define _APS_NEXT_SYMED_VALUE           110

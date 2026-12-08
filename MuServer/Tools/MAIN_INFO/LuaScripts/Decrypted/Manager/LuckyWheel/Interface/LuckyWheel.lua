@@ -388,22 +388,22 @@ function LuckyWheel.Draw()
         SetFontType(1)
         SetTextBg(0, 0, 0, 0)
         SetTextColor(255, 200, 60, 255)
-        RenderText(w.X, w.Y + 280, "Premio pendente! Clique em COLETAR PREMIO.", 370, 3)
+        RenderText(w.X, w.Y + 280, "你有待领奖励，请点击「领奖」。", 370, 3)
     elseif not LuckyWheel_Running and LuckyWheel_Target ~= -1 then
         SetFontType(1)
         SetTextBg(0, 0, 0, 0)
         SetTextColor(255, 160, 60, 255)
-        RenderText(w.X, w.Y + 280, "Sem espaco! ALT + BOTAO DIREITO p/ coletar", 370, 3)
+        RenderText(w.X, w.Y + 280, "背包空间不足，腾出空间后按 Alt + 右键领取。", 370, 3)
     elseif not LuckyWheel_Running and LuckyWheel_Target == -1 then
         SetFontType(1)
         SetTextBg(0, 0, 0, 0)
         SetTextColor(160, 160, 160, 255)
-        RenderText(w.X, w.Y + 280, "Clique em GIRAR para tentar a sorte!", 370, 3)
+        RenderText(w.X, w.Y + 280, "点击「旋转」试试手气！", 370, 3)
     else
         SetFontType(0)
         SetTextBg(0, 0, 0, 0)
         SetTextColor(255, 200, 60, 255)
-        RenderText(w.X, w.Y + 280, "Girando... boa sorte!", 370, 3)
+        RenderText(w.X, w.Y + 280, "转盘转动中，祝你好运！", 370, 3)
     end
 
     SetFontType(2)
@@ -631,7 +631,7 @@ function LuckyWheel.Protocol(Packet, PacketName)
 
     if PacketName == "LW_NoSpace_" .. nome then
         LuckyWheel_AutoCollect = false
-        SendMessageClient("Sem espaco! Libere o inventario e use ALT + botao direito para coletar.")
+        SendMessageClient("背包空间不足，腾出空间后按 Alt + 右键领奖。")
         ClearPacket(PacketName)
         return true
     end

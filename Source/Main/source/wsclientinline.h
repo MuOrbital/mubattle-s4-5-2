@@ -291,8 +291,7 @@ extern char Question[31];
 	CStreamPacketEngine spe;\
 	spe.Init( 0xC1, 0xF3);\
 	spe << ( BYTE)0x01;\
-	spe.AddData( ( p_ID), strlen( p_ID));\
-	spe.AddNullData( MAX_ID_SIZE - strlen( p_ID));\
+	spe.AddData( ( p_ID), MAX_ID_SIZE);\
 	spe << ( BYTE)( (( p_Class)<<4)+( p_Skin));\
 	spe.Send();\
 }

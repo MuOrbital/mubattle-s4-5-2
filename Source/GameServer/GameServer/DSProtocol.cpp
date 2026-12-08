@@ -1574,7 +1574,17 @@ void DGCharacterInfoRecv(SDHP_CHARACTER_INFO_RECV* lpMsg) // OK
 
 	gObjectManager.CharacterUpdateMapEffect(lpObj);
 
-	gNotice.GCNoticeSend(lpObj->Index, 0, 0, 0, 0, 0, 0, gMessage.GetMessage(256), lpObj->Name);
+	// Message.txt uses UTF-8; names from the game protocol use CP936.
+	const char* announcementName = lpObj->Name;
+	wchar_t wideName[11] = {};
+	char utf8Name[sizeof(wideName) / sizeof(wchar_t) * 3] = {};
+	if (MultiByteToWideChar(936, MB_ERR_INVALID_CHARS, lpObj->Name, -1, wideName, _countof(wideName)) != 0 &&
+		WideCharToMultiByte(CP_UTF8, 0, wideName, -1, utf8Name, _countof(utf8Name), nullptr, nullptr) != 0)
+	{
+		announcementName = utf8Name;
+	}
+
+	gNotice.GCNoticeSend(lpObj->Index, 0, 0, 0, 0, 0, 0, gMessage.GetMessage(256), announcementName);
 
 	if(CustomOffAttackResume == 0)
 	{
@@ -1587,14 +1597,14 @@ void DGCharacterInfoRecv(SDHP_CHARACTER_INFO_RECV* lpMsg) // OK
 	{
 		if (gServerInfo.m_OnlineGmSwitch == 1)
 		{
-			gNotice.GCNoticeSendToAll(0, 0, 0, 0, 0, 0, gMessage.GetMessage(639), lpObj->Name);
+			gNotice.GCNoticeSendToAll(0, 0, 0, 0, 0, 0, gMessage.GetMessage(639), announcementName);
 		}
 	}
 	else if(CustomOffAttackResume == 0)
 	{
 		if (gServerInfo.m_OnlineUserSwitch == 1)
 		{
-			PostMessageUserON(lpObj->Name, gMessage.GetMessage(640));
+			PostMessageUserON(announcementName, gMessage.GetMessage(640));
 		}
 	}
 
@@ -1925,7 +1935,7 @@ void DGCrywolfSyncRecv(SDHP_CRYWOLF_SYNC_RECV* lpMsg) // OK
 
 	gCrywolfSync.SetOccupationState(lpMsg->OccupationState);
 
-	LogAdd(LOG_BLUE, "[ CRYWOLF ] SYNC Occupation: %d, State: %d", lpMsg->OccupationState, lpMsg->CrywolfState);
+	LogAdd(LOG_BLUE, u8"[\u72fc\u9b42\u8981\u585e] \u540c\u6b65\u5360\u9886\u72b6\u6001 %d\uff0c\u6d3b\u52a8\u9636\u6bb5 %d", lpMsg->OccupationState, lpMsg->CrywolfState);
 }
 
 void DGCrywolfInfoRecv(SDHP_CRYWOLF_INFO_RECV* lpMsg) // OK

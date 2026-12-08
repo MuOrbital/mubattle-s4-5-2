@@ -11,8 +11,8 @@
 #include "Util.h"
 
 HINSTANCE hInst;
-TCHAR szTitle[MAX_LOADSTRING];
-TCHAR szWindowClass[MAX_LOADSTRING];
+WCHAR szTitle[MAX_LOADSTRING];
+WCHAR szWindowClass[MAX_LOADSTRING];
 HWND hWnd;
 char CustomerName[32];
 char CustomerHardwareId[36];
@@ -24,8 +24,8 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 	CMiniDump::Start();
 
-	LoadString(hInstance,IDS_APP_TITLE,szTitle,MAX_LOADSTRING);
-	LoadString(hInstance,IDC_CONNECTSERVER,szWindowClass,MAX_LOADSTRING);
+	LoadStringW(hInstance,IDS_APP_TITLE,szTitle,MAX_LOADSTRING);
+	LoadStringW(hInstance,IDC_CONNECTSERVER,szWindowClass,MAX_LOADSTRING);
 
 	MyRegisterClass(hInstance);
 
@@ -52,27 +52,26 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 	//
 	//#endif
 
-	char buff[256];
-
-	wsprintf(buff,"[%s] MuOnline ConnectServer (QueueSize : %d)",CONNECTSERVER_VERSION,0);
-
-	SetWindowText(hWnd,buff);
-
 	gServerDisplayer.Init(hWnd);
 
+	WORD ConnectServerPortTCP = 0;
+	bool tcpStarted = false;
+	bool udpStarted = false;
 	WSADATA wsa;
 
 	if(WSAStartup(MAKEWORD(2,2),&wsa) == 0)
 	{
-		WORD ConnectServerPortTCP = GetPrivateProfileInt("ConnectServerInfo","ConnectServerPortTCP",44405,".\\Data\\ConnectServer.ini");
+		ConnectServerPortTCP = GetPrivateProfileInt("ConnectServerInfo","ConnectServerPortTCP",44405,".\\Data\\ConnectServer.ini");
 
 		WORD ConnectServerPortUDP = GetPrivateProfileInt("ConnectServerInfo","ConnectServerPortUDP",55557,".\\Data\\ConnectServer.ini");
 
 		MaxIpConnection = GetPrivateProfileInt("ConnectServerInfo","MaxIpConnection",0,".\\Data\\ConnectServer.ini");
 
-		if(gSocketManager.Start(ConnectServerPortTCP) != 0)
+		tcpStarted = gSocketManager.Start(ConnectServerPortTCP);
+		if(tcpStarted)
 		{
-			if(gSocketManagerUdp.Start(ConnectServerPortUDP) != 0)
+			udpStarted = gSocketManagerUdp.Start(ConnectServerPortUDP);
+			if(udpStarted)
 			{
 				gServerList.Load("Data\\ServerList.dat");
 
@@ -84,10 +83,10 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 	}
 	else
 	{
-		LogAdd(LOG_RED,"WSAStartup() failed with error: %d",WSAGetLastError());
+		LogAdd(LOG_RED,u8"WSAStartup() \u521d\u59cb\u5316\u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 	}
 
-	gServerDisplayer.PaintAllInfo();
+	gServerDisplayer.SetStartupStatus(ConnectServerPortTCP,tcpStarted,udpStarted);
 
 	SetTimer(hWnd,TIMER_2000,2000,0);
 
@@ -95,12 +94,12 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 	MSG msg;
 
-	while(GetMessage(&msg,0,0,0) != 0)
+	while(GetMessageW(&msg,0,0,0) != 0)
 	{
 		if(TranslateAccelerator(msg.hwnd,hAccelTable,&msg) == 0)
 		{
 			TranslateMessage(&msg);
-			DispatchMessageA(&msg);
+			DispatchMessageW(&msg);
 		}
 	}
 
@@ -113,9 +112,9 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 ATOM MyRegisterClass(HINSTANCE hInstance) // OK
 {
-	WNDCLASSEX wcex;
+	WNDCLASSEXW wcex;
 
-	wcex.cbSize = sizeof(WNDCLASSEX);
+	wcex.cbSize = sizeof(WNDCLASSEXW);
 
 	wcex.style = CS_HREDRAW | CS_VREDRAW;
 	wcex.lpfnWndProc = (WNDPROC)WndProc;
@@ -124,19 +123,22 @@ ATOM MyRegisterClass(HINSTANCE hInstance) // OK
 	wcex.hInstance = hInstance;
 	wcex.hIcon = LoadIcon(hInstance,(LPCTSTR)IDI_CONNECTSERVER);
 	wcex.hCursor = LoadCursor(0,IDC_ARROW);
-	wcex.hbrBackground = (HBRUSH)(COLOR_WINDOW+1);
-	wcex.lpszMenuName = (LPCSTR)IDC_CONNECTSERVER;
+	wcex.hbrBackground = nullptr;
+	wcex.lpszMenuName = MAKEINTRESOURCEW(IDC_CONNECTSERVER);
 	wcex.lpszClassName = szWindowClass;
 	wcex.hIconSm = LoadIcon(wcex.hInstance,(LPCTSTR)IDI_SMALL);
 
-	return RegisterClassEx(&wcex);
+	return RegisterClassExW(&wcex);
 }
 
 BOOL InitInstance(HINSTANCE hInstance,int nCmdShow) // OK
 {
 	hInst = hInstance;
 
-	hWnd = CreateWindow(szWindowClass,szTitle,WS_OVERLAPPEDWINDOW | WS_THICKFRAME,CW_USEDEFAULT,0,600,600,0,0,hInstance,0);
+	WCHAR displayTitle[MAX_LOADSTRING + 24];
+	swprintf_s(displayTitle,L"\u5947\u8ff9 MU \u7b2c\u56db\u5b63 \u00b7 %ls",szTitle);
+
+	hWnd = CreateWindowW(szWindowClass,displayTitle,WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,0,600,550,0,0,hInstance,0);
 
 	if(hWnd == 0)
 	{
@@ -152,6 +154,23 @@ LRESULT CALLBACK WndProc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) // 
 {
 	switch(message)
 	{
+		case WM_GETMINMAXINFO:
+		{
+			MINMAXINFO* limits = reinterpret_cast<MINMAXINFO*>(lParam);
+			limits->ptMinTrackSize.x = max(limits->ptMinTrackSize.x,340L);
+			limits->ptMinTrackSize.y = max(limits->ptMinTrackSize.y,270L);
+			break;
+		}
+		case WM_PAINT:
+		{
+			PAINTSTRUCT paint;
+			HDC dc = BeginPaint(hWnd,&paint);
+			RECT client;
+			GetClientRect(hWnd,&client);
+			gServerDisplayer.Paint(dc,client,paint.rcPaint);
+			EndPaint(hWnd,&paint);
+			break;
+		}
 		case WM_COMMAND:
 			switch(LOWORD(wParam))
 			{
@@ -159,16 +178,17 @@ LRESULT CALLBACK WndProc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) // 
 					DialogBox(hInst,(LPCTSTR)IDD_ABOUTBOX,hWnd,(DLGPROC)About);
 					break;
 				case IDM_EXIT:
-					if(MessageBox(0,"Are you sure to terminate ConnectServer?","Ask terminate server",MB_YESNO | MB_ICONQUESTION) == IDYES)
+					if(MessageBoxW(0, L"\u786e\u5b9a\u8981\u5173\u95ed\u8fde\u63a5\u670d\u52a1\u5417\uff1f", L"\u786e\u8ba4\u5173\u95ed\u670d\u52a1", MB_YESNO | MB_ICONQUESTION) == IDYES)
 					{
 						DestroyWindow(hWnd);
 					}
 					break;
 				case IDM_RELOAD_RELOADSERVERLIST:
 					gServerList.Load("Data\\ServerList.dat");
+					gServerDisplayer.Run();
 					break;
 				default:
-					return DefWindowProc(hWnd,message,wParam,lParam);
+					return DefWindowProcW(hWnd,message,wParam,lParam);
 			}
 			break;
 		case WM_TIMER:
@@ -191,7 +211,7 @@ LRESULT CALLBACK WndProc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) // 
 			PostQuitMessage(0);
 			break;
 		default:
-			return DefWindowProc(hWnd,message,wParam,lParam);
+			return DefWindowProcW(hWnd,message,wParam,lParam);
 	}
 
 	return 0;

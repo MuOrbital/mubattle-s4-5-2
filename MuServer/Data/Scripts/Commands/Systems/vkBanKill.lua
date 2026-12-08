@@ -5,7 +5,7 @@ vkResetBuff_COMMAND = "/vkbankill" -- /vkbankill <name> <time>
 
 function vkResetBuff.Command(aIndex, Args)
 	if vkmv_SWITCH == 0 then
-		SendMessage(string.format("Comando não está ativo"), aIndex, 1)
+		SendMessage(string.format("[系统] 此命令未开启。"), aIndex, 1)
 		return
 	end
 
@@ -13,7 +13,7 @@ function vkResetBuff.Command(aIndex, Args)
 
 	if CheckGameMasterLevel(player:getAccountID(), player:getName(), SETSTATS_COMMAND_GAME_MASTER_LEVEL) == 0
 	then	
-		SendMessage(string.format("Você não tem permissão para usar este comando."), aIndex, 1)
+		SendMessage(string.format("你没有权限使用此命令。"), aIndex, 1)
 		return
 	end
 
@@ -24,14 +24,14 @@ function vkResetBuff.Command(aIndex, Args)
 	local targetPlayer = User.new(targetIndex)
 
 	if targetIndex == -1 then
-		SendMessage(string.format("Alvo inválido ou não está online"), aIndex, 1)
+		SendMessage(string.format("目标无效或不在线"), aIndex, 1)
 		return
 	end
 
 	KillPlayer(targetIndex)
 
-	SendMessage(string.format("O player %s não está mais entre nós...", player_target), aIndex, 1)
-	SendMessageGlobal(string.format("O player %s não está mais entre nós...", player_target), 0)
+	SendMessage(string.format("玩家 %s 已经不在了……", player_target), aIndex, 1)
+	SendMessageGlobal(string.format("玩家 %s 已经不在了……", player_target), 0)
 
 	Timer.TimeOut(8, function() CloseChar(targetIndex, 2) end)
 

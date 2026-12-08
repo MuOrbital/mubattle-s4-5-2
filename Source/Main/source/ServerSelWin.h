@@ -44,6 +44,7 @@ protected:
 	bool		m_bTestServerBtn;
 	
 	int				m_iSelectServerBtnIndex;
+	bool			m_bAutoConnectSent;
 	CServerGroup*	m_pSelectServerGroup;
 	
 	unicode::t_char		m_szDescription[SSW_DESC_LINE_MAX][SSW_DESC_ROW_MAX];
@@ -66,6 +67,7 @@ protected:
 	void ShowArrowSprite();
 	void ShowServerBtns();
 	void UpdateWhileActive(double dDeltaTick);
+	void UpdateWhileShow(double dDeltaTick);
 	void RenderControls();
 };
 

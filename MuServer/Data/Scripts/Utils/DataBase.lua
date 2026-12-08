@@ -18,9 +18,9 @@ SQL_NO_DATA = 100
 function DataBase.Connect(iType,ODBC,User,Password)
 	if db:connect(ODBC,User,Password) == 0
 	then
-		LogAddC(2,string.format("Couldn't connect to database"))
+		LogAddC(2,string.format("数据库连接失败"))
 	else
-		LogAddC(2,string.format("Connected to database"))
+		LogAddC(2,string.format("数据库连接成功"))
 		
 		DataBase.Init()
 
@@ -30,7 +30,7 @@ function DataBase.Connect(iType,ODBC,User,Password)
 	--Connect Sql Async
 	if ConnectQueryAsync(ODBC,User,Password) == 0
 	then
-		LogAddC(2,string.format("Couldn't connect to database Async"))
+		LogAddC(2,string.format("异步数据库连接失败"))
 	end
 end
 

@@ -55,7 +55,7 @@ private:
 	void NextInvasion();
 	void PreviousInvasion();
 	bool IsMouseIn(float x, float y, float width, float height);
-	void GetFrame(float& x, float& y, float& width, float& height);
+	void GetFrame(const char* title, float& x, float& y, float& width, float& height, SIZE* titleSize = 0);
 
 private:
 	std::map<int, INVASION_CLIENT_INFO> m_InvasionInfo;

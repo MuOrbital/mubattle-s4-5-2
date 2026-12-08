@@ -1,5 +1,7 @@
 #include "stdafx.h"
 #include "InvasionInfo.h"
+#include "MultiLanguage.h"
+#include "MuHelperDefines.h"
 #include "NewUICommon.h"
 #include "NewUIQuestProgress.h"
 #include "NewUIWindowMenu.h"
@@ -13,13 +15,32 @@ extern float g_fScreenRate_x;
 extern float g_fScreenRate_y;
 
 static const int INVASION_MAX_COUNT = 30;
-static const float INVASION_FRAME_WIDTH = 160.0f;
-static const float INVASION_FRAME_HEIGHT = 22.0f;
+static const float INVASION_OPEN_FRAME_WIDTH = 160.0f;
+static const float INVASION_OPEN_FRAME_HEIGHT = 22.0f;
+static const float INVASION_COLLAPSED_FRAME_HEIGHT = 25.0f;
+// The cap texture's first row is the removed outer black line. Shift one unit up so the silver edge meets the screen top.
+static const float INVASION_FRAME_TOP = -1.0f;
+static const float INVASION_WINDOW_WIDTH = 190.0f;
+static const float INVASION_WINDOW_TOP = 64.0f;
+static const float INVASION_WINDOW_BOTTOM = 45.0f;
+static const float INVASION_WINDOW_SIDE_W = 21.0f;
+static const float INVASION_WINDOW_SIDE_H = 10.0f;
+static const int BITMAP_INVASION_WIN_BACK = 542142;
+static const int BITMAP_INVASION_WIN_TOP = 542143;
+static const int BITMAP_INVASION_WIN_LEFT = 542144;
+static const int BITMAP_INVASION_WIN_RIGHT = 542145;
+static const int BITMAP_INVASION_WIN_BOTTOM = 542146;
+static const float INVASION_FRAME_CAP_WIDTH = 22.0f;
+static const float INVASION_FRAME_TEXT_PAD = 8.0f;
+static const float INVASION_COLLAPSED_MIN_WIDTH = 180.0f;
+static const float INVASION_COLLAPSED_SCREEN_MARGIN = 60.0f;
 static const float INVASION_TABLE_GAP = 4.0f;
 static const float INVASION_ARROW_WIDTH = 17.0f;
 static const float INVASION_ARROW_HEIGHT = 18.0f;
-static const float INVASION_ARROW_LEFT_X = 3.0f;
-static const float INVASION_ARROW_RIGHT_MARGIN = 20.0f;
+static const float INVASION_OPEN_ARROW_MARGIN = 3.0f;
+static const float INVASION_COLLAPSED_ARROW_MARGIN = 8.0f;
+static const float INVASION_TITLE_GAP = 10.0f;
+static const float INVASION_TITLE_INSET = INVASION_COLLAPSED_ARROW_MARGIN + INVASION_ARROW_WIDTH + INVASION_TITLE_GAP;
 
 static float InvasionClampFloat(float value, float minimum, float maximum)
 {
@@ -36,9 +57,141 @@ static float InvasionClampFloat(float value, float minimum, float maximum)
 	return value;
 }
 
-static void InvasionRenderArrow(GLuint image, float x, float y, bool enabled)
+// Private copies. The coordinate bar keeps the original textures.
+static const int BITMAP_INVASION_FRAME_A = 542140;
+static const int BITMAP_INVASION_FRAME_B = 542141;
+
+static void InvasionClearOuterBlack(BITMAP_t* image)
 {
-	SEASON3B::RenderImage(image, x, y, INVASION_ARROW_WIDTH, INVASION_ARROW_HEIGHT, 0.0f, (enabled != false) ? 0.0f : INVASION_ARROW_HEIGHT);
+	if (image == 0 || image->Buffer == 0 || image->TextureNumber == 0)
+	{
+		return;
+	}
+
+	const int pitch = (int)image->Width;
+	const int realW = (int)image->RealWidth;
+	const int realH = (int)image->RealHeight;
+
+	for (int y = 0; y < realH; ++y)
+	{
+		// Rows 2-13 are the bar's own black center. Black outside that band is an edge.
+		const bool interior = (y >= 2 && y <= 13);
+		unsigned char* row = image->Buffer + (y * pitch * 4);
+
+		for (int x = 0; x < realW; ++x)
+		{
+			unsigned char* pixel = row + (x * 4);
+			const int peak = (pixel[0] > pixel[1] ? pixel[0] : pixel[1]);
+			const int brightest = (peak > pixel[2] ? peak : pixel[2]);
+
+			if (interior == false && brightest < 48)
+			{
+				pixel[0] = 160;
+				pixel[1] = 160;
+				pixel[2] = 160;
+				pixel[3] = 0;
+			}
+		}
+	}
+
+	glBindTexture(GL_TEXTURE_2D, image->TextureNumber);
+	glTexImage2D(GL_TEXTURE_2D, 0, 4, pitch, (int)image->Height, 0, GL_RGBA, GL_UNSIGNED_BYTE, image->Buffer);
+}
+
+static void InvasionEnsureFrameTextures()
+{
+	static bool loaded = false;
+
+	if (loaded != false)
+	{
+		return;
+	}
+
+	LoadBitmap("Interface\\Minimap_positionA.tga", BITMAP_INVASION_FRAME_A, GL_LINEAR);
+	LoadBitmap("Interface\\Minimap_positionB.tga", BITMAP_INVASION_FRAME_B, GL_LINEAR);
+	LoadBitmap("Interface\\newui_msgbox_back.jpg", BITMAP_INVASION_WIN_BACK, GL_LINEAR);
+	LoadBitmap("Interface\\newui_option_top.tga", BITMAP_INVASION_WIN_TOP, GL_LINEAR);
+	LoadBitmap("Interface\\newui_option_back06(L).tga", BITMAP_INVASION_WIN_LEFT, GL_LINEAR);
+	LoadBitmap("Interface\\newui_option_back06(R).tga", BITMAP_INVASION_WIN_RIGHT, GL_LINEAR);
+	LoadBitmap("Interface\\newui_item_back03.tga", BITMAP_INVASION_WIN_BOTTOM, GL_LINEAR);
+	InvasionClearOuterBlack(&Bitmaps[BITMAP_INVASION_FRAME_A]);
+	InvasionClearOuterBlack(&Bitmaps[BITMAP_INVASION_FRAME_B]);
+	loaded = true;
+}
+
+static void InvasionTableRect(float frameX, float frameY, float frameW, float frameH, int monsterCount, float& x, float& y, float& w, float& h)
+{
+	float logicalWidth = ((g_fScreenRate_x > 0.0f) ? ((float)WindowWidth / g_fScreenRate_x) : 640.0f);
+	w = INVASION_WINDOW_WIDTH;
+	x = frameX + ((frameW - w) / 2.0f);
+	y = frameY + frameH + INVASION_TABLE_GAP;
+
+	if (x < 0.0f)
+	{
+		x = 0.0f;
+	}
+
+	if ((x + w) > logicalWidth)
+	{
+		x = logicalWidth - w;
+	}
+
+	if (x < 0.0f)
+	{
+		x = 0.0f;
+	}
+
+	float body = 8.0f + ((monsterCount > 0) ? ((float)monsterCount * 12.0f) : 12.0f) + 6.0f;
+	int tiles = (int)ceilf(body / INVASION_WINDOW_SIDE_H);
+
+	if (tiles < 1)
+	{
+		tiles = 1;
+	}
+
+	h = INVASION_WINDOW_TOP + (tiles * INVASION_WINDOW_SIDE_H) + INVASION_WINDOW_BOTTOM;
+}
+
+static void InvasionRenderWindow(float x, float y, float height)
+{
+	float sideSpan = height - INVASION_WINDOW_TOP - INVASION_WINDOW_BOTTOM;
+	int tiles = (int)((sideSpan / INVASION_WINDOW_SIDE_H) + 0.5f);
+
+	if (tiles < 1)
+	{
+		tiles = 1;
+	}
+
+	EnableAlphaTest();
+	SEASON3B::RenderImage(BITMAP_INVASION_WIN_BACK, x, y, INVASION_WINDOW_WIDTH, height);
+	SEASON3B::RenderImage(BITMAP_INVASION_WIN_TOP, x, y, INVASION_WINDOW_WIDTH, INVASION_WINDOW_TOP);
+
+	for (int i = 0; i < tiles; ++i)
+	{
+		float sideY = y + INVASION_WINDOW_TOP + (i * INVASION_WINDOW_SIDE_H);
+		SEASON3B::RenderImage(BITMAP_INVASION_WIN_LEFT, x, sideY, INVASION_WINDOW_SIDE_W, INVASION_WINDOW_SIDE_H);
+		SEASON3B::RenderImage(BITMAP_INVASION_WIN_RIGHT, x + INVASION_WINDOW_WIDTH - INVASION_WINDOW_SIDE_W, sideY, INVASION_WINDOW_SIDE_W, INVASION_WINDOW_SIDE_H);
+	}
+
+	SEASON3B::RenderImage(BITMAP_INVASION_WIN_BOTTOM, x, y + INVASION_WINDOW_TOP + (tiles * INVASION_WINDOW_SIDE_H), INVASION_WINDOW_WIDTH, INVASION_WINDOW_BOTTOM);
+}
+
+static void InvasionRenderFrame(float x, float y, float width, float height)
+{
+	const float cap = INVASION_FRAME_CAP_WIDTH;
+	const float midX = x + cap;
+	const float midW = width - (cap * 2.0f);
+
+	EnableAlphaTest();
+	SEASON3B::RenderImage(BITMAP_INVASION_FRAME_A, x, y, cap, height);
+	SEASON3B::RenderImage(BITMAP_INVASION_FRAME_B, midX, y, midW, height, 0.1f, 0.0f, 22.4f / 32.0f, 25.0f / 32.0f);
+
+	BITMAP_t* capImage = &Bitmaps[BITMAP_INVASION_FRAME_A];
+	const float u0 = 0.5f / (float)capImage->Width;
+	const float u1 = (cap - 0.5f) / (float)capImage->Width;
+	const float v0 = 0.5f / (float)capImage->Height;
+	const float v1 = (height - 0.5f) / (float)capImage->Height;
+	RenderBitmap(BITMAP_INVASION_FRAME_A, x + width - cap, y, cap, height, u1, v0, u0 - u1, v1 - v0, true, true);
 }
 
 CInvasionInfo::CInvasionInfo()
@@ -256,37 +409,32 @@ void CInvasionInfo::Draw()
 	float frameY;
 	float frameW;
 	float frameH;
-	this->GetFrame(frameX, frameY, frameW, frameH);
-
-	float arrowY = frameY + ((frameH - INVASION_ARROW_HEIGHT) / 2.0f);
-
-	EnableAlphaBlend3();
-	RenderColor(frameX, frameY, frameW, frameH, 0.80f, 1);
-	EndRenderColor();
-	EnableAlphaTest();
+	this->GetFrame(lpInfo->Name, frameX, frameY, frameW, frameH, 0);
 
 	g_pRenderText->SetFont(g_hFontBold);
 	g_pRenderText->SetBgColor(0, 0, 0, 0);
 	g_pRenderText->SetTextColor(255, 220, 120, 255);
 
-	InvasionRenderArrow(CNewUIQuestProgress::IMAGE_QP_BTN_L, frameX + INVASION_ARROW_LEFT_X, arrowY, true);
-	InvasionRenderArrow(CNewUIQuestProgress::IMAGE_QP_BTN_R, frameX + frameW - INVASION_ARROW_RIGHT_MARGIN, arrowY, true);
-	g_pRenderText->RenderText((int)(frameX + 24.0f), (int)(frameY + 5.0f), lpInfo->Name, (int)(frameW - 48.0f), 0, RT3_SORT_CENTER);
+	InvasionEnsureFrameTextures();
+	InvasionRenderFrame(frameX, frameY, frameW, frameH);
+
+	const int titleX = (int)(frameX + INVASION_FRAME_CAP_WIDTH);
+	const int titleWidth = (int)(frameW - (INVASION_FRAME_CAP_WIDTH * 2.0f));
+	// Same inset as the coordinate bar. The visible black is the upper part of the 25-tall slot.
+	const int titleY = (int)frameY + 7;
+	g_pRenderText->RenderText(titleX, titleY, lpInfo->Name, titleWidth, 0, RT3_SORT_CENTER);
 
 	if (this->m_OpenTable == false)
 	{
 		return;
 	}
 
-	float tableW = INVASION_FRAME_WIDTH;
-	float tableX = frameX + ((frameW - tableW) / 2.0f);
-	float tableY = frameY + frameH + INVASION_TABLE_GAP;
-	float tableH = 30.0f + (float)(lpInfo->MonsterInfo.size() * 12);
-
-	EnableAlphaBlend3();
-	RenderColor(tableX, tableY, tableW, tableH, 0.80f, 1);
-	EndRenderColor();
-	EnableAlphaTest();
+	float tableX;
+	float tableY;
+	float tableW;
+	float tableH;
+	InvasionTableRect(frameX, frameY, frameW, frameH, (int)lpInfo->MonsterInfo.size(), tableX, tableY, tableW, tableH);
+	InvasionRenderWindow(tableX, tableY, tableH);
 
 	DWORD totalSeconds = lpInfo->TimeRemaining;
 	DWORD hours = totalSeconds / 3600;
@@ -294,9 +442,10 @@ void CInvasionInfo::Draw()
 	DWORD seconds = totalSeconds % 60;
 
 	char text[128];
-	sprintf(text, "Time: %02d:%02d:%02d", hours, minutes, seconds);
+	sprintf(text, u8"\u65F6\u95F4\uFF1A%02d:%02d:%02d", hours, minutes, seconds);
+	g_pRenderText->SetFont(g_hFontBold);
 	g_pRenderText->SetTextColor(255, 220, 120, 255);
-	g_pRenderText->RenderText((int)(tableX + 4.0f), (int)(tableY + 8.0f), text, (int)(tableW - 8.0f), 0, RT3_SORT_CENTER);
+	g_pRenderText->RenderText((int)tableX, (int)(tableY + 10.0f), text, (int)tableW, 0, RT3_SORT_CENTER);
 
 	int line = 0;
 
@@ -307,17 +456,17 @@ void CInvasionInfo::Draw()
 
 		if (monsterName == 0 || strlen(monsterName) == 0)
 		{
-			strcpy(fallbackName, "Monster");
+			strcpy(fallbackName, u8"\u602A\u7269");
 			monsterName = fallbackName;
 		}
 
 		g_pRenderText->SetFont(g_hFont);
 		g_pRenderText->SetTextColor(235, 235, 235, 255);
-		g_pRenderText->RenderText((int)(tableX + 6.0f), (int)(tableY + 24.0f + line), monsterName, 108, 0, RT3_SORT_LEFT);
+		g_pRenderText->RenderText((int)(tableX + 28.0f), (int)(tableY + INVASION_WINDOW_TOP + 6.0f + line), monsterName, 110, 0, RT3_SORT_LEFT);
 
 		sprintf(text, "%d/%d", it->second.Monster_Kill, it->second.MonsterCount);
 		g_pRenderText->SetTextColor(80, 255, 160, 255);
-		g_pRenderText->RenderText((int)(tableX + tableW - 46.0f), (int)(tableY + 24.0f + line), text, 40, 0, RT3_SORT_RIGHT);
+		g_pRenderText->RenderText((int)(tableX + tableW - 68.0f), (int)(tableY + INVASION_WINDOW_TOP + 6.0f + line), text, 40, 0, RT3_SORT_RIGHT);
 
 		line += 12;
 	}
@@ -347,19 +496,19 @@ bool CInvasionInfo::Mouse(MOUSEHOOKSTRUCTEX* Mouse, WPARAM wParam)
 	float frameY;
 	float frameW;
 	float frameH;
-	this->GetFrame(frameX, frameY, frameW, frameH);
+	this->GetFrame(lpInfo->Name, frameX, frameY, frameW, frameH);
 
-	float tableW = INVASION_FRAME_WIDTH;
-	float tableX = frameX + ((frameW - tableW) / 2.0f);
-	float tableY = frameY + frameH + INVASION_TABLE_GAP;
-	float tableH = 30.0f + (float)(lpInfo->MonsterInfo.size() * 12);
-	float arrowY = frameY + ((frameH - INVASION_ARROW_HEIGHT) / 2.0f);
+	float tableX;
+	float tableY;
+	float tableW;
+	float tableH;
+	InvasionTableRect(frameX, frameY, frameW, frameH, (int)lpInfo->MonsterInfo.size(), tableX, tableY, tableW, tableH);
 	int activeCount = this->GetActiveCount();
 
 	bool overFrame = this->IsMouseIn(frameX, frameY, frameW, frameH);
 	bool overTable = (this->m_OpenTable != false && this->IsMouseIn(tableX, tableY, tableW, tableH));
-	bool overPrevious = this->IsMouseIn(frameX + INVASION_ARROW_LEFT_X, arrowY, INVASION_ARROW_WIDTH, INVASION_ARROW_HEIGHT);
-	bool overNext = this->IsMouseIn(frameX + frameW - INVASION_ARROW_RIGHT_MARGIN, arrowY, INVASION_ARROW_WIDTH, INVASION_ARROW_HEIGHT);
+	bool overPrevious = false;
+	bool overNext = false;
 
 	if (wParam == WM_MOUSEMOVE && this->m_Dragging != false)
 	{
@@ -407,9 +556,9 @@ bool CInvasionInfo::Mouse(MOUSEHOOKSTRUCTEX* Mouse, WPARAM wParam)
 			this->m_FrameX = maxX;
 		}
 
-		if (this->m_FrameY < 0.0f)
+		if (this->m_FrameY < INVASION_FRAME_TOP)
 		{
-			this->m_FrameY = 0.0f;
+			this->m_FrameY = INVASION_FRAME_TOP;
 		}
 		else if (this->m_FrameY > maxY)
 		{
@@ -481,17 +630,15 @@ bool CInvasionInfo::Mouse(MOUSEHOOKSTRUCTEX* Mouse, WPARAM wParam)
 	{
 		this->m_OpenTable = !this->m_OpenTable;
 
-		if (this->m_OpenTable != false && this->m_CustomPosition != false)
-		{
-			float logicalWidth = ((g_fScreenRate_x > 0.0f) ? ((float)WindowWidth / g_fScreenRate_x) : 640.0f);
-			float logicalHeight = ((g_fScreenRate_y > 0.0f) ? ((float)WindowHeight / g_fScreenRate_y) : 480.0f);
-			float sideOffset = (tableW - frameW) / 2.0f;
-			float maxX = logicalWidth - frameW - sideOffset;
-			float maxY = logicalHeight - frameH - INVASION_TABLE_GAP - tableH;
-
-			this->m_FrameX = InvasionClampFloat(this->m_FrameX, sideOffset, maxX);
-			this->m_FrameY = InvasionClampFloat(this->m_FrameY, 0.0f, ((maxY > 0.0f) ? maxY : 0.0f));
-		}
+		float centerX = frameX + (frameW / 2.0f);
+		this->GetFrame(lpInfo->Name, frameX, frameY, frameW, frameH);
+		float logicalWidth = ((g_fScreenRate_x > 0.0f) ? ((float)WindowWidth / g_fScreenRate_x) : 640.0f);
+		float logicalHeight = ((g_fScreenRate_y > 0.0f) ? ((float)WindowHeight / g_fScreenRate_y) : 480.0f);
+		float visibleHeight = frameH + (this->m_OpenTable ? (INVASION_TABLE_GAP + tableH) : 0.0f);
+		float maxX = logicalWidth - frameW;
+		float maxY = logicalHeight - visibleHeight;
+		this->m_FrameX = InvasionClampFloat(centerX - (frameW / 2.0f), 0.0f, ((maxX > 0.0f) ? maxX : 0.0f));
+		this->m_FrameY = InvasionClampFloat(frameY, INVASION_FRAME_TOP, ((maxY > INVASION_FRAME_TOP) ? maxY : INVASION_FRAME_TOP));
 
 		return true;
 	}
@@ -522,7 +669,7 @@ bool CInvasionInfo::CheckMouse()
 	float frameY;
 	float frameW;
 	float frameH;
-	this->GetFrame(frameX, frameY, frameW, frameH);
+	this->GetFrame(lpInfo->Name, frameX, frameY, frameW, frameH);
 
 	if (this->IsMouseIn(frameX, frameY, frameW, frameH) != false)
 	{
@@ -531,10 +678,11 @@ bool CInvasionInfo::CheckMouse()
 
 	if (this->m_OpenTable != false)
 	{
-		float tableW = INVASION_FRAME_WIDTH;
-		float tableX = frameX + ((frameW - tableW) / 2.0f);
-		float tableY = frameY + frameH + INVASION_TABLE_GAP;
-		float tableH = 30.0f + (float)(lpInfo->MonsterInfo.size() * 12);
+		float tableX;
+		float tableY;
+		float tableW;
+		float tableH;
+		InvasionTableRect(frameX, frameY, frameW, frameH, (int)lpInfo->MonsterInfo.size(), tableX, tableY, tableW, tableH);
 
 		if (this->IsMouseIn(tableX, tableY, tableW, tableH) != false)
 		{
@@ -693,14 +841,27 @@ bool CInvasionInfo::IsMouseIn(float x, float y, float width, float height)
 	return (this->m_MouseX >= x && this->m_MouseX <= (x + width) && this->m_MouseY >= y && this->m_MouseY <= (y + height));
 }
 
-void CInvasionInfo::GetFrame(float& x, float& y, float& width, float& height)
+void CInvasionInfo::GetFrame(const char* title, float& x, float& y, float& width, float& height, SIZE* titleSize)
 {
-	width = INVASION_FRAME_WIDTH;
-	height = INVASION_FRAME_HEIGHT;
+	float logicalWidth = ((g_fScreenRate_x > 0.0f) ? ((float)WindowWidth / g_fScreenRate_x) : 640.0f);
+	HDC fontDC = g_pRenderText->GetFontDC();
+	HGDIOBJ previousFont = SelectObject(fontDC, g_hFontBold);
+	SIZE textSize = {};
+	g_pMultiLanguage->_GetTextExtentPoint32(fontDC, title, lstrlen(title), &textSize);
+	SelectObject(fontDC, previousFont);
+
+	float titleWidth = (g_fScreenRate_x > 0.0f) ? ((float)textSize.cx / g_fScreenRate_x) : 0.0f;
+	const float fittedWidth = ceilf(titleWidth) + (INVASION_FRAME_CAP_WIDTH * 2.0f) + (INVASION_FRAME_TEXT_PAD * 2.0f);
+	width = InvasionClampFloat(fittedWidth, INVASION_FRAME_CAP_WIDTH * 2.0f + 36.0f, logicalWidth - INVASION_COLLAPSED_SCREEN_MARGIN);
+	height = INVASION_COLLAPSED_FRAME_HEIGHT;
+
+	if (titleSize != 0)
+	{
+		*titleSize = textSize;
+	}
 
 	if (this->m_CustomPosition != false)
 	{
-		float logicalWidth = ((g_fScreenRate_x > 0.0f) ? ((float)WindowWidth / g_fScreenRate_x) : 640.0f);
 		float logicalHeight = ((g_fScreenRate_y > 0.0f) ? ((float)WindowHeight / g_fScreenRate_y) : 480.0f);
 		float maxX = logicalWidth - width;
 		float maxY = logicalHeight - height;
@@ -716,14 +877,15 @@ void CInvasionInfo::GetFrame(float& x, float& y, float& width, float& height)
 		}
 
 		this->m_FrameX = InvasionClampFloat(this->m_FrameX, 0.0f, maxX);
-		this->m_FrameY = InvasionClampFloat(this->m_FrameY, 0.0f, maxY);
+		this->m_FrameY = InvasionClampFloat(this->m_FrameY, INVASION_FRAME_TOP, maxY);
 		x = this->m_FrameX;
 		y = this->m_FrameY;
 	}
 	else
 	{
-		float logicalWidth = ((g_fScreenRate_x > 0.0f) ? ((float)WindowWidth / g_fScreenRate_x) : 640.0f);
 		x = (logicalWidth / 2.0f) - (width / 2.0f);
-		y = 20.0f;
+		y = INVASION_FRAME_TOP;
 	}
+
+	x = floorf(x);
 }

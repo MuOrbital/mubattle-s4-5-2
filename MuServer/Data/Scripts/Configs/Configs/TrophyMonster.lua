@@ -65,7 +65,7 @@ function TrophyMonster.MonsterReload()
                             npc:setDir(dir)
                             SetMonster(index, npcId)
                             npc:setType(3)
-                            local displayName = string.format("%s - Derrotado por [%s] no dia [%s]", playerName, playerName, killTime)
+                            local displayName = string.format("%s - 被 [%s] 于 [%s] 击败", playerName, playerName, killTime)
                             npc:setName(displayName)
                         end
                     end
@@ -122,7 +122,7 @@ function TrophyMonster.MonsterDie(Player, Monster)
                                     npc:setDir(dir)
                                     SetMonster(index, npcId)
                                     npc:setType(3)
-                                    local displayName = string.format("%s - Derrotado por [%s] no dia [%s]", latestPlayerName, latestPlayerName, killTime)
+                                    local displayName = string.format("%s - 被 [%s] 于 [%s] 击败", latestPlayerName, latestPlayerName, killTime)
                                     npc:setName(displayName)
                                 end
                             end
@@ -159,11 +159,11 @@ function TrophyMonster.NpcTalk(Npc, Player)
                     local playerName = db:getStr("Name")
                     local killTime = db:getStr("Time")
                     if playerName and killTime then
-                        local message = string.format("Derrotado por [%s] no dia [%s]", playerName, killTime)
+                        local message = string.format("被 [%s] 于 [%s] 击败", playerName, killTime)
                         ChatTargetSend(Npc, message, playerIndex)
                     end
                 else
-                    ChatTargetSend(Npc, "Nenhum registro de derrota encontrado.", playerIndex)
+                    ChatTargetSend(Npc, "没有击败记录。", playerIndex)
                 end
                 db:clear()
             end

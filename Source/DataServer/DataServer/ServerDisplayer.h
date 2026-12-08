@@ -4,18 +4,12 @@
 
 #pragma once
 
-#define MAX_LOG_TEXT_LINE								28
-#define MAX_LOG_TEXT_SIZE								80
-#define	CLRREF_BLACK									RGB(0, 0, 0)
-#define	CLRREF_RED										RGB(255, 0, 0)
-#define	CLRREF_GREEN									RGB(0, 190, 0)
-#define	CLRREF_BLUE										RGB(0,  102, 204)
-#define	CLRREF_WHITE									RGB(255, 255, 255)
-#define LOG_INACTIVE_BRUSH								0
-#define LOG_ACTIVE_BRUSH								1
-#define LOG_NAME_BRUSH									2
-#define LOG_CONTAINER_BRUSH								3
-#define LOG_MAIN_BRUSH									3
+#include "../../Util/ServerDisplayText.h"
+
+#include "CriticalSection.h"
+
+#define MAX_LOG_TEXT_LINE 28
+#define MAX_LOG_TEXT_SIZE 1024
 
 enum eLogColor
 {
@@ -38,19 +32,29 @@ public:
 	virtual ~CServerDisplayer();
 	void Init(HWND hWnd);
 	void Run();
-	void SetWindowName();
-	void PaintAllInfo();
-	void LogTextPaint();
+	void Paint(HDC dc, const RECT& client);
 	void LogAddText(eLogColor color, char* text, int size);
-	void CServerDisplayer::PaintName();
+	void SetDatabaseConnected(bool connected);
+	void MarkDatabaseConnectionUnverified();
 private:
+	void PaintClient(HDC dc, const RECT& client);
+	void PaintLog(HDC dc, const RECT& rect, int lineHeight);
+	void PaintStatus(HDC dc, const RECT& rect);
+
 	HWND m_hwnd;
-	HFONT m_font;
-	HBRUSH m_brush[4];
+	ServerDisplayFonts m_fonts;
 	HBITMAP m_hBitmap;
+	BITMAP m_bitmapInfo;
+	CCriticalSection m_logLock;
 	LOG_DISPLAY_INFO m_log[MAX_LOG_TEXT_LINE];
 	int m_count;
-	char m_DisplayerText[2][64];
+	enum DatabaseState
+	{
+		DatabaseDisconnected,
+		DatabaseConnected,
+		DatabaseUnverified,
+	};
+	DatabaseState m_databaseState;
 };
 
 extern CServerDisplayer gServerDisplayer;

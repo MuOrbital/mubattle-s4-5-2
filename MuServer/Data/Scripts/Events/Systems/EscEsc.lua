@@ -24,13 +24,13 @@ function EscEsc.Start(aIndex)
     local p = User.new(aIndex)
    
     if p:getAuthority() < ESCESC_CONFIG.GMLevel then
-        SendMessage("Sem permissão para usar este comando.", aIndex, 1)
+        SendMessage("你没有权限使用此命令。", aIndex, 1)
         return
     end
    
     if EscEsc.Active then
         EE_Global(6)
-        SendMessage("Evento Esconde-Esconde cancelado.", aIndex, 1)
+        SendMessage("捉迷藏活动已取消。", aIndex, 1)
         EscEsc.End()
         return
     end

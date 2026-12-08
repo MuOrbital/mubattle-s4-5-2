@@ -10,12 +10,12 @@ local CR_PACKET = 0x56
 local CR_PACKET_NAME = "CUSTOM_RANKING_PACKET"
 
 local CUSTOM_CLASS_NAMES = {
-    [0] = "DW", [1] = "SM", [2] = "GrM",
-    [16] = "DK", [17] = "BK", [18] = "BM",
-    [32] = "ELF", [33] = "ME", [34] = "HE",
-    [48] = "MG", [50] = "DM",
-    [64] = "DL", [66] = "LE",
-    [80] = "SUM", [81] = "BS", [82] = "DM/SUM",
+    [0] = "魔法师", [1] = "魔导师", [2] = "神导师",
+    [16] = "剑士", [17] = "骑士", [18] = "神骑士",
+    [32] = "弓箭手", [33] = "圣射手", [34] = "神射手",
+    [48] = "魔剑士", [50] = "剑圣",
+    [64] = "圣导师", [66] = "祭司",
+    [80] = "召唤术师", [81] = "召唤导师", [82] = "召唤宗师",
 }
 function CustomRanking.RequestMeta()
     local pkt = string.format("%s_REQ_META_%s", CR_PACKET_NAME, UserGetName())
@@ -184,20 +184,20 @@ function CustomRanking.RenderText(x, y)
 
     SetTextColor(255, 189, 25, 255)
     RenderText3(x + COL.hash[1],   y + 48, "#",          COL.hash[2],   COL.hash[3])
-    RenderText3(x + COL.name[1],   y + 48, "Personagem", COL.name[2],   COL.name[3])
-    RenderText3(x + COL.level[1] + 2,  y + 48, "Level",      COL.level[2],  COL.level[3])
-    RenderText3(x + COL.class_[1] - 10, y + 48, "Classe",     COL.class_[2], COL.class_[3])
-    RenderText3(x + COL.online[1] + 10, y + 48, "Online",     COL.online[2], COL.online[3])
-    RenderText3(x + COL.score[1] + 5,  y + 48, "Score",      COL.score[2],  COL.score[3])
+    RenderText3(x + COL.name[1],   y + 48, "角色", COL.name[2],   COL.name[3])
+    RenderText3(x + COL.level[1] + 2,  y + 48, "等级",      COL.level[2],  COL.level[3])
+    RenderText3(x + COL.class_[1] - 10, y + 48, "职业",     COL.class_[2], COL.class_[3])
+    RenderText3(x + COL.online[1] + 10, y + 48, "在线",     COL.online[2], COL.online[3])
+    RenderText3(x + COL.score[1] + 5,  y + 48, "积分",      COL.score[2],  COL.score[3])
 
     if CR_Loading then
         SetTextColor(255, 220, 80, 255)
-        RenderText3(x, y + 100, "Carregando...", 230, 3)
+        RenderText3(x, y + 100, "正在加载…", 230, 3)
         return
     end
     if #CR_Rows == 0 then
         SetTextColor(180, 180, 180, 255)
-        RenderText3(x, y + 100, "Sem resultados", 230, 3)
+        RenderText3(x, y + 100, "暂无记录", 230, 3)
         return
     end
 
@@ -209,7 +209,7 @@ function CustomRanking.RenderText(x, y)
         DrawRowDividers(x, rowY, 15, 255, 255, 255, 0.18)
 
         local className  = CUSTOM_CLASS_NAMES[row.class] or string.format("C%d", row.class)
-        local onlineText = row.online == 1 and "Online" or "Offline"
+        local onlineText = row.online == 1 and "在线" or "离线"
         local onlineColor = row.online == 1 and {0, 255, 0} or {255, 100, 100}
 
         if i == 1 then SetTextColor(255, 215, 0, 255)

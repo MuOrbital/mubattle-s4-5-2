@@ -13,8 +13,8 @@
 #include "Util.h"
 
 HINSTANCE hInst;
-TCHAR szTitle[MAX_LOADSTRING];
-TCHAR szWindowClass[MAX_LOADSTRING];
+WCHAR szTitle[MAX_LOADSTRING];
+WCHAR szWindowClass[MAX_LOADSTRING];
 HWND hWnd;
 char CustomerName[32];
 char CustomerHardwareId[36];
@@ -27,8 +27,8 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 	CMiniDump::Start();
 
-	LoadString(hInstance,IDS_APP_TITLE,szTitle,MAX_LOADSTRING);
-	LoadString(hInstance,IDC_JOINSERVER,szWindowClass,MAX_LOADSTRING);
+	LoadStringW(hInstance,IDS_APP_TITLE,szTitle,MAX_LOADSTRING);
+	LoadStringW(hInstance,IDC_JOINSERVER,szWindowClass,MAX_LOADSTRING);
 
 	MyRegisterClass(hInstance);
 
@@ -40,12 +40,6 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 	GetPrivateProfileString("JoinServerInfo","CustomerName","",CustomerName,sizeof(CustomerName),".\\Data\\JoinServer.ini");
 
 	GetPrivateProfileString("JoinServerInfo","CustomerHardwareId","",CustomerHardwareId,sizeof(CustomerHardwareId),".\\Data\\JoinServer.ini");
-
-	char buff[256];
-
-	wsprintf(buff,"[%s] MuOnline JoinServer (QueueSize : %d) (AccountCount : %d/%d)",JOINSERVER_VERSION,0,0,0);
-
-	SetWindowText(hWnd,buff);
 
 	gServerDisplayer.Init(hWnd);
 
@@ -79,7 +73,7 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 		if(gQueryManager.Connect(JoinServerODBC,JoinServerUSER,JoinServerPASS) == 0)
 		{
-			LogAdd(LOG_RED,"Could not connect to database");
+			LogAdd(LOG_RED,u8"\u65e0\u6cd5\u8fde\u63a5\u6570\u636e\u5e93");
 		}
 		else
 		{
@@ -106,23 +100,23 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 	}
 	else
 	{
-		LogAdd(LOG_RED,"WSAStartup() failed with error: %d",WSAGetLastError());
+		LogAdd(LOG_RED,u8"WSAStartup() \u521d\u59cb\u5316\u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 	}
 
-	gServerDisplayer.PaintAllInfo();
+	gServerDisplayer.Run();
 
 	SetTimer(hWnd,TIMER_2000,2000,0);
 
-	HACCEL hAccelTable = LoadAccelerators(hInstance,(LPCTSTR)IDC_JOINSERVER);
+	HACCEL hAccelTable = LoadAcceleratorsW(hInstance,MAKEINTRESOURCEW(IDC_JOINSERVER));
 
 	MSG msg;
 
-	while(GetMessage(&msg,0,0,0) != 0)
+	while(GetMessageW(&msg,0,0,0) != 0)
 	{
 		if(TranslateAccelerator(msg.hwnd,hAccelTable,&msg) == 0)
 		{
 			TranslateMessage(&msg);
-			DispatchMessageA(&msg);
+			DispatchMessageW(&msg);
 		}
 	}
 
@@ -135,9 +129,9 @@ int APIENTRY WinMain(HINSTANCE hInstance,HINSTANCE hPrevInstance,LPSTR lpCmdLine
 
 ATOM MyRegisterClass(HINSTANCE hInstance) // OK
 {
-	WNDCLASSEX wcex;
+	WNDCLASSEXW wcex;
 
-	wcex.cbSize = sizeof(WNDCLASSEX);
+	wcex.cbSize = sizeof(WNDCLASSEXW);
 
 	wcex.style = CS_HREDRAW | CS_VREDRAW;
 	wcex.lpfnWndProc = (WNDPROC)WndProc;
@@ -146,19 +140,22 @@ ATOM MyRegisterClass(HINSTANCE hInstance) // OK
 	wcex.hInstance = hInstance;
 	wcex.hIcon = LoadIcon(hInstance,(LPCTSTR)IDI_JOINSERVER);
 	wcex.hCursor = LoadCursor(0,IDC_ARROW);
-	wcex.hbrBackground = (HBRUSH)(COLOR_WINDOW+1);
-	wcex.lpszMenuName = (LPCSTR)IDC_JOINSERVER;
+	wcex.hbrBackground = nullptr;
+	wcex.lpszMenuName = MAKEINTRESOURCEW(IDC_JOINSERVER);
 	wcex.lpszClassName = szWindowClass;
 	wcex.hIconSm = LoadIcon(wcex.hInstance,(LPCTSTR)IDI_SMALL);
 
-	return RegisterClassEx(&wcex);
+	return RegisterClassExW(&wcex);
 }
 
 BOOL InitInstance(HINSTANCE hInstance,int nCmdShow) // OK
 {
 	hInst = hInstance;
 
-	hWnd = CreateWindow(szWindowClass,szTitle,WS_OVERLAPPEDWINDOW | WS_THICKFRAME,CW_USEDEFAULT,0,600,600,0,0,hInstance,0);
+	WCHAR title[MAX_LOADSTRING + 32];
+	swprintf_s(title, L"\u5947\u8ff9 MU \u7b2c\u56db\u5b63 \u00b7 %ls", szTitle);
+
+	hWnd = CreateWindowW(szWindowClass,title,WS_OVERLAPPEDWINDOW | WS_THICKFRAME,CW_USEDEFAULT,0,600,600,0,0,hInstance,0);
 
 	if(hWnd == 0)
 	{
@@ -178,18 +175,31 @@ LRESULT CALLBACK WndProc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) // 
 			switch(LOWORD(wParam))
 			{
 				case IDM_ABOUT:
-					DialogBox(hInst,(LPCTSTR)IDD_ABOUTBOX,hWnd,(DLGPROC)About);
+					DialogBoxW(hInst,MAKEINTRESOURCEW(IDD_ABOUTBOX),hWnd,(DLGPROC)About);
 					break;
 				case IDM_EXIT:
-					if(MessageBox(0,"Are you sure to terminate JoinServer?","Ask terminate server",MB_YESNO | MB_ICONQUESTION) == IDYES)
+					if(MessageBoxW(0, L"\u786e\u5b9a\u8981\u5173\u95ed\u767b\u5f55\u670d\u52a1\u5417\uff1f", L"\u786e\u8ba4\u5173\u95ed\u670d\u52a1", MB_YESNO | MB_ICONQUESTION) == IDYES)
 					{
 						DestroyWindow(hWnd);
 					}
 					break;
 				default:
-					return DefWindowProc(hWnd,message,wParam,lParam);
+					return DefWindowProcW(hWnd,message,wParam,lParam);
 			}
 			break;
+		case WM_PAINT:
+		{
+			PAINTSTRUCT paint;
+			HDC dc = BeginPaint(hWnd, &paint);
+			RECT client;
+			GetClientRect(hWnd, &client);
+			gServerDisplayer.Paint(dc, client);
+			EndPaint(hWnd, &paint);
+			return 0;
+		}
+		case WM_SIZE:
+			InvalidateRect(hWnd, nullptr, FALSE);
+			return 0;
 		case WM_TIMER:
 			switch(wParam)
 			{
@@ -208,7 +218,7 @@ LRESULT CALLBACK WndProc(HWND hWnd,UINT message,WPARAM wParam,LPARAM lParam) // 
 			PostQuitMessage(0);
 			break;
 		default:
-			return DefWindowProc(hWnd,message,wParam,lParam);
+			return DefWindowProcW(hWnd,message,wParam,lParam);
 	}
 
 	return 0;

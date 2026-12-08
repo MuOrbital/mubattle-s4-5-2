@@ -37,7 +37,7 @@ function Vip_Map_System.CharacterMove(aIndex, map, x, y)
 
     if VIPS_MAPS[map] then
         if vip < VIPS_MAPS[map].Vip then
-            SendMessage(string.format("[System] Você não pode permanecer neste mapa sem VIP ", VIPS_MAPS[map].Vip), player:getIndex(), 1)
+            SendMessage(string.format("[系统] 没有会员不能停留在这张地图", VIPS_MAPS[map].Vip), player:getIndex(), 1)
             MoveGate(player:getIndex(), GATE_TARGET)
             return 1
         end
@@ -54,7 +54,7 @@ function Vip_Map_System.Kick()
             
             if VIPS_MAPS[mapNumber] and vip < VIPS_MAPS[mapNumber].Vip then
                 MoveGate(player:getIndex(), GATE_TARGET)
-                SendMessage(string.format("[System] Você não pode permanecer neste mapa sem VIP ", VIPS_MAPS[mapNumber].Vip), player:getIndex(), 1)
+                SendMessage(string.format("[系统] 没有会员不能停留在这张地图", VIPS_MAPS[mapNumber].Vip), player:getIndex(), 1)
             end
         end
     end

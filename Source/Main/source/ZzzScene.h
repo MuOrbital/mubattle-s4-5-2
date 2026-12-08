@@ -21,6 +21,7 @@ extern void LogInScene(HDC hDC);
 extern void LoadingScene(HDC hDC);
 extern void Scene(HDC Hdc);
 extern bool CheckName();
+bool IsReservedCharacterName(const wchar_t* name);
 void    StartGame();
 void SetTargetFps(double targetFps);
 void SetFPSLimit();

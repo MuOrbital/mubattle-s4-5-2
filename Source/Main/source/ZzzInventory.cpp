@@ -2439,7 +2439,8 @@ void RenderItemInfo(int sx, int sy, ITEM* ip, bool Sell, int Inventype, bool bIt
 				char Text2[100];
 
 				ConvertTaxGold(ItemValue(ip, 0), Text2);
-				sprintf(TextList[TextNum], GlobalText[1620], Text2, Text);
+				// Some translations of this message include a third string placeholder.
+				snprintf(TextList[TextNum], sizeof(TextList[TextNum]), GlobalText[1620], Text2, Text, "");
 			}
 			else
 			{

@@ -569,7 +569,7 @@ function MarketPlace.PostItem(aIndex, serial, price, coinIndex)
     local vip       = player:getVip()
 
     if vip < MarketPlace_VIP.MinAccountLevel then
-        SendMessage(string.format("Somente VIPs podem postar Itens no Marketplace! "), aIndex, 1)
+        SendMessage(string.format("只有 VIP 玩家才能在交易市场上架物品！"), aIndex, 1)
         return false
     end
 
@@ -659,7 +659,7 @@ function MarketPlace.PostItem(aIndex, serial, price, coinIndex)
 
     local display = MarketPlace.GetDisplayName(coinIndex)
     SendMessage(string.format(MarketPlace_Messages["Por"][1], price, display), aIndex, 1)
-    SendMessageGlobal(string.format("[MarketPlace] [%s] publicou [%s] por [%d %s] para venda!", name, item.name, price, display), 1)
+    SendMessageGlobal(string.format("[交易市场] [%s] 上架了 [%s]，价格 [%d %s]！", name, item.name, price, display), 1)
     LogAddC(3, string.format("[MarketPlace] [%s] publicou [%s] por [%d %s] para venda!", name, item.name, price, display))
     return true
 end
@@ -729,7 +729,7 @@ end
 
 function MarketPlace.CancelListing(aIndex, listingID)
     if not MarketPlace_Enabled then
-        SendMessage(aIndex, 1, MarketPlace_Messages["Por"][2])
+        SendMessage(MarketPlace_Messages["Por"][2], aIndex, 1)
         return false
     end
 
@@ -738,25 +738,25 @@ function MarketPlace.CancelListing(aIndex, listingID)
 
     local listing = MarketPlace.DBGetListingById(listingID)
     if not listing then
-        SendMessage(aIndex, 1, MarketPlace_Messages["Por"][10])
+        SendMessage(MarketPlace_Messages["Por"][10], aIndex, 1)
         return false
     end
 
     if listing.SellerName ~= name then
-        SendMessage(aIndex, 1, MarketPlace_Messages["Por"][9])
+        SendMessage(MarketPlace_Messages["Por"][9], aIndex, 1)
         return false
     end
 
     local itemCode = GET_ITEM(listing.ItemSection, listing.ItemIndex2)
     if InventoryCheckSpaceByItem(aIndex, itemCode) == 0 then
-        SendMessage(aIndex, 1, MarketPlace_Messages["Por"][11])
+        SendMessage(MarketPlace_Messages["Por"][11], aIndex, 1)
         return false
     end
 
     MarketPlace.DBUpdateListingCancelled(listingID)
     MarketPlace.CreateItemInInventory(aIndex, listing)
 
-    SendMessage(aIndex, 4, string.format(MarketPlace_Messages["Por"][15], listing.ItemName))
+    SendMessagePlayer(aIndex, 4, string.format(MarketPlace_Messages["Por"][15], listing.ItemName))
     LogAddC(3, string.format("[MarketPlace] %s cancelou a publicação de %s", name, listing.ItemName))
 
     MarketPlace.SendListings(aIndex, listing.ItemSection)
@@ -783,7 +783,7 @@ function MarketPlace.RequestPrice(aIndex, slot)
     end
 
     if targetSlot == -1 or inv:isItem(targetSlot) == 0 then
-        SendMessage(aIndex, 1, MarketPlace_Messages["Por"][3])
+        SendMessage(MarketPlace_Messages["Por"][3], aIndex, 1)
         return
     end
 

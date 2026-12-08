@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "Local.h"
 #include "NewUICharacterInfoWindow.h"
 #include "NewUISystem.h"
 #include "CharacterManager.h"
@@ -318,15 +319,14 @@ void SEASON3B::CNewUICharacterInfoWindow::RenderTexts()
 
 void SEASON3B::CNewUICharacterInfoWindow::RenderSubjectTexts()
 {
-	char strID[256];
-	sprintf(strID, "%s", CharacterAttribute->Name);
+	const std::string name = CharacterNameToUtf8(CharacterAttribute->Name);
 	unicode::t_char strClassName[256];
 	unicode::_sprintf(strClassName, "(%s)", gCharacterManager.GetCharacterClassText(CharacterAttribute->Class));
 	
 	g_pRenderText->SetFont(g_hFont);
 	g_pRenderText->SetBgColor(20, 20, 20, 20);
 	SetPlayerColor(Hero->PK);
-	g_pRenderText->RenderText(m_Pos.x, m_Pos.y+12, strID, 190, 0, RT3_SORT_CENTER);
+	g_pRenderText->RenderText(m_Pos.x, m_Pos.y+12, name.c_str(), 190, 0, RT3_SORT_CENTER);
 
 	unicode::t_char strServerName[MAX_TEXT_LENGTH];
 

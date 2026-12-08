@@ -75,6 +75,10 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </Page>
+    <Page Include="LauncherNotice.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
     <Compile Include="App.xaml.cs">
       <DependentUpon>App.xaml</DependentUpon>
       <SubType>Code</SubType>
@@ -84,6 +88,10 @@
     </Compile>
     <Compile Include="MainWindow.xaml.cs">
       <DependentUpon>MainWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="LauncherNotice.xaml.cs">
+      <DependentUpon>LauncherNotice.xaml</DependentUpon>
       <SubType>Code</SubType>
     </Compile>
   </ItemGroup>
@@ -117,6 +125,7 @@
   </ItemGroup>
   <ItemGroup>
     <Resource Include="btn_config.png" />
+    <Resource Include="Images\dragon.jpg" />
   </ItemGroup>
   <ItemGroup>
     <Resource Include="btn_minimize.png" />

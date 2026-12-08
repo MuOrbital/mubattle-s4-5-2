@@ -3,6 +3,8 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include <mutex>
+#include "../../Util/ServerDisplayText.h"
 #include "resource.h"
 #include "ServerDisplayer.h"
 #include "Log.h"
@@ -10,43 +12,69 @@
 #include "ServerList.h"
 #include "SocketManager.h"
 
-CServerDisplayer gServerDisplayer;
-//////////////////////////////////////////////////////////////////////
-// Construction/Destruction
-//////////////////////////////////////////////////////////////////////
-
-CServerDisplayer::CServerDisplayer() // OK
+namespace
 {
-	for (int n = 0; n < MAX_LOG_TEXT_LINE; n++)
+	const COLORREF LogBackground = RGB(0x15, 0x17, 0x1A);
+	const COLORREF LogText = RGB(0xE6, 0xE8, 0xEC);
+	const COLORREF LogTime = RGB(0xAC, 0xB2, 0xB8);
+	const COLORREF LogGreen = RGB(0x89, 0xD4, 0xA5);
+	const COLORREF LogWarning = RGB(0xED, 0xC2, 0x86);
+	const COLORREF LogBlue = RGB(0xAB, 0xC4, 0xDE);
+	const COLORREF FooterBackground = RGB(0xF2, 0xF3, 0xF5);
+	const COLORREF FooterText = RGB(0x23, 0x28, 0x30);
+
+	const int FooterHeight = 32;
+	const int MinLogHeight = 90;
+	const int TextInset = 12;
+	const int TimestampLength = 8;
+	const int EventOffset = TimestampLength + 1;
+
+	COLORREF GetLogColor(eLogColor color)
 	{
-		memset(&this->m_log[n], 0, sizeof(this->m_log[n]));
+		switch (color)
+		{
+		case LOG_RED:
+			return LogWarning;
+		case LOG_GREEN:
+			return LogGreen;
+		case LOG_BLUE:
+			return LogBlue;
+		default:
+			return LogText;
+		}
 	}
 
-	this->m_font = CreateFont(50, 0, 0, 0, FW_THIN, 0, 0, 0, ANSI_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, DEFAULT_QUALITY, DEFAULT_PITCH | FF_DONTCARE, "Times");
-
-	this->m_brush[LOG_INACTIVE_BRUSH] = CreateSolidBrush(RGB(90, 90, 90));
-	this->m_brush[LOG_ACTIVE_BRUSH] = CreateSolidBrush(RGB(0, 200, 120));
-	this->m_brush[LOG_NAME_BRUSH] = CreateSolidBrush(RGB(30, 30, 36));
-	this->m_brush[LOG_MAIN_BRUSH] = CreateSolidBrush(RGB(18, 18, 22));
-
-	strcpy_s(this->m_DisplayerText[0], "STANDBY MODE");
-	strcpy_s(this->m_DisplayerText[1], "ACTIVE MODE");
-
-	m_hBitmap = LoadBitmap(GetModuleHandle(NULL), MAKEINTRESOURCE(IDB_BITMAP1));
+	void FillSolid(HDC dc, const RECT& rect, COLORREF color)
+	{
+		SetDCBrushColor(dc, color);
+		FillRect(dc, &rect, (HBRUSH)GetStockObject(DC_BRUSH));
+	}
 }
 
-CServerDisplayer::~CServerDisplayer() // OK
-{
-	DeleteObject(this->m_font);
-	DeleteObject(this->m_brush[LOG_INACTIVE_BRUSH]);
-	DeleteObject(this->m_brush[LOG_ACTIVE_BRUSH]);
-	DeleteObject(this->m_brush[LOG_NAME_BRUSH]);
-	DeleteObject(this->m_brush[LOG_MAIN_BRUSH]);
+CServerDisplayer gServerDisplayer;
 
-	if (m_hBitmap != nullptr)
+CServerDisplayer::CServerDisplayer()
+	: m_hwnd(nullptr),
+	  m_bitmap(LoadBitmapW(GetModuleHandleW(nullptr), MAKEINTRESOURCEW(IDB_BITMAP1))),
+	  m_bitmapInfo(),
+	  m_startupFinished(false),
+	  m_tcpStarted(false),
+	  m_udpStarted(false),
+	  m_tcpPort(0),
+	  m_log(),
+	  m_count(0)
+{
+	if (m_bitmap != nullptr)
 	{
-		DeleteObject(m_hBitmap);
-		m_hBitmap = nullptr;
+		GetObjectW(m_bitmap, sizeof(m_bitmapInfo), &m_bitmapInfo);
+	}
+}
+
+CServerDisplayer::~CServerDisplayer()
+{
+	if (m_bitmap != nullptr)
+	{
+		DeleteObject(m_bitmap);
 	}
 }
 
@@ -61,140 +89,258 @@ void CServerDisplayer::Init(HWND hWnd) // OK
 		gLog.AddLog(1, "LOG");
 }
 
-void CServerDisplayer::Run() // OK
+void CServerDisplayer::Run()
 {
-	this->LogTextPaint();
-
-	this->PaintName();
-
-	this->SetWindowName();
-
-	this->PaintAllInfo();
-}
-
-void CServerDisplayer::SetWindowName() // OK
-{
-	char buff[256];
-	wsprintf(buff, "[%s] %s ConnectServer (QueueSize : %d)", CONNECTSERVER_VERSION, CONNECTSERVER_CLIENT, gSocketManager.GetQueueSize());
-	SetWindowText(this->m_hwnd, buff);
-}
-
-void CServerDisplayer::PaintAllInfo() // OK
-{
-	RECT rect;
-
-	GetClientRect(this->m_hwnd, &rect);
-
-	int PosY = 150;
-	rect.top = PosY;
-	rect.bottom = PosY + 50;
-
-	HDC hdc = GetDC(this->m_hwnd);
-
-	int OldBkMode = SetBkMode(hdc, TRANSPARENT);
-
-	HFONT OldFont = (HFONT)SelectObject(hdc, this->m_font);
-
-	if (gServerList.CheckJoinServerState() == 0)
+	RECT update;
+	if (GetClientRect(m_hwnd, &update))
 	{
-		SetTextColor(hdc, RGB(200, 200, 200));
-		FillRect(hdc, &rect, this->m_brush[0]);
-		TextOut(hdc, 120, PosY, this->m_DisplayerText[0], strlen(this->m_DisplayerText[0]));
-	}
-	else
-	{
-		SetTextColor(hdc, RGB(250, 250, 250));
-		FillRect(hdc, &rect, this->m_brush[1]);
-		TextOut(hdc, 150, PosY, this->m_DisplayerText[1], strlen(this->m_DisplayerText[1]));
-	}
-
-	SelectObject(hdc, OldFont);
-	SetBkMode(hdc, OldBkMode);
-	ReleaseDC(this->m_hwnd, hdc);
-}
-
-void CServerDisplayer::PaintName() // OK
-{
-	if (m_hBitmap != nullptr)
-	{
-		HDC hdc = GetDC(this->m_hwnd);
-		HDC  hdcMem = CreateCompatibleDC(hdc);
-		HBITMAP hBitmapOld = (HBITMAP)SelectObject(hdcMem, m_hBitmap); // Usar m_hBitmap
-
-		StretchBlt(hdc, 0, 0, 600, 150, hdcMem, 0, 0, 600, 150, SRCCOPY);
-		SelectObject(hdcMem, hBitmapOld);
-		DeleteDC(hdcMem);
-		ReleaseDC(this->m_hwnd, hdc);
+		update.top = GetBannerHeight(update);
+		InvalidateRect(m_hwnd, &update, FALSE);
 	}
 }
 
-void CServerDisplayer::LogTextPaint() // OK
+void CServerDisplayer::SetStartupStatus(WORD tcpPort, bool tcpStarted, bool udpStarted)
 {
-	RECT rect;
+	m_tcpPort = tcpPort;
+	m_tcpStarted = tcpStarted;
+	m_udpStarted = udpStarted;
+	m_startupFinished = true;
+	Run();
+}
 
-	GetClientRect(this->m_hwnd, &rect);
-
-	rect.top = 0;
-
-	HDC hdc = GetDC(this->m_hwnd);
-
-	FillRect(hdc, &rect, m_brush[LOG_MAIN_BRUSH]);
-
-	int line = 0;
-
-	int count = (((this->m_count - 1) >= 0) ? (this->m_count - 1) : (MAX_LOG_TEXT_LINE - 1));
-
-	int RenderFrameY = rect.bottom - 18;
-
-	for (int n = 0; n < MAX_LOG_TEXT_LINE; n++)
+int CServerDisplayer::GetBannerHeight(const RECT& client) const
+{
+	if (m_bitmapInfo.bmWidth <= 0 || m_bitmapInfo.bmHeight <= 0)
 	{
-		SetBkMode(hdc, TRANSPARENT);
-		switch (this->m_log[count].color)
+		return 0;
+	}
+
+	const int scaledHeight = MulDiv(client.right, m_bitmapInfo.bmHeight, m_bitmapInfo.bmWidth);
+	return min(scaledHeight, max(0L, client.bottom - FooterHeight - MinLogHeight));
+}
+
+void CServerDisplayer::Paint(HDC dc, const RECT& client, const RECT& dirty)
+{
+	if (dc == nullptr || IsRectEmpty(&dirty))
+	{
+		return;
+	}
+
+	const int width = dirty.right - dirty.left;
+	const int height = dirty.bottom - dirty.top;
+	BOOL copied = FALSE;
+	HDC buffer = CreateCompatibleDC(dc);
+	if (buffer != nullptr)
+	{
+		HBITMAP bitmap = CreateCompatibleBitmap(dc, width, height);
+		if (bitmap != nullptr)
 		{
-		case LOG_BLACK:
-			SetTextColor(hdc, CLRREF_WHITE);
-			break;
-		case LOG_RED:
-			SetTextColor(hdc, CLRREF_RED);
-			break;
-		case LOG_GREEN:
-			SetTextColor(hdc, CLRREF_GREEN);
-			break;
-		case LOG_BLUE:
-			SetTextColor(hdc, CLRREF_BLUE);
-			break;
+			HGDIOBJ oldBitmap = SelectObject(buffer, bitmap);
+			if (oldBitmap != nullptr)
+			{
+				SetViewportOrgEx(buffer, -dirty.left, -dirty.top, nullptr);
+				PaintClient(buffer, client, dirty);
+				copied = BitBlt(dc, dirty.left, dirty.top, width, height,
+					buffer, dirty.left, dirty.top, SRCCOPY);
+				SelectObject(buffer, oldBitmap);
+			}
+			DeleteObject(bitmap);
 		}
-
-		int size = strlen(this->m_log[count].text);
-
-		if (size > 1 && (line * 15) <= (rect.bottom - 18) && count < MAX_LOG_TEXT_LINE)
-		{
-			TextOut(hdc, 0, RenderFrameY, this->m_log[count].text, size);
-			RenderFrameY -= 15;
-			line++;
-		}
-
-		count = (((--count) >= 0) ? count : (MAX_LOG_TEXT_LINE - 1));
+		DeleteDC(buffer);
 	}
 
-	ReleaseDC(this->m_hwnd, hdc);
+	if (!copied)
+	{
+		PaintClient(dc, client, dirty);
+	}
+}
+
+void CServerDisplayer::PaintClient(HDC dc, const RECT& client, const RECT& dirty)
+{
+	const int bannerHeight = GetBannerHeight(client);
+	const LONG footerTop = max(0L, client.bottom - FooterHeight);
+	const RECT banner = { 0, 0, client.right, bannerHeight };
+	const RECT log = { 0, bannerHeight, client.right, footerTop };
+	const RECT footer = { 0, footerTop, client.right, client.bottom };
+
+	if (bannerHeight > 0 && dirty.top < banner.bottom)
+	{
+		PaintBanner(dc, banner);
+	}
+
+	HGDIOBJ oldFont = SelectObject(dc, m_fonts.body != nullptr ? m_fonts.body : GetStockObject(DEFAULT_GUI_FONT));
+	const int oldBkMode = SetBkMode(dc, TRANSPARENT);
+	if (dirty.top < log.bottom && dirty.bottom > log.top)
+	{
+		PaintLog(dc, log);
+	}
+	if (dirty.bottom > footer.top)
+	{
+		PaintStatus(dc, footer);
+	}
+	SetBkMode(dc, oldBkMode);
+	if (oldFont != nullptr)
+	{
+		SelectObject(dc, oldFont);
+	}
+}
+
+void CServerDisplayer::PaintBanner(HDC dc, const RECT& banner)
+{
+	FillSolid(dc, banner, LogBackground);
+	HDC source = CreateCompatibleDC(dc);
+	if (source == nullptr)
+	{
+		return;
+	}
+
+	HGDIOBJ oldBitmap = SelectObject(source, m_bitmap);
+	if (oldBitmap != nullptr)
+	{
+		const int scaledHeight = MulDiv(banner.right, m_bitmapInfo.bmHeight, m_bitmapInfo.bmWidth);
+		int sourceHeight = m_bitmapInfo.bmHeight;
+		// Center-crop only when a wide, short window needs room for the log.
+		if (banner.bottom < scaledHeight)
+		{
+			sourceHeight = max(1, MulDiv(banner.bottom, m_bitmapInfo.bmWidth, banner.right));
+		}
+		const int sourceTop = (m_bitmapInfo.bmHeight - sourceHeight) / 2;
+		const int oldStretchMode = SetStretchBltMode(dc, HALFTONE);
+		POINT oldBrushOrigin = {};
+		SetBrushOrgEx(dc, 0, 0, &oldBrushOrigin);
+		StretchBlt(dc, 0, 0, banner.right, banner.bottom, source,
+			0, sourceTop, m_bitmapInfo.bmWidth, sourceHeight, SRCCOPY);
+		SetBrushOrgEx(dc, oldBrushOrigin.x, oldBrushOrigin.y, nullptr);
+		SetStretchBltMode(dc, oldStretchMode);
+		SelectObject(source, oldBitmap);
+	}
+	DeleteDC(source);
+}
+
+void CServerDisplayer::PaintLog(HDC dc, const RECT& log)
+{
+	FillSolid(dc, log, LogBackground);
+
+	TEXTMETRICW metrics = {};
+	GetTextMetricsW(dc, &metrics);
+	const int lineHeight = max(18L, metrics.tmHeight + 4);
+	LogEntry entries[LogLineCount];
+	int next;
+	{
+		std::lock_guard<CCriticalSection> lock(m_logLock);
+		memcpy(entries, m_log, sizeof(entries));
+		next = m_count;
+	}
+
+	RECT heading = {12, log.top + 4, log.right - 12, log.top + 29};
+	DrawServerDisplayLine(dc, heading, L"\u8fd0\u884c\u65e5\u5fd7", RGB(230, 232, 236), m_fonts.heading);
+	const int firstRow = heading.bottom + 2;
+	const int capacity = min(static_cast<int>(LogLineCount), max(0L, (log.bottom - firstRow - 5) / lineHeight));
+	const int messageLeft = 12 + ServerDisplayTimeWidth(dc, m_fonts.time) + 12;
+	int count = 0;
+	while (count < capacity && entries[(next + static_cast<int>(LogLineCount) - 1 - count) % static_cast<int>(LogLineCount)].text[0])
+		++count;
+
+	for (int i = 0; i < count; ++i)
+	{
+		const auto& entry = entries[(next + static_cast<int>(LogLineCount) - count + i) % static_cast<int>(LogLineCount)];
+		const std::wstring line = DecodeServerDisplayText(entry.text);
+		const int y = firstRow + i * lineHeight;
+		const bool hasTimestamp = line.size() >= EventOffset;
+		if (hasTimestamp)
+		{
+			const std::wstring time = line.substr(0, TimestampLength);
+			DrawServerDisplayLine(dc, {12, y, messageLeft - 4, y + lineHeight}, time.c_str(), LogTime, m_fonts.time);
+		}
+		const auto message = LocalizeServerDisplayLog(line.substr(hasTimestamp ? EventOffset : 0));
+		DrawServerDisplayLine(dc, {hasTimestamp ? messageLeft : 12, y, log.right - 12, y + lineHeight},
+			message.c_str(), GetLogColor(entry.color));
+	}
+}
+
+void CServerDisplayer::PaintStatus(HDC dc, const RECT& footer)
+{
+	FillSolid(dc, footer, FooterBackground);
+
+	const wchar_t* status = L"\u542f\u52a8\u4e2d";
+	COLORREF indicator = RGB(0x70, 0x77, 0x80);
+	if (m_startupFinished)
+	{
+		if (!m_tcpStarted)
+		{
+			status = L"\u542f\u52a8\u5931\u8d25";
+		}
+		else if (!m_udpStarted)
+		{
+			status = L"\u5fc3\u8df3\u670d\u52a1\u542f\u52a8\u5931\u8d25";
+		}
+		else if (gServerList.CheckJoinServerState())
+		{
+			status = L"\u8fd0\u884c\u4e2d";
+			indicator = RGB(0x24, 0x84, 0x54);
+		}
+		else
+		{
+			status = L"\u5f85\u673a\u4e2d";
+			indicator = RGB(0xA5, 0x68, 0x25);
+		}
+	}
+
+	wchar_t details[64] = L"\u7aef\u53e3 \u2014    \u961f\u5217 \u2014";
+	if (m_tcpStarted)
+	{
+		const DWORD queue = gSocketManager.GetQueueSize();
+		if (m_tcpPort == 0)
+		{
+			swprintf_s(details, L"\u7aef\u53e3 \u81ea\u52a8\u5206\u914d    \u961f\u5217 %lu", queue);
+		}
+		else
+		{
+			swprintf_s(details, L"\u7aef\u53e3 %u    \u961f\u5217 %lu", static_cast<unsigned>(m_tcpPort), queue);
+		}
+	}
+
+	const int dotY = (footer.top + footer.bottom - 8) / 2;
+	HGDIOBJ oldBrush = SelectObject(dc, GetStockObject(DC_BRUSH));
+	HGDIOBJ oldPen = SelectObject(dc, GetStockObject(NULL_PEN));
+	SetDCBrushColor(dc, indicator);
+	Ellipse(dc, TextInset, dotY, TextInset + 8, dotY + 8);
+	SelectObject(dc, oldPen);
+	SelectObject(dc, oldBrush);
+
+	SIZE detailsWidth = {};
+	GetTextExtentPoint32W(dc, details, lstrlenW(details), &detailsWidth);
+	const LONG statusLeft = TextInset + 16;
+	const LONG detailsRight = footer.right - TextInset;
+	const LONG detailsLeft = max(statusLeft, detailsRight - detailsWidth.cx);
+	RECT statusRect = { statusLeft, footer.top, detailsLeft - TextInset, footer.bottom };
+	RECT detailsRect = { detailsLeft, footer.top, detailsRight, footer.bottom };
+	const UINT textFormat = DT_SINGLELINE | DT_VCENTER | DT_END_ELLIPSIS | DT_NOPREFIX;
+	SetTextColor(dc, FooterText);
+	if (!IsRectEmpty(&statusRect))
+	{
+		DrawServerDisplayLine(dc, statusRect, status, FooterText, m_fonts.status);
+	}
+	if (!IsRectEmpty(&detailsRect))
+	{
+		DrawTextW(dc, details, -1, &detailsRect, textFormat | DT_RIGHT);
+	}
 }
 
 void CServerDisplayer::LogAddText(eLogColor color, char* text, int size) // OK
 {
 	PROTECT_START
 
-		size = ((size >= MAX_LOG_TEXT_SIZE) ? (MAX_LOG_TEXT_SIZE - 1) : size);
-
-	memset(&this->m_log[this->m_count].text, 0, sizeof(this->m_log[this->m_count].text));
-
-	memcpy(&this->m_log[this->m_count].text, text, size);
-
-	this->m_log[this->m_count].color = color;
-
-	this->m_count = (((++this->m_count) >= MAX_LOG_TEXT_LINE) ? 0 : this->m_count);
+		m_logLock.lock();
+		const int displaySize = min(size, static_cast<int>(LogTextSize) - 1);
+		LogEntry& entry = m_log[m_count];
+		memcpy(entry.text, text, displaySize);
+		entry.text[displaySize] = '\0';
+		entry.color = color;
+		m_count = (m_count + 1) % LogLineCount;
+		m_logLock.unlock();
 
 	PROTECT_FINAL
 
-		gLog.Output(LOG_GENERAL, "%s", &text[9]);
+		gLog.Output(LOG_GENERAL, "%s", text + EventOffset);
 }

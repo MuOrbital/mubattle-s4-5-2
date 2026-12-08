@@ -225,11 +225,11 @@ end
 
 function CustomRanking.Init()
     if CUSTOM_RANKING_SWITCH ~= 1 then
-        LogAdd("[CustomRanking] Sistema desativado.")
+        LogAdd("[自定义排行榜] 功能已禁用")
         return
     end
     GameServerFunctions.GameServerProtocol(CustomRanking.Protocol)
-    LogAddC(3, "[CustomRanking] Sistema iniciado com " .. CUSTOM_RANKING_MAX_RANKING .. " ranking(s).")
+    LogAddC(3, "[自定义排行榜] 已启动，排行榜数量：" .. CUSTOM_RANKING_MAX_RANKING .. " 项")
 end
 
 CustomRanking.Init()

@@ -152,7 +152,7 @@ CHARACTER* CGMDoppelGanger1::CreateMonster(int iType, int PosX, int PosY, int Ke
 		pCharacter = CreateCharacter(Key,MODEL_PLAYER,PosX,PosY);
 		pCharacter->Object.Scale = 1.0f;
 		pCharacter->Class = CLASS_DARK_LORD;
-		strcpy(pCharacter->ID,"µµÇÃ°»¾î´Å©·Îµå");
+		strcpy(pCharacter->ID,"\xB5\xB5\xC7\xC3\xB0\xBB\xBE\xEE\xB4\xC5\xA9\xB7\xCE\xB5\xE5");
 		pCharacter->BodyPart[BODYPART_HELM  ].Type = MODEL_HELM  +27;
 		pCharacter->BodyPart[BODYPART_ARMOR ].Type = MODEL_ARMOR +27;
 		pCharacter->BodyPart[BODYPART_PANTS ].Type = MODEL_PANTS +27;

@@ -29,6 +29,9 @@ CLoginWin::CLoginWin()
     m_pIDInputBox = NULL;
     m_pPassInputBox = NULL;
     m_bAfterLogout = false;
+    m_bAutoLoginPending = false;
+    m_szAutoId[0] = 0;
+    m_szAutoPass[0] = 0;
     FirstLoad = 1;
 }
 
@@ -71,6 +74,15 @@ void CLoginWin::Create()
     m_pIDInputBox->SetFont(g_hFixFont);
     m_pIDInputBox->SetState(UISTATE_NORMAL);
     m_pIDInputBox->SetText(Acc);
+    int autoLogin = GetPrivateProfileInt("AutoLogin", "AutoLoginEnable", 0, ".\\Data\\Custom\\config.ini");
+    if (!m_bAfterLogout && autoLogin == 1 && Acc[0] != 0 && Pass[0] != 0)
+    {
+        strncpy(m_szAutoId, Acc, sizeof(m_szAutoId) - 1);
+        m_szAutoId[sizeof(m_szAutoId) - 1] = 0;
+        strncpy(m_szAutoPass, Pass, sizeof(m_szAutoPass) - 1);
+        m_szAutoPass[sizeof(m_szAutoPass) - 1] = 0;
+        m_bAutoLoginPending = true;
+    }
 
     SAFE_DELETE(m_pPassInputBox);
     m_pPassInputBox = new CUITextInputBox;
@@ -146,28 +158,6 @@ void CLoginWin::UpdateWhileActive(double dDeltaTick)
 {
     CInput& rInput = CInput::Instance();
 
-    if (this->FirstLoad == 1)
-    {
-        char szID[MAX_ID_SIZE + 1] = { 0 };
-        char szPass[MAX_PASSWORD_SIZE + 1] = { 0 };
-        m_pIDInputBox->GetText(szID, MAX_ID_SIZE + 1);
-        m_pPassInputBox->GetText(szPass, MAX_PASSWORD_SIZE + 1);
-        int AutoLoginnn = GetPrivateProfileInt("AutoLogin", "AutoLoginEnable", 0, ".\\Data\\Custom\\config.ini");
-
-        if (LogIn == 0 && unicode::_strlen(szID) > 0 && unicode::_strlen(szPass) > 0 && !m_bAfterLogout && AutoLoginnn == 1)
-        {
-            ::PlayBuffer(SOUND_CLICK01);
-            RequestLogin();
-            this->FirstLoad = 0;
-            return;
-        }
-        if (unicode::_strlen(szID) > 0)
-            CUIMng::Instance().m_LoginWin.GetPassInputBox()->GiveFocus();
-        else
-            CUIMng::Instance().m_LoginWin.GetIDInputBox()->GiveFocus();
-        this->FirstLoad = 0;
-    }
-
     if (m_aBtn[LIW_OK].IsClick())
     {
         ::PlayBuffer(SOUND_CLICK01);
@@ -194,29 +184,29 @@ void CLoginWin::UpdateWhileShow(double dDeltaTick)
 {
     m_pIDInputBox->DoAction();
     m_pPassInputBox->DoAction();
+
+    if (!m_bAutoLoginPending || !CWin::m_bShow || m_bAfterLogout)
+        return;
+    if (LogIn != 0 || CurrentProtocolState != RECEIVE_JOIN_SERVER_SUCCESS)
+        return;
+
+    m_bAutoLoginPending = false;
+    m_pIDInputBox->SetText(m_szAutoId);
+    m_pPassInputBox->SetText(m_szAutoPass);
+    ::PlayBuffer(SOUND_CLICK01);
+
+    CUIMng::Instance().HideWin(this);
+    WritePrivateProfileString("AutoLogin", "User", m_szAutoId, ".\\Data\\Custom\\config.ini");
+    WritePrivateProfileString("AutoLogin", "Password", m_szAutoPass, ".\\Data\\Custom\\config.ini");
+    memcpy(g_pReconnect->s_Data.ReconnectAccount, m_szAutoId, 11);
+    memcpy(g_pReconnect->s_Data.ReconnectPassword, m_szAutoPass, 11);
+    g_ErrorReport.Write("> Login Request.\r\n");
+    g_ErrorReport.Write("> Try to Login \"%s\"\r\n", m_szAutoId);
+    SendRequestLogIn(m_szAutoId, m_szAutoPass);
 }
 
 void CLoginWin::RenderControls()
 {
-    if (this->FirstLoad == 1)
-    {
-        char szID[MAX_ID_SIZE + 1] = { 0 };
-        char szPass[MAX_PASSWORD_SIZE + 1] = { 0 };
-        m_pIDInputBox->GetText(szID, MAX_ID_SIZE + 1);
-        m_pPassInputBox->GetText(szPass, MAX_PASSWORD_SIZE + 1);
-        int AutoLoginnn = GetPrivateProfileInt("AutoLogin", "AutoLoginnn", 0, ".\\Data\\Custom\\config.ini");
-
-        if (unicode::_strlen(szID) > 0 && unicode::_strlen(szPass) > 0 && !m_bAfterLogout && AutoLoginnn == 1)
-        {
-            return;
-        }
-        if (unicode::_strlen(szID) > 0)
-            CUIMng::Instance().m_LoginWin.GetPassInputBox()->GiveFocus();
-        else
-            CUIMng::Instance().m_LoginWin.GetIDInputBox()->GiveFocus();
-        this->FirstLoad = 0;
-    }
-
     CWin::RenderButtons();
 
     for (int i = 0; i < 2; ++i)

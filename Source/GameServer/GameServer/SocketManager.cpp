@@ -83,7 +83,7 @@ bool CSocketManager::Start(WORD port) // OK
 
 	PROTECT_FINAL
 
-	gLog.Output(LOG_CONNECT,"[SocketManager] Server started at port [%d]",this->m_port);
+	gLog.Output(LOG_CONNECT,u8"[SocketManager] \u670d\u52a1\u5df2\u542f\u52a8\uff0c\u7aef\u53e3 [%d]",this->m_port);
 	return 1;
 }
 
@@ -138,7 +138,7 @@ bool CSocketManager::CreateListenSocket() // OK
 {
 	if((this->m_listen=WSASocket(AF_INET,SOCK_STREAM,0,0,0,WSA_FLAG_OVERLAPPED)) == INVALID_SOCKET)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] WSASocket() failed with error: %d",WSAGetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] WSASocket() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 		return 0;
 	}
 
@@ -150,13 +150,13 @@ bool CSocketManager::CreateListenSocket() // OK
 
 	if(bind(this->m_listen,(sockaddr*)&SocketAddr,sizeof(SocketAddr)) == SOCKET_ERROR)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] bind() failed with error: %d",WSAGetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] bind() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 		return 0;
 	}
 
 	if(listen(this->m_listen,5) == SOCKET_ERROR)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] listen() failed with error: %d",WSAGetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] listen() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 		return 0;
 	}
 
@@ -169,13 +169,13 @@ bool CSocketManager::CreateCompletionPort() // OK
 
 	if(socket == INVALID_SOCKET) 
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] socket() failed with error: %d",WSAGetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] socket() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 		return 0;
 	}
 
 	if((this->m_CompletionPort=CreateIoCompletionPort((HANDLE)socket,0,0,0)) == 0)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] CreateIoCompletionPort() failed with error: %d",GetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] CreateIoCompletionPort() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 		closesocket(socket);
 		return 0;
 	}
@@ -188,13 +188,13 @@ bool CSocketManager::CreateAcceptThread() // OK
 {
 	if((this->m_ServerAcceptThread=CreateThread(0,0,(LPTHREAD_START_ROUTINE)this->ServerAcceptThread,this,0,0)) == 0)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] CreateThread() failed with error: %d",GetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] CreateThread() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 		return 0;
 	}
 
 	if(SetThreadPriority(this->m_ServerAcceptThread,THREAD_PRIORITY_HIGHEST) == 0)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] SetThreadPriority() failed with error: %d",GetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] SetThreadPriority() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 		return 0;
 	}
 
@@ -213,13 +213,13 @@ bool CSocketManager::CreateWorkerThread() // OK
 	{
 		if((this->m_ServerWorkerThread[n]=CreateThread(0,0,(LPTHREAD_START_ROUTINE)this->ServerWorkerThread,this,0,0)) == 0)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] CreateThread() failed with error: %d",GetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] CreateThread() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 			return 0;
 		}
 
 		if(SetThreadPriority(this->m_ServerWorkerThread[n],THREAD_PRIORITY_HIGHEST) == 0)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] SetThreadPriority() failed with error: %d",GetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] SetThreadPriority() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 			return 0;
 		}
 	}
@@ -231,19 +231,19 @@ bool CSocketManager::CreateServerQueue() // OK
 {
 	if((this->m_ServerQueueSemaphore=CreateSemaphore(0,0,MAX_QUEUE_SIZE,0)) == 0)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] CreateSemaphore() failed with error: %d",GetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] CreateSemaphore() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 		return 0;
 	}
 
 	if((this->m_ServerQueueThread=CreateThread(0,0,(LPTHREAD_START_ROUTINE)this->ServerQueueThread,this,0,0)) == 0)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] CreateThread() failed with error: %d",GetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] CreateThread() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 		return 0;
 	}
 
 	if(SetThreadPriority(this->m_ServerQueueThread,THREAD_PRIORITY_HIGHEST) == 0)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] SetThreadPriority() failed with error: %d",GetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] SetThreadPriority() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 		return 0;
 	}
 
@@ -280,13 +280,13 @@ bool CSocketManager::DataRecv(int index,IO_MAIN_BUFFER* lpIoBuffer) // OK
 		}
 		else
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] Protocol header error (Index: %d, Header: %x)",index,lpMsg[count]);
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] \u534f\u8bae\u5934\u9519\u8bef\uff08\u7d22\u5f15\uff1a%d\uff0c\u5934\u6807\u8bb0\uff1a%x\uff09",index,lpMsg[count]);
 			return 0;
 		}
 
 		if(size < 3 || size > MAX_MAIN_PACKET_SIZE)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] Protocol size error (Index: %d, Header: %x, Size: %d, Head: %x)",index,header,size,head);
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] \u534f\u8bae\u957f\u5ea6\u9519\u8bef\uff08\u7d22\u5f15\uff1a%d\uff0c\u5934\u6807\u8bb0\uff1a%x\uff0c\u957f\u5ea6\uff1a%d\uff0c\u6d88\u606f\u7f16\u53f7\uff1a%x\uff09",index,header,size,head);
 			return 0;
 		}
 
@@ -471,7 +471,7 @@ bool CSocketManager::DataSend(int index,BYTE* lpMsg,int size) // OK
 
 	if(size > MAX_MAIN_PACKET_SIZE)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] Max msg size (Type: 1, Index: %d, Size: %d)",index,size);
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] \u6d88\u606f\u957f\u5ea6\u8d85\u9650\uff08\u7c7b\u578b\uff1a1\uff0c\u7d22\u5f15\uff1a%d\uff0c\u957f\u5ea6\uff1a%d\uff09",index,size);
 		this->Disconnect(index);
 		this->m_critical.unlock();
 		return 0;
@@ -489,7 +489,7 @@ bool CSocketManager::DataSend(int index,BYTE* lpMsg,int size) // OK
 	{
 		if((lpIoContext->IoSideBuffer.size+size) > MAX_SIDE_PACKET_SIZE)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] Max msg size (Type: 2, Index: %d, Size: %d)",index,(lpIoContext->IoSideBuffer.size+size));
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] \u6d88\u606f\u957f\u5ea6\u8d85\u9650\uff08\u7c7b\u578b\uff1a2\uff0c\u7d22\u5f15\uff1a%d\uff0c\u957f\u5ea6\uff1a%d\uff09",index,(lpIoContext->IoSideBuffer.size+size));
 			this->Disconnect(index);
 			this->m_critical.unlock();
 			return 0;
@@ -519,7 +519,7 @@ bool CSocketManager::DataSend(int index,BYTE* lpMsg,int size) // OK
 	{
 		if(WSAGetLastError() != WSA_IO_PENDING)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] WSASend() failed with error: %d",WSAGetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] WSASend() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 			this->Disconnect(index);
 			this->m_critical.unlock();
 			return 0;
@@ -554,7 +554,7 @@ void CSocketManager::Disconnect(int index) // OK
 
 	if(closesocket(gObj[index].Socket) == SOCKET_ERROR && WSAGetLastError() != WSAENOTSOCK)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManager] closesocket() failed with error: %d",WSAGetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManager] closesocket() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 		this->m_critical.unlock();
 		return;
 	}
@@ -612,7 +612,7 @@ void CSocketManager::OnRecv(int index,DWORD IoSize,IO_RECV_CONTEXT* lpIoContext)
 	{
 		if(WSAGetLastError() != WSA_IO_PENDING)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] WSARecv() failed with error: %d",WSAGetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] WSARecv() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 			this->Disconnect(index);
 			this->m_critical.unlock();
 			return;
@@ -702,7 +702,7 @@ void CSocketManager::OnSend(int index,DWORD IoSize,IO_SEND_CONTEXT* lpIoContext)
 	{
 		if(WSAGetLastError() != WSA_IO_PENDING)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] WSASend() failed with error: %d",WSAGetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] WSASend() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 			this->Disconnect(index);
 			this->m_critical.unlock();
 			return;
@@ -736,7 +736,7 @@ DWORD WINAPI CSocketManager::ServerAcceptThread(CSocketManager* lpSocketManager)
 		if(socket == SOCKET_ERROR && WSAGetLastError() != WSAEWOULDBLOCK)
 		{
 			lpSocketManager->m_critical.lock();
-			gLog.Output(LOG_CONNECT,"[SocketManager] WSAAccept() failed with error: %d",WSAGetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] WSAAccept() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 			lpSocketManager->m_critical.unlock();
 			continue;
 		}
@@ -754,7 +754,7 @@ DWORD WINAPI CSocketManager::ServerAcceptThread(CSocketManager* lpSocketManager)
 
 		if(CreateIoCompletionPort((HANDLE)socket,lpSocketManager->m_CompletionPort,index,0) == 0)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] CreateIoCompletionPort() failed with error: %d",GetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] CreateIoCompletionPort() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 			closesocket(socket);
 			lpSocketManager->m_critical.unlock();
 			continue;
@@ -762,7 +762,7 @@ DWORD WINAPI CSocketManager::ServerAcceptThread(CSocketManager* lpSocketManager)
 
 		if(gObjAdd(socket,inet_ntoa(SocketAddr.sin_addr),index) == -1)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] gObjAdd() failed with error: %d",GetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] gObjAdd() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 			closesocket(socket);
 			lpSocketManager->m_critical.unlock();
 			continue;
@@ -801,7 +801,7 @@ DWORD WINAPI CSocketManager::ServerAcceptThread(CSocketManager* lpSocketManager)
 		{
 			if(WSAGetLastError() != WSA_IO_PENDING)
 			{
-				gLog.Output(LOG_CONNECT,"[SocketManager] WSARecv() failed with error: %d",WSAGetLastError());
+				gLog.Output(LOG_CONNECT,u8"[SocketManager] WSARecv() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 				lpSocketManager->Disconnect(index);
 				lpSocketManager->m_critical.unlock();
 				continue;
@@ -829,7 +829,7 @@ DWORD WINAPI CSocketManager::ServerWorkerThread(CSocketManager* lpSocketManager)
 			if(lpOverlapped == 0 || (GetLastError() != ERROR_NETNAME_DELETED && GetLastError() != ERROR_CONNECTION_ABORTED && GetLastError() != ERROR_OPERATION_ABORTED && GetLastError() != ERROR_SEM_TIMEOUT))
 			{
 				lpSocketManager->m_critical.lock();
-				gLog.Output(LOG_CONNECT,"[SocketManager] GetQueuedCompletionStatus() failed with error: %d",GetLastError());
+				gLog.Output(LOG_CONNECT,u8"[SocketManager] GetQueuedCompletionStatus() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 				lpSocketManager->m_critical.unlock();
 				return 0;
 			}
@@ -867,7 +867,7 @@ DWORD WINAPI CSocketManager::ServerQueueThread(CSocketManager* lpSocketManager) 
 	{
 		if(WaitForSingleObject(lpSocketManager->m_ServerQueueSemaphore,INFINITE) == WAIT_FAILED)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManager] WaitForSingleObject() failed with error: %d",GetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManager] WaitForSingleObject() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 			break;
 		}
 

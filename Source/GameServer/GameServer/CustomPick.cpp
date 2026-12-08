@@ -477,7 +477,7 @@ bool CCustomPick::CommandPick(LPOBJ lpObj, char* arg)
 		if (lpObj->PickupEnable == 1) {
 			// Desativa o Pickup
 			lpObj->PickupEnable = 0;
-			gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, "PickUp [ All ] desativado!");
+			gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, u8"\u5df2\u5173\u95ed\u62fe\u53d6\u5168\u90e8\u7269\u54c1\u3002");
 
 			gLog.Output(LOG_COMMAND, "[CustomPick][%s][%s] - (Disable: [ All ])", lpObj->Account, lpObj->Name);
 			return 1;
@@ -485,7 +485,7 @@ bool CCustomPick::CommandPick(LPOBJ lpObj, char* arg)
 		else {
 			// Ativa o Pickup
 			lpObj->PickupEnable = 1;
-			gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, "PickUp [ All ] ativado!");
+			gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, u8"\u5df2\u5f00\u542f\u62fe\u53d6\u5168\u90e8\u7269\u54c1\u3002");
 
 			gLog.Output(LOG_COMMAND, "[CustomPick][%s][%s] - (Enable: [ All ])", lpObj->Account, lpObj->Name);
 			return 1;

@@ -1,5 +1,6 @@
 
 #include "stdafx.h"
+#include "Local.h"
 
 #include "NewUIChatLogWindow.h"
 #include "NewUIManager.h"
@@ -122,14 +123,13 @@ bool SEASON3B::CNewUIChatLogWindow::RenderSystemMessages()
 
 		if (pMsgText->GetType() == TYPE_SYSTEM_MESSAGE)
 		{
-			g_pRenderText->SetBgColor(0, 0, 0, 100);
-			g_pRenderText->SetTextColor(0, 200, 0, 255);
-			/*g_pRenderText->SetFont(g_hFontBold);*/
+			g_pRenderText->SetBgColor(0, 0, 0, 170);
+			g_pRenderText->SetTextColor(150, 244, 160, 255);
 		}
 
 		if (bRenderMessage && !pMsgText->GetText().empty())
 		{
-			POINT ptRenderPos = { (long)fRenderPosX + (long)WND_LEFT_RIGHT_EDGE, (long)fRenderPosY + (long)FONT_LEADING + ((long)SCROLL_MIDDLE_PART_HEIGHT + 10 * (long)s) };
+			POINT ptRenderPos = { (long)fRenderPosX + (long)WND_LEFT_RIGHT_EDGE, (long)fRenderPosY + (long)FONT_LEADING + ((long)SCROLL_MIDDLE_PART_HEIGHT + SCROLL_MIDDLE_PART_HEIGHT * (long)s) };
 
 
 			if (!pMsgText->GetID().empty())
@@ -140,10 +140,7 @@ bool SEASON3B::CNewUIChatLogWindow::RenderSystemMessages()
 					g_pRenderText->SetTextColor(255, 128, 255, 255);
 				}
 
-				std::string strIDUTF8 = "";
-
-				g_pMultiLanguage->ConvertANSIToUTF8OrViceVersa(strIDUTF8, (pMsgText->GetID()).c_str());
-
+				const std::string strIDUTF8 = CharacterNameToUtf8(pMsgText->GetID().c_str());
 				type_string strLine = strIDUTF8 + " : " + pMsgText->GetText();
 
 				g_pRenderText->RenderText(ptRenderPos.x, ptRenderPos.y, strLine.c_str());
@@ -258,8 +255,7 @@ bool SEASON3B::CNewUIChatLogWindow::RenderMessages()
 					g_pRenderText->SetBgColor(30, 30, 30, 180);
 					g_pRenderText->SetTextColor(255, 128, 255, 255);
 				}
-				std::string strIDUTF8 = "";
-				g_pMultiLanguage->ConvertANSIToUTF8OrViceVersa(strIDUTF8, (pMsgText->GetID()).c_str());
+				const std::string strIDUTF8 = CharacterNameToUtf8(pMsgText->GetID().c_str());
 				type_string strLine = strIDUTF8 + " : " + pMsgText->GetText();
 				g_pRenderText->RenderText(ptRenderPos.x, ptRenderPos.y, strLine.c_str());
 			}
@@ -1049,7 +1045,7 @@ void SEASON3B::CNewUIChatLogWindow::SeparateText(IN const type_string& strID, IN
 	extern float g_fScreenRate_x;
 
 	SIZE TextSize;
-	type_string strIDPart = strID + " : ";
+	type_string strIDPart = CharacterNameToUtf8(strID.c_str()) + " : ";
 	std::wstring wstrUTF16 = L"";
 
 	g_pMultiLanguage->ConvertCharToWideStr(wstrUTF16, strIDPart.c_str());

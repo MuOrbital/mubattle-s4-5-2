@@ -36,6 +36,7 @@ namespace SEASON3B
             MUHELPER_POSITION_B_WIDTH = 80,
             MUHELPER_POSITION_C_WIDTH = 73,
             MUHELPER_POSITION_HEIGHT = 25,
+            MUHELPER_SETUP_BUTTON_X = 121,
         };
 
     private:

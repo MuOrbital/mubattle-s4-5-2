@@ -50,11 +50,11 @@ end
 //=============================================================================================
 // Id   "Frase"
 tips
-1   "Classe BK - Use Control + Z para combar de Fenrir."
-2   "ALT + ENTER para habilitar modo borda infinita."
-3   "F10 para habilitar a Camera3D - F11 restaura."
-4   "Shift 2x para habilitar AutoPotion interno."
-5   "Control 2x para habilitar Modo PVP."
-6   "Chaos Machine: use TCA para nao perder itens de +10 a +13."
-7   "Chaos Machine: use TOL para aumentar a chance de sucesso."
+1   "骑士骑乘炎狼兽时，可按 Ctrl + Z 施展连击。"
+2   "按 Alt + Enter 可切换无边框模式。"
+3   "按 F10 启用 3D 视角，按 F11 恢复默认视角。"
+4   "连按两次 Shift 可启用内置自动喝药。"
+5   "连按两次 Ctrl 可启用 PvP 模式。"
+6   "在玛雅哥布林处合成时，可使用 TCA 保护 +10 至 +13 的装备。"
+7   "在玛雅哥布林处合成时，可使用 TOL 提高成功率。"
 end

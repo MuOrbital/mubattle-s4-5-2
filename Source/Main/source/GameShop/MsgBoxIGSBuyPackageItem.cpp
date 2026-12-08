@@ -73,7 +73,8 @@ void CMsgBoxIGSBuyPackageItem::Initialize(CShopPackage* pPackage)
 		m_BtnPresent.SetEnable(false);
 	}
 
-	strncpy(m_szPackageName, pPackage->PackageProductName, MAX_TEXT_LENGTH);
+	strncpy(m_szPackageName, pPackage->PackageProductName, MAX_TEXT_LENGTH - 1);
+	m_szPackageName[MAX_TEXT_LENGTH - 1] = '\0';
 	ConvertGold(pPackage->Price, szText);
 	sprintf(m_szPrice, "%s %s", szText, pPackage->PricUnitName);
 

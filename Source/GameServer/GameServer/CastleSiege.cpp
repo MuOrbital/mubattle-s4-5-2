@@ -843,13 +843,13 @@ int CCastleSiege::DataRequest()
 	{
 		bDbRequestData = TRUE;
 		m_dwDbDataLoadTickCount = GetTickCount();
-		LogAdd(LOG_GREEN,"[CastleSiege] CCastleSiege::DataRequest() - REQUEST DATA FIRST");
+		LogAdd(LOG_GREEN,u8"[\u7f57\u5170\u653b\u57ce] \u6b63\u5728\u4ece\u6570\u636e\u670d\u52a1\u8bf7\u6c42\u653b\u57ce\u8d44\u6599");
 	}
 	else if(GetTickCount() - this->m_dwDbDataLoadTickCount > 3000)
 	{
 		bDbRequestData = TRUE;
 		m_dwDbDataLoadTickCount = GetTickCount();
-		LogAdd(LOG_RED,"[CastleSiege] CCastleSiege::DataRequest() - REQUEST DATA AGAIN");
+		LogAdd(LOG_RED,u8"[\u7f57\u5170\u653b\u57ce] \u6b63\u5728\u91cd\u8bd5\u8bf7\u6c42\u653b\u57ce\u8d44\u6599");
 	}
 
 	if(bDbRequestData != FALSE)
@@ -871,12 +871,12 @@ int CCastleSiege::Init()
 
 	if(this->m_bFileDataLoadOK == FALSE || this->m_bDbDataLoadOK == FALSE)
 	{
-		LogAdd(LOG_RED,"[CastleSiege] CCastleSiege::Init() - Data Load Fail (FILE:%d, DB:%d)", this->m_bFileDataLoadOK, this->m_bDbDataLoadOK);
-		ErrorMessageBox("[CastleSiege] CCastleSiege::Init() - Data Load Fail (FILE:%d, DB:%d)", this->m_bFileDataLoadOK, this->m_bDbDataLoadOK);
+		LogAdd(LOG_RED,u8"[\u7f57\u5170\u653b\u57ce] \u8d44\u6599\u52a0\u8f7d\u5931\u8d25\uff08\u914d\u7f6e\u6587\u4ef6 %d\uff0c\u6570\u636e\u5e93 %d\uff09", this->m_bFileDataLoadOK, this->m_bDbDataLoadOK);
+		ErrorMessageBox(u8"[\u7f57\u5170\u653b\u57ce] \u8d44\u6599\u52a0\u8f7d\u5931\u8d25\uff08\u914d\u7f6e\u6587\u4ef6 %d\uff0c\u6570\u636e\u5e93 %d\uff09", this->m_bFileDataLoadOK, this->m_bDbDataLoadOK);
 		return false;
 	}
 
-	LogAdd(LOG_BLACK,"[CastleSiege] CCastleSiege::Init() - START", this->m_bFileDataLoadOK, this->m_bDbDataLoadOK);
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u5f00\u59cb\u521d\u59cb\u5316", this->m_bFileDataLoadOK, this->m_bDbDataLoadOK);
 
 	this->m_iCastleDataLoadState = 0;
 
@@ -884,8 +884,8 @@ int CCastleSiege::Init()
 
 	if(this->CheckSync() == FALSE)
 	{
-		LogAdd(LOG_RED,"[CastleSiege] CCastleSiege::Init() - CheckSync() == FALSE");
-		ErrorMessageBox("[CastleSiege] CCastleSiege::Init() - CheckSync() == FALSE");
+		LogAdd(LOG_RED,u8"[\u7f57\u5170\u653b\u57ce] \u6392\u671f\u540c\u6b65\u5931\u8d25");
+		ErrorMessageBox(u8"[\u7f57\u5170\u653b\u57ce] \u6392\u671f\u540c\u6b65\u5931\u8d25");
 		return false;
 	}
 
@@ -1029,7 +1029,7 @@ void CCastleSiege::MainProc()
 		if( iLeftSiegeDate >= 0 )
 		{
 			SYSTEMTIME tmLeftDate = this->GetCastleLeftSiegeDate();
-			LogAdd(LOG_BLUE, "LEFT : SEC(%d), SIEGE-DAY(%04d-%02d-%02d %02d:%02d:%02d)", iLeftSiegeDate, tmLeftDate.wYear, tmLeftDate.wMonth, tmLeftDate.wDay, tmLeftDate.wHour, tmLeftDate.wMinute, tmLeftDate.wSecond);
+			LogAdd(LOG_BLUE, u8"[\u7f57\u5170\u653b\u57ce] \u5269\u4f59 %d \u79d2\uff0c\u5f00\u6218\u65f6\u95f4 %04d-%02d-%02d %02d:%02d:%02d", iLeftSiegeDate, tmLeftDate.wYear, tmLeftDate.wMonth, tmLeftDate.wDay, tmLeftDate.wHour, tmLeftDate.wMinute, tmLeftDate.wSecond);
 		}
 		else
 		{
@@ -1056,7 +1056,7 @@ void CCastleSiege::SetState_NONE(BOOL bSetRemainMsec)
 
 void CCastleSiege::SetState_IDLE_1(BOOL bSetRemainMsec)
 {
-	LogAdd(LOG_BLACK,"SET SetState_IDLE_1()");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u7b49\u5f85\u6218\u76df\u767b\u8bb0");
 
 	if(bSetRemainMsec != FALSE)
 	{
@@ -1082,7 +1082,7 @@ void CCastleSiege::SetState_IDLE_1(BOOL bSetRemainMsec)
 
 void CCastleSiege::SetState_REGSIEGE(BOOL bSetRemainMsec)
 {
-	LogAdd(LOG_BLACK,"SET SetState_REGSIEGE()");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u5f00\u653e\u6218\u76df\u767b\u8bb0");
 
 	if(bSetRemainMsec != FALSE)
 	{
@@ -1103,7 +1103,7 @@ void CCastleSiege::SetState_REGSIEGE(BOOL bSetRemainMsec)
 
 void CCastleSiege::SetState_IDLE_2(BOOL bSetRemainMsec)
 {
-	LogAdd(LOG_BLACK,"SET SetState_IDLE_2()");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u6218\u76df\u767b\u8bb0\u7ed3\u675f");
 
 	if(bSetRemainMsec != FALSE)
 	{
@@ -1122,7 +1122,7 @@ void CCastleSiege::SetState_IDLE_2(BOOL bSetRemainMsec)
 
 void CCastleSiege::SetState_REGMARK(BOOL bSetRemainMsec)
 {
-	LogAdd(LOG_BLACK,"SET SetState_REGMARK()");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u5f00\u653e\u7f34\u7eb3\u57ce\u4e3b\u6807\u8bb0");
 
 	if(bSetRemainMsec != FALSE)
 	{
@@ -1141,7 +1141,7 @@ void CCastleSiege::SetState_REGMARK(BOOL bSetRemainMsec)
 
 void CCastleSiege::SetState_IDLE_3(BOOL bSetRemainMsec)
 {
-	LogAdd(LOG_BLACK,"SET SetState_IDLE_3()");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u57ce\u4e3b\u6807\u8bb0\u7f34\u7eb3\u7ed3\u675f");
 
 	if(bSetRemainMsec != FALSE)
 	{
@@ -1160,7 +1160,7 @@ void CCastleSiege::SetState_IDLE_3(BOOL bSetRemainMsec)
 
 void CCastleSiege::SetState_NOTIFY(BOOL bSetRemainMsec)
 {
-	LogAdd(LOG_BLACK,"SET SetState_NOTIFY()");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u516c\u5e03\u53c2\u6218\u6218\u76df");
 
 	if(bSetRemainMsec != FALSE)
 	{
@@ -1181,7 +1181,7 @@ void CCastleSiege::SetState_NOTIFY(BOOL bSetRemainMsec)
 
 void CCastleSiege::SetState_READYSIEGE(BOOL bSetRemainMsec)
 {
-	LogAdd(LOG_BLACK,"SET SetState_READYSIEGE()");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u6218\u524d\u51c6\u5907");
 
 	if(bSetRemainMsec != FALSE)
 	{
@@ -1202,7 +1202,7 @@ void CCastleSiege::SetState_READYSIEGE(BOOL bSetRemainMsec)
 
 void CCastleSiege::SetState_STARTSIEGE(BOOL bSetRemainMsec)
 {
-	LogAdd(LOG_BLACK,"SET SetState_STARTSIEGE()");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u653b\u57ce\u6218\u5f00\u59cb");
 
 	if(bSetRemainMsec != FALSE)
 	{
@@ -1269,7 +1269,7 @@ void CCastleSiege::SetState_STARTSIEGE(BOOL bSetRemainMsec)
 
 void CCastleSiege::SetState_ENDSIEGE(BOOL bSetRemainMsec)
 {
-	LogAdd(LOG_BLACK,"SET SetState_ENDSIEGE()");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u653b\u57ce\u6218\u7ed3\u675f");
 
 	if(bSetRemainMsec != FALSE)
 	{
@@ -1299,7 +1299,7 @@ void CCastleSiege::SetState_ENDSIEGE(BOOL bSetRemainMsec)
 
 void CCastleSiege::SetState_ENDCYCLE(BOOL bSetRemainMsec)
 {
-	LogAdd(LOG_BLACK,"SET SetState_ENDCYCLE()");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u6d3b\u52a8\u5468\u671f\u7ed3\u675f");
 
 	SYSTEMTIME tmNowDate;
 
@@ -1713,13 +1713,13 @@ BOOL CCastleSiege::SetCastleInitData(CSP_ANS_CSINITDATA* lpMsg)
 	SYSTEMTIME EndTime;
 	GetStateDate(CASTLESIEGE_STATE_ENDCYCLE, &EndTime);
 
-	LogAdd(LOG_BLACK,"[CastleSiege] CCastleSiege::LoadData() - Siege Schedule Start Date (%d-%d-%d)", m_tmStartDate.wYear, m_tmStartDate.wMonth, m_tmStartDate.wDay);
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u5468\u671f\u5f00\u59cb\u65e5\u671f %d-%d-%d", m_tmStartDate.wYear, m_tmStartDate.wMonth, m_tmStartDate.wDay);
 	
-	LogAdd(LOG_BLACK,"[CastleSiege] CCastleSiege::LoadData() - Siege Schedule Date (%d-%d-%d)", EndTime.wDay, EndTime.wHour, EndTime.wMinute);
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u5468\u671f\u957f\u5ea6 %d \u5929 %d \u5c0f\u65f6 %d \u5206\u949f", EndTime.wDay, EndTime.wHour, EndTime.wMinute);
 
 	GetNextDay(&m_tmSiegeEndSchedule, EndTime.wDay, EndTime.wHour, EndTime.wMinute, 0);
 
-	LogAdd(LOG_BLACK,"[CastleSiege] CCastleSiege::LoadData() - Siege Schedule End Date (%d-%d-%d(%d:%d:%d))", this->m_tmSiegeEndSchedule.wYear, this->m_tmSiegeEndSchedule.wMonth, this->m_tmSiegeEndSchedule.wDay, this->m_tmSiegeEndSchedule.wHour, this->m_tmSiegeEndSchedule.wMinute, this->m_tmSiegeEndSchedule.wSecond);
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u5468\u671f\u7ed3\u675f\u65f6\u95f4 %d-%d-%d %d:%d:%d", this->m_tmSiegeEndSchedule.wYear, this->m_tmSiegeEndSchedule.wMonth, this->m_tmSiegeEndSchedule.wDay, this->m_tmSiegeEndSchedule.wHour, this->m_tmSiegeEndSchedule.wMinute, this->m_tmSiegeEndSchedule.wSecond);
 
 	if( iSTART_DATE_NUM > iEND_DATE_NUM )
 	{
@@ -3185,7 +3185,7 @@ int CCastleSiege::UpgradeDbNPC_MAXHP(int iNpcType, int iNpcIndex, int iNpcMaxHP)
 
 void CCastleSiege::StoreDbNpc()
 {
-	LogAdd(LOG_BLACK,"[CastleSiege] CCastleSiege::StoreDbNpc() - << START >>");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u5f00\u59cb\u4fdd\u5b58\u5b88\u57ce NPC");
 
 	char cBUFFER[0x1090];
 
@@ -3220,7 +3220,7 @@ void CCastleSiege::StoreDbNpc()
 			lpMsgBody[iCOUNT].btNpcY = pNpcData.m_iNPC_SY;
 			lpMsgBody[iCOUNT].btNpcDIR = pNpcData.m_iNPC_DIR;
 
-			LogAdd(LOG_BLACK,"[CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:%d, IDX:%d(%d), MAXHP:%d, HP:%d, DF:%d, RG:%d)", pNpcData.m_iNPC_NUM,pNpcData.m_iNPC_INDEX,pNpcData.m_iNPC_OBJINDEX,lpMsgBody[iCOUNT].iNpcMaxHp,lpMsgBody[iCOUNT].iNpcHp,lpMsgBody[iCOUNT].iNpcDfLevel,lpMsgBody[iCOUNT].iNpcRgLevel);
+			LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] NPC \u7c7b\u578b %d\uff0c\u7f16\u53f7 %d\uff08\u5bf9\u8c61 %d\uff09\uff0c\u6700\u5927\u751f\u547d %d\uff0c\u751f\u547d %d\uff0c\u9632\u5fa1\u7b49\u7ea7 %d\uff0c\u4fee\u590d\u7b49\u7ea7 %d", pNpcData.m_iNPC_NUM,pNpcData.m_iNPC_INDEX,pNpcData.m_iNPC_OBJINDEX,lpMsgBody[iCOUNT].iNpcMaxHp,lpMsgBody[iCOUNT].iNpcHp,lpMsgBody[iCOUNT].iNpcDfLevel,lpMsgBody[iCOUNT].iNpcRgLevel);
 			iCOUNT++;
 		}
 		it++;
@@ -3238,7 +3238,7 @@ void CCastleSiege::StoreDbNpc()
 	lpMsg->h.set(0x89,iCOUNT * sizeof(CSP_NPCUPDATEDATA) + sizeof(CSP_REQ_NPCUPDATEDATA));
 	gDataServerConnection.DataSend((BYTE*)lpMsg,iCOUNT * sizeof(CSP_NPCUPDATEDATA) + sizeof(CSP_REQ_NPCUPDATEDATA));
 
-	LogAdd(LOG_BLACK,"[CastleSiege] CCastleSiege::StoreDbNpc() - << END >>");
+	LogAdd(LOG_BLACK,u8"[\u7f57\u5170\u653b\u57ce] \u5b88\u57ce NPC \u4fdd\u5b58\u7ed3\u675f");
 }
 
 void CCastleSiege::SendNpcStateList(int iIndex, int iNpcType)

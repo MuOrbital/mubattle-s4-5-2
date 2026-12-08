@@ -5,7 +5,7 @@ end
 local function SendMsg(aIndex, msgId, ...)
     local lang = GetPlayerLanguage(aIndex)
     local msgs = CUSTOM_MOVE_MESSAGES[lang] or CUSTOM_MOVE_MESSAGES["Por"]
-    local text = msgs[msgId] or ("[Mensagem " .. msgId .. "]")
+    local text = msgs[msgId] or ("[消息 " .. msgId .. "]")
     SendMessage(aIndex, 1, string.format(text, ...))
 end
 

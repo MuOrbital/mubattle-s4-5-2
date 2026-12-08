@@ -1365,7 +1365,7 @@ void OpenItems()
 		gLoadData.AccessModel((lpInfo->ItemIndex + MODEL_ITEM), "Data\\Item\\", lpInfo->ModelName);
 	}
 
-	int StartModelHelper = gItemManager->GET_ITEM_MODEL(17, 255);
+	int nextHelperModel = MODEL_CUSTOM_HELPER;
 
 	for (std::map<int, HELPER_INFO>::iterator it = gHelperSystem.m_HelperInfo.begin(); it != gHelperSystem.m_HelperInfo.end(); it++)
 	{
@@ -1375,9 +1375,14 @@ void OpenItems()
 
 		if (lpInfo->Type > 0)
 		{
-			lpInfo->ModelID = StartModelHelper;
-			gLoadData.AccessModel(StartModelHelper, GetHelperObjectModelFolder(lpInfo), GetHelperObjectModelName(lpInfo));
-			StartModelHelper++;
+			if (nextHelperModel >= MAX_MODELS)
+			{
+				g_ErrorReport.Write("Too many custom helper models (item %d).\r\n", lpInfo->ItemIndex);
+				continue;
+			}
+
+			lpInfo->ModelID = nextHelperModel++;
+			gLoadData.AccessModel(lpInfo->ModelID, GetHelperObjectModelFolder(lpInfo), GetHelperObjectModelName(lpInfo));
 		}
 	}
 
@@ -1982,7 +1987,7 @@ void OpenItemTextures()
 
 		gLoadData.OpenTexture(lpInfo->ItemIndex, "Item\\");
 
-		if (lpInfo->Type > 0)
+		if (lpInfo->ModelID >= MODEL_CUSTOM_HELPER)
 		{
 			gLoadData.OpenTexture(lpInfo->ModelID, GetHelperObjectTextureFolder(lpInfo));
 		}

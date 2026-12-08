@@ -83,3 +83,206 @@
 [20:04:31] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
 [20:04:34] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12007
 [20:04:34] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[10:42:15] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[10:42:16] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[10:42:16] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[10:42:18] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[10:42:18] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[11:08:04] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[11:08:05] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[11:08:05] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[11:08:08] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[11:08:08] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[11:21:55] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[11:21:56] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[11:21:56] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[11:21:59] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[11:21:59] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[22:37:24] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[22:37:28] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[22:37:28] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[22:37:30] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[22:37:30] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[22:41:11] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[22:41:14] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[22:41:14] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[22:41:16] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[22:41:16] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[23:02:49] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[23:02:54] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:02:54] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[23:02:56] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:02:56] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[23:24:53] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[23:24:57] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:24:57] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[23:24:59] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:24:59] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[23:43:42] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[23:43:48] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:43:48] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[23:43:51] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:43:51] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[03:04:21] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[03:04:22] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[03:04:22] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[03:04:25] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[03:04:25] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[03:28:49] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[03:28:51] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[03:28:51] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[03:28:53] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[03:28:53] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[03:46:12] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[03:46:15] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[03:46:15] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[03:46:16] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[03:46:16] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[04:29:05] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[04:29:06] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[04:29:06] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[04:29:09] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[04:29:09] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[04:49:32] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[04:49:33] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[04:49:33] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[04:49:36] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[04:49:36] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[05:20:58] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[05:20:59] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[05:20:59] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[05:21:02] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[05:21:02] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[07:10:13] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[07:10:14] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:10:14] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[07:10:16] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:10:16] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[07:10:54] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[07:10:56] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:10:56] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[07:10:58] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:10:58] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[07:11:35] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[07:11:36] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:11:36] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[07:11:39] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:11:39] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[07:36:47] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[07:36:49] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:36:49] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[07:36:51] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:36:51] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[07:45:54] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[07:45:55] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:45:55] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[07:45:58] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:45:58] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[07:50:46] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[07:50:48] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:50:48] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[07:50:50] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:50:50] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[07:56:52] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[07:56:53] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:56:53] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[07:56:55] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[07:56:55] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[08:11:56] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[08:11:58] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[08:11:58] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[08:12:00] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[08:12:00] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[08:23:06] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[08:23:08] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[08:23:08] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[08:23:10] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[08:23:10] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[22:52:49] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[22:52:52] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[22:52:52] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[22:52:54] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[22:52:54] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[23:06:24] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[23:06:35] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:06:35] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[23:06:46] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:06:46] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[23:18:31] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[23:18:34] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:18:34] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[23:18:38] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:18:38] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[23:33:03] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[23:33:10] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:33:10] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[23:33:11] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:33:11] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[23:44:58] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[23:45:00] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:45:00] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[23:45:57] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[23:45:59] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:45:59] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[23:46:03] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[23:46:03] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[00:28:52] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[00:28:54] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[00:28:54] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[00:28:56] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[00:28:56] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[00:38:10] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[00:38:13] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[00:38:13] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[00:38:17] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[00:38:17] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[00:41:48] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[00:41:49] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[00:41:49] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[00:41:52] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[00:41:52] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[00:44:38] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[00:44:40] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[00:44:40] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[00:44:42] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[00:44:42] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[00:56:20] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[00:56:22] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[00:56:22] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[00:56:24] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[00:56:24] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[01:50:04] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[01:50:06] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[01:50:06] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[01:50:08] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[01:50:08] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[01:50:51] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[01:50:53] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[01:50:53] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[01:50:55] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[01:50:55] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[01:58:17] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[01:58:19] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[01:58:19] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[01:58:21] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[01:58:21] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[02:09:17] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[02:09:18] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[02:09:18] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[02:09:21] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[02:09:21] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[02:10:28] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[02:10:30] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[02:10:30] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[02:10:32] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[02:10:32] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[02:14:04] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[02:14:05] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[02:14:05] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[02:14:08] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[02:14:08] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update
+[02:22:09] ERRO: Arquivo de versao do EXE nao encontrado. path=G:\Game_Project\mubattle-s4-5-2\Cliente\Data\GameLoad\Config\Config.ini
+[02:22:11] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[02:22:11] ERRO: Falha ao consultar versao dos arquivos no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=file_update
+[02:22:13] ERRO: InternetOpenUrl falhou. url=https://update.seulinkdeupdatecpanel.com/ err=12029
+[02:22:13] ERRO: Falha ao consultar versao do EXE no servidor. url=https://update.seulinkdeupdatecpanel.com/ pattern=exe_update

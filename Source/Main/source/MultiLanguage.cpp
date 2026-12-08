@@ -5,6 +5,29 @@
 #include "MultiLanguage.h"
 
 
+std::wstring DecodeDisplayText(const char* text)
+{
+    if (!text || !*text)
+        return {};
+
+    UINT codePage = CP_UTF8;
+    DWORD flags = MB_ERR_INVALID_CHARS;
+    int length = MultiByteToWideChar(codePage, flags, text, -1, nullptr, 0);
+    if (length == 0)
+    {
+        codePage = CP_ACP;
+        flags = 0;
+        length = MultiByteToWideChar(codePage, flags, text, -1, nullptr, 0);
+        if (length == 0)
+            return {};
+    }
+
+    std::wstring result(length, L'\0');
+    MultiByteToWideChar(codePage, flags, text, -1, &result[0], length);
+    result.resize(length - 1);
+    return result;
+}
+
 CMultiLanguage* CMultiLanguage::ms_Singleton = NULL;
 
 CMultiLanguage::CMultiLanguage(std::string strSelectedML)

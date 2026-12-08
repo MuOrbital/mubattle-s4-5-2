@@ -1068,7 +1068,7 @@ bool SEASON3B::CNewUIItemHotKey::UpdateKeyEvent()
 			if (iShiftPressCount >= 2)
 			{
 				bAutoKeyMode = !bAutoKeyMode;
-				g_pChatListBox->AddText("", bAutoKeyMode ? "System [2X Shift] AutoPotion [ON]" : "System [2X Shift] AutoPotion [OFF]", SEASON3B::TYPE_SYSTEM_MESSAGE);
+				g_pChatListBox->AddText("", bAutoKeyMode ? u8"[\u53cc\u51fb Shift] \u81ea\u52a8\u559d\u836f\u5df2\u5f00\u542f" : u8"[\u53cc\u51fb Shift] \u81ea\u52a8\u559d\u836f\u5df2\u5173\u95ed", SEASON3B::TYPE_SYSTEM_MESSAGE);
 				iShiftPressCount = 0;
 			}
 		}

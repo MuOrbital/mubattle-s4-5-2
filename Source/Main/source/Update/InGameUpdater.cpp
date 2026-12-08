@@ -1,6 +1,8 @@
 ﻿#include "stdafx.h"
 #include "miniz.h"
 #include "Update/InGameUpdater.h"
+#include "MultiLanguage.h"
+#include <algorithm>
 #include "ZzzOpenglUtil.h"
 #include <windows.h>
 #include <wininet.h>
@@ -100,12 +102,12 @@ static COLORREF GetUpdateTextColor(int id)
 
 static const char* g_checkingMsgs[UI_CHECKING_MSGS_COUNT] =
 {
-    "Consultando os servidores de atualizações...",
-    "Verificando integridade do cliente...",
-    "Obtendo resposta de atualização...",
-    "Calculando atualização...",
-    "Verificando se o cliente precisa de atualização...",
-    "Comparando atualizações..."
+    u8"正在连接更新服务器…",
+    u8"正在检查客户端文件…",
+    u8"正在获取更新信息…",
+    u8"正在计算更新内容…",
+    u8"正在检查客户端版本…",
+    u8"正在比较更新版本…"
 };
 
 static InGameUpdateStatus g_UpdateStatus = {};
@@ -681,7 +683,7 @@ void InGameUpdate_Start(HWND hWnd)
     g_hGameWnd = hWnd;
     ZeroMemory(&g_UpdateStatus, sizeof(g_UpdateStatus));
     g_UpdateStatus.state = IUS_CHECKING;
-    strcpy_s(g_UpdateStatus.statusText, "Verificando atualizacoes...");
+    strcpy_s(g_UpdateStatus.statusText, u8"正在检查更新…");
     g_renderStartTick = GetTickCount();
     g_lastTipChange = GetTickCount();
     int tipCount = gProtect->m_MainInfo.m_UpdateTipsCount;
@@ -733,13 +735,18 @@ static GLuint BuildTextTexture(HDC hDC, const char* text,
     FillRect(hMemDC, &rcFill, hBrush);
     DeleteObject(hBrush);
 
-    HFONT hFont = CreateFontA(fontSize, 0, 0, 0, fontWeight, 0, 0, 0,
+    const std::wstring displayText = DecodeDisplayText(text);
+    const bool hasCjk = std::any_of(displayText.begin(), displayText.end(), [](wchar_t ch) {
+        return (ch >= 0x3000 && ch <= 0x9FFF) || (ch >= 0xFF00 && ch <= 0xFFEF);
+    });
+    const std::wstring preferredFont = DecodeDisplayText(fontName);
+    HFONT hFont = CreateFontW(fontSize, 0, 0, 0, fontWeight, 0, 0, 0,
         DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS,
-        CLEARTYPE_QUALITY, DEFAULT_PITCH | FF_DONTCARE, fontName);
+        CLEARTYPE_QUALITY, DEFAULT_PITCH | FF_DONTCARE, hasCjk ? L"Microsoft YaHei" : preferredFont.c_str());
     HFONT hOldFont = (HFONT)SelectObject(hMemDC, hFont);
     SetBkMode(hMemDC, TRANSPARENT);
     SetTextColor(hMemDC, color);
-    DrawTextA(hMemDC, text, -1, &rcFill, dtFlags);
+    DrawTextW(hMemDC, displayText.c_str(), -1, &rcFill, dtFlags);
     SelectObject(hMemDC, hOldFont);
     DeleteObject(hFont);
 
@@ -1250,7 +1257,7 @@ void InGameUpdate_RenderScreen(HDC hDC)
 
             char titleStr[256];
             snprintf(titleStr, sizeof(titleStr),
-                isLoading ? "%s  |  CARREGANDO" : "%s  |  ATUALIZANDO",
+                isLoading ? u8"%s  |  正在加载" : u8"%s  |  正在更新",
                 gProtect->m_MainInfo.m_TitleName);
 
             int tw = barW, th = 38;
@@ -1284,7 +1291,7 @@ void InGameUpdate_RenderScreen(HDC hDC)
         if (st.subText[0] != '\0')
             sprintf_s(subLine, "%.1f%%   |   %s", st.progress, st.subText);
         else if (st.state == IUS_EXTRACTING_FILES && st.totalFiles > 0)
-            sprintf_s(subLine, "%.1f%%   |   Arquivo %d de %d",
+            sprintf_s(subLine, u8"%.1f%%   |   文件 %d/%d",
                 st.progress, st.extractedFiles, st.totalFiles);
         else
             sprintf_s(subLine, "%.1f%%", st.progress);
@@ -1453,7 +1460,7 @@ static void LaunchCmdUpdaterAndExit(const char* zipPath,
     CloseHandle(pi.hProcess);
     CloseHandle(pi.hThread);
 
-    SetStatus(IUS_DONE, 100.f, "Aplicando atualizacao, aguarde...");
+    SetStatus(IUS_DONE, 100.f, u8"正在应用更新，请稍候…");
     Sleep(500);
 
     PostMessageA(g_hGameWnd, WM_CLOSE, 0, 0);
@@ -1803,7 +1810,7 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
         WriteErrorLog("Falha ao consultar versao dos arquivos no servidor. url=%s pattern=%s",
             gProtect->m_MainInfo.m_AutoUpdateURL, INGAME_UPDATE_FILE_PATTERN);
 
-    SetStatus(IUS_CHECKING, 80.f, "Processando resultado...");
+    SetStatus(IUS_CHECKING, 80.f, u8"正在处理检查结果…");
     Sleep(300);
 
     DWORD elapsed = GetTickCount() - checkStart;
@@ -1818,13 +1825,13 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
         {
             prog += progStep;
             if (prog > 100.f) prog = 100.f;
-            SetStatus(IUS_CHECKING, prog, "Finalizando verificacao...");
+            SetStatus(IUS_CHECKING, prog, u8"正在完成检查…");
             Sleep(50);
         }
     }
     else
     {
-        SetStatus(IUS_CHECKING, 100.f, "Finalizando verificacao...");
+        SetStatus(IUS_CHECKING, 100.f, u8"正在完成检查…");
         Sleep(200);
     }
 
@@ -1849,7 +1856,7 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
             sprintf_s(tempZip, "%s%s", appDir, zipName);
 
             char statusBuf[256];
-            sprintf_s(statusBuf, "Baixando patch %d de %d: %s", patchIdx, totalPatches, zipName);
+            sprintf_s(statusBuf, u8"正在下载补丁 %d/%d：%s", patchIdx, totalPatches, zipName);
             SetStatus(IUS_DOWNLOADING_FILES, 0.f, statusBuf);
             Sleep(200);
 
@@ -1861,14 +1868,14 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
                 for (int p = 0; p <= 100; p += 5)
                 {
                     char animBuf[256];
-                    sprintf_s(animBuf, "Baixando patch %d de %d: %s",
+                    sprintf_s(animBuf, u8"正在下载补丁 %d/%d：%s",
                         patchIdx, totalPatches, zipName);
                     SetStatus(IUS_DOWNLOADING_FILES, (float)p, animBuf);
                     Sleep(15);
                 }
 
                 char skipBuf[256];
-                sprintf_s(skipBuf, "Patch %d de %d concluido.", patchIdx, totalPatches);
+                sprintf_s(skipBuf, u8"补丁 %d/%d 已完成。", patchIdx, totalPatches);
                 SetStatus(IUS_DOWNLOADING_FILES, 100.f, skipBuf);
                 Sleep(250);
                 continue;
@@ -1881,7 +1888,7 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
                 {
                     WriteErrorLog("Nao foi possivel abrir o ZIP apos download. path=%s err=%lu",
                         tempZip, GetLastError());
-                    SetStatus(IUS_ERROR, 0.f, "Erro ao verificar arquivo baixado.");
+                    SetStatus(IUS_ERROR, 0.f, u8"无法验证下载的文件。");
                     return 0;
                 }
                 DWORD fsize = GetFileSize(hChk, NULL);
@@ -1890,14 +1897,14 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
                 {
                     WriteErrorLog("ZIP corrompido ou incompleto. path=%s tamanho=%lu bytes",
                         tempZip, fsize);
-                    SetStatus(IUS_ERROR, 0.f, "Arquivo de atualizacao corrompido.");
+                    SetStatus(IUS_ERROR, 0.f, u8"更新文件已损坏。");
                     DeleteFileA(tempZip);
                     return 0;
                 }
             }
 
             char extractBuf[256];
-            sprintf_s(extractBuf, "Extraindo patch %d de %d...", patchIdx, totalPatches);
+            sprintf_s(extractBuf, u8"正在解压补丁 %d/%d…", patchIdx, totalPatches);
             SetStatus(IUS_EXTRACTING_FILES, 0.f, extractBuf);
             Sleep(200);
 
@@ -1909,7 +1916,7 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
                 for (int p = 0; p <= 100; p += 5)
                 {
                     char animBuf[256];
-                    sprintf_s(animBuf, "Extraindo patch %d de %d...", patchIdx, totalPatches);
+                    sprintf_s(animBuf, u8"正在解压补丁 %d/%d…", patchIdx, totalPatches);
                     SetStatus(IUS_EXTRACTING_FILES, (float)p, animBuf);
                     Sleep(15);
                 }
@@ -1917,7 +1924,7 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
                 DeleteFileA(tempZip);
 
                 char skipBuf[256];
-                sprintf_s(skipBuf, "Patch %d de %d concluido.", patchIdx, totalPatches);
+                sprintf_s(skipBuf, u8"补丁 %d/%d 已完成。", patchIdx, totalPatches);
                 SetStatus(IUS_EXTRACTING_FILES, 100.f, skipBuf);
                 Sleep(250);
                 continue;
@@ -1929,7 +1936,7 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
     }
 
     // ── Após arquivos: verifica atualização do EXE ─────────────────────────
-    SetStatus(IUS_CHECKING, 0.f, "Verificando atualizacao do executavel...");
+    SetStatus(IUS_CHECKING, 0.f, u8"正在检查客户端程序更新…");
     Sleep(300);
 
     int serverExeVer = QueryServerVersion(gProtect->m_MainInfo.m_AutoUpdateURL, INGAME_UPDATE_EXE_PATTERN);
@@ -1941,7 +1948,7 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
     if (serverExeVer > 0 && (localExeVer <= 0 || localExeVer < serverExeVer))
     {
         // Tem atualização no EXE: baixa e lança CMD updater
-        SetStatus(IUS_NEED_EXE_UPDATE, 0.f, "Nova versao do executavel detectada! Baixando...");
+        SetStatus(IUS_NEED_EXE_UPDATE, 0.f, u8"发现新版本，正在下载…");
         Sleep(500);
 
         char zipName[128], url[512], tempZip[MAX_PATH];
@@ -1949,12 +1956,12 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
         sprintf_s(url, "%s%s", gProtect->m_MainInfo.m_AutoUpdateURL, zipName);
         sprintf_s(tempZip, "%s%s", appDir, zipName);
 
-        SetStatus(IUS_DOWNLOADING_FILES, 0.f, "Baixando atualizacao do executavel...");
+        SetStatus(IUS_DOWNLOADING_FILES, 0.f, u8"正在下载客户端更新…");
 
         if (!DownloadFile(url, tempZip))
         {
             WriteErrorLog("Falha ao baixar EXE update. url=%s dest=%s", url, tempZip);
-            SetStatus(IUS_ERROR, 0.f, "Erro ao baixar atualizacao do executavel.");
+            SetStatus(IUS_ERROR, 0.f, u8"下载客户端更新失败。");
             Sleep(2000);
             return 0;
         }
@@ -1966,7 +1973,7 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
             {
                 WriteErrorLog("Nao foi possivel abrir o ZIP do EXE apos download. path=%s err=%lu",
                     tempZip, GetLastError());
-                SetStatus(IUS_ERROR, 0.f, "Erro ao verificar arquivo baixado.");
+                SetStatus(IUS_ERROR, 0.f, u8"无法验证下载的文件。");
                 return 0;
             }
             DWORD fsize = GetFileSize(hChk, NULL);
@@ -1974,13 +1981,13 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
             if (fsize < 22)
             {
                 WriteErrorLog("ZIP do EXE corrompido. path=%s tamanho=%lu bytes", tempZip, fsize);
-                SetStatus(IUS_ERROR, 0.f, "Arquivo de atualizacao corrompido.");
+                SetStatus(IUS_ERROR, 0.f, u8"更新文件已损坏。");
                 DeleteFileA(tempZip);
                 return 0;
             }
         }
 
-        SetStatus(IUS_NEED_EXE_UPDATE, 100.f, "Download concluido! Aplicando atualizacao...");
+        SetStatus(IUS_NEED_EXE_UPDATE, 100.f, u8"下载完成，正在应用更新…");
         Sleep(800);
 
         LaunchCmdUpdaterAndExit(tempZip, appDir, serverExeVer);
@@ -1992,13 +1999,13 @@ static DWORD WINAPI UpdateThreadProc(LPVOID)
     // - Se não havia nada: entra no jogo normalmente
     if (didUpdateFiles)
     {
-        SetStatus(IUS_DONE, 100.f, "Atualizacao concluida! Reiniciando...");
+        SetStatus(IUS_DONE, 100.f, u8"更新完成，正在重启…");
         Sleep(1200);
         RestartGameAndExit();
     }
     else
     {
-        SetStatus(IUS_DONE, 100.f, "Tudo atualizado! Entrando no jogo...");
+        SetStatus(IUS_DONE, 100.f, u8"更新完成，正在进入游戏…");
         Sleep(1200);
     }
 

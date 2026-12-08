@@ -13,10 +13,10 @@ TIMER_EVENTS_TEXTS['Por'] = {
 }
 
 TIMER_EVENTS_TEXTS['Eng'] = {
-[1] = 'Time of events',
-[2] = '%d days(s)+',
-[3] = 'Open event',
-[4] = 'Update Page',
+[1] = '活动时间',
+[2] = '%d 天以上',
+[3] = '活动已开启',
+[4] = '刷新页面',
 }
 
 TIMER_EVENTS_TEXTS['Spn'] = {
@@ -32,55 +32,55 @@ TIMER_EVENTS_COUNT = 21
 TIMER_EVENTS_INFO = {}
 
 TIMER_EVENTS_INFO[1] = {
-    eventNameEng = '[Event] Blood Castle', eventNamePor = '[Event] Blood Castle', eventNameSpn = '[Event] Blood Castle'
+    eventNameEng = '血色城堡', eventNamePor = '[Event] Blood Castle', eventNameSpn = '[Event] Blood Castle'
 }
 
 TIMER_EVENTS_INFO[2] = {
-    eventNameEng = '[Event] Devil Square', eventNamePor = '[Event] Devil Square', eventNameSpn = '[Event] Devil Square'
+    eventNameEng = '恶魔广场', eventNamePor = '[Event] Devil Square', eventNameSpn = '[Event] Devil Square'
 }
 
 TIMER_EVENTS_INFO[3] = {
-    eventNameEng = '[Event] Chaos Castle', eventNamePor = '[Event] Chaos Castle', eventNameSpn = '[Event] Chaos Castle'
+    eventNameEng = '混沌城堡', eventNamePor = '[Event] Chaos Castle', eventNameSpn = '[Event] Chaos Castle'
 }
 
 TIMER_EVENTS_INFO[4] = {
-    eventNameEng = '[Event] Illusion Temple', eventNamePor = '[Event] Illusion Temple', eventNameSpn = '[Event] Illusion Temple'
+    eventNameEng = '幻影寺院', eventNamePor = '[Event] Illusion Temple', eventNameSpn = '[Event] Illusion Temple'
 }
 
 TIMER_EVENTS_INFO[5] = {
-    eventNameEng = '[Invasão] Esqueleto King', eventNamePor = '[Invasão] Esqueleto King', eventNameSpn = '[Invasão] Esqueleto King'
+    eventNameEng = '骷髅王入侵', eventNamePor = '[Invasão] Esqueleto King', eventNameSpn = '[Invasão] Esqueleto King'
 }
 
 TIMER_EVENTS_INFO[6] = {
-    eventNameEng = '[Invasão] Red Dragon', eventNamePor = '[Invasão] Red Dragon', eventNameSpn = '[Invasão] Red Dragon'
+    eventNameEng = '红龙入侵', eventNamePor = '[Invasão] Red Dragon', eventNameSpn = '[Invasão] Red Dragon'
 }
 
 TIMER_EVENTS_INFO[7] = {
-    eventNameEng = '[Invasão] ]Dourados', eventNamePor = '[Invasão] Dourados', eventNameSpn = '[Invasão] Dourados'
+    eventNameEng = '黄金军团入侵', eventNamePor = '[Invasão] Dourados', eventNameSpn = '[Invasão] Dourados'
 }
 
 TIMER_EVENTS_INFO[8] = {
-    eventNameEng = '[Invasão] White Wizard', eventNamePor = '[Invasão] White Wizard', eventNameSpn = '[Invasão] White Wizard'
+    eventNameEng = '白巫师入侵', eventNamePor = '[Invasão] White Wizard', eventNameSpn = '[Invasão] White Wizard'
 }
 
 TIMER_EVENTS_INFO[9] = {
-    eventNameEng = '[Invasão] New Year', eventNamePor = '[Invasão] New Year', eventNameSpn = '[Invasão] New Year'
+    eventNameEng = '新年活动', eventNamePor = '[Invasão] New Year', eventNameSpn = '[Invasão] New Year'
 }
 
 TIMER_EVENTS_INFO[10] = {
-    eventNameEng = '[Invasão] Rabbits', eventNamePor = '[Invasão] Rabbits', eventNameSpn = '[Invasão] Rabbits'
+    eventNameEng = '兔子入侵', eventNamePor = '[Invasão] Rabbits', eventNameSpn = '[Invasão] Rabbits'
 }
 
 TIMER_EVENTS_INFO[11] = {
-    eventNameEng = '[Invasão] Summer', eventNamePor = '[Invasão] Summer', eventNameSpn = '[Invasão] Summer'
+    eventNameEng = '夏日活动', eventNamePor = '[Invasão] Summer', eventNameSpn = '[Invasão] Summer'
 }
 
 TIMER_EVENTS_INFO[12] = {
-    eventNameEng = '[Invasão] Christmas', eventNamePor = '[Invasão] Christmas', eventNameSpn = '[Invasão] Christmas'
+    eventNameEng = '圣诞活动', eventNamePor = '[Invasão] Christmas', eventNameSpn = '[Invasão] Christmas'
 }
 
 TIMER_EVENTS_INFO[13] = {
-    eventNameEng = '[Special] Mining Stones', eventNamePor = '[Special] Mining Stones', eventNameSpn = '[Special] Mining Stones'
+    eventNameEng = '矿石采集', eventNamePor = '[Special] Mining Stones', eventNameSpn = '[Special] Mining Stones'
 }
 
 TimerEvents = {}

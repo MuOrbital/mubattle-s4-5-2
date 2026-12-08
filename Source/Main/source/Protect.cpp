@@ -1,4 +1,4 @@
-#include "stdafx.h"
+﻿#include "stdafx.h"
 #include "Protect.h"
 #include "CCRC32.h"
 
@@ -68,7 +68,7 @@ void CProtect::CheckPlugin1File() // OK
 
 	if (CRC32.FileCRC(this->m_MainInfo.PluginName1, &Plugin1CRC32, 1024) == 0)
 	{
-		MessageBox(0, "Plugin 1 CRC error!", "Error", MB_OK | MB_ICONERROR);
+		MessageBoxW(0, L"插件 1 校验失败。", L"错误", MB_OK | MB_ICONERROR);
 		ExitProcess(0);
 	}
 
@@ -105,7 +105,7 @@ void CProtect::CheckPlugin2File() // OK
 
 	if (CRC32.FileCRC(this->m_MainInfo.PluginName2, &Plugin2CRC32, 1024) == 0)
 	{
-		MessageBox(0, "Plugin 2 CRC error!", "Error", MB_OK | MB_ICONERROR);
+		MessageBoxW(0, L"插件 2 校验失败。", L"错误", MB_OK | MB_ICONERROR);
 		ExitProcess(0);
 	}
 
@@ -142,7 +142,7 @@ void CProtect::CheckPlugin3File() // OK
 
 	if (CRC32.FileCRC(this->m_MainInfo.PluginName3, &Plugin3CRC32, 1024) == 0)
 	{
-		MessageBox(0, "Plugin 3 CRC error!", "Error", MB_OK | MB_ICONERROR);
+		MessageBoxW(0, L"插件 3 校验失败。", L"错误", MB_OK | MB_ICONERROR);
 		ExitProcess(0);
 	}
 
@@ -179,7 +179,7 @@ void CProtect::CheckPlugin4File() // OK
 
 	if (CRC32.FileCRC(this->m_MainInfo.PluginName4, &Plugin4CRC32, 1024) == 0)
 	{
-		MessageBox(0, "Plugin 4 CRC error!", "Error", MB_OK | MB_ICONERROR);
+		MessageBoxW(0, L"插件 4 校验失败。", L"错误", MB_OK | MB_ICONERROR);
 		ExitProcess(0);
 	}
 
@@ -216,7 +216,7 @@ void CProtect::CheckPlugin5File() // OK
 
 	if (CRC32.FileCRC(this->m_MainInfo.PluginName5, &Plugin5CRC32, 1024) == 0)
 	{
-		MessageBox(0, "Plugin 5 CRC error!", "Error", MB_OK | MB_ICONERROR);
+		MessageBoxW(0, L"插件 5 校验失败。", L"错误", MB_OK | MB_ICONERROR);
 		ExitProcess(0);
 	}
 

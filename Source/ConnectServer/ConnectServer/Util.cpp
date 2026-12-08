@@ -1,4 +1,5 @@
 #include "stdafx.h"
+#include "../../Util/ServerDisplayText.h"
 #include "Util.h"
 #include "ClientManager.h"
 #include "SocketManager.h"
@@ -19,7 +20,7 @@ void ErrorMessageBox(char* message,...) // OK
 	vsprintf_s(buff,message,arg);
 	va_end(arg);
 
-	MessageBox(0,buff,"Error",MB_OK | MB_ICONERROR);
+	MessageBoxW(0, DecodeServerDisplayText(buff).c_str(), L"\u9519\u8bef", MB_OK | MB_ICONERROR);
 
 	VM_END
 

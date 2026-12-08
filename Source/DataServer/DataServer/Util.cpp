@@ -1,4 +1,5 @@
 #include "stdafx.h"
+#include "../../Util/ServerDisplayText.h"
 #include "CharacterManager.h"
 #include "ServerManager.h"
 #include "Util.h"
@@ -19,7 +20,7 @@ void ErrorMessageBox(char* message,...) // OK
 	vsprintf_s(buff,message,arg);
 	va_end(arg);
 
-	MessageBox(0,buff,"Error",MB_OK | MB_ICONERROR);
+	MessageBoxW(0, DecodeServerDisplayText(buff).c_str(), L"\u9519\u8bef", MB_OK | MB_ICONERROR);
 
 	VM_END
 
@@ -58,11 +59,26 @@ void LogAdd(eLogColor color,char* text,...) // OK
 	gServerDisplayer.LogAddText(color,log,strlen(log));
 }
 
+std::string CharacterLookupKey(const char* name)
+{
+	std::string key(name);
+	for (size_t index = 0; index < key.size(); ++index)
+	{
+		const unsigned char byte = static_cast<unsigned char>(key[index]);
+		if (IsDBCSLeadByteEx(936, byte) && index + 1 < key.size())
+			++index;
+		else if (byte >= 'A' && byte <= 'Z')
+			key[index] = static_cast<char>(byte + ('a' - 'A'));
+	}
+	return key;
+}
+
 bool GetCharacterSlot(char CharacterName[5][11],char* name,BYTE* slot) // OK
 {
+	const std::string key = CharacterLookupKey(name);
 	for(int n=0;n < 5;n++)
 	{
-		if(_stricmp(CharacterName[n],name) == 0)
+		if(CharacterLookupKey(CharacterName[n]) == key)
 		{
 			(*slot) = n;
 			return 1;
@@ -83,6 +99,28 @@ bool CheckTextSyntax(char* text,int size) // OK
 	}
 
 	return 1;
+}
+
+bool CheckCharacterName(char* text, size_t capacity)
+{
+	const size_t length = strnlen_s(text, capacity);
+	if (length == 0 || length > 10 || length == capacity)
+		return false;
+
+	wchar_t decoded[11] = {};
+	const int count = MultiByteToWideChar(936, MB_ERR_INVALID_CHARS, text,
+		static_cast<int>(length), decoded, _countof(decoded));
+	if (count == 0)
+		return false;
+
+	for (int index = 0; index < count; ++index)
+	{
+		const wchar_t character = decoded[index];
+		if (character <= L' ' || character == L'\x7f' || character == L'\'' || character == L'"')
+			return false;
+	}
+
+	return true;
 }
 
 int GetFreeServerIndex() // OK

@@ -2,27 +2,32 @@
 using System.Diagnostics;
 using System.IO;
 using System.IO.Compression;
+using System.Linq;
 using System.Net.Http;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows;
+using System.Windows.Automation.Peers;
 using System.Windows.Input;
-using System.Windows.Media.Animation;
+using System.Windows.Media;
 
 namespace GameLoad
 {
     public partial class MainWindow : Window
     {
-        private const string BASE_URL = "https://update.seusite.com/update/";                     //Link de Update
+        private const string DEFAULT_UPDATE_URL = "https://update.seusite.com/update/";
+        private const string BASE_URL = DEFAULT_UPDATE_URL;
         private const string INI_RELATIVE_PATH = @"Data\GameLoad\Config\Config.ini";              //Pasta que fica no Cliente/Data/GameLoad (criada de forma automática)
         private const string EXE_TO_LAUNCH = "Main.exe";                                          //Executável que o Launcher irá abrir após atualizar
         private const string UPDATE_FILE_PATTERN = @"file_update(\d+)\.zip";                      //Nome do arquivo que irá baixar do cPanel (não mexa)
+        private const string MissingClientMessage = "找不到 Main.exe。请将启动器放到客户端目录。";
+
         private readonly HttpClient _http;
+        private string _pendingUpdateNotice;
+        private bool _hasClosed;
         private string _appBaseDir;
         private string _iniPath;
         private string _exeFullPath;
-        private int _localVersion = 0;
-        private int _serverLatest = -1;
 
         private const string LINK_SITE = "https://seusite.com/";                                  //Link do botão Site
         private const string LINK_FORUM = "https://seusite.com/";                                 //Link do botão Fórum
@@ -43,26 +48,29 @@ namespace GameLoad
             _http = new HttpClient(handler) { Timeout = TimeSpan.FromSeconds(60) };
             _http.DefaultRequestHeaders.UserAgent.ParseAdd("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36");
             InitializeComponent();
-            btnClose.Click += (s, e) => Close();
-            btnMinimize.Click += (s, e) => WindowState = WindowState.Minimized;
-            btnPlay.Click += BtnPlay_Click;
+            Rect workArea = SystemParameters.WorkArea;
+            double scale = Math.Min(1, Math.Min(workArea.Width / Width, workArea.Height / Height));
+            Width *= scale;
+            Height *= scale;
 
-            btnSite.Click += BtnLink_Click;
-            btnForum.Click += BtnLink_Click;
-            btnNoticias.Click += BtnLink_Click;
-            btnVIP.Click += BtnLink_Click;
-            btnDonate.Click += BtnLink_Click;
-            btnTools.Click += BtnLink_Click;
+            Loaded += MainWindow_Loaded;
+            Closed += (s, e) => _hasClosed = true;
+        }
 
-            btnFacebook.Click += BtnSocial_Click;
-            btnInstagram.Click += BtnSocial_Click;
-            btnTiktok.Click += BtnSocial_Click;
-            btnYoutube.Click += BtnSocial_Click;
-            btnDiscord.Click += BtnSocial_Click;
+        private async void MainWindow_Loaded(object sender, RoutedEventArgs e)
+        {
+            Loaded -= MainWindow_Loaded;
+            await StartUpdateProcessAsync();
+        }
 
-            Loaded += async (s, e) => await StartUpdateProcessAsync();
-            btnPlay.IsEnabled = false;
-            btnPlay.Opacity = 0.6;
+        private void BtnClose_Click(object sender, RoutedEventArgs e)
+        {
+            Close();
+        }
+
+        private void BtnMinimize_Click(object sender, RoutedEventArgs e)
+        {
+            WindowState = WindowState.Minimized;
         }
 
         private void DragArea_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
@@ -112,38 +120,45 @@ namespace GameLoad
         {
             try
             {
+                SetPhase("正在检查更新", "", "BusyBrush", indeterminate: true);
                 _appBaseDir = AppDomain.CurrentDomain.BaseDirectory;
                 _iniPath = Path.Combine(_appBaseDir, INI_RELATIVE_PATH);
                 _exeFullPath = Path.Combine(_appBaseDir, EXE_TO_LAUNCH);
-                SetStatus("Lendo versão local...");
-                _localVersion = ReadLocalVersion();
-                SetStatus("Consultando servidor...");
-                _serverLatest = await GetLatestServerVersionAsync();
-                txtPercent.Text = "0.00%";
-                UpdateProgress(0);
-                if (_serverLatest > _localVersion && _serverLatest >= 0)
+                if (BASE_URL.Equals(DEFAULT_UPDATE_URL, StringComparison.OrdinalIgnoreCase))
                 {
-                    SetStatus($"Atualizando de {_localVersion} para {_serverLatest}");
-                    await DownloadAndExtractLatestUpdateAsync(_serverLatest);
+                    if (File.Exists(_exeFullPath))
+                        SetPhase("本地客户端可用", "", "ReadyBrush", canPlay: true);
+                    else
+                        SetMissingClient();
+                    return;
                 }
+
+                int localVersion = ReadLocalVersion();
+                int latestVersion = await GetLatestServerVersionAsync();
+                bool needsUpdate = latestVersion > localVersion && latestVersion >= 0;
+                if (needsUpdate)
+                    await DownloadAndExtractLatestUpdateAsync(latestVersion);
                 else
                 {
-                    SetStatus("Jogo atualizado!");
                     await Task.Delay(1500);
                 }
-                SetStatus("Atualização concluída!");
-                txtPercent.Text = "100.00%";
-                UpdateProgress(100);
-                btnPlay.IsEnabled = true;
-                btnPlay.Opacity = 1.0;
+
                 if (File.Exists(_exeFullPath))
-                    SetStatus("Clique em JOGAR AGORA para iniciar o jogo");
+                    SetPhase("已就绪", "", "ReadyBrush", canPlay: true, percent: 100);
+                else
+                    SetMissingClient();
             }
             catch (Exception ex)
             {
-                btnPlay.IsEnabled = false;
-                btnPlay.Opacity = 0.6;
-                MessageBox.Show($"Falha na atualização:\n{ex.Message}", "Erro", MessageBoxButton.OK, MessageBoxImage.Error);
+                if (_hasClosed)
+                    return;
+
+                string reason = ex is TaskCanceledException
+                    ? "与更新服务器的连接超时。"
+                    : "无法完成客户端更新。";
+                SetPhase("更新失败", reason, "ErrorBrush");
+                _pendingUpdateNotice = $"{reason}\n{ex.Message}";
+                ShowPendingUpdateNotice();
             }
         }
 
@@ -151,14 +166,44 @@ namespace GameLoad
         {
             var configWindow = new GameLoad.Configs.Configs();
             configWindow.Owner = this;
-            this.Hide();
-            configWindow.Closed += (s, args) => this.Show();
-            configWindow.ShowDialog();
+            Hide();
+            try
+            {
+                configWindow.ShowDialog();
+            }
+            finally
+            {
+                if (!_hasClosed)
+                {
+                    Show();
+                    btnConfig.Focus();
+                }
+            }
+            ShowPendingUpdateNotice();
         }
 
-        private void BtnPlay_Click(object sender, RoutedEventArgs e)
+        private void ShowPendingUpdateNotice()
         {
-            if (File.Exists(_exeFullPath))
+            if (_pendingUpdateNotice == null || _hasClosed || !IsVisible)
+                return;
+
+            string message = _pendingUpdateNotice;
+            _pendingUpdateNotice = null;
+            if (LauncherNotice.Confirm(this, "更新失败", message, "重新检查"))
+                Dispatcher.BeginInvoke(new Action(async () => await StartUpdateProcessAsync()));
+        }
+
+        private async void BtnPlay_Click(object sender, RoutedEventArgs e)
+        {
+            if (!File.Exists(_exeFullPath))
+            {
+                SetMissingClient();
+                LauncherNotice.Show(this, "缺少客户端", MissingClientMessage);
+                return;
+            }
+
+            SetPhase("正在启动游戏", "", "BusyBrush");
+            try
             {
                 var startInfo = new ProcessStartInfo
                 {
@@ -167,15 +212,26 @@ namespace GameLoad
                     UseShellExecute = true
                 };
                 Process.Start(startInfo);
-                SetStatus("Iniciando Main.exe...");
-                //2000 = 2 Mantem o Launcher aberto por 2 Segundos após abrir o Main.exe
-                //Necessário para que o sistema do Main de ser executado apenas pelo Launcher funcione sem problemas!
-                Task.Delay(2000).ContinueWith(_ =>
+            }
+            catch (Exception ex)
+            {
+                if (!File.Exists(_exeFullPath))
                 {
-                    Dispatcher.Invoke(() => Close());
-                });
+                    SetMissingClient();
+                    LauncherNotice.Show(this, "缺少客户端", MissingClientMessage);
+                    return;
+                }
+
+                const string reason = "无法打开 Main.exe。";
+                SetPhase("启动失败", reason, "ErrorBrush", canPlay: true);
+                LauncherNotice.Show(this, "启动失败", $"{reason}\n{ex.Message}");
                 return;
             }
+
+            // Keep the parent process available while the client checks its launcher.
+            await Task.Delay(2000);
+            if (!_hasClosed)
+                Close();
         }
 
         private int ReadLocalVersion()
@@ -205,48 +261,55 @@ namespace GameLoad
             string zipName = $"file_update{version:D3}.zip";
             string url = BASE_URL.TrimEnd('/') + "/" + zipName;
             string tempZipPath = Path.Combine(_appBaseDir, zipName);
-            SetStatus($"Baixando {zipName}...");
-            var response = await _http.GetAsync(url, HttpCompletionOption.ResponseHeadersRead);
-            response.EnsureSuccessStatusCode();
-            long? totalSize = response.Content.Headers.ContentLength;
-            long downloaded = 0;
-            var sw = System.Diagnostics.Stopwatch.StartNew();
-            long lastBytes = 0;
-            using (var stream = await response.Content.ReadAsStreamAsync())
-            using (var fs = new FileStream(tempZipPath, FileMode.Create, FileAccess.Write))
+            SetPhase("正在下载更新", zipName, "BusyBrush", indeterminate: true);
+            using (var response = await _http.GetAsync(url, HttpCompletionOption.ResponseHeadersRead))
             {
-                byte[] buffer = new byte[81920];
-                int read;
-                while ((read = await stream.ReadAsync(buffer, 0, buffer.Length)) > 0)
+                response.EnsureSuccessStatusCode();
+                long totalSize = response.Content.Headers.ContentLength.GetValueOrDefault();
+                if (totalSize > 0)
                 {
-                    await fs.WriteAsync(buffer, 0, read);
-                    downloaded += read;
-                    if (totalSize.HasValue && totalSize.Value > 0)
+                    updateProgress.IsIndeterminate = false;
+                    UpdateProgress(0);
+                }
+
+                long downloaded = 0;
+                var stopwatch = Stopwatch.StartNew();
+                long nextProgressAt = 0;
+                using (var stream = await response.Content.ReadAsStreamAsync())
+                using (var fs = new FileStream(tempZipPath, FileMode.Create, FileAccess.Write))
+                {
+                    byte[] buffer = new byte[81920];
+                    int read;
+                    while ((read = await stream.ReadAsync(buffer, 0, buffer.Length)) > 0)
                     {
-                        double pct = (downloaded * 100.0) / totalSize.Value;
-                        double mbps = 0;
-                        if (sw.ElapsedMilliseconds > 0)
-                            mbps = ((downloaded - lastBytes) / 1024.0 / 1024.0) / (sw.ElapsedMilliseconds / 1000.0);
-                        string totalMB = (totalSize.Value / 1024.0 / 1024.0).ToString("F2");
-                        string downMB = (downloaded / 1024.0 / 1024.0).ToString("F2");
-                        Dispatcher.Invoke(() =>
-                        {
-                            UpdateProgress((int)pct, false);
-                            txtPercent.Text = $"{pct:F2}%";
-                            txtSpeed.Text = $"{downMB}MB/{totalMB}MB · {mbps:F2} MB/s";
-                        });
+                        await fs.WriteAsync(buffer, 0, read);
+                        downloaded += read;
+                        long elapsed = stopwatch.ElapsedMilliseconds;
+                        if (elapsed < nextProgressAt && downloaded != totalSize)
+                            continue;
+
+                        nextProgressAt = elapsed + 100;
+                        const double bytesPerMegabyte = 1024.0 * 1024.0;
+                        double downloadedMb = downloaded / bytesPerMegabyte;
+                        double speed = elapsed > 0 ? downloadedMb / (elapsed / 1000.0) : 0;
+                        if (totalSize > 0)
+                            UpdateProgress(downloaded * 100.0 / totalSize,
+                                $"{downloadedMb:F2} / {totalSize / bytesPerMegabyte:F2} MB · {speed:F2} MB/s");
+                        else
+                            UpdateProgress(null, $"{downloadedMb:F2} MB · {speed:F2} MB/s");
                     }
                 }
             }
-            SetStatus("Extraindo arquivos...");
-            txtPercent.Text = "0.00%";
-            UpdateProgress(0, false);
+
+            SetPhase("正在解压文件", "", "BusyBrush", percent: 0);
             await Task.Run(() =>
             {
                 using (var zip = ZipFile.OpenRead(tempZipPath))
                 {
-                    int total = zip.Entries.Count;
+                    int total = zip.Entries.Count(entry => !string.IsNullOrEmpty(entry.Name));
                     int done = 0;
+                    var stopwatch = Stopwatch.StartNew();
+                    long nextProgressAt = 0;
                     foreach (var entry in zip.Entries)
                     {
                         if (string.IsNullOrEmpty(entry.Name)) continue;
@@ -256,25 +319,20 @@ namespace GameLoad
                             Directory.CreateDirectory(directoryPath);
                         entry.ExtractToFile(destPath, true);
                         done++;
-                        double pct = (done * 100.0) / total;
-                        Dispatcher.Invoke(() =>
-                        {
-                            UpdateProgress((int)pct, false);
-                            txtPercent.Text = $"{pct:F2}%";
-                            txtSpeed.Text = $"Extraindo {done}/{total} arquivos";
-                        });
+
+                        long elapsed = stopwatch.ElapsedMilliseconds;
+                        if (elapsed < nextProgressAt && done != total)
+                            continue;
+
+                        nextProgressAt = elapsed + 100;
+                        double percent = done * 100.0 / total;
+                        Dispatcher.Invoke(() => UpdateProgress(percent, $"{done}/{total}"));
                     }
                 }
             });
             if (File.Exists(tempZipPath))
                 File.Delete(tempZipPath);
             UpdateIniVersion(version);
-            await Dispatcher.InvokeAsync(() =>
-            {
-                UpdateProgress(100, true);
-                txtPercent.Text = "100.00%";
-                txtSpeed.Text = "Extração concluída";
-            }, System.Windows.Threading.DispatcherPriority.ApplicationIdle);
         }
 
         private void UpdateIniVersion(int newVer)
@@ -290,29 +348,40 @@ namespace GameLoad
             File.WriteAllText(_iniPath, content);
         }
 
-        private void UpdateProgress(int percent, bool immediate = false)
+        private void SetMissingClient()
         {
-            double maxWidth = ProgressBarContainer.ActualWidth;
-            if (maxWidth <= 0) return;
-            double target = (maxWidth * percent) / 100.0;
-            target = Math.Max(0, Math.Min(target, maxWidth));
-            if (immediate)
-                ProgressIndicator.Width = target;
-            else
-            {
-                var anim = new DoubleAnimation
-                {
-                    To = target,
-                    Duration = TimeSpan.FromMilliseconds(180),
-                    EasingFunction = new CubicEase { EasingMode = EasingMode.EaseOut }
-                };
-                ProgressIndicator.BeginAnimation(WidthProperty, anim);
-            }
+            SetPhase("缺少客户端", MissingClientMessage, "ErrorBrush");
         }
 
-        private void SetStatus(string text)
+        private void SetPhase(string title, string detail, string brushKey,
+            bool canPlay = false, bool indeterminate = false, double? percent = null)
         {
-            Dispatcher.Invoke(() => txtStatus.Text = text);
+            txtPhase.Text = title;
+            txtStatus.Text = detail;
+            statusDot.Fill = (Brush)FindResource(brushKey);
+            playArrow.Visibility = canPlay ? Visibility.Visible : Visibility.Collapsed;
+            btnPlay.IsEnabled = canPlay;
+
+            updateProgress.Visibility = indeterminate || percent.HasValue ? Visibility.Visible : Visibility.Hidden;
+            updateProgress.IsIndeterminate = indeterminate;
+            UpdateProgress(percent);
+
+            if (AutomationPeer.ListenerExists(AutomationEvents.LiveRegionChanged))
+                UIElementAutomationPeer.CreatePeerForElement(txtPhase)?.RaiseAutomationEvent(AutomationEvents.LiveRegionChanged);
         }
+
+        private void UpdateProgress(double? percent, string metrics = "")
+        {
+            if (percent.HasValue)
+            {
+                double value = Math.Max(0, Math.Min(percent.Value, 100));
+                updateProgress.Value = value;
+                txtPercent.Text = $"{value:0.##}%";
+            }
+
+            txtPercent.Visibility = percent.HasValue ? Visibility.Visible : Visibility.Hidden;
+            txtSpeed.Text = metrics;
+        }
+
     }
 }

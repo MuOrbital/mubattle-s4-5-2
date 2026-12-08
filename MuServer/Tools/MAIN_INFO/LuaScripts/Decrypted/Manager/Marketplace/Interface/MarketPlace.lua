@@ -141,11 +141,11 @@ function MarketPlace.DrawWindow()
     if MarketPlace.CheckButton(1) then
         SetTextBg(0, 0, 0, 0)
         SetTextColor(200, 100, 100, 255)
-        RenderText2(bxX - 45, bxY + 10, " CLOSE ", 90, 3)
+        RenderText2(bxX - 45, bxY + 10, "关闭", 90, 3)
     else
         SetTextBg(0, 0, 0, 0)
         SetTextColor(200, 200, 100, 255)
-        RenderText2(bxX - 45, bxY + 10, " CLOSE ", 90, 3)
+        RenderText2(bxX - 45, bxY + 10, "关闭", 90, 3)
     end
     DisableAlphaBlend()
 end
@@ -204,7 +204,7 @@ function MarketPlace.DrawFilters()
     SetFontType(1)
     SetTextBg(0, 0, 0, 0)
     SetTextColor(255, 255, 255, 255)
-    RenderText(x + 3, y + 3, "Filtro:", panelW, 0)
+    RenderText(x + 3, y + 3, "筛选：", panelW, 0)
 
     local mx, my = MousePosX(), MousePosY()
     local hoverCombo = (mx >= cbX and mx <= cbX + comboW and my >= cbY and my <= cbY + comboH)
@@ -363,7 +363,7 @@ function MarketPlace.DrawBalancePanel()
     SetFontType(0)
     SetTextBg(0, 0, 0, 1)
     SetTextColor(255, 255, 255, 255)
-    RenderText(x + 6, y + 2, "Saldo:", 60, 3)
+    RenderText(x + 6, y + 2, "余额：", 60, 3)
 
     local coinColors = {{255,200,60},{100,255,140},{100,200,255},{255,140,255}}
     for i = 1, coinCount do
@@ -696,9 +696,9 @@ function MarketPlace.DrawPriceInput()
     SetFontType(1)
     SetTextBg(0, 0, 0, 1)
     SetTextColor(180, 255, 180, 255)
-    RenderText(px - 1, btnY + 3, "OK", 44, 3)
+    RenderText(px - 1, btnY + 3, "确定", 44, 3)
     SetTextColor(255, 80, 80, 255)
-    RenderText(px + 35, btnY + 3, "Cancel", 48, 3)
+    RenderText(px + 35, btnY + 3, "取消", 48, 3)
 
     local fieldY  = py + 30
     local fieldW  = panelW - 24
@@ -708,7 +708,7 @@ function MarketPlace.DrawPriceInput()
     SetFontType(1)
     SetTextBg(0, 0, 0, 1)
     SetTextColor(255, 255, 255, 255)
-    RenderText(fieldX, fieldY - 10, "Valor (max 4 dig.):", panelW, 0)
+    RenderText(fieldX, fieldY - 10, "价格（最多 4 位）：", panelW, 0)
 
     glColor4f(0.05, 0.05, 0.05, 1)
     DrawBar(fieldX, fieldY, fieldW, fieldH)
@@ -728,7 +728,7 @@ function MarketPlace.DrawPriceInput()
     SetFontType(1)
     SetTextBg(0, 0, 0, 1)
     SetTextColor(255, 255, 255, 255)
-    RenderText(cbX, cbY - 10, "Moeda / Joia:", comboW, 0)
+    RenderText(cbX, cbY - 10, "货币或宝石：", comboW, 0)
 
     local hoverCombo = (mx >= cbX and mx <= cbX + comboW and my >= cbY and my <= cbY + comboH)
 
@@ -1037,7 +1037,7 @@ function MarketPlace.ClickEvent()
             if price and price > 0 then
                 MarketPlace.RequestPrice(price, MarketPlace_PriceCoinIndex, MarketPlace_PriceSlot)
             else
-                SendMessageClient("Valor invalido!")
+                SendMessageClient("请输入有效的价格！")
             end
             MarketPlace_ShowPriceInput = false
             MarketPlace_PriceInput     = ""
@@ -1320,7 +1320,7 @@ function MarketPlace.KeyListener(key)
             if price and price > 0 then
                 MarketPlace.RequestPrice(price, MarketPlace_PriceCoinIndex, MarketPlace_PriceSlot)
             else
-                SendMessageClient("Valor invalido!")
+                SendMessageClient("请输入有效的价格！")
             end
             MarketPlace_ShowPriceInput = false
             MarketPlace_PriceInput     = ""

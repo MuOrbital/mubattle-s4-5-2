@@ -49,42 +49,42 @@ void CServerInfo::ReadConfig() // OK
 {
 	this->ReadConfig("MHPServerInfo",".\\MHPServer.ini");
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Config Cargado Exitosamente");
+	LogAdd(LOG_BLUE,u8"[\u53cd\u5916\u6302\u914d\u7f6e] \u57fa\u7840\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadDumpList() // OK
 {
 	gReadFiles.DumpList(".\\Data\\Dump.List.db");
 
-	LogAdd(LOG_BLUE,"[ServerInfo] DumpList Cargado Exitosamente");
+	LogAdd(LOG_BLUE,u8"[\u53cd\u5916\u6302\u914d\u7f6e] \u8f6c\u50a8\u7279\u5f81\u5217\u8868\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadChecksumList() // OK
 {
 	gReadFiles.ChecksumList(".\\Data\\Checksum.List.db");
 
-	LogAdd(LOG_BLUE,"[ServerInfo] ChecksumList Cargado Exitosamente");
+	LogAdd(LOG_BLUE,u8"[\u53cd\u5916\u6302\u914d\u7f6e] \u6821\u9a8c\u5217\u8868\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadInternalList() // OK
 {
 	gReadFiles.InternalList(".\\Data\\Internal.List.db");
 
-	LogAdd(LOG_BLUE,"[ServerInfo] InternalList Cargado Exitosamente");
+	LogAdd(LOG_BLUE,u8"[\u53cd\u5916\u6302\u914d\u7f6e] \u5185\u90e8\u68c0\u67e5\u5217\u8868\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadWindowList() // OK
 {
 	gReadFiles.WindowList(".\\Data\\Window.List.db");
 
-	LogAdd(LOG_BLUE,"[ServerInfo] WindowList Cargado Exitosamente");
+	LogAdd(LOG_BLUE,u8"[\u53cd\u5916\u6302\u914d\u7f6e] \u7a97\u53e3\u68c0\u67e5\u5217\u8868\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadBlackList() //OK
 {
 	gBlackList.SetList(".\\BlackList.txt");
 
-	LogAdd(LOG_BLUE,"[ServerInfo] BlackList Cargado Exitosamente");
+	LogAdd(LOG_BLUE,u8"[\u53cd\u5916\u6302\u914d\u7f6e] \u9ed1\u540d\u5355\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadStartupInfo(char* section,char* path) // OK

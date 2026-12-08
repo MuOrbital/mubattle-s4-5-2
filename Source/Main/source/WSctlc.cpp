@@ -4,6 +4,7 @@
 #include "wsctlc.h"
 #include "wsctlc_addon.h"
 #include "HackCheck.h"
+#include "MultiLanguage.h"
 
 typedef struct
 {
@@ -58,7 +59,7 @@ BOOL CWsctlc::Startup()
 	if( err != 0)
 	{
 		g_ErrorReport.Write( "Winsock DLL Initialize error.\r\n");
-		MessageBox(NULL,"WINSOCK DLL","Error",MB_OK);
+		MessageBoxW(NULL,L"\u65e0\u6cd5\u521d\u59cb\u5316 Winsock\u3002",L"\u7f51\u7edc\u9519\u8bef",MB_OK);
 		return FALSE;
 	}
 
@@ -68,7 +69,7 @@ BOOL CWsctlc::Startup()
 			/* WinSock DLL.                                  */
 		WSACleanup( );
 		g_ErrorReport.Write( "Winsock version low.\r\n");
-		MessageBox(NULL,"WINSOCK","Error",MB_OK);
+		MessageBoxW(NULL,L"Winsock \u7248\u672c\u8fc7\u4f4e\u3002",L"\u7f51\u7edc\u9519\u8bef",MB_OK);
 		return FALSE;
 	}
 	m_socket = NULL;
@@ -139,7 +140,7 @@ int CWsctlc::Create(HWND hWnd, BOOL bGame)
 		wsprintf(lpszMessage, "WSAGetLastError %d", WSAGetLastError());
 		g_ErrorReport.Write( lpszMessage);
 		g_ErrorReport.Write( "\r\n");
-		MessageBox(NULL,lpszMessage, "Error", MB_OK);
+		MessageBoxW(NULL, DecodeDisplayText(lpszMessage).c_str(), L"\u7f51\u7edc\u9519\u8bef", MB_OK);
 		return FALSE;
 	}
 	m_hWnd = hWnd;	
@@ -209,7 +210,7 @@ int CWsctlc::Connect(char *ip_addr, unsigned short port, DWORD WinMsgNum)
 	struct hostent    *host = NULL;
 
 	if( m_hWnd == NULL ) {
-		MessageBox(NULL, "Connect Error", "Error", MB_OK);
+		MessageBoxW(NULL, L"\u65e0\u6cd5\u8fde\u63a5\u670d\u52a1\u5668\u3002", L"\u7f51\u7edc\u9519\u8bef", MB_OK);
 		return FALSE;
 	}
     addr.sin_family			= PF_INET;

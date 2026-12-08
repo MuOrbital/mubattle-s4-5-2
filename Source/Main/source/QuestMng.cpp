@@ -506,7 +506,7 @@ bool CQuestMng::GetRequestRewardText(SRequestRewardText* aDest, int nDestCount, 
 			else
 				aDest[nLine].m_dwColor = ARGB(255, 223, 191, 103);
 
-			::sprintf(aDest[nLine].m_szText, "Mon.: %s x %lu/%lu",
+			::sprintf(aDest[nLine].m_szText, u8"\u602A\u7269\uFF1A%s x %lu/%lu",
 				::getMonsterName(int(pRequestInfo->m_wIndex)),
 				MIN((DWORD)pRequestInfo->m_wCurValue, pRequestInfo->m_dwValue),
 				pRequestInfo->m_dwValue);
@@ -526,7 +526,7 @@ bool CQuestMng::GetRequestRewardText(SRequestRewardText* aDest, int nDestCount, 
 			else
 				aDest[nLine].m_dwColor = ARGB(255, 223, 191, 103);
 
-			::sprintf(aDest[nLine].m_szText, "Skill: %s",
+			::sprintf(aDest[nLine].m_szText, u8"\u6280\u80FD\uFF1A%s",
 				SkillAttribute[pRequestInfo->m_wIndex].Name);
 			break;
 
@@ -543,7 +543,7 @@ bool CQuestMng::GetRequestRewardText(SRequestRewardText* aDest, int nDestCount, 
 			char szItemName[32];
 			::GetItemName((int)pRequestInfo->m_pItem->Type, (pRequestInfo->m_pItem->Level>>3)&15,
 				szItemName);
-			::sprintf(aDest[nLine].m_szText, "Item: %s x %lu/%lu", szItemName,
+			::sprintf(aDest[nLine].m_szText, u8"\u7269\u54C1\uFF1A%s x %lu/%lu", szItemName,
 				MIN((DWORD)pRequestInfo->m_wCurValue, pRequestInfo->m_dwValue),
 				pRequestInfo->m_dwValue);
 			break;
@@ -557,7 +557,7 @@ bool CQuestMng::GetRequestRewardText(SRequestRewardText* aDest, int nDestCount, 
 			else
 				aDest[nLine].m_dwColor = ARGB(255, 223, 191, 103);
 
-			::sprintf(aDest[nLine].m_szText, "Level: %lu %s",
+			::sprintf(aDest[nLine].m_szText, u8"\u7B49\u7EA7\uFF1A%lu %s",
 				pRequestInfo->m_dwValue, GlobalText[2812]);
 			break;
 #endif	// ASG_ADD_TIME_LIMIT_QUEST
@@ -601,7 +601,7 @@ bool CQuestMng::GetRequestRewardText(SRequestRewardText* aDest, int nDestCount, 
 					aDest[nLine].m_dwColor = ARGB(255, 223, 191, 103);
 
 				const BuffInfo buffinfo = g_BuffInfo((eBuffState)pRequestInfo->m_wIndex);
-				::sprintf(aDest[nLine].m_szText, "Bonus: %s", buffinfo.s_BuffName);
+				::sprintf(aDest[nLine].m_szText, u8"\u589E\u76CA\uFF1A%s", buffinfo.s_BuffName);
 			}
 			break;
 
@@ -724,25 +724,25 @@ bool CQuestMng::GetRequestRewardText(SRequestRewardText* aDest, int nDestCount, 
 				break;
 				
 			case QUEST_REWARD_EXP:
-				::sprintf(aDest[nLine].m_szText, "Exp.: %lu", pRewardInfo->m_dwValue);
+				::sprintf(aDest[nLine].m_szText, u8"\u7ECF\u9A8C\uFF1A%lu", pRewardInfo->m_dwValue);
 				break;
 				
 			case QUEST_REWARD_ZEN:
-				::sprintf(aDest[nLine].m_szText, "Zen: %lu", pRewardInfo->m_dwValue);
+				::sprintf(aDest[nLine].m_szText, u8"\u91D1\u5E01\uFF1A%lu", pRewardInfo->m_dwValue);
 				break;
 				
 			case QUEST_REWARD_ITEM:
 				char szItemName[32];
 				::GetItemName((int)pRewardInfo->m_pItem->Type, (pRewardInfo->m_pItem->Level>>3)&15,
 					szItemName);
-				::sprintf(aDest[nLine].m_szText, "Item: %s x %lu",
+				::sprintf(aDest[nLine].m_szText, u8"\u7269\u54C1\uFF1A%s x %lu",
 					szItemName, pRewardInfo->m_dwValue);
 				break;
 				
 			case QUEST_REWARD_BUFF:
 				{
 					const BuffInfo buffinfo = g_BuffInfo((eBuffState)pRewardInfo->m_wIndex);
-					::sprintf(aDest[nLine].m_szText, "Bonus: %s x %lu%s", buffinfo.s_BuffName,
+					::sprintf(aDest[nLine].m_szText, u8"\u589E\u76CA\uFF1A%s \u00D7 %lu%s", buffinfo.s_BuffName,
 						pRewardInfo->m_dwValue, GlobalText[2300]);
 				}
 				break;

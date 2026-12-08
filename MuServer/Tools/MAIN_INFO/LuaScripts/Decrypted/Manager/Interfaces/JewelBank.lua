@@ -16,26 +16,26 @@ JewelBank_Packet = 0x01
 	-- W largura da area que faz o item girar com mouse em cima
 	-- H altura da area que faz o item girar com mouse em cima
 JewelBank_Jewels = {
-{ListID = 1, Index = GET_ITEM(12, 15), Nome = "Jewel of Chaos",			Position = {X = 2, Y = -3, W = 13, H = 13}},
-{ListID = 2, Index = GET_ITEM(14, 13), Nome = "Jewel of Bless",			Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 3, Index = GET_ITEM(14, 14), Nome = "Jewel of Soul",			Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 4, Index = GET_ITEM(14, 16), Nome = "Jewel of Life",			Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 5, Index = GET_ITEM(14, 22), Nome = "Jewel of Creation",		Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 6, Index = GET_ITEM(14, 31), Nome = "Jewel of Guardian",		Position = {X = 2, Y = -1, W = 13, H = 13}},
-{ListID = 7, Index = GET_ITEM(14, 41), Nome = "Gemstone",			Position = {X = 2, Y =  2, W = 13, H = 13}},
-{ListID = 8, Index = GET_ITEM(14, 42), Nome = "Jewel of Harmony",		Position = {X = 2, Y =  2, W = 13, H = 13}},
-{ListID = 9, Index = GET_ITEM(14, 43), Nome = "Lower Refining Stone",		Position = {X = 0, Y =  0, W = 13, H = 13}},
-{ListID = 10, Index = GET_ITEM(14, 44), Nome = "Higher Refining Stone",		Position = {X = 0, Y =  0, W = 13, H = 13}},
+{ListID = 1, Index = GET_ITEM(12, 15), Nome = "玛雅之石",			Position = {X = 2, Y = -3, W = 13, H = 13}},
+{ListID = 2, Index = GET_ITEM(14, 13), Nome = "祝福宝石",			Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 3, Index = GET_ITEM(14, 14), Nome = "灵魂宝石",			Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 4, Index = GET_ITEM(14, 16), Nome = "生命宝石",			Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 5, Index = GET_ITEM(14, 22), Nome = "创造宝石",		Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 6, Index = GET_ITEM(14, 31), Nome = "守护宝石",		Position = {X = 2, Y = -1, W = 13, H = 13}},
+{ListID = 7, Index = GET_ITEM(14, 41), Nome = "原石",			Position = {X = 2, Y =  2, W = 13, H = 13}},
+{ListID = 8, Index = GET_ITEM(14, 42), Nome = "再生宝石",		Position = {X = 2, Y =  2, W = 13, H = 13}},
+{ListID = 9, Index = GET_ITEM(14, 43), Nome = "低级进化宝石",		Position = {X = 0, Y =  0, W = 13, H = 13}},
+{ListID = 10, Index = GET_ITEM(14, 44), Nome = "高级进化宝石",		Position = {X = 0, Y =  0, W = 13, H = 13}},
 
-{ListID = 11, Index = GET_ITEM(14, 244), Nome = "Jewel Skill",			Position = {X = 2, Y = -3, W = 13, H = 13}},
-{ListID = 12, Index = GET_ITEM(14, 245), Nome = "Jewel Lucky",			Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 13, Index = GET_ITEM(14, 246), Nome = "Jewel Wing",			Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 14, Index = GET_ITEM(14, 247), Nome = "Jewel Set",			Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 15, Index = GET_ITEM(14, 248), Nome = "Jewel Weapon",			Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 16, Index = GET_ITEM(14, 249), Nome = "Jewel Lvl Ring",		Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 17, Index = GET_ITEM(14, 250), Nome = "Jewel Ex Ring",		Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 18, Index = GET_ITEM(14, 251), Nome = "Jewel Life Ring",		Position = {X = 2, Y =  0, W = 13, H = 13}},
-{ListID = 19, Index = GET_ITEM(14, 252), Nome = "Jewel Remove Life",		Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 11, Index = GET_ITEM(14, 244), Nome = "技能宝石",			Position = {X = 2, Y = -3, W = 13, H = 13}},
+{ListID = 12, Index = GET_ITEM(14, 245), Nome = "幸运宝石",			Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 13, Index = GET_ITEM(14, 246), Nome = "翅膀宝石",			Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 14, Index = GET_ITEM(14, 247), Nome = "套装宝石",			Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 15, Index = GET_ITEM(14, 248), Nome = "武器宝石",			Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 16, Index = GET_ITEM(14, 249), Nome = "戒指等级宝石",		Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 17, Index = GET_ITEM(14, 250), Nome = "卓越戒指宝石",		Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 18, Index = GET_ITEM(14, 251), Nome = "戒指生命宝石",		Position = {X = 2, Y =  0, W = 13, H = 13}},
+{ListID = 19, Index = GET_ITEM(14, 252), Nome = "生命属性移除宝石",		Position = {X = 2, Y =  0, W = 13, H = 13}},
 }
 -- Textos do sistema
 JewelBank_Texts = {}
@@ -46,10 +46,10 @@ JewelBank_Texts["Por"] = {
 [4] = " Fazer Retirada ",
 }
 JewelBank_Texts["Eng"] = {
-[1] = "     Jewel Bank     ",
-[2] = " Close ",
-[3] = " Select one jewel to start ",
-[4] = " Withdraw ",
+[1] = "宝石银行",
+[2] = "关闭",
+[3] = "请选择一种宝石",
+[4] = "提取",
 }
 JewelBank_Texts["Spn"] = {
 [1] = "     Banco de Joyas     ",

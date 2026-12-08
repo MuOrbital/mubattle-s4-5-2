@@ -6,13 +6,13 @@ function VK_SPOT.Command(aIndex, Args)
     local player = User.new(aIndex)
 
     if VKSPOT_COMMAND_SWITCH == 0 then
-        SendMessage(string.format("O comando não está ativado."), aIndex, 1)
+        SendMessage(string.format("[系统] 此命令未开启。"), aIndex, 1)
         return
     end
 
     if CheckGameMasterLevel(player:getAccountID(), player:getName(), VKSPOT_COMMAND_GAME_MASTER_LEVEL) == 0
 	then
-		SendMessage(string.format("Você não tem permissão para usar este comando."), aIndex, 1)
+		SendMessage(string.format("你没有权限使用此命令。"), aIndex, 1)
 		return
 	end
 

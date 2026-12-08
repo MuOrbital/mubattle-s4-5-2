@@ -32,7 +32,7 @@ function DeathMessage.OnPlayerDie(aIndex, killerIndex)
         return
     end
 
-    SendMessageGlobal(string.format(" %s matou %s ", dead:getName(), killer:getName()), 4)
+    SendMessageGlobal(string.format(" %s 被玩家%s 杀死 ", dead:getName(), killer:getName()), 4)
 end
 
 function DeathMessage.Init()

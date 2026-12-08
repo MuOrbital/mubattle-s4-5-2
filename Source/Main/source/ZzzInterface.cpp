@@ -2,6 +2,7 @@
 ///////////////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "Local.h"
 #include <imm.h>
 #include "UIManager.h"
 #include "ZzzOpenglUtil.h"
@@ -598,14 +599,9 @@ void RenderNotices()
 			g_pRenderText->SetBgColor(0, 0, 0, 128);
 		}
 
-		if (g_bUseChatListBox == TRUE)
-		{
-			g_pRenderText->RenderText(setPosCenterX(0), (GetWindowsY - 180) + i * 13, n->Text, 0, 0, RT3_WRITE_CENTER);
-		}
-		else
-		{
-			g_pRenderText->RenderText(setPosCenterX(0), (GetWindowsY - 180) + i * 13, n->Text, 0, 0, RT3_WRITE_CENTER);
-		}
+		const int lineHeight = static_cast<int>(ceilf(FontHeight / g_fScreenRate_y)) + 2;
+		const int y = GetWindowsY - 150 - (MAX_NOTICE - 1 - i) * lineHeight;
+		g_pRenderText->RenderText(setPosCenterX(0), y, n->Text, 0, 0, RT3_WRITE_CENTER);
 	}
 	NoticeInverse += FPS_ANIMATION_FACTOR;
 }
@@ -754,6 +750,7 @@ CHAT Chat[MAX_CHAT];
 
 void SetBooleanPosition(CHAT* c)
 {
+	const std::string playerName = c->Owner->Object.Kind == KIND_PLAYER ? CharacterNameToUtf8(c->ID) : c->ID;
 	BOOL bResult[5];
 	SIZE Size[5];
 	memset(&Size[0], 0, sizeof(SIZE) * 5);
@@ -762,12 +759,12 @@ void SetBooleanPosition(CHAT* c)
 		(c->Owner->CtlCode == CTLCODE_20OPERATOR) || (c->Owner->CtlCode == CTLCODE_08OPERATOR))
 	{
 		g_pRenderText->SetFont(g_hFontBold);
-		bResult[0] = g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), c->ID, lstrlen(c->ID), &Size[0]);
+		bResult[0] = g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), playerName.c_str(), static_cast<int>(playerName.size()), &Size[0]);
 		g_pRenderText->SetFont(g_hFont);
 	}
 	else
 	{
-		bResult[0] = g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), c->ID, lstrlen(c->ID), &Size[0]);
+		bResult[0] = g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), playerName.c_str(), static_cast<int>(playerName.size()), &Size[0]);
 	}
 
 	bResult[1] = g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), c->Text[0], lstrlen(c->Text[0]), &Size[1]);
@@ -823,6 +820,9 @@ const int ciSystemColor = 240;
 
 void RenderBoolean(int x, int y, CHAT* c)
 {
+	if (c->Owner == Hero && g_pUIMapName && g_pUIMapName->IsVisible())
+		return;
+
 	if (g_isCharacterBuff((&c->Owner->Object), eBuff_CrywolfNPCHide))
 	{
 		return;
@@ -974,18 +974,53 @@ void RenderBoolean(int x, int y, CHAT* c)
 		g_pRenderText->SetTextColor(Temp);
 	}
 
+	const bool isPlayer = c->Owner->Object.Kind == KIND_PLAYER;
+	const std::string playerName = isPlayer ? CharacterNameToUtf8(c->ID) : c->ID;
 	if (bGmMode)
-	{
 		g_pRenderText->SetFont(g_hFontBold);
-		g_pRenderText->RenderText(RenderPos.x, RenderPos.y, c->ID, RenderBoxSize.cx, iLineHeight, RT3_SORT_LEFT);
-		RenderPos.y += iLineHeight;
-		g_pRenderText->SetFont(g_hFont);
+
+	int nameHeight = iLineHeight;
+	if (isPlayer)
+	{
+		SIZE nameSize = {};
+		if (!playerName.empty() && g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(),
+			playerName.c_str(), static_cast<int>(playerName.size()), &nameSize))
+		{
+			const int horizontalPadding = 3;
+			const int verticalPadding = 1;
+			const float arrowWidth = 6.0f;
+			const float arrowHeight = 9.0f;
+			const float arrowGap = 2.0f;
+			const int nameWidth = static_cast<int>(ceilf(nameSize.cx / g_fScreenRate_x)) + 2 * horizontalPadding;
+			const float textHeight = nameSize.cy / g_fScreenRate_y;
+			nameHeight = max(iLineHeight, static_cast<int>(ceilf(textHeight)) + 2 * verticalPadding);
+			const int nameX = RenderPos.x + (RenderBoxSize.cx - nameWidth) / 2;
+			const int textY = RenderPos.y + static_cast<int>(roundf((nameHeight - textHeight) * 0.5f));
+			const float arrowY = RenderPos.y + (nameHeight - arrowHeight) * 0.5f;
+
+			glColor4ub(0, 0, 0, 255);
+			RenderColor(nameX, RenderPos.y, nameWidth, nameHeight);
+			EndRenderColor();
+
+			g_pRenderText->SetTextColor(255, 215, 0, 255);
+			g_pRenderText->SetBgColor(0);
+			g_pRenderText->RenderText(nameX, textY, playerName.c_str(), nameWidth, 0, RT3_SORT_CENTER);
+
+			// RenderImage scales the arrow position and size once, using the same screen rates as RenderText.
+			SEASON3B::RenderImage(SEASON3B::CNewUIWindowMenu::IMAGE_WINDOW_MENU_ARROWL,
+				nameX - arrowGap - arrowWidth, arrowY, arrowWidth, arrowHeight);
+			SEASON3B::RenderImage(SEASON3B::CNewUIWindowMenu::IMAGE_WINDOW_MENU_ARROWR,
+				nameX + nameWidth + arrowGap, arrowY, arrowWidth, arrowHeight);
+		}
 	}
 	else
 	{
-		g_pRenderText->RenderText(RenderPos.x, RenderPos.y, c->ID, RenderBoxSize.cx, iLineHeight, RT3_SORT_LEFT);
-		RenderPos.y += iLineHeight;
+		g_pRenderText->RenderText(RenderPos.x, RenderPos.y, playerName.c_str(), RenderBoxSize.cx, iLineHeight, RT3_SORT_LEFT);
 	}
+	RenderPos.y += nameHeight;
+
+	if (bGmMode)
+		g_pRenderText->SetFont(g_hFont);
 
 	if (c->GuildColor == 0)
 		g_pRenderText->SetBgColor(10, 30, 50, 150);
@@ -8767,8 +8802,11 @@ void RenderTimes()
 
 		int Time = MacroTime * (int)Width / 100;
 		EnableAlphaTest();
-		g_pRenderText->RenderText((int)x, (int)y, "Macro Time");
-		RenderBar(x, y + 12, Width, Height, (float)Time);
+		g_pRenderText->SetFont(g_hFont);
+		g_pRenderText->SetTextColor(255, 255, 255, 255);
+		g_pRenderText->SetBgColor(0, 0, 0, 160);
+		g_pRenderText->RenderText((int)x, (int)y - 4, u8"助手计时", (int)Width, 0, RT3_SORT_CENTER);
+		RenderBar(x, y + 16, Width, Height, (float)Time);
 	}
 	glColor3f(1.f, 1.f, 1.f);
 
@@ -9343,11 +9381,11 @@ bool IsIllegalMovementByUsingMsg(const char* szChatText)
 
 		if (li != m_listMoveInfoData.end())
 		{
-			if (stricmp((*li)->_ReqInfo.szMainMapName, GlobalText[37]) == 0)
+			if (stricmp((*li)->_ReqInfo.szSubMapName, "Atlans") == 0)
 			{
 				bMoveAtlans = true;
 			}
-			else if (stricmp((*li)->_ReqInfo.szMainMapName, GlobalText[55]) == 0)
+			else if (stricmp((*li)->_ReqInfo.szSubMapName, "Icarus") == 0)
 			{
 				bMoveIcarus = true;
 			}

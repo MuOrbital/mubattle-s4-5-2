@@ -655,7 +655,7 @@ void InitGame()
 	
 	Attacking = -1;
 	g_pOption->SetAutoAttack(true);
-	g_pOption->SetWhisperSound(false);
+	g_pOption->SetWhisperSound(GetPrivateProfileInt("AntiLagOptions", "WhisperSound", 0, ".\\Data\\Custom\\config.ini") != 0);
 	
 	CheckInventory = NULL;
 	
@@ -9428,14 +9428,8 @@ void ReceiveOption(BYTE* ReceiveBuffer)
 		g_pOption->SetAutoAttack(false);
     }
 	
-    if ( (Data->GameOption&WHISPER_SOUND_ON)==WHISPER_SOUND_ON )
-    {
-		g_pOption->SetWhisperSound(true);
-    }
-    else
-    {
-		g_pOption->SetWhisperSound(false);
-    }
+    // Character options must not clear the launcher's [AntiLagOptions] WhisperSound.
+    g_pOption->SetWhisperSound(GetPrivateProfileInt("AntiLagOptions", "WhisperSound", 0, ".\\Data\\Custom\\config.ini") != 0);
 	
     if ( (Data->GameOption&SLIDE_HELP_OFF)==SLIDE_HELP_OFF )
     {

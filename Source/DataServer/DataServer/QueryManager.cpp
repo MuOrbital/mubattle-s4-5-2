@@ -4,6 +4,7 @@
 
 #include "stdafx.h"
 #include "QueryManager.h"
+#include "ServerDisplayer.h"
 #include "Util.h"
 
 CQueryManager gQueryManager;
@@ -86,16 +87,20 @@ void CQueryManager::Diagnostic(char* query) // OK
 
 	SQLINTEGER NativeError;
 	SQLSMALLINT RecNumber=1,BufferLength;
-	SQLCHAR SqlState[6],MessageText[SQL_MAX_MESSAGE_LENGTH];
+	SQLCHAR SqlState[6] = {},MessageText[SQL_MAX_MESSAGE_LENGTH];
 
 	while(SQLGetDiagRec(SQL_HANDLE_STMT,this->m_STMT,(RecNumber++),SqlState,&NativeError,MessageText,sizeof(MessageText),&BufferLength) != SQL_NO_DATA)
 	{
-		LogAdd(LOG_RED,"[QueryManager] State (%s), Diagnostic: %s",SqlState,MessageText);
+		if (SqlState[0] == '0' && SqlState[1] == '8')
+		{
+			gServerDisplayer.MarkDatabaseConnectionUnverified();
+		}
+		LogAdd(LOG_RED,u8"[QueryManager] \u72b6\u6001\uff08%s\uff09\uff0c\u8bca\u65ad\uff1a%s",SqlState,MessageText);
 	}
 
 	if(strcmp((char*)SqlState,"08S01") == 0)
 	{
-		this->Connect(this->m_odbc,this->m_user,this->m_pass);
+		gServerDisplayer.SetDatabaseConnected(this->Connect(this->m_odbc,this->m_user,this->m_pass));
 	}
 }
 

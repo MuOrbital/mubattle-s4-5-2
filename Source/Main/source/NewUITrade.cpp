@@ -3,6 +3,7 @@
 //*****************************************************************************
 
 #include "stdafx.h"
+#include "Local.h"
 
 #include "NewUITrade.h"
 #include "NewUISystem.h"
@@ -267,7 +268,7 @@ void CNewUITrade::RenderText()
 	g_pRenderText->SetFont(g_hFontBig);
 
 	g_pRenderText->SetTextColor(210, 230, 255, 255);
-	g_pRenderText->RenderText(m_Pos.x+32, m_Pos.y+43, m_szYourID);
+	g_pRenderText->RenderText(m_Pos.x+32, m_Pos.y+43, CharacterNameToUtf8(m_szYourID).c_str());
 
 	g_pRenderText->SetFont(g_hFontBold);
 
@@ -283,7 +284,7 @@ void CNewUITrade::RenderText()
 		unicode::_sprintf(szTemp, GlobalText[369], nLevel);
 	}
 	g_pRenderText->SetTextColor(dwColor);
-	g_pRenderText->RenderText(m_Pos.x+134, m_Pos.y+48, "Lv.");
+	g_pRenderText->RenderText(m_Pos.x+134, m_Pos.y+48, u8"\u7B49\u7EA7");
     g_pRenderText->RenderText(m_Pos.x+148, m_Pos.y+48, szTemp);
 
     ::ConvertGold(m_nYourTradeGold, szTemp);
@@ -297,7 +298,7 @@ void CNewUITrade::RenderText()
 		m_Pos.x+170, m_Pos.y+356+8, szTemp, 0, 0, RT3_WRITE_RIGHT_TO_LEFT);
 
 	g_pRenderText->SetTextColor(210, 230, 255, 255);
-	g_pRenderText->RenderText(m_Pos.x+20, m_Pos.y+253, Hero->ID);
+	g_pRenderText->RenderText(m_Pos.x+20, m_Pos.y+253, CharacterNameToUtf8(Hero->ID).c_str());
 
     int nAlpha = int(min(255, sin(WorldTime/200)*200+275));
 	g_pRenderText->SetTextColor(210, 0, 0, nAlpha);

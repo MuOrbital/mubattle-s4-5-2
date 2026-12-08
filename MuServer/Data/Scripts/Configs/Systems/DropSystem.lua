@@ -13,8 +13,8 @@ CONFIG_DROP_SWITCH = 0
 DROP_MOEDA_TABLE = "CashShopData" --Não Mexer
 DROP_MOEDA_WHERE = "AccountID" --Não Mexer
 DROP_MOEDA_CONFIG = {}
-DROP_MOEDA_CONFIG[1] = {nomeMoeda = "WcoinC", moedaColumn = "WCoinC"}
-DROP_MOEDA_CONFIG[2] = {nomeMoeda = "GoblinPoint", moedaColumn = "GoblinPoint"}
+DROP_MOEDA_CONFIG[1] = {nomeMoeda = "积分", moedaColumn = "WCoinC"}
+DROP_MOEDA_CONFIG[2] = {nomeMoeda = "哥布林点", moedaColumn = "GoblinPoint"}
 
 --Index do drop
 --Nome da Box (aparece no global)
@@ -28,7 +28,7 @@ DROP_MOEDA_CONFIG[2] = {nomeMoeda = "GoblinPoint", moedaColumn = "GoblinPoint"}
 --14 55, 14 56, 14 213, 14 57, 12 32,
 
 CONFIG_DROP_SYSTEM = { 
-{_Index = 1, _NomeBox = "Box Wing", _BoxSection = 12, _BoxIndex = 32, _Level = 0, ItemInventory = 0, _Porcentagem = 1, _type = 1},
+{_Index = 1, _NomeBox = "红色圣诞箱", _BoxSection = 12, _BoxIndex = 32, _Level = 0, ItemInventory = 0, _Porcentagem = 1, _type = 1},
 }
 
 -- Index (deixe o mesmo do CONFIG_DROP_SYSTEM)
@@ -52,19 +52,19 @@ CONFIG_DROP_SYSTEM = {
 
 CONFIG_DROP_SYSTEM_ITEM = { 
 ----Box Wing Full
-{_Index = 1, _NomeItem = "Wing of Spirits",              _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 3, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of Soul",                 _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 4, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of Dragon",               _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 5, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of Darkness",             _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 6, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Cape of the Lord",             _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 13, 	_IndexItem = 30, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of Despair",              _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 42, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of Storm",		 _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 36, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of Eternal",	         _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 37, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of Illusion",	         _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 38, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of Ruin",	         _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 39, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of Emperor",	         _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 40, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of Dimension",		 _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 43, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
-{_Index = 1, _NomeItem = "Wing of War",		 	 _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 150, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 3.0, _AnuncioGlobal = 1},
+{_Index = 1, _NomeItem = "圣灵之翼",              _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 3, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "魔魂之翼",                 _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 4, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "飞龙之翼",               _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 5, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "暗黑之翼",             _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 6, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "王者披风",             _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 13, 	_IndexItem = 30, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "绝望之翼",              _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 42, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "暴风之翼",		 _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 36, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "时空之翼",	         _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 37, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "幻影之翼",	         _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 38, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "破灭之翼",	         _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 39, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "帝王披风",	         _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 40, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "次元之翼",		 _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 43, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 5.0, _AnuncioGlobal = 0},
+{_Index = 1, _NomeItem = "战争之翼",		 	 _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 150, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 3.0, _AnuncioGlobal = 1},
 }
 
 -- Index (deixe o mesmo do CONFIG_DROP_SYSTEM) (Não use 0, apenas 1 move por index)
@@ -147,7 +147,7 @@ function DropSystem.PlayerDropItem(aIndex, x, y, position)
 					
 					if Item == -1
 					then
-						SendMessage(string.format("[Sistema] Houve um problema ao dropar o item, contate o administrador."), aIndex, 1)
+						SendMessage(string.format("[系统] 发放物品时出现问题，请联系管理员。"), aIndex, 1)
 						return 1
 					end
 					
@@ -156,7 +156,7 @@ function DropSystem.PlayerDropItem(aIndex, x, y, position)
 						for i = 13, MAX_INVENTORY_RANGE do
 							if pInv:isItem(i) ~= 0
 							then
-								SendMessage(string.format("Seu inventário precisa estar vázio,[%s] no primeiro quadrado!", NomeBox), aIndex, 1)
+								SendMessage(string.format("背包需要空着，请把 [%s] 放在第一格！", NomeBox), aIndex, 1)
 								return 1
 							end
 						end
@@ -165,7 +165,7 @@ function DropSystem.PlayerDropItem(aIndex, x, y, position)
 					if  Item._DropMoeda then 
 						local moeda = DROP_MOEDA_CONFIG[Item._MoedaIndex]
 						DataBase.SetAddValue(DROP_MOEDA_TABLE, moeda.moedaColumn, Item._MoedaQtd, DROP_MOEDA_WHERE,  p:getAccountID())
-						SendMessage(string.format("Parabéns voce recebeu %d de %s", Item._MoedaQtd, moeda.nomeMoeda), aIndex, 1)
+						SendMessage(string.format("恭喜，你获得了 %d 个 %s", Item._MoedaQtd, moeda.nomeMoeda), aIndex, 1)
 						
 						InventoryDeleteItem(aIndex, position)
 						SendInventoryDeleteItem(aIndex, position)
@@ -177,10 +177,10 @@ function DropSystem.PlayerDropItem(aIndex, x, y, position)
 					then
 						if Item._AnuncioGlobal == 1
 						then
-							SendMessageGlobal(string.format("%s foi trolado ao dropar uma %s ;)", NomePlayer, NomeBox), 0)
-							SendMessage(string.format("Voce foi trolado ao dropar a %s", NomeBox), aIndex, 1)			
+							SendMessageGlobal(string.format("%s 打开 %s 时什么也没得到 ;)", NomePlayer, NomeBox), 0)
+							SendMessage(string.format("你打开 %s 时什么也没得到", NomeBox), aIndex, 1)			
 						else
-							SendMessage(string.format("Voce foi trolado ao dropar a %s ;)", NomeBox), aIndex, 1)
+							SendMessage(string.format("你打开 %s 时什么也没得到 ;)", NomeBox), aIndex, 1)
 						end
 						InventoryDeleteItem(aIndex, position)
 						SendInventoryDeleteItem(aIndex, position)
@@ -259,7 +259,7 @@ function DropSystem.PlayerDropItem(aIndex, x, y, position)
 					
 					if Item._AnuncioGlobal == 1
 					then
-						SendMessageGlobal(string.format("Opa!!!!  [%s] O JOGADOR [%s] Teve sucesso em Dropar %d [%s]", NomeBox, NomePlayer, Item._Count, Item._NomeItem), 0)
+						SendMessageGlobal(string.format("好消息！！！！[%s] 玩家 [%s] 成功获得 %d 个 [%s]", NomeBox, NomePlayer, Item._Count, Item._NomeItem), 0)
 					end	
 					
 					InventoryDeleteItem(aIndex, position)

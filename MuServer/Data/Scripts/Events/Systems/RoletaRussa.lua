@@ -163,11 +163,11 @@ end
 local function OpenEvent(aIndex)
     local p = User.new(aIndex)
     if not p or p:getAuthority() < 32 then
-        SendMessage("Sem permissão.", aIndex, 1)
+        SendMessage("你没有权限使用此命令。", aIndex, 1)
         return
     end
     if RoletaRussa.State ~= 0 then
-        SendMessage("Já existe um evento ativo.", aIndex, 1)
+        SendMessage("已经有活动在进行。", aIndex, 1)
         return
     end
     TeleportToEvent(aIndex)
@@ -203,7 +203,7 @@ local function JoinEvent(aIndex)
         return
     end
     if #RoletaRussa.Players >= RoletaRussa_Config.MaxPlayers then
-        SendMessage("Evento lotado!", aIndex, 1)
+        SendMessage("活动已满员！", aIndex, 1)
         return
     end
     for _, idx in ipairs(RoletaRussa.Players) do

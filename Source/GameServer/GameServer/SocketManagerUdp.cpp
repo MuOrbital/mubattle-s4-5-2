@@ -27,7 +27,7 @@ bool CSocketManagerUdp::Start(WORD port) // OK
 {
 	if((this->m_socket=socket(AF_INET,SOCK_DGRAM,IPPROTO_IP)) == INVALID_SOCKET)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManagerUdp] WSASocket() failed with error: %d",WSAGetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManagerUdp] WSASocket() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 		this->Clean();
 		return 0;
 	}
@@ -38,14 +38,14 @@ bool CSocketManagerUdp::Start(WORD port) // OK
 
 	if(bind(this->m_socket,(sockaddr*)&this->m_SocketAddr,sizeof(this->m_SocketAddr)) == SOCKET_ERROR)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManagerUdp] bind() failed with error: %d",WSAGetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManagerUdp] bind() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 		this->Clean();
 		return 0;
 	}
 
 	if((this->m_ServerRecvThread=CreateThread(0,0,(LPTHREAD_START_ROUTINE)this->ServerRecvThread,this,0,0)) == 0)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManagerUdp] CreateThread() failed with error: %d",GetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManagerUdp] CreateThread() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 		this->Clean();
 		return 0;
 	}
@@ -61,7 +61,7 @@ bool CSocketManagerUdp::Connect(char* IpAddress,WORD port) // OK
 {
 	if((this->m_socket=socket(AF_INET,SOCK_DGRAM,IPPROTO_IP)) == INVALID_SOCKET)
 	{
-		gLog.Output(LOG_CONNECT,"[SocketManagerUdp] WSASocket() failed with error: %d",WSAGetLastError());
+		gLog.Output(LOG_CONNECT,u8"[SocketManagerUdp] WSASocket() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 		this->Clean();
 		return 0;
 	}
@@ -76,7 +76,7 @@ bool CSocketManagerUdp::Connect(char* IpAddress,WORD port) // OK
 
 		if(host == 0)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManagerUdp] gethostbyname() failed with error: %d",WSAGetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManagerUdp] gethostbyname() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 			this->Clean();
 			return 0;
 		}
@@ -199,7 +199,7 @@ bool CSocketManagerUdp::DataSend(BYTE* lpMsg,int size) // OK
 	{
 		if(WSAGetLastError() != WSAEWOULDBLOCK)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManagerUdp] sendto() failed with error: %d",WSAGetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManagerUdp] sendto() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",WSAGetLastError());
 			memset(this->m_SendBuff,0,sizeof(this->m_SendBuff));
 			this->m_SendSize = 0;
 			return 0;
@@ -225,7 +225,7 @@ DWORD WINAPI CSocketManagerUdp::ServerRecvThread(CSocketManagerUdp* lpSocketMana
 
 		if(result == SOCKET_ERROR)
 		{
-			gLog.Output(LOG_CONNECT,"[SocketManagerUdp] recvfrom() failed with error: %d",GetLastError());
+			gLog.Output(LOG_CONNECT,u8"[SocketManagerUdp] recvfrom() \u5931\u8d25\uff0c\u9519\u8bef\u7801\uff1a%d",GetLastError());
 			memset(lpSocketManagerUdp->m_RecvBuff,0,sizeof(lpSocketManagerUdp->m_RecvBuff));
 			lpSocketManagerUdp->m_RecvSize = 0;
 			continue;

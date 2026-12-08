@@ -11,9 +11,9 @@ local idtimer = -1
 local timer = 0
 local started = false
 local open = false
-local firstplayer = '(1� Sem ganhador)'
-local secondplayer = '(2� Sem ganhador)'
-local thirdplayer = '(3� Sem ganhador)'
+local firstplayer = '（第1名 暂无）'
+local secondplayer = '（第2名 暂无）'
+local thirdplayer = '（第3名 暂无）'
 
 function PegaPega.Running()
 	if timer == 0
@@ -172,9 +172,9 @@ function PegaPega.CommandOpen(aIndex, Arguments)
 	Participantes = {}
 	open = true
 	started = false
-	firstplayer = '(1� Sem ganhador)'
-	secondplayer = '(2� Sem ganhador)'
-	thirdplayer = '(3� Sem ganhador)'
+	firstplayer = '（第1名 暂无）'
+	secondplayer = '（第2名 暂无）'
+	thirdplayer = '（第3名 暂无）'
 	
 	idtimer = Timer.Repeater(1, timer, PegaPega.Running)
 	

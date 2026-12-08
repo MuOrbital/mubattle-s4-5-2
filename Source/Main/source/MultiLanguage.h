@@ -3,6 +3,8 @@
 
 #pragma once
 
+std::wstring DecodeDisplayText(const char* text);
+
 class CMultiLanguage
 {
 

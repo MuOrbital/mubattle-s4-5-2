@@ -21,19 +21,19 @@ SET_PLAYER_COMMAND_EFFECT_SYNTAX = '/setbuff' --/seteffect <player> <effectid> <
 SET_PLAYER_COMMAND_MESSAGES = {}
 
 SET_PLAYER_COMMAND_MESSAGES['Por'] = {
-[1] = 'O jogador %s não existe ou não está online',
-[2] = 'Coloque um valor válido!',
-[3] = 'Player %s atualizado com sucesso!'
+[1] = '玩家 %s 不存在或不在线',
+[2] = '请输入有效的数值！',
+[3] = '玩家 %s 已更新！'
 }
 
 SET_PLAYER_COMMAND_MESSAGES['Eng'] = {
-[1] = 'Player %s does not exist or is not online',
-[2] = 'Please enter a valid value!',
-[3] = 'Player %s updated successfully!'
+[1] = '玩家 %s 不存在或不在线',
+[2] = '请输入有效的数值！',
+[3] = '玩家 %s 已更新！'
 }
 
 SET_PLAYER_COMMAND_MESSAGES['Spn'] = {
-[1] = 'El jugador %s no existe o no está en línea',
-[2] = '¡Ingrese un valor válido!',
-[3] = '¡Jugador %s actualizado correctamente!'
+[1] = '玩家 %s 不存在或不在线',
+[2] = '请输入有效的数值！',
+[3] = '玩家 %s 已更新！'
 }

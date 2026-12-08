@@ -17,34 +17,34 @@ Message Configs
 EVO_MESSAGE = {}
 
 EVO_MESSAGE["Por"] = {
-[1] = "[Sistema] Feche outras janelas para realizar essa a��o.",
-[2] = "[Sistema] Voc� precisa estar acima do level %d",
-[3] = "[Sistema] Voc� precisa de %d zen",
-[4] = "[Sistema] Somente usu�rios vip podem usar este comando!",
-[5] = "[Sistema] Voc� precisa de %d resets",
-[6] = "[Sistema] Voc� precisa de %d M.Resets",
-[7] = "[Sistema] Voc� j� est� com evolu��o!",
-[8] = "[Sistema] Classe Evolu�da com sucesso!",
+[1] = "[系统] 请先关闭其他窗口。",
+[2] = "[系统] 等级需要高于 %d。",
+[3] = "[系统] 需要 %d 金币。",
+[4] = "[系统] 只有会员可以使用此命令！",
+[5] = "[系统] 需要 %d 次重置。",
+[6] = "[系统] 需要 %d 次大师重置。",
+[7] = "[系统] 你已经完成转生！",
+[8] = "祝贺您晋级.",
 }
 
 EVO_MESSAGE["Eng"] = {
-[1] = "[System] Close other windows to perform this action.",
-[2] = "[System] You need to be above level %d",
-[3] = "[System] You need %d zen",
-[4] = "[System] Only VIP users can use this command!",
-[5] = "[System] You need %d resets",
-[6] = "[System] You need %d M.Resets",
-[7] = "[System] You are already evolving!",
-[8] = "[System] Class Evolved Successfully!",
+[1] = "[系统] 请先关闭其他窗口。",
+[2] = "[系统] 等级需要高于 %d。",
+[3] = "[系统] 需要 %d 金币。",
+[4] = "[系统] 只有会员可以使用此命令！",
+[5] = "[系统] 需要 %d 次重置。",
+[6] = "[系统] 需要 %d 次大师重置。",
+[7] = "[系统] 你已经完成转生！",
+[8] = "祝贺您晋级.",
 }
 
 EVO_MESSAGE["Spn"] = {
-[1] = "[Sistema] Cierre otras ventanas para realizar esta acci�n.",
-[2] = "[Sistema] Debes estar por encima del nivel %d",
-[3] = "[Sistema] Necesitas %d zen",
-[4] = "[Sistema] �Solo los usuarios VIP pueden usar este comando!",
-[5] = "[Sistema] Necesitas %d restablecimientos",
-[6] = "[Sistema] Necesitas %d M.Resets",
-[7] = "[Sistema] �Ya est�s evolucionando!",
-[8] = "�La clase [Sistema] evolucion� con �xito!",
+[1] = "[系统] 请先关闭其他窗口。",
+[2] = "[系统] 等级需要高于 %d。",
+[3] = "[系统] 需要 %d 金币。",
+[4] = "[系统] 只有会员可以使用此命令！",
+[5] = "[系统] 需要 %d 次重置。",
+[6] = "[系统] 需要 %d 次大师重置。",
+[7] = "[系统] 你已经完成转生！",
+[8] = "祝贺您晋级.",
 }

@@ -197,14 +197,14 @@ void CServerInfo::ReadCashShopInfo() // OK
 
 	#endif
 
-	LogAdd(LOG_BLUE,"[ServerInfo] CashShop loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u79ef\u5206\u5546\u57ce\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadChaosMixInfo() // OK
 {
 	this->ReadChaosMixInfo("GameServerInfo",".\\Data\\GameServerInfo - ChaosMix.dat");
 
-	LogAdd(LOG_BLUE,"[ServerInfo] ChaosMix loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u5408\u6210\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadCharacterInfo() // OK
@@ -213,7 +213,7 @@ void CServerInfo::ReadCharacterInfo() // OK
 
 	gDefaultClassInfo.Load(gPath.GetFullPath("Character\\DefaultClassInfo.txt"));
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Character loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u89d2\u8272\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadCommandInfo() // OK
@@ -222,7 +222,7 @@ void CServerInfo::ReadCommandInfo() // OK
 
 	gCommandManager.Load(gPath.GetFullPath("CommandManager.txt"));
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Command loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u6307\u4ee4\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadCommonInfo() // OK
@@ -249,7 +249,7 @@ void CServerInfo::ReadCommonInfo() // OK
 
 	#endif
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Common loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u901a\u7528\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadCustomInfo() // OK
@@ -286,7 +286,7 @@ void CServerInfo::ReadCustomInfo() // OK
 
 	ObjBotBuff.MakeBot();
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Custom loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u81ea\u5b9a\u4e49\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadEventInfo() // OK
@@ -366,7 +366,7 @@ void CServerInfo::ReadEventInfo() // OK
 
 	#endif
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Event loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u6d3b\u52a8\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadEventItemBagInfo() // OK
@@ -375,7 +375,7 @@ void CServerInfo::ReadEventItemBagInfo() // OK
 
 	gItemBagManager.LoadEventItemBag();
 
-	LogAdd(LOG_BLUE,"[ServerInfo] EventItemBag loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u6d3b\u52a8\u6389\u843d\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadHackInfo() // OK
@@ -388,7 +388,7 @@ void CServerInfo::ReadHackInfo() // OK
 
 	gPacketManager.LoadDecryptionKey(gPath.GetFullPath("Hack\\Dec1.dat"));
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Hack loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u53cd\u5916\u6302\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadItemInfo() // OK
@@ -459,7 +459,7 @@ void CServerInfo::ReadItemInfo() // OK
 
 	gCustomPet.Load(gPath.GetFullPath("Item\\PetItemOption.txt"));
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Item loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u7269\u54c1\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadMapInfo() // OK
@@ -493,7 +493,7 @@ void CServerInfo::ReadMapInfo() // OK
 
 	gKanturu.LoadKanturuMapAttr(gPath.GetFullPath("Terrain\\terrain40_OPEN.att"),1);
 
-	LogAdd(LOG_BLUE, "[ServerInfo] Terrain loaded successfully");
+	LogAdd(LOG_BLUE, u8"[\u670d\u52a1\u914d\u7f6e] \u5730\u5f62\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadMonsterInfo() // OK
@@ -528,7 +528,7 @@ void CServerInfo::ReadMonsterInfo() // OK
 
 	CMonsterSkillManager::LoadData(gPath.GetFullPath("Monster\\MonsterSkill.txt"));
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Monster loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u602a\u7269\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadMoveInfo() // OK
@@ -539,7 +539,7 @@ void CServerInfo::ReadMoveInfo() // OK
 
 	gMoveSummon.Load(gPath.GetFullPath("Move\\MoveSummon.txt"));
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Move loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u5730\u56fe\u79fb\u52a8\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadQuestInfo() // OK
@@ -560,7 +560,7 @@ void CServerInfo::ReadQuestInfo() // OK
 
 	#endif
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Quest loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u4efb\u52a1\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadShopInfo() // OK
@@ -577,7 +577,7 @@ void CServerInfo::ReadShopInfo() // OK
 
 	gShopManager.ReloadShopInterface();
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Shop loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u5546\u5e97\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadSkillInfo() // OK
@@ -596,7 +596,7 @@ void CServerInfo::ReadSkillInfo() // OK
 
 	gSkillDamage.Load(gPath.GetFullPath("Skill\\SkillDamage.txt"));
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Skill loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u6280\u80fd\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReadUtilInfo() // OK
@@ -611,7 +611,7 @@ void CServerInfo::ReadUtilInfo() // OK
 
 	gResetTable.Load(gPath.GetFullPath("Util\\ResetTable.txt"));
 
-	LogAdd(LOG_BLUE,"[ServerInfo] Util loaded successfully");
+	LogAdd(LOG_BLUE,u8"[\u670d\u52a1\u914d\u7f6e] \u5de5\u5177\u914d\u7f6e\u52a0\u8f7d\u6210\u529f");
 }
 
 void CServerInfo::ReloadMonsterInfo() // OK

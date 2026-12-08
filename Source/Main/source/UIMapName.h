@@ -32,6 +32,7 @@ public:
 
 	void Init();
 	void ShowMapName();
+	bool IsVisible() const;
 	void Update();
 	void Render();
 

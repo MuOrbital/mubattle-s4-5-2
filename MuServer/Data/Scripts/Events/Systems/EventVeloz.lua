@@ -70,7 +70,7 @@ end
 local function SendReminder()
     if not EventVeloz.Active or not EventVeloz.NPC then return end
 
-    local mapName = EventVeloz_Config.Maps[EventVeloz.NPC.map] or "Mapa desconhecido"
+    local mapName = EventVeloz_Config.Maps[EventVeloz.NPC.map] or "未知地图"
     local npcName = EventVeloz_Config.NpcNameForMessage
 
     if EventVeloz_Config.ShowMapAndCoords then
@@ -97,7 +97,7 @@ function EventVeloz.Start(aIndex)
         return
     end
 
-    local mapName = EventVeloz_Config.Maps[EventVeloz.NPC.map] or "Mapa desconhecido"
+    local mapName = EventVeloz_Config.Maps[EventVeloz.NPC.map] or "未知地图"
     local npcName = EventVeloz_Config.NpcNameForMessage
 
     if EventVeloz_Config.ShowMapAndCoords then
@@ -193,17 +193,17 @@ end
 function EventVeloz.Command(aIndex)
     local p = User.new(aIndex)
     if p:getAuthority() < EventVeloz_Config.GMLevel then
-        SendMessage("Sem permissão para usar este comando.", aIndex, 1)
+        SendMessage("你没有权限使用此命令。", aIndex, 1)
         return
     end
 
     if EventVeloz.Active then
         EV_Global(11)
-        SendMessage("Evento Veloz finalizado manualmente.", aIndex, 1)
+        SendMessage("极速活动已手动结束。", aIndex, 1)
         EventVeloz.End()
     else
         EventVeloz.Start(aIndex)
-        SendMessage("Evento Veloz iniciado com sucesso!", aIndex, 1)
+        SendMessage("极速活动已成功开启！", aIndex, 1)
     end
 end
 

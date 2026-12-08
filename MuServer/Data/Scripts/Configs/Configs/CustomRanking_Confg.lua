@@ -5,52 +5,52 @@ CUSTOM_RANKING_MAX_RESULT = 12
 CUSTOM_RANKING_MAX_RANKING = 5
 
 CUSTOM_RANKINGS = {
-    [1] = { Nome = "Reset Diário", Table = "Character", Score = "ResetDay", Name = "Name" },
-    [2] = { Nome = "Reset Semanal", Table = "Character", Score = "ResetWeek", Name = "Name" },
-    [3] = { Nome = "Reset Mensal", Table = "Character", Score = "ResetMonth", Name = "Name" },
-    [4] = { Nome = "Reset Geral", Table = "Character", Score = "ResetCount", Name = "Name" },   
-    [5] = { Nome = "Top M.Resets", Table = "Character", Score = "MasterResetCount", Name = "Name" },
+    [1] = { Nome = "每日重置", Table = "Character", Score = "ResetDay", Name = "Name" },
+    [2] = { Nome = "每周重置", Table = "Character", Score = "ResetWeek", Name = "Name" },
+    [3] = { Nome = "每月重置", Table = "Character", Score = "ResetMonth", Name = "Name" },
+    [4] = { Nome = "总重置", Table = "Character", Score = "ResetCount", Name = "Name" },   
+    [5] = { Nome = "大师重置排行", Table = "Character", Score = "MasterResetCount", Name = "Name" },
 }
 
 CUSTOM_CLASS_NAMES = {
-    [0]  = "DW",    [1]  = "SM",    [2]  = "GrM",
-    [16] = "DK",    [17] = "BK",    [18] = "BM",
-    [32] = "ELF",   [33] = "ME",    [34] = "HE",
-    [48] = "MG",    [50] = "DM",
-    [64] = "DL",    [66] = "LE",
-    [80] = "SUM",   [81] = "BS",    [82] = "DM/SUM",
+    [0]  = "魔法师",    [1]  = "魔导师",    [2]  = "大法师",
+    [16] = "剑士",    [17] = "骑士",    [18] = "剑圣",
+    [32] = "弓箭手",   [33] = "圣射手",    [34] = "游侠",
+    [48] = "魔剑士",    [50] = "决斗大师",
+    [64] = "圣导师",    [66] = "帝王",
+    [80] = "召唤师",   [81] = "血色召唤师",    [82] = "次元召唤师",
 }
 
 CUSTOM_RANKING_TEXTS = {}
 CUSTOM_RANKING_TEXTS["Por"] = {
-    [1] = "Ranking", 
-    [2] = "Posição", 
-    [3] = "Personagem",
-    [4] = "Level", 
-    [5] = "Classe", 
-    [6] = "Online", 
-    [7] = "Score", 
-    [8] = "Sistema desativado",
+    [1] = "排行", 
+    [2] = "名次", 
+    [3] = "角色",
+    [4] = "等级", 
+    [5] = "职业", 
+    [6] = "在线", 
+    [7] = "分数", 
+    [8] = "系统未开启",
 }
 CUSTOM_RANKING_TEXTS["Eng"] = {
-    [1] = "Ranking", 
-    [2] = "Position", 
-    [3] = "Character",
-    [4] = "Level", 
-    [5] = "Class", 
-    [6] = "Online", 
-    [7] = "Score", 
-    [8] = "System disabled",
+    [1] = "排行", 
+    [2] = "名次", 
+    [3] = "角色",
+    [4] = "等级", 
+    [5] = "职业", 
+    [6] = "在线", 
+    [7] = "分数", 
+    [8] = "系统未开启",
 }
 CUSTOM_RANKING_TEXTS["Spn"] = {
-    [1] = "Ranking", 
-    [2] = "Posición", 
-    [3] = "Personaje",
-    [4] = "Nivel", 
-    [5] = "Clase", 
-    [6] = "Online", 
-    [7] = "Puntos", 
-    [8] = "Sistema desactivado",
+    [1] = "排行", 
+    [2] = "名次", 
+    [3] = "角色",
+    [4] = "等级", 
+    [5] = "职业", 
+    [6] = "在线", 
+    [7] = "分数", 
+    [8] = "系统未开启",
 }
 
 return true

@@ -4,10 +4,12 @@
 
 #pragma once
 
-#define MAX_LOG_TEXT_LINE 30
-#define MAX_LOG_TEXT_SIZE 80
+#include "../../../Util/ServerDisplayText.h"
 
-#define BACKCOLOR	RGB(0, 45, 0)
+#include <mutex>
+
+#define MAX_LOG_TEXT_LINE 30
+#define MAX_LOG_TEXT_SIZE 1024
 
 enum eLogColor
 {
@@ -29,20 +31,24 @@ class CServerDisplayer
 public:
 	CServerDisplayer();
 	virtual ~CServerDisplayer();
-	void Init(HWND hWnd);
+	void Init(HWND hWnd,HINSTANCE instance);
+	void SetRunning();
 	void Run();
-	void SetWindowName();
-	void PaintAllInfo();
-	void LogTextPaint();
-	void Interface(HWND hWnd);
+	void Paint(HWND hWnd,HDC hdc);
 	void LogAddText(eLogColor color,char* text,int size);
 private:
+	void PaintClient(HDC hdc,const RECT& client);
+	void PaintLog(HDC hdc,const RECT& bounds,int rowHeight);
+
 	HWND m_hwnd;
-	HFONT m_font;
-	HBRUSH m_brush[3];
+	ServerDisplayFonts m_fonts;
+	HBITMAP m_banner;
+	BITMAP m_bannerSize;
+	bool m_running;
+	int m_online;
+	std::mutex m_logMutex;
 	LOG_DISPLAY_INFO m_log[MAX_LOG_TEXT_LINE];
 	int m_count;
-	char m_DisplayerText[2][64];
 };
 
 extern CServerDisplayer gServerDisplayer;

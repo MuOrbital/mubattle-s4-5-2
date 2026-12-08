@@ -115,12 +115,12 @@ void CClientManager::AddClient(int index,char* ip,SOCKET socket) // OK
 
 	gIpManager.InsertIpAddress(this->m_IpAddr);
 
-	LogAdd(LOG_BLACK,"[ClientManager][%d] AddClient (%s)",this->m_index,this->m_IpAddr);
+	LogAdd(LOG_BLACK,u8"[\u5ba2\u6237\u7aef][%d] \u63a5\u5165 %s",this->m_index,this->m_IpAddr);
 }
 
 void CClientManager::DelClient() // OK
 {
-	LogAdd(LOG_BLACK,"[ClientManager][%d] DelClient (%s)",this->m_index,this->m_IpAddr);
+	LogAdd(LOG_BLACK,u8"[\u5ba2\u6237\u7aef][%d] \u65ad\u5f00 %s",this->m_index,this->m_IpAddr);
 
 	gIpManager.RemoveIpAddress(this->m_IpAddr);
 

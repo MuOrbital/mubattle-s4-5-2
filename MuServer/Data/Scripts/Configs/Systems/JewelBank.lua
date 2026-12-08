@@ -16,16 +16,16 @@ JewelBank_Where = "memb___id"
 -- Nome da j�ia
 -- Coluna do saldo da joia na MEMB_INFO
 JewelBank_Jewels = {
-[1]	= 	{Index = 6159,	BundleIndex = 6285,  Nome = "Jewel of Chaos",	     Coluna = "ChaosPoints",       CacheName = "ChaosPoints"},
-[2]	= 	{Index = 7181,	BundleIndex = 6174,  Nome = "Jewel of Bless",	     Coluna = "BlessPoints",       CacheName = "BlessPoints"},
-[3]	= 	{Index = 7182,	BundleIndex = 6175,  Nome = "Jewel of Soul",	     Coluna = "SoulPoints",        CacheName = "SoulPoints"},
-[4]	= 	{Index = 7184,	BundleIndex = 6280,  Nome = "Jewel of Life",	     Coluna = "LifePoints",        CacheName = "LifePoints"},
-[5]	= 	{Index = 7190,	BundleIndex = 6281,  Nome = "Jewel of Creation",     Coluna = "CreationPoints",    CacheName = "CreationPoints"},
-[6]	= 	{Index = 7199,	BundleIndex = 6282,  Nome = "Jewel of Guardian",     Coluna = "GuardianPoints",    CacheName = "GuardianPoints"},
-[7]	= 	{Index = 7209,	BundleIndex = 6283,  Nome = "Gemstone",		     Coluna = "GemstonePoints",    CacheName = "GemstonePoints"},
-[8]	= 	{Index = 7210,	BundleIndex = 6284,  Nome = "Jewel of Harmony",	     Coluna = "HarmonyPoints",     CacheName = "HarmonyPoints"},
-[9]	= 	{Index = 7211,	BundleIndex = 6286,  Nome = "Lower Refining Stone",  Coluna = "LRefiningPoints",   CacheName = "LRefiningPoints"},
-[10] 	=	{Index = 7212,	BundleIndex = 6287,  Nome = "Higher Refining Stone", Coluna = "HRefiningPoints",   CacheName = "HRefiningPoints"},
+[1]	= 	{Index = 6159,	BundleIndex = 6285,  Nome = "玛雅之石",	     Coluna = "ChaosPoints",       CacheName = "ChaosPoints"},
+[2]	= 	{Index = 7181,	BundleIndex = 6174,  Nome = "祝福宝石",	     Coluna = "BlessPoints",       CacheName = "BlessPoints"},
+[3]	= 	{Index = 7182,	BundleIndex = 6175,  Nome = "灵魂宝石",	     Coluna = "SoulPoints",        CacheName = "SoulPoints"},
+[4]	= 	{Index = 7184,	BundleIndex = 6280,  Nome = "生命宝石",	     Coluna = "LifePoints",        CacheName = "LifePoints"},
+[5]	= 	{Index = 7190,	BundleIndex = 6281,  Nome = "创造宝石",     Coluna = "CreationPoints",    CacheName = "CreationPoints"},
+[6]	= 	{Index = 7199,	BundleIndex = 6282,  Nome = "守护宝石",     Coluna = "GuardianPoints",    CacheName = "GuardianPoints"},
+[7]	= 	{Index = 7209,	BundleIndex = 6283,  Nome = "原石",		     Coluna = "GemstonePoints",    CacheName = "GemstonePoints"},
+[8]	= 	{Index = 7210,	BundleIndex = 6284,  Nome = "再生宝石",	     Coluna = "HarmonyPoints",     CacheName = "HarmonyPoints"},
+[9]	= 	{Index = 7211,	BundleIndex = 6286,  Nome = "低级进化宝石",  Coluna = "LRefiningPoints",   CacheName = "LRefiningPoints"},
+[10] 	=	{Index = 7212,	BundleIndex = 6287,  Nome = "高级进化宝石", Coluna = "HRefiningPoints",   CacheName = "HRefiningPoints"},
 }
 
 -- Valor unitario correspondente a cada level de um bundle
@@ -37,18 +37,18 @@ JewelBank_ButtonToLevel = {[3] = 0 ,[4] = 1 ,[5] = 2 ,[6] = 3 ,[7] = 4 ,[8] = 5 
 JewelBank_Messages = { }
 
 JewelBank_Messages["Por"] = {
-[1] = "Saldo de %s insuficiente",
-[2] = "N�o h� espa�o no invent�rio",
+[1] = "%s余额不足。",
+[2] = "背包空间不足。",
 }
 
 JewelBank_Messages["Eng"] = {
-[1] = "Insufficient %s balance",
-[2] = "There is no space in the inventory",
+[1] = "%s余额不足。",
+[2] = "背包空间不足。",
 }
 
 JewelBank_Messages["Spn"] = {
-[1] = "Saldo de %s insuficiente",
-[2] = "No hay espacio en el inventario",
+[1] = "%s余额不足。",
+[2] = "背包空间不足。",
 }
 
 -- IN�CIO DO C�DIGO, S� MEXA SE SOUBER O QUE EST� FAZENDO --

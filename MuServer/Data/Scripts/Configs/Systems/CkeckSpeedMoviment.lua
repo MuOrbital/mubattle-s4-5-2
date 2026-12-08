@@ -90,7 +90,7 @@ local function CheckPlayerMovement(aIndex, map, x, y, sx, sy)
 
     if currentSpeed > (maxSpeed + SPEED_TOLERANCE) then
         -- SendMessageGlobal(string.format("[AntiSpeed] %s desconectado por speed hack (%.2f > %.1f) Mapa: %d", player:getName(), currentSpeed, maxSpeed, map), 1)
-        SendMessage(string.format("[Anti-Cheat] Você foi desconectado por suspeita de Speed Hack!"), aIndex, 1)
+        SendMessage(string.format("[反外挂] 因疑似加速，你已被断开连接！"), aIndex, 1)
         CloseChar(aIndex, 1)
     end
 

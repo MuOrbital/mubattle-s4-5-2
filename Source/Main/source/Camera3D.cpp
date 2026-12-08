@@ -1,4 +1,4 @@
-#include "stdafx.h"
+﻿#include "stdafx.h"
 #include "Camera3D.h"
 #include "NewUISystem.h"
 #include "ZzzInterface.h"
@@ -60,7 +60,7 @@ void CCamera::Toggle()
 		this->m_Enable = 0;
 		this->m_CameraOnOff = false;
 		this->InitCamera();
-		g_pChatListBox->AddText("", "Camera 3D disponivel apenas para VIP.", SEASON3B::TYPE_SYSTEM_MESSAGE);
+		g_pChatListBox->AddText("", u8"3D 视角仅限 VIP 使用。", SEASON3B::TYPE_SYSTEM_MESSAGE);
 		return;
 	}
 
@@ -178,7 +178,7 @@ void CCamera::Update()
 		{
 			this->LastPress = GetTickCount();
 			this->Restore();
-			g_pChatListBox->AddText("", "System [F11] Camera 3D Restaurada", SEASON3B::TYPE_SYSTEM_MESSAGE);
+			g_pChatListBox->AddText("", u8"[F11] 3D 视角已重置", SEASON3B::TYPE_SYSTEM_MESSAGE);
 		}
 	}
 

@@ -12,9 +12,9 @@
 	   if player:getAuthority() ~= 32 then return end
 	 
 	   if not WarDevias.Info._Status and not WarDevias.Info._Wait then
-		   SendMessageGlobal("[WarDevias]", 0)
-		   SendMessageGlobal("Abertura concluída com sucesso", 0)
-		   SendMessageGlobal("Vá até o Castelo de WarDevias e registre sua Guild.", 0)
+		   SendMessageGlobal("[冰风谷攻城]", 0)
+		   SendMessageGlobal("开启成功", 0)
+		   SendMessageGlobal("前往冰风谷城堡，登记你的战盟。", 0)
 		   WarDevias.Info = {}
 		   WarDevias.Ranking = {}
 		   WarDevias.Participants = {}
@@ -23,16 +23,16 @@
 		   WarDevias.CheckMonsters()
 		   local timeRemaining = (60 * WarDevias_Config.TimerStart + 1)
 		   Timer.TimeOut(timeRemaining, function()
-			   SendMessageGlobal("[WarDevias]", 0)
-			   SendMessageGlobal("O registro das Guilds foi encerrado.", 0)
+			   SendMessageGlobal("[冰风谷攻城]", 0)
+			   SendMessageGlobal("战盟登记已结束。", 0)
 			   WarDevias.Info._Wait = false
 			   WarDevias.Info._Status = true
 			   WarDevias.StartEvent()
 		   end)
 		   
 		   Timer.TimeOut(timeRemaining - 60, function()
-			   SendMessageGlobal("[WarDevias]", 0)
-			   SendMessageGlobal("O Registro será encerrado em 1 minuto", 0)
+			   SendMessageGlobal("[冰风谷攻城]", 0)
+			   SendMessageGlobal("登记将在 1 分钟后结束", 0)
 		   end)
 
 		   local registrationTimer
@@ -45,21 +45,21 @@
 				   timeRemaining = timeRemaining - 60 
 				   local minutesRemaining = math.floor(timeRemaining / 60)
 				   if timeRemaining >= 120 then
-					   SendMessageGlobal("[WarDevias]", 0)
-					   SendMessageGlobal(string.format("O Registro será encerrado em %d minuto(s)", minutesRemaining), 0)
+					   SendMessageGlobal("[冰风谷攻城]", 0)
+					   SendMessageGlobal(string.format("登记将在 %d 分钟后结束", minutesRemaining), 0)
 				   end
 			   end
 		   end)
 	  else
-		   SendMessage("[WarDevias] O evento já está aberto!", aIndex, 1)
+		   SendMessage("[冰风谷攻城] 活动已经开启！", aIndex, 1)
 	   end
 	end
 
 	function WarDevias.Cron()
 		if not WarDevias.Info._Status and not WarDevias.Info._Wait then
-		   SendMessageGlobal("[WarDevias]", 0)
-		   SendMessageGlobal("Abertura concluída com sucesso", 0)
-		   SendMessageGlobal("Vá até o Castelo de WarDevias e registre sua Guild.", 0)
+		   SendMessageGlobal("[冰风谷攻城]", 0)
+		   SendMessageGlobal("开启成功", 0)
+		   SendMessageGlobal("前往冰风谷城堡，登记你的战盟。", 0)
 		   WarDevias.Info = {}
 		   WarDevias.Ranking = {}
 		   WarDevias.Participants = {}
@@ -68,16 +68,16 @@
 		   WarDevias.CheckMonsters()
 		   local timeRemaining = (60 * WarDevias_Config.TimerStart + 1)
 		   Timer.TimeOut(timeRemaining, function()
-			   SendMessageGlobal("[WarDevias]", 0)
-			   SendMessageGlobal("O registro das Guilds foi encerrado.", 0)
+			   SendMessageGlobal("[冰风谷攻城]", 0)
+			   SendMessageGlobal("战盟登记已结束。", 0)
 			   WarDevias.Info._Wait = false
 			   WarDevias.Info._Status = true
 			   WarDevias.StartEvent()
 		   end)
 		   
 		   Timer.TimeOut(timeRemaining - 60, function()
-			   SendMessageGlobal("[WarDevias]", 0)
-			   SendMessageGlobal("O Registro será encerrado em 1 minuto", 0)
+			   SendMessageGlobal("[冰风谷攻城]", 0)
+			   SendMessageGlobal("登记将在 1 分钟后结束", 0)
 		   end)
 
 		   local registrationTimer
@@ -90,8 +90,8 @@
 				   timeRemaining = timeRemaining - 60 
 				   local minutesRemaining = math.floor(timeRemaining / 60)
 				   if timeRemaining >= 120 then
-					   SendMessageGlobal("[WarDevias]", 0)
-					   SendMessageGlobal(string.format("O Registro será encerrado em %d minuto(s)", minutesRemaining), 0)
+					   SendMessageGlobal("[冰风谷攻城]", 0)
+					   SendMessageGlobal(string.format("登记将在 %d 分钟后结束", minutesRemaining), 0)
 				   end
 			   end
 		   end)
@@ -103,14 +103,14 @@
 	function WarDevias.StartEvent()
 		if WarDevias.Info._Status then
 			if WarDevias.Info._NumberGuilds >= WarDevias_Config.NumberGuilds then
-				WarDevias.Info._GuildChampionName = "No Champion"
+				WarDevias.Info._GuildChampionName = "暂无城主"
 				local Query = string.format("UPDATE Guild SET WarDevias = '0'")
 				ret = db:exec(Query)
 
 				if ret == 0 then
 					LogAddC(2, string.format("[WarDevias] Não foi possível executar a query: %s", Query))
-					SendMessageGlobal("[WarDevias]", 0)
-					SendMessageGlobal("Evento cancelado, contate a administração.", 0)
+					SendMessageGlobal("[冰风谷攻城]", 0)
+					SendMessageGlobal("活动已取消，请联系管理员。", 0)
 					db:clear()
 					return
 				end
@@ -118,9 +118,9 @@
 				db:clear()
 				
 				WarDevias.Ranking = {
-					{ Name = "Nenhuma", Points = 0 },
-					{ Name = "Nenhuma", Points = 0 },
-					{ Name = "Nenhuma", Points = 0 }
+					{ Name = "无", Points = 0 },
+					{ Name = "无", Points = 0 },
+					{ Name = "无", Points = 0 }
 				}
 				
 				WarDevias.Info._TimeOut = Timer.TimeOut((60*WarDevias_Config.TimerFinish), function()
@@ -144,7 +144,7 @@
 					   timeRemaining = timeRemaining - TimerAnnounce
 					   local minutesRemaining = math.floor(timeRemaining / 60)
 					   if minutesRemaining >= 1 then
-						   SendMessageGlobal(string.format("[WarDevias] Tempo restante: %d minuto(s).", minutesRemaining), 1)
+						   SendMessageGlobal(string.format("[冰风谷攻城] 剩余时间：%d 分钟。", minutesRemaining), 1)
 					   else
 						   Timer.Cancel(announceTimerId)
 						   announceTimerId = nil
@@ -159,10 +159,10 @@
 					thirtySecondsTimerId = Timer.Interval(1, function()
 
 						if thirtySeconds > 1 and WarDevias.Info._TimeOut ~= nil then
-							SendMessageGlobal(string.format("[WarDevias] O evento terminará em %d segundo(s)", thirtySeconds-1), 1)
+							SendMessageGlobal(string.format("[冰风谷攻城] 活动将在 %d 秒后结束", thirtySeconds-1), 1)
 							thirtySeconds = thirtySeconds - 1
 						else
-							SendMessageGlobal(string.format("[WarDevias] Evento finalizado."), 1)
+							SendMessageGlobal(string.format("[冰风谷攻城] 活动结束。"), 1)
 							Timer.Cancel(thirtySecondsTimerId)
 							thirtySecondsTimerId = nil
 						end
@@ -174,9 +174,9 @@
 				WarDevias.Info._CountTimer = Timer.Interval(1, WarDevias.Count)
 				WarDevias.CheckMonsters()
 				SendMessageGlobal("", 0)
-				SendMessageGlobal("[WarDevias]", 0)
-				SendMessageGlobal("Evento iniciado com sucesso", 0)
-				SendMessageGlobal("Iniciem os combates para dominar o Castelo.", 0)
+				SendMessageGlobal("[冰风谷攻城]", 0)
+				SendMessageGlobal("活动已成功开始", 0)
+				SendMessageGlobal("开始战斗，占领城堡。", 0)
 
 			else
 				WarDevias.FinishEvent()
@@ -219,12 +219,12 @@
 				}
 				WarDevias.Info._NumberGuilds = WarDevias.Info._NumberGuilds + 1
 				WarDevias.Participants[WarDevias.Info._NumberGuilds] = guildInfo
-				registrationMessage = string.format("[WarDevias] Guild %s registrada com sucesso!", guildName)
+				registrationMessage = string.format("[冰风谷攻城] 战盟 %s 登记成功！", guildName)
 				registrationSuccess = true
 			elseif isGuildRegistered and guildMaster == player:getName() then
-				registrationMessage = string.format("[WarDevias] Sua guild já foi registrada para o evento.")
+				registrationMessage = string.format("[冰风谷攻城] 你的战盟已经登记过了。")
 			elseif not registrationAllowed and guildMaster == player:getName() then
-				registrationMessage = string.format("[WarDevias] Limite máximo de guilds atingido.")
+				registrationMessage = string.format("[冰风谷攻城] 已达到战盟数量上限。")
 			end
 			
 			if guildMaster == player:getName() and registrationMessage ~= "" then
@@ -312,12 +312,12 @@
 							ViewportCreate(aIndex)
 							Teleport(aIndex, p:getMapNumber(), p:getX(), p:getY())
 							WarDevias.Info._ThroneTimer = 0
-							ChatTargetSend(Monster, string.format("Você capturou a Switch!!"), aIndex)
-							SendMessageGlobal(string.format("Guild %s capturou a Switch!!", p:getGuildName()), 0)
+							ChatTargetSend(Monster, string.format("你占领了开关！！"), aIndex)
+							SendMessageGlobal(string.format("战盟 %s 占领了开关！！", p:getGuildName()), 0)
 							p = nil
 							m = nil
 						else
-							SendMessage("Você já capturou a Switch! Proteja-a!", aIndex, 1)
+							SendMessage("你已经占领了开关！守住它！", aIndex, 1)
 						end
 						return 0
 					end
@@ -357,7 +357,7 @@
 				player = nil
 			end
 			
-			SendMessageGlobal(string.format("Guild %s dominou o CASTELO", WarDevias.Info._GuildSwitch), 0)
+			SendMessageGlobal(string.format("战盟 %s 占领了城堡", WarDevias.Info._GuildSwitch), 0)
 			WarDevias.Info._GuildDominant = WarDevias.Info._GuildSwitch
 			local p = User.new(WarDevias.Info._PlayerSwitch)
 			p:setSkin(-1)
@@ -375,9 +375,9 @@
 				WarDevias.Info._CountCastle = false
 				WarDevias.Info._ThroneTimer = 0
 				WarDevias.Info._LastUpdateTime = os.time()
-				SendMessageGlobal("[WarDevias]", 0)
-				SendMessageGlobal("A Switch foi liberada", 0)
-				SendMessageGlobal("Domine e conquiste o Castelo.", 0)
+				SendMessageGlobal("[冰风谷攻城]", 0)
+				SendMessageGlobal("开关已开放", 0)
+				SendMessageGlobal("占领并征服城堡。", 0)
 			end)
 		end
 	end
@@ -388,8 +388,8 @@
 				WarDevias.Info._ThroneTimer = WarDevias.Info._ThroneTimer + 1
 				WarDevias.CloseCastle()
 			elseif WarDevias.Info._ThroneTimer < WarDevias_Config.TimerThrone then
-				SendMessageGlobal(string.format("[WarDevias]"), 0)
-				SendMessageGlobal(string.format("Guild %s está dominando o Castelo de WarDevias (%d|%d)", WarDevias.Info._GuildSwitch, WarDevias.Info._ThroneTimer, WarDevias_Config.TimerThrone), 0)
+				SendMessageGlobal(string.format("[冰风谷攻城]"), 0)
+				SendMessageGlobal(string.format("战盟 %s 正在占领冰风谷城堡（%d|%d）", WarDevias.Info._GuildSwitch, WarDevias.Info._ThroneTimer, WarDevias_Config.TimerThrone), 0)
 				WarDevias.Info._ThroneTimer = WarDevias.Info._ThroneTimer + 1
 			end
 		end
@@ -442,8 +442,8 @@
 
 		if p:getMapNumber() == WarDevias_Config.MapEventNumber and x >= WarDevias_Config.MapEventRangeX_1 and y >= WarDevias_Config.MapEventRangeY_1
 		and x <= WarDevias_Config.MapEventRangeX_2 and y <= WarDevias_Config.MapEventRangeY_2 then
-			SendMessageGlobal(string.format("[WarDevias] - (%s [G]: %s) matou (%s [G]: %s)", nome1, guild1, nome2, guild2), 1)  
-			SendMessage(string.format("[WarDevias] Você foi morto por %s [G]: %s", nome1, guild1), TargetIndex, 1)
+			SendMessageGlobal(string.format("[冰风谷攻城] - （%s [战盟]：%s）击杀了（%s [战盟]：%s）", nome1, guild1, nome2, guild2), 1)  
+			SendMessage(string.format("[冰风谷攻城] 你被 %s [战盟]：%s 击杀", nome1, guild1), TargetIndex, 1)
 		end
 		
 		if TargetIndex == WarDevias.Info._PlayerSwitch then
@@ -461,7 +461,7 @@
 	function WarDevias.AnnounceRanking()
 		local hasValidGuild = false
 		for _, guild in ipairs(WarDevias.Ranking) do
-			if guild.Name ~= "Nenhuma" then
+			if guild.Name ~= "无" then
 				hasValidGuild = true
 				break
 			end
@@ -471,9 +471,9 @@
 			return
 		end
 		
-		SendMessageGlobal(string.format("[WarDevias Ranking]"), 0)
+		SendMessageGlobal(string.format("[冰风谷攻城排名]"), 0)
 		for i, guild in ipairs(WarDevias.Ranking) do
-			SendMessageGlobal(string.format("%dº Lugar - [G]: %s (%d)", i, guild.Name, guild.Points), 0)
+			SendMessageGlobal(string.format("第 %d 名 - [战盟]：%s（%d）", i, guild.Name, guild.Points), 0)
 		end
 	end
 
@@ -511,16 +511,16 @@
 		end
 	  
 		WarDevias.UpdateRanking(guildName, guildPoints)
-		SendMessageGlobal(string.format("[WarDevias]"), 0)
-		SendMessageGlobal(string.format("A Guild %s está com %d pontos", guildName, guildPoints), 0)
+		SendMessageGlobal(string.format("[冰风谷攻城]"), 0)
+		SendMessageGlobal(string.format("战盟 %s 目前有 %d 分", guildName, guildPoints), 0)
 	end
 
 	function WarDevias.FinishEvent()
 		MonsterReload()
 
 		if WarDevias.Info._NumberGuilds < WarDevias_Config.NumberGuilds then
-			SendMessageGlobal("[WarDevias]", 0)
-			SendMessageGlobal("A quantidade de guildas não foi suficiente para o início do evento.", 0)
+			SendMessageGlobal("[冰风谷攻城]", 0)
+			SendMessageGlobal("战盟数量不足，活动未能开始。", 0)
 			WarDevias.Info = {}
 			WarDevias.Ranking = {}
 			WarDevias.Participants = {}
@@ -579,16 +579,16 @@
 						if (guildName == ChampionGuild or G_Union > 0 and G_Union == ChampionUnion) then
 							if MemberValue == 128 then
 								DataBase.SetAddValue(WarDevias_Config.Table, WarDevias_Config.Column, WarDevias_Config.GuildMasterReward, WarDevias_Config.Where, player:getAccountID())
-								SendMessage(string.format("[WarDevias] - Parabéns, você recebeu %d %s(s) ", WarDevias_Config.GuildMasterReward, WarDevias_Config.CoinName),aIndex, 1)
+								SendMessage(string.format("[冰风谷攻城] - 恭喜，你获得了 %d %s ", WarDevias_Config.GuildMasterReward, WarDevias_Config.CoinName),aIndex, 1)
 							elseif MemberValue == 64 then
 								DataBase.SetAddValue(WarDevias_Config.Table, WarDevias_Config.Column, WarDevias_Config.AssistenteReward, WarDevias_Config.Where, player:getAccountID())
-								SendMessage(string.format("[WarDevias] - Parabéns, você recebeu %d %s(s) ", WarDevias_Config.AssistenteReward, WarDevias_Config.CoinName),aIndex, 1)
+								SendMessage(string.format("[冰风谷攻城] - 恭喜，你获得了 %d %s ", WarDevias_Config.AssistenteReward, WarDevias_Config.CoinName),aIndex, 1)
 							elseif MemberValue == 32 then
 								DataBase.SetAddValue(WarDevias_Config.Table, WarDevias_Config.Column, WarDevias_Config.MestreReward, WarDevias_Config.Where, player:getAccountID())
-								SendMessage(string.format("[WarDevias] - Parabéns, você recebeu %d %s(s) ", WarDevias_Config.MestreReward, WarDevias_Config.CoinName),aIndex, 1)
+								SendMessage(string.format("[冰风谷攻城] - 恭喜，你获得了 %d %s ", WarDevias_Config.MestreReward, WarDevias_Config.CoinName),aIndex, 1)
 							elseif MemberValue == 0 then
 								DataBase.SetAddValue(WarDevias_Config.Table, WarDevias_Config.Column, WarDevias_Config.MembroReward, WarDevias_Config.Where, player:getAccountID())
-								SendMessage(string.format("[WarDevias] - Parabéns, você recebeu %d %s(s) ", WarDevias_Config.MembroReward, WarDevias_Config.CoinName), aIndex, 1)
+								SendMessage(string.format("[冰风谷攻城] - 恭喜，你获得了 %d %s ", WarDevias_Config.MembroReward, WarDevias_Config.CoinName), aIndex, 1)
 							end
 							TeleportMapRange(aIndex, WarDevias_Config.MapEventNumber, WarDevias_Config.TeleportWinsCordX, WarDevias_Config.TeleportWinsCordY, 4)
 							timerId = Timer.Repeater(1, 5, function()
@@ -603,15 +603,15 @@
 		
 		if #winnerGuilds > 1 then
 			local winnerGuild = winnerGuilds[math.random(#winnerGuilds)]
-			local winnerMessage = string.format("A Guild %s tornou-se dona do Castelo!!", winnerGuild.Name)
+			local winnerMessage = string.format("战盟 %s 成为了城堡的主人！！", winnerGuild.Name)
 			
-			SendMessageGlobal("[WarDevias]", 0)
-			SendMessageGlobal("Houve um empate entre as guildas com a maior pontuação.", 0)
-			SendMessageGlobal("Um sorteio será realizado para definir o vencedor do evento.", 0)
+			SendMessageGlobal("[冰风谷攻城]", 0)
+			SendMessageGlobal("得分最高的战盟出现平局。", 0)
+			SendMessageGlobal("将进行抽签，决定活动获胜者。", 0)
 			
 			local timerId
 			local function sendWinnerMessage()
-				SendMessageGlobal("[WarDevias]", 0)
+				SendMessageGlobal("[冰风谷攻城]", 0)
 				SendMessageGlobal(winnerMessage, 0)
 				Timer.Cancel(timerId)  
 				updateGuildWarDevias(winnerGuild.Name)
@@ -621,13 +621,13 @@
 			timerId = Timer.TimeOut(5, sendWinnerMessage)
 		elseif #winnerGuilds == 1 then
 			local winnerGuild = winnerGuilds[1]
-			SendMessageGlobal("[WarDevias]", 0)
-			SendMessageGlobal(string.format("A Guild %s tornou-se dona do Castelo!!", winnerGuild.Name), 0)
+			SendMessageGlobal("[冰风谷攻城]", 0)
+			SendMessageGlobal(string.format("战盟 %s 成为了城堡的主人！！", winnerGuild.Name), 0)
 			updateGuildWarDevias(winnerGuild.Name)
 			TeleportWinners(winnerGuild.Name)
 		else
-			SendMessageGlobal("[WarDevias]", 0)
-			SendMessageGlobal(string.format("O evento terminou sem vencedores."), 0)
+			SendMessageGlobal("[冰风谷攻城]", 0)
+			SendMessageGlobal(string.format("活动结束，没有获胜者。"), 0)
 		end
 
 		local function sendFireworks(aIndex, mapNumber, x, y)
@@ -677,15 +677,15 @@
 			WarDevias.RegisterGuilds(aIndex)
 		end	
 
-		if not WarDevias.Info._Status and WarDevias.Info._GuildChampionName == "No Champion" or WarDevias.Info._Wait then
+		if not WarDevias.Info._Status and WarDevias.Info._GuildChampionName == "暂无城主" or WarDevias.Info._Wait then
 			WarDevias.RemovePlayer(aIndex)
 			SendMessage(string.format(""), aIndex, 0)
-			SendMessage(string.format("O Castelo não está disponível para acesso no momento"), aIndex, 0)
+			SendMessage(string.format("城堡目前不能进入"), aIndex, 0)
 			player = nil
 		elseif not WarDevias.Info._Status and WarDevias.Info._GuildChampionName ~= nil and not WarDevias.Info._Wait then
 			if guildName == "" then
 				WarDevias.RemovePlayer(aIndex)
-				SendMessage(string.format("Castelo pertence a [G]: %s", WarDevias.Info._GuildChampionName), aIndex, 0)
+				SendMessage(string.format("城堡属于 [战盟]：%s", WarDevias.Info._GuildChampionName), aIndex, 0)
 				player = nil
 				return 
 			end
@@ -694,15 +694,15 @@
 			local ChampionUnion = DataBase.GetValue("Guild", "G_Union", "G_Name", WarDevias.Info._GuildChampionName)
 			if (guildName ~= WarDevias.Info._GuildChampionName and G_Union == 0 or G_Union ~= ChampionUnion) then
 				WarDevias.RemovePlayer(aIndex)
-				SendMessage(string.format("Castelo pertence a [G]: %s", WarDevias.Info._GuildChampionName), aIndex, 0)
+				SendMessage(string.format("城堡属于 [战盟]：%s", WarDevias.Info._GuildChampionName), aIndex, 0)
 			end
 
 		elseif WarDevias.Info._Status then
 		
 			if guildName == "" then
 				WarDevias.RemovePlayer(aIndex)
-				SendMessage(string.format("[WarDevias]"), aIndex, 0)
-				SendMessage(string.format("Você precisa estar em uma para participar do evento."), aIndex, 0)
+				SendMessage(string.format("[冰风谷攻城]"), aIndex, 0)
+				SendMessage(string.format("你需要加入战盟才能参加活动。"), aIndex, 0)
 				player = nil
 				return
 			end
@@ -723,22 +723,22 @@
 
 			if not playerAccess then
 				WarDevias.RemovePlayer(aIndex)
-				SendMessage(string.format("[WarDevias]"), aIndex, 0)
-				SendMessage(string.format("Você não tem permissão para participar do evento."), aIndex, 0)
+				SendMessage(string.format("[冰风谷攻城]"), aIndex, 0)
+				SendMessage(string.format("你没有权限参加活动。"), aIndex, 0)
 			end
 			
 			if x == WarDevias_Config.MapCordXThrone and y == WarDevias_Config.MapCordYThrone then
 				if guildMaster == player:getName() then
 					if WarDevias.Info._GuildSwitch ~= guildName then
-						SendMessage(string.format("[WarDevias]"), aIndex, 0)
-						SendMessage(string.format("Sua Guild não tem o controle da Switch"), aIndex, 0)
+						SendMessage(string.format("[冰风谷攻城]"), aIndex, 0)
+						SendMessage(string.format("你的战盟没有控制开关"), aIndex, 0)
 						SendMessage(string.format(""), aIndex, 0)
 					else
 						WarDevias.Info._CountCastle = true
 					end
 				else
-					SendMessage(string.format("[WarDevias]"), aIndex, 0)
-					SendMessage(string.format("Apenas o Game Master de sua guild pode dominar o trono"), aIndex, 0)
+					SendMessage(string.format("[冰风谷攻城]"), aIndex, 0)
+					SendMessage(string.format("只有战盟的管理员可以占领王座"), aIndex, 0)
 					SendMessage(string.format(""), aIndex, 0)
 				end
 			else
@@ -761,9 +761,9 @@
 				elseif switchMonsterIndex ~= nil then
 					local monster = User.new(switchMonsterIndex)
 					if WarDevias.Info._SwitchBlock then
-						ChatTargetSend(switchMonsterIndex, "A Switch está bloqueada, aguarde a liberação!", aIndex)
+						ChatTargetSend(switchMonsterIndex, "开关已锁定，请等待开放！", aIndex)
 					else
-						ChatTargetSend(switchMonsterIndex, "Switch está liberada e ainda não foi capturada!", aIndex)
+						ChatTargetSend(switchMonsterIndex, "开关已开放，还没有被占领！", aIndex)
 					end
 					monster = nil
 				end
@@ -781,7 +781,7 @@
 				end
 				
 				if switchMonsterIndex ~= nil then
-						ChatTargetSend(switchMonsterIndex, string.format("Switch capturada pelo jogador %s [G]: %s", p:getName(), p:getGuildName()), aIndex)
+						ChatTargetSend(switchMonsterIndex, string.format("开关被玩家 %s [战盟]：%s 占领", p:getName(), p:getGuildName()), aIndex)
 				end
 			
 				if p:getMapNumber() == WarDevias_Config.MapEventNumber and (p:getX() < WarDevias_Config.PlayerRangeSwitchX_1 or p:getX() > WarDevias_Config.PlayerRangeSwitchX_2 
@@ -818,7 +818,7 @@
 		local ret = db:exec(query)
 
 		if ret == 0 then
-			WarDevias.Info._GuildChampionName = "No Champion"
+			WarDevias.Info._GuildChampionName = "暂无城主"
 			LogAddC(2, string.format("Falha ao executar a consulta: %s", query))
 			db:clear()
 			return
@@ -826,7 +826,7 @@
 
 		local nRet = db:fetch()
 		if nRet == SQL_NO_DATA then
-			WarDevias.Info._GuildChampionName = "No Champion"
+			WarDevias.Info._GuildChampionName = "暂无城主"
 			LogAddC(2, string.format("Nenhum dado retornado pela consulta: %s", query))
 			db:clear()
 			return
@@ -837,7 +837,7 @@
 		db:clear()
 		
 		if warDeviasNumber <= 0 then
-			WarDevias.Info._GuildChampionName = "No Champion"
+			WarDevias.Info._GuildChampionName = "暂无城主"
 			return
 		end
 

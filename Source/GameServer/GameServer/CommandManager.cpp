@@ -2199,7 +2199,7 @@ void CCommandManager::CommandStartCS(LPOBJ lpObj, char* arg) // OK
 
 	if (Type < 0 || Type > 7)
 	{
-		gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, "Os tipos são de 0 a 7.");
+		gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, u8"\u7c7b\u578b\u7f16\u53f7\u4e3a 0 \u81f3 7\u3002");
 		return;
 	}
 
@@ -2232,11 +2232,11 @@ void CCommandManager::CommandStartCS(LPOBJ lpObj, char* arg) // OK
 		break;
 	}
 
-	gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, "CS Iniciado com sucesso, Tipo usado: %d!", Type);
+	gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, u8"\u5df2\u5f00\u542f\u7f57\u5170\u653b\u57ce\uff0c\u7c7b\u578b\uff1a%d\u3002", Type);
 
 	#else
 
-	gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, "Esse comando só funciona no GameServer Siege");
+	gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, u8"\u6b64\u6307\u4ee4\u53ea\u80fd\u5728\u653b\u57ce\u670d\u4f7f\u7528\u3002");
 
 	#endif
 
@@ -2249,7 +2249,7 @@ void CCommandManager::CommandStartCW(LPOBJ lpObj, char* arg) // OK
 
 	if (Type < 0 || Type > 6)
 	{
-		gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, "Os tipos são de 0 a 6.");
+		gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, u8"\u7c7b\u578b\u7f16\u53f7\u4e3a 0 \u81f3 6\u3002");
 		return;
 	}
 
@@ -2279,11 +2279,11 @@ void CCommandManager::CommandStartCW(LPOBJ lpObj, char* arg) // OK
 		break;
 	}
 
-	gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, "CW Iniciado com sucesso, Tipo usado: %d!", Type);
+	gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, u8"\u5df2\u5f00\u542f\u72fc\u9b42\u8981\u585e\uff0c\u7c7b\u578b\uff1a%d\u3002", Type);
 
 	#else
 
-	gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, "Esse comando só funciona no GameServer Siege");
+	gNotice.GCNoticeSend(lpObj->Index, 1, 0, 0, 0, 0, 0, u8"\u6b64\u6307\u4ee4\u53ea\u80fd\u5728\u653b\u57ce\u670d\u4f7f\u7528\u3002");
 
 	#endif
 

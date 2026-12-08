@@ -25,31 +25,31 @@ CUSTOM_MOVES = {
 
 CUSTOM_MOVE_MESSAGES = {}
 CUSTOM_MOVE_MESSAGES["Por"] = {
-    [1] = "Você não tem permissão para usar este comando.",
-    [2] = "Seu nível (%d) não está permitido para este teleporte (%s ~ %s).",
-    [3] = "Este teleporte exige nível VIP / conta %d ou superior.",
-    [4] = "Jogadores com PK nível 6 ou superior não podem usar este teleporte.",
-    [5] = "O sistema de teleportes customizados está desativado.",
-    [6] = "Teleportado para %s (%d, %d)",
-    [8] = "Comando inválido ou não configurado.",
+    [1] = "你没有权限使用此命令。",
+    [2] = "你的等级（%d）不能使用此传送（%s ~ %s）。",
+    [3] = "此传送需要会员或账号等级 %d 以上。",
+    [4] = "PK 等级 6 及以上的玩家不能使用此传送。",
+    [5] = "自定义传送已关闭。",
+    [6] = "已传送到 %s（%d，%d）",
+    [8] = "命令无效或尚未配置。",
 }
 
 CUSTOM_MOVE_MESSAGES["Eng"] = {
-    [1] = "You do not have permission to use this command.",
-    [2] = "Your level (%d) is not allowed for this teleport (%s ~ %s).",
-    [3] = "This teleport requires VIP / account level %d or higher.",
-    [4] = "Players with PK level 6 or higher cannot use this teleport.",
-    [5] = "The custom teleport system is disabled.",
-    [6] = "Teleported to %s (%d, %d)",
-    [8] = "Invalid or unconfigured command.",
+    [1] = "你没有权限使用此命令。",
+    [2] = "你的等级（%d）不能使用此传送（%s ~ %s）。",
+    [3] = "此传送需要会员或账号等级 %d 以上。",
+    [4] = "PK 等级 6 及以上的玩家不能使用此传送。",
+    [5] = "自定义传送已关闭。",
+    [6] = "已传送到 %s（%d，%d）",
+    [8] = "命令无效或尚未配置。",
 }
 
 CUSTOM_MOVE_MESSAGES["Spn"] = {
-    [1] = "No tienes permiso para usar este comando.",
-    [2] = "Tu nivel (%d) no está permitido para este teletransporte (%s ~ %s).",
-    [3] = "Este teletransporte requiere nivel VIP / cuenta %d o superior.",
-    [4] = "Los jugadores con PK nivel 6 o superior no pueden usar este teletransporte.",
-    [5] = "El sistema de teletransportes personalizados está desactivado.",
-    [6] = "Teletransportado a %s (%d, %d)",
-    [8] = "Comando inválido o no configurado.",
+    [1] = "你没有权限使用此命令。",
+    [2] = "你的等级（%d）不能使用此传送（%s ~ %s）。",
+    [3] = "此传送需要会员或账号等级 %d 以上。",
+    [4] = "PK 等级 6 及以上的玩家不能使用此传送。",
+    [5] = "自定义传送已关闭。",
+    [6] = "已传送到 %s（%d，%d）",
+    [8] = "命令无效或尚未配置。",
 }

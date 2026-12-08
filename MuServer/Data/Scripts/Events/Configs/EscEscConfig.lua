@@ -11,34 +11,34 @@ ESCESC_CONFIG = {
 
 ESCESC_MESSAGES = {}
 ESCESC_MESSAGES["Por"] = {
-    [1]  = "[Esconde-Esconde] Já existe um evento ativo! Tempo restante: %d minutos.",
-    [2]  = "[Esconde-Esconde] %s Abriu o Evento Esconde Esconde! Procure o GM e dê trade para vencer! Tempo restante: %d minutos.",
-    [3]  = "[Esconde-Esconde] GM Escondido! Procure o GM e dê trade! Tempo restante: %d minutos.",
-    [4]  = "[Esconde-Esconde] PARABÉNS! %s encontrou o GM e venceu o evento! Coordenadas: X:%d Y:%d",
-    [5]  = "Você encontrou o GM! Trade aceito → Você venceu!",
-    [6]  = "[Esconde-Esconde] Evento cancelado!",
-    [7]  = "O Esconde-Esconde já terminou ou não está ativo no momento.",
-    [8]  = "[Esconde-Esconde] Tempo esgotado! Ninguém encontrou o GM.",
+    [1]  = "[捉迷藏] 已有活动进行中！剩余时间：%d 分钟。",
+    [2]  = "[捉迷藏] %s 开启了捉迷藏！找到管理员并交易即可获胜！剩余时间：%d 分钟。",
+    [3]  = "[捉迷藏] 管理员已藏好！找到管理员并交易！剩余时间：%d 分钟。",
+    [4]  = "[捉迷藏] 恭喜！%s 找到了管理员并获胜！坐标：X:%d Y:%d",
+    [5]  = "你找到了管理员！交易已接受，你获胜了！",
+    [6]  = "[捉迷藏] 活动已取消！",
+    [7]  = "捉迷藏已经结束，或当前没有进行。",
+    [8]  = "[捉迷藏] 时间到！没有人找到管理员。",
 }
 
 ESCESC_MESSAGES["Eng"] = {
-    [1]  = "[Hide and Seek] An event is already active! Remaining time: %d minutes.",
-    [2]  = "[Hide and Seek] %s opened Hide and Seek Event! Find the GM and trade to win! Remaining time: %d minutes.",
-    [3]  = "[Hide and Seek] GM is hidden! Find the GM and trade! Remaining time: %d minutes.",
-    [4]  = "[Hide and Seek] CONGRATULATIONS! %s found the GM and won! Coordinates: X:%d Y:%d",
-    [5]  = "You found the GM! Trade accepted → You won!",
-    [6]  = "[Hide and Seek] Event cancelled!",
-    [7]  = "Hide and Seek has already ended or is not active.",
-    [8]  = "[Hide and Seek] Time's up! No one found the GM.",
+    [1]  = "[捉迷藏] 已有活动进行中！剩余时间：%d 分钟。",
+    [2]  = "[捉迷藏] %s 开启了捉迷藏！找到管理员并交易即可获胜！剩余时间：%d 分钟。",
+    [3]  = "[捉迷藏] 管理员已藏好！找到管理员并交易！剩余时间：%d 分钟。",
+    [4]  = "[捉迷藏] 恭喜！%s 找到了管理员并获胜！坐标：X:%d Y:%d",
+    [5]  = "你找到了管理员！交易已接受，你获胜了！",
+    [6]  = "[捉迷藏] 活动已取消！",
+    [7]  = "捉迷藏已经结束，或当前没有进行。",
+    [8]  = "[捉迷藏] 时间到！没有人找到管理员。",
 }
 
 ESCESC_MESSAGES["Spn"] = {
-    [1]  = "[Esconde-Esconde] ¡Ya hay un evento activo! Tiempo restante: %d minutos.",
-    [2]  = "[Esconde-Esconde] %s abrió el Evento Esconde-Esconde! ¡Busca al GM y haz trade para ganar! Tiempo restante: %d minutos.",
-    [3]  = "[Esconde-Esconde] ¡GM escondido! ¡Busca al GM y haz trade! Tiempo restante: %d minutos.",
-    [4]  = "[Esconde-Esconde] ¡FELICIDADES! %s encontró al GM y ganó! Coordenadas: X:%d Y:%d",
-    [5]  = "¡Encontraste al GM! Trade aceptado → ¡Ganaste!",
-    [6]  = "[Esconde-Esconde] ¡Evento cancelado!",
-    [7]  = "El Esconde-Esconde ya terminó o no está activo.",
-    [8]  = "[Esconde-Esconde] ¡Se acabó el tiempo! Nadie encontró al GM.",
+    [1]  = "[捉迷藏] 已有活动进行中！剩余时间：%d 分钟。",
+    [2]  = "[捉迷藏] %s 开启了捉迷藏！找到管理员并交易即可获胜！剩余时间：%d 分钟。",
+    [3]  = "[捉迷藏] 管理员已藏好！找到管理员并交易！剩余时间：%d 分钟。",
+    [4]  = "[捉迷藏] 恭喜！%s 找到了管理员并获胜！坐标：X:%d Y:%d",
+    [5]  = "你找到了管理员！交易已接受，你获胜了！",
+    [6]  = "[捉迷藏] 活动已取消！",
+    [7]  = "捉迷藏已经结束，或当前没有进行。",
+    [8]  = "[捉迷藏] 时间到！没有人找到管理员。",
 }

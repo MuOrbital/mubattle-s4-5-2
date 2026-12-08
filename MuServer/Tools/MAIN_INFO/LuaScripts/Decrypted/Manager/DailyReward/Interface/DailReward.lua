@@ -181,7 +181,7 @@ function DailyReward.Draw()
         SetFontType(1)
         SetTextBg(0, 0, 0, 1)
         SetTextColor(200, 200, 100, 255)
-        RenderText2(wx + ww / 2 - 80, wy + wh / 2 - 10, "Carregando...", 160, 3)
+        RenderText2(wx + ww / 2 - 80, wy + wh / 2 - 10, "正在加载…", 160, 3)
         return
     end
  

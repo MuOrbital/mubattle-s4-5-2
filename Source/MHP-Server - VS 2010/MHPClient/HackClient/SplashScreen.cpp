@@ -90,7 +90,16 @@ void CSplash::OnPaint(HWND hwnd)
 		SelectObject(hDC, hFont);
 		SetBkMode(hDC,TRANSPARENT);
 		SetTextColor(hDC, m_TextColor);
-		TextOutA(hDC, 107, 113, m_TextToDisplay, strlen(m_TextToDisplay));
+		wchar_t wideText[255];
+		int wideCount = MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, m_TextToDisplay, -1, wideText, 255);
+		if(wideCount > 1)
+		{
+			TextOutW(hDC, 107, 113, wideText, wideCount - 1);
+		}
+		else
+		{
+			TextOutA(hDC, 107, 113, m_TextToDisplay, strlen(m_TextToDisplay));
+		}
 	}
 
     EndPaint (hwnd, &ps) ;

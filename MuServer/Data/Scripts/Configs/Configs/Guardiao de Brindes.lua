@@ -1,5 +1,5 @@
 GuardiaoBrindes_Config ={
-	Name = "Guardião de Brindes",
+	Name = "礼物守护者",
 	Enabled = true,
 	Packet = 0x34,
 	Npc = {

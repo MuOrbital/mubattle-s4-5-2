@@ -25,7 +25,7 @@ SEASON3B::CCheckBox::CCheckBox()
 
 void SEASON3B::CCheckBox::Initialize()
 {
-	m_TextFont = g_hFont;
+	m_TextFont = g_hFontCompact;
 	m_Image = 0;
 	m_Su = m_Sv = 0.f;
 	m_Pos.x = m_Pos.y = 0;
@@ -61,7 +61,7 @@ bool SEASON3B::CCheckBox::Render()
 	SEASON3B::RenderImage(m_Image, (float)m_Pos.x, (float)m_Pos.y,
 		(float)m_Size.cx, (float)m_Size.cy, m_Su, stateV);
 	g_pRenderText->SetFont(m_TextFont);
-	g_pRenderText->RenderText(m_Pos.x + m_Size.cx, m_Pos.y + 4, m_Text.c_str(), 0, 0, RT3_SORT_LEFT, 0);
+	g_pRenderText->RenderText(m_Pos.x + m_Size.cx, m_Pos.y + 1, m_Text.c_str(), 0, 0, RT3_SORT_LEFT, 0);
 	return true;
 }
 

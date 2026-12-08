@@ -1,4 +1,4 @@
-#include "stdafx.h"
+﻿#include "stdafx.h"
 #include "NewUISystem.h"
 #include "NewUIRankingTop.h"
 #include "ZzzTexture.h"
@@ -337,13 +337,13 @@ void SEASON3B::CNewUIRankingTop::RenderText()
 	RenderColor(x, y - 30, 366, 25, 0.0, 0);
 	EndRenderColor();
 
-	g_pRenderText->RenderText(x + 183, y - 30, "Ranking de Jogadores", 0, 25, RT3_WRITE_CENTER);
+	g_pRenderText->RenderText(x + 183, y - 30, u8"玩家排行榜", 0, 25, RT3_WRITE_CENTER);
 
 	g_pRenderText->SetTextColor(-1);
 
 	char pszText[50];
 
-	sprintf_s(pszText, "Ranking - %s", this->RankingName.c_str());
+	sprintf_s(pszText, u8"排行榜 \xb7 %s", this->RankingName.c_str());
 	g_pRenderText->RenderText(x + 12, y + 10, pszText, 0, 0, RT3_SORT_LEFT);
 
 	x = m_Pos.x + 162;
@@ -351,10 +351,10 @@ void SEASON3B::CNewUIRankingTop::RenderText()
 	g_pRenderText->RenderText(x, y + 32, "#", 25, 18, RT3_SORT_CENTER);
 
 	x += 25;
-	g_pRenderText->RenderText(x, y + 32, "Nome", 50, 18, RT3_SORT_CENTER);
+	g_pRenderText->RenderText(x, y + 32, u8"角色名", 50, 18, RT3_SORT_CENTER);
 
 	x += 50;
-	g_pRenderText->RenderText(x, y + 32, "Classe", 60, 18, RT3_SORT_CENTER);
+	g_pRenderText->RenderText(x, y + 32, u8"职业", 60, 18, RT3_SORT_CENTER);
 
 	x += 60;
 	g_pRenderText->RenderText(x, y + 32, this->ScoreName.c_str(), 60, 18, RT3_SORT_CENTER); //-- score

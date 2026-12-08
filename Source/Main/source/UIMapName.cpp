@@ -14,25 +14,17 @@
 #include "ZzzInventory.h"
 #endif	// ASG_ADD_GENS_SYSTEM
 
-extern float g_fScreenRate_x;
 extern float g_fScreenRate_y;
 
 #define	UIMN_SHOW_TIME			5000
 #define	UIMN_ALPHA_VARIATION	0.015f
 
-#define	UIMN_IMG_WIDTH			166.0f
-#define	UIMN_IMG_HEIGHT			90.0f
-
-#ifdef ASG_ADD_GENS_SYSTEM
-#define UIMN_STRIFE_HEIGHT		28.0f
-#endif	// ASG_ADD_GENS_SYSTEM
-
-#define	UIMN_IMG_POS_X		((::GetScreenWidth() * g_fScreenRate_x - UIMN_IMG_WIDTH) / 2.0f)
-#define	UIMN_IMG_POS_Y		(30.0f * g_fScreenRate_y)
-
-#ifdef ASG_ADD_GENS_SYSTEM
-#define UIMN_STRIFE_POS_Y	(UIMN_IMG_POS_Y - UIMN_STRIFE_HEIGHT)
-#endif	// ASG_ADD_GENS_SYSTEM
+namespace
+{
+	constexpr int MapNameTexture = BITMAP_INTERFACE_EX + 45;
+	constexpr float MapNameWidth = 166.0f;
+	constexpr float MapNameHeight = 90.0f;
+}
 
 CUIMapName::CUIMapName()
 {
@@ -175,8 +167,8 @@ void CUIMapName::ShowMapName()
 		char szImgPath[128];
 		::strcpy(szImgPath, m_mapImgPath[gMapManager.WorldActive].data());
 
-		DeleteBitmap(BITMAP_INTERFACE_EX+45);
-		LoadBitmap(szImgPath, BITMAP_INTERFACE_EX+45);
+		DeleteBitmap(MapNameTexture);
+		LoadBitmap(szImgPath, MapNameTexture);
 		
 		m_nOldWorld = gMapManager.WorldActive;
 
@@ -224,23 +216,34 @@ void CUIMapName::Update()
 	m_dwOldTime = dwNowTime;
 }
 
+bool CUIMapName::IsVisible() const
+{
+	return m_eState != HIDE && !CameraTopViewEnable && Bitmaps.FindTexture(MapNameTexture) != nullptr;
+}
+
 void CUIMapName::Render()
 {
 	Update();
 
-	if (HIDE == m_eState)
+	if (!IsVisible())
 		return;
 
 	::EnableAlphaTest();
 	::glColor4f(1.0f, 1.0f, 1.0f, m_fAlpha);
 
+	const float x = (WindowWidth - MapNameWidth) / 2.0f;
+	const float y = 30.0f * g_fScreenRate_y;
+
 #ifdef ASG_ADD_GENS_SYSTEM
-	if (m_bStrife)
-		::RenderBitmap(BITMAP_INTERFACE_EX+47, UIMN_IMG_POS_X, UIMN_STRIFE_POS_Y,
-			UIMN_IMG_WIDTH, UIMN_STRIFE_HEIGHT, 0.0f, 0.0f,	UIMN_IMG_WIDTH / 256.0f, UIMN_STRIFE_HEIGHT / 32.0f, false, false);
+	if (m_bStrife && Bitmaps.FindTexture(BITMAP_INTERFACE_EX + 47))
+	{
+		constexpr float StrifeHeight = 28.0f;
+		::RenderBitmap(BITMAP_INTERFACE_EX + 47, x, y - StrifeHeight, MapNameWidth, StrifeHeight,
+			0.0f, 0.0f, MapNameWidth / 256.0f, StrifeHeight / 32.0f, false, false);
+	}
 #endif	// ASG_ADD_GENS_SYSTEM
-	::RenderBitmap(BITMAP_INTERFACE_EX+45, UIMN_IMG_POS_X, UIMN_IMG_POS_Y,
-		UIMN_IMG_WIDTH, UIMN_IMG_HEIGHT, 0.0f, 0.0f,UIMN_IMG_WIDTH / 256.0f, UIMN_IMG_HEIGHT / 128.0f, false, false);
+	::RenderBitmap(MapNameTexture, x, y, MapNameWidth, MapNameHeight,
+		0.0f, 0.0f, MapNameWidth / 256.0f, MapNameHeight / 128.0f, false, false);
 
 	::glColor4f(1.0f,1.0f,1.0f,1.0f);
 	::DisableAlphaBlend();

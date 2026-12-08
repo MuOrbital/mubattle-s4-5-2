@@ -1,9 +1,9 @@
-// Index   Nome             Coluna 1       Coluna 2
+// 编号      排行榜名称         第一列       第二列
 0
 
-0         "Reset Diario"         "Personagem"   "Resets"
-1         "Reset Semanal"        "Personagem"   "Resets"
-2         "Reset Mensal"         "Personagem"   "Resets"
-3         "Reset Geral"          "Personagem"   "Resets"
-4         "Master Resets"   	 "Personagem"   "MResets"
+0         "每日转生"         "角色名"   "转生次数"
+1         "每周转生"        "角色名"   "转生次数"
+2         "每月转生"         "角色名"   "转生次数"
+3         "总转生"          "角色名"   "转生次数"
+4         "大师转生"   	 "角色名"   "大师转生"
 end

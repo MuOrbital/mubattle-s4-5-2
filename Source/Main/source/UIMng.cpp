@@ -1,4 +1,4 @@
-#include "stdafx.h"
+﻿#include "stdafx.h"
 #include "UIMng.h"
 #include "Input.h"
 #include "Sprite.h"
@@ -278,7 +278,7 @@ void CUIMng::RenderTitleSceneUI(HDC hDC, DWORD dwNow, DWORD dwTotal)
     else
     {
         float pct = (dwTotal > 0) ? ((float)dwNow / (float)dwTotal * 100.f) : 0.f;
-        InGameUpdate_SetLoadingProgress(pct, "Carregando recursos do jogo...");
+        InGameUpdate_SetLoadingProgress(pct, u8"正在加载游戏资源…");
         InGameUpdate_RenderScreen(hDC);
         ::SwapBuffers(hDC);
      }
@@ -684,7 +684,7 @@ void CUIMng::Update(double dDeltaTick)
     }
 
     CInput& rInput = CInput::Instance();
-    if (rInput.IsKeyDown(VK_ESCAPE))
+    if (rInput.IsKeyDown(VK_ESCAPE) && !m_CharMakeWin.IsShow())
     {
         m_bSysMenuWinShow = !m_bSysMenuWinShow;
     }

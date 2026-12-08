@@ -1,4 +1,4 @@
-#include "stdafx.h"
+﻿#include "stdafx.h"
 #include "AutoClick.h"
 #include "NewUISystem.h"
 
@@ -48,11 +48,11 @@ void SwitchKeyLeft() // OK
     {
         if (AutoClickLeft ^= true)
         {
-            g_pChatListBox->AddText("", "System [F7] AutoClick [ON]", SEASON3B::TYPE_SYSTEM_MESSAGE);
+            g_pChatListBox->AddText("", u8"[F7] 自动点击已开启", SEASON3B::TYPE_SYSTEM_MESSAGE);
         }
         else
         {
-            g_pChatListBox->AddText("", "System [F7] AutoClick [OFF]", SEASON3B::TYPE_SYSTEM_MESSAGE);
+            g_pChatListBox->AddText("", u8"[F7] 自动点击已关闭", SEASON3B::TYPE_SYSTEM_MESSAGE);
         }
 
     }
@@ -65,11 +65,11 @@ void SwitchKeyRight() // OK
     {
         if (AutoClickRight ^= true)
         {
-            g_pChatListBox->AddText("", "System [F9] AutoAttack [ON]", SEASON3B::TYPE_SYSTEM_MESSAGE);
+            g_pChatListBox->AddText("", u8"[F9] 自动攻击已开启", SEASON3B::TYPE_SYSTEM_MESSAGE);
         }
         else
         {
-            g_pChatListBox->AddText("", "System [F9] AutoAttack [OFF]", SEASON3B::TYPE_SYSTEM_MESSAGE);
+            g_pChatListBox->AddText("", u8"[F9] 自动攻击已关闭", SEASON3B::TYPE_SYSTEM_MESSAGE);
         }
     }
 }

@@ -377,7 +377,7 @@ void SEASON3B::CNewUIMoveCommandWindow::SettingCanMoveMap()
 			ITEM* pEquipedHelper = &CharacterMachine->Equipment[EQUIPMENT_HELPER];
 			ITEM* pEquipedWing = &CharacterMachine->Equipment[EQUIPMENT_WING];
 			
-			if(strcmp((*li)->_ReqInfo.szMainMapName,GlobalText[55])==0)
+			if(stricmp((*li)->_ReqInfo.szSubMapName, "Icarus")==0)
 			{
 				if( 
 					(
@@ -404,7 +404,7 @@ void SEASON3B::CNewUIMoveCommandWindow::SettingCanMoveMap()
 					(*li)->_bCanMove = false;
 				}
 			}
-			else if(strncmp((*li)->_ReqInfo.szMainMapName, GlobalText[37], 8)==0)
+			else if(stricmp((*li)->_ReqInfo.szSubMapName, "Atlans")==0)
 			{
 				if(pEquipedHelper->Type == ITEM_HELPER+2 || pEquipedHelper->Type == ITEM_HELPER+3)
 				{
@@ -415,7 +415,7 @@ void SEASON3B::CNewUIMoveCommandWindow::SettingCanMoveMap()
 					(*li)->_bCanMove = true;
 				}
 			}
-			else if( ( g_ServerListManager->IsNonPvP() == true ) && (strcmp((*li)->_ReqInfo.szMainMapName, GlobalText[2686]) == 0) )
+			else if( ( g_ServerListManager->IsNonPvP() == true ) && (stricmp((*li)->_ReqInfo.szSubMapName, "Vulcanus") == 0) )
 			{
 				(*li)->_bCanMove = false;
 			}

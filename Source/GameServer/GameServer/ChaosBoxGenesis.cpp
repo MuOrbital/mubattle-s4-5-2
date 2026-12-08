@@ -184,7 +184,7 @@ void CChaosBoxGenesis::CGChaosBoxGenesisChaosMix(SDHP_CHAOS_BOX_GENESIS_MIX_RECV
 	}
 
 	if (lpObj->ChaosBoxGenesisSelectedKey == 0 || lpObj->ChaosBoxGenesisSelectedComb == 0) {
-		gNotice.GCNoticeSend(aIndex, 1, 0, 0, 0, 0, 0, "Você precisa selecionar uma combinação primeiro!");
+		gNotice.GCNoticeSend(aIndex, 1, 0, 0, 0, 0, 0, u8"\u8bf7\u5148\u9009\u62e9\u5408\u6210\u914d\u65b9\u3002");
 		return;
 	}
 

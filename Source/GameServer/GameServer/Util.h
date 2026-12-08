@@ -21,7 +21,7 @@ void PostMessage1(char* name,char* message,char* text);
 void PostMessage2(char* name,char* message,char* text);
 void PostMessage3(char* name,char* message,char* text);
 void PostMessage4(char* name,char* message,char* text);
-void PostMessageUserON(char* name, char* message);
+void PostMessageUserON(const char* name, char* message);
 void SetLargeRand();
 long GetLargeRand();
 bool IsValidItem(int index);

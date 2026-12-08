@@ -16,6 +16,9 @@ protected:
 	CButton		m_aBtn[2];
 	CUITextInputBox* m_pIDInputBox, * m_pPassInputBox;
 	bool m_bAfterLogout;
+	bool m_bAutoLoginPending;
+	char m_szAutoId[12];
+	char m_szAutoPass[12];
 public:
 	CLoginWin();
 	virtual ~CLoginWin();

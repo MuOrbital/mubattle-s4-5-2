@@ -231,22 +231,22 @@ void LoadUpdateTips(char tips[UPDATE_TIP_MAX][UPDATE_TIP_LENGTH], int* count)
 {
 	static const char* const DefaultTips[] =
 	{
-		"Classe BK - Use Control + Z para combar de Fenrir.",
-		"ALT + ENTER para habilitar modo borda infinita.",
-		"F10 para habilitar a Camera3D - F11 restaura.",
-		"Shift 2x para habilitar AutoPotion interno.",
-		"Control 2x para habilitar Modo PVP.",
-		"Tecla L para abrir o Marketplace.",
-		"Chaos Machine: use TCA para nao perder itens de +10 a +13.",
-		"Chaos Machine: use TOL para aumentar a chance de sucesso.",
-		"Comando: use /selupan para ir ao Boss Selupan.",
-		"Comando: use /refinaria para ir a torre de Refinaria.",
-		"Comando: use /treta para ir para Devias 4.",
-		"FREE: 1.000rr = 1mr + 1 PontoMR | VIP: 900rr = 1mr + 1 PontoMR.",
-		"Lucky Wheel por WCoinC no NPC em frente ao Bar de Lorencia.",
-		"Bosses tem 50% de chance de drop para o TOP 1, 2 e 3 Damage.",
-		"Quem joga sempre evolui, quem chora fica para tras.",
-		"Elfa ou Summoner pedindo itens dizendo que e menina? Confia.",
+		u8"\u9A91\u58EB\u9A91\u4E58\u708E\u72FC\u517D\u65F6\uFF0C\u53EF\u6309 Ctrl + Z \u65BD\u5C55\u8FDE\u51FB\u3002",
+		u8"\u6309 Alt + Enter \u53EF\u5207\u6362\u65E0\u8FB9\u6846\u6A21\u5F0F\u3002",
+		u8"\u6309 F10 \u542F\u7528 3D \u89C6\u89D2\uFF0C\u6309 F11 \u6062\u590D\u9ED8\u8BA4\u89C6\u89D2\u3002",
+		u8"\u8FDE\u6309\u4E24\u6B21 Shift \u53EF\u542F\u7528\u5185\u7F6E\u81EA\u52A8\u559D\u836F\u3002",
+		u8"\u8FDE\u6309\u4E24\u6B21 Ctrl \u53EF\u542F\u7528 PvP \u6A21\u5F0F\u3002",
+		u8"\u6309 L \u6253\u5F00\u4EA4\u6613\u5E02\u573A\u3002",
+		u8"\u5728\u739B\u96C5\u54E5\u5E03\u6797\u5904\u5408\u6210\u65F6\uFF0C\u53EF\u4F7F\u7528 TCA \u4FDD\u62A4 +10 \u81F3 +13 \u7684\u88C5\u5907\u3002",
+		u8"\u5728\u739B\u96C5\u54E5\u5E03\u6797\u5904\u5408\u6210\u65F6\uFF0C\u53EF\u4F7F\u7528 TOL \u63D0\u9AD8\u6210\u529F\u7387\u3002",
+		u8"\u8F93\u5165 /selupan \u524D\u5F80\u585E\u5C14\u6F58\u6240\u5728\u5730\u56FE\u3002",
+		u8"\u8F93\u5165 /refinaria \u524D\u5F80\u63D0\u70BC\u5854\u3002",
+		u8"\u8F93\u5165 /treta \u524D\u5F80\u51B0\u98CE\u8C37 4\u3002",
+		u8"\u666E\u901A\u73A9\u5BB6\u6BCF 1000 \u6B21\u8F6C\u751F\u3001VIP \u6BCF 900 \u6B21\u8F6C\u751F\u53EF\u5151\u6362 1 \u6B21\u5927\u5E08\u8F6C\u751F\u548C 1 \u70B9\u5927\u5E08\u8F6C\u751F\u79EF\u5206\u3002",
+		u8"\u53EF\u5728\u52C7\u8005\u5927\u9646\u9152\u9986\u5BF9\u9762\u7684 NPC \u5904\u4F7F\u7528 WCoinC \u53C2\u52A0\u5E78\u8FD0\u8F6C\u76D8\u3002",
+		u8"\u5BF9\u9996\u9886\u4F24\u5BB3\u6392\u540D\u524D\u4E09\u7684\u73A9\u5BB6\u6709 50% \u7684\u6982\u7387\u83B7\u5F97\u6389\u843D\u3002",
+		u8"\u575A\u6301\u5192\u9669\uFF0C\u89D2\u8272\u4F1A\u4E0D\u65AD\u6210\u957F\u3002",
+		u8"\u9047\u5230\u964C\u751F\u4EBA\u7D22\u8981\u88C5\u5907\uFF0C\u8BF7\u8C28\u614E\u4EA4\u6613\u3002",
 	};
 
 	memset(tips, 0, UPDATE_TIP_MAX * UPDATE_TIP_LENGTH);

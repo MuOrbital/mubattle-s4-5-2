@@ -4,6 +4,9 @@
 
 #pragma once
 
+#include <mutex>
+#include <string>
+
 #define MAX_LOG_TEXT_LINE 41
 #define MAX_LOG_TEXT_SIZE 100
 
@@ -37,21 +40,11 @@ enum eLogColor
 	//MC bot
 };
 
-struct LOG_DISPLAY_INFO
+template<size_t Size>
+struct ServerDisplayLogLine
 {
-	char text[MAX_LOG_TEXT_SIZE];
-	eLogColor color;
-};
-
-struct LOGCONNECT_DISPLAY_INFO
-{
-	char text[MAX_LOGCONNECT_TEXT_SIZE];
-	eLogColor color;
-};
-
-struct LOGGLOBAL_DISPLAY_INFO
-{
-	char text[MAX_LOGGLOBAL_TEXT_SIZE];
+	wchar_t time[9];
+	wchar_t text[Size];
 	eLogColor color;
 };
 
@@ -60,58 +53,53 @@ class CServerDisplayer
 public:
 	CServerDisplayer();
 	virtual ~CServerDisplayer();
+	void Create(HWND hWnd);
 	void Init(HWND hWnd);
 	void Run();
-	void background();
-	void SetWindowName();
-	void PaintAllInfo();
-	void LogTextPaint();
-	void LogTextPaintConnect();
-	void LogTextPaintGlobalMessage();
-	void PaintName();
-	void PaintEventTime();
-	void PaintInvasionTime();
-	void PaintCustomArenaTime();
+	void Resize();
+	void Paint(HDC dc, const RECT& dirty);
 	void LogAddText(eLogColor color, char* text, int size);
 	void LogAddTextConnect(eLogColor color, char* text, int size);
 	void LogAddTextGlobal(eLogColor color, char* text, int size);
-	void PaintOnline();
-	void PaintPremium();
-	void PaintSeason();
-	int EventBc;
-	int EventDs;
-	int EventCc;
-	int EventIt;
-	int EventCustomLottery;
-	int EventCustomBonus;
-	//int EventCustomArena;
-	int EventCustomQuiz;
-	int EventMoss;
-	int EventKing;
-	int EventDrop;
-	int EventTvT;
+
+	int EventBc = -1;
+	int EventDs = -1;
+	int EventCc = -1;
+	int EventIt = -1;
+	int EventCustomBonus = -1;
+	int EventDrop = -1;
 	int EventInvasion[30];
 	int EventCustomArena[30];
-	int EventCs;
-	int EventCsState;
-	int EventCastleDeep;
-	int EventCryWolf;
-	int EventCryWolfState;
+	int EventCs = -1;
+	int EventCsState = -1;
+	int EventCastleDeep = -1;
+	int EventCryWolf = -1;
+
 private:
-	HWND m_hwnd;
-	HFONT m_font;
-	HFONT m_font2;
-	HFONT m_font3;
-	HFONT m_font4;
-	HBRUSH m_brush[5];
-	HBITMAP m_hBitmap;
-	LOG_DISPLAY_INFO m_log[MAX_LOG_TEXT_LINE];
-	LOGCONNECT_DISPLAY_INFO m_logConnect[MAX_LOGCONNECT_TEXT_LINE];
-	LOGGLOBAL_DISPLAY_INFO m_logGlobal[MAX_LOGGLOBAL_TEXT_LINE];
-	int m_count;
-	int m_countConnect;
-	int m_countGlobal;
-	char m_DisplayerText[2][64];
+	int GetContentLayout(RECT& content, int& artHeight) const;
+	void UpdateStatusBar();
+	void PaintContent(HDC dc, const RECT& content, const RECT& dirty, int artHeight, int stripTop);
+	void PaintHeader(HDC dc, int width, int artHeight, int stripTop, bool paintArt);
+	void PaintLogs(HDC dc, RECT bounds);
+	void PaintEvents(HDC dc, RECT bounds);
+
+	HWND m_hwnd = nullptr;
+	HWND m_statusBar = nullptr;
+	HFONT m_font = nullptr;
+	HFONT m_headingFont = nullptr;
+	HFONT m_statusFont = nullptr;
+	HFONT m_timeFont = nullptr;
+	HBITMAP m_hBitmap = nullptr;
+	BITMAP m_bitmap = {};
+	std::mutex m_logLock;
+	ServerDisplayLogLine<MAX_LOG_TEXT_SIZE> m_log[MAX_LOG_TEXT_LINE] = {};
+	ServerDisplayLogLine<MAX_LOGCONNECT_TEXT_SIZE> m_logConnect[MAX_LOGCONNECT_TEXT_LINE] = {};
+	ServerDisplayLogLine<MAX_LOGGLOBAL_TEXT_SIZE> m_logGlobal[MAX_LOGGLOBAL_TEXT_LINE] = {};
+	int m_count = 0;
+	int m_countConnect = 0;
+	int m_countGlobal = 0;
 };
+
+std::wstring GetGameServerDisplayName();
 
 extern CServerDisplayer gServerDisplayer;

@@ -1,4 +1,4 @@
-#include "stdafx.h"
+﻿#include "stdafx.h"
 #include "LuaReload.h"
 #include "NewUISystem.h"
 #include "LuaLoadImage.h"
@@ -23,6 +23,6 @@ void CLuaReload::RestartLua()
 		gItemNewOption.RestartLua();
 		gCustomItemSize.RestartLua();
 		gCustomWing.RestartLua();
-		g_pChatListBox->AddText("", "[Client Side] Lua recarregado com sucesso!", SEASON3B::TYPE_ERROR_MESSAGE);
+		g_pChatListBox->AddText("", u8"客户端 Lua 脚本已重新加载。", SEASON3B::TYPE_ERROR_MESSAGE);
 	}
 }

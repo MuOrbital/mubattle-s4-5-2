@@ -342,7 +342,7 @@ void SEASON3B::CNewUIMyQuestInfoWindow::RenderSubjectTexts()
 	g_pRenderText->SetFont(g_hFont);
 	g_pRenderText->SetTextColor(230, 230, 230, 255);
 	g_pRenderText->SetBgColor(0);
-	g_pRenderText->RenderText(m_Pos.x, m_Pos.y+12, "Quest", 190, 0, RT3_SORT_CENTER);
+	g_pRenderText->RenderText(m_Pos.x, m_Pos.y+12, GlobalText[1140], 190, 0, RT3_SORT_CENTER);
 	#ifndef PJH_NEW_SERVER_SELECT_MAP
 	g_pRenderText->SetTextColor(36, 242, 252, 255);
 	g_pRenderText->RenderText(m_Pos.x, m_Pos.y + 27, g_csQuest.getQuestTitleWindow(), 190, 0, RT3_SORT_CENTER);
