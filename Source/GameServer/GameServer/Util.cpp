@@ -478,7 +478,9 @@ void PostMessageUserON(const char* name, char* message) // OK
 
 	pMsg.header.set(0x00, (sizeof(pMsg) - (sizeof(pMsg.message) - (size + 1))));
 
-	memcpy(pMsg.name, "[UserON]", sizeof(pMsg.name));
+	// The EX505 chat sender field is CP936, unlike the UTF-8 message body.
+	static const char onlineSender[sizeof(pMsg.name)] = "[\xC9\xCF\xCF\xDF]"; // [U+4E0A U+7EBF]
+	memcpy(pMsg.name, onlineSender, sizeof(pMsg.name));
 
 	memcpy(pMsg.message, buff, size);
 
