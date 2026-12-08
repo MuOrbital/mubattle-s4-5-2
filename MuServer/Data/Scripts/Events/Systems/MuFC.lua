@@ -447,7 +447,7 @@ function MuFC.MonitorInventory()
                 SendMessage("[活动] 你因在等待室或活动中装备盾牌被取消资格！", aIndex, 1)
             end
         end
-                -- Checagem de saída do mapa do evento (mapa 6)
+                -- 检查玩家是否离开活动地图（地图 6）
         if not disqualified then
             local map = player:getMapNumber()
             if map ~= 6 then

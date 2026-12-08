@@ -1,4 +1,4 @@
---[[ Sistema vkspot - By VKDev - Victor Jardim 2024 ]]--
+--[[ vkspot 系统 - VKDev / Victor Jardim，2024 ]]--
 
 VK_SPOT = {}
 

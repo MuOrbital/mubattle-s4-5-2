@@ -3,7 +3,7 @@ TIMER_EVENTS_SWITCH = 1
 TIMER_EVENTS_PACKET = 5
 TIMER_EVENTS_PACKET_NAME = 'TIMER_EVENTS_PACKET_OPEN'
 
---need increase here if have more events
+--增加活动时请同步调大此值
 TIMER_EVENTS_COUNT = 13
 
 TIMER_EVENTS_INFO = {}
@@ -51,7 +51,7 @@ TIMER_EVENTS_INFO[4] = {
     { dayOfWeek = -1, day = -1, hour = 19, minute = 10, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 22, minute = 10, second = 0, tickTime = -1 },
 }
---Skeleton King
+--骷髅王
 TIMER_EVENTS_INFO[5] = {
     { dayOfWeek = -1, day = -1, hour = 00, minute = 00, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 03, minute = 00, second = 0, tickTime = -1 },
@@ -62,7 +62,7 @@ TIMER_EVENTS_INFO[5] = {
     { dayOfWeek = -1, day = -1, hour = 18, minute = 00, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 21, minute = 00, second = 0, tickTime = -1 },
 }
---Red Dragon
+--红龙
 TIMER_EVENTS_INFO[6] = {
     { dayOfWeek = -1, day = -1, hour = 00, minute = 20, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 03, minute = 20, second = 0, tickTime = -1 },
@@ -73,7 +73,7 @@ TIMER_EVENTS_INFO[6] = {
     { dayOfWeek = -1, day = -1, hour = 18, minute = 20, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 21, minute = 20, second = 0, tickTime = -1 },
 }
---Dourados
+--黄金部队
 TIMER_EVENTS_INFO[7] = {
     { dayOfWeek = -1, day = -1, hour = 00, minute = 40, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 03, minute = 40, second = 0, tickTime = -1 },
@@ -84,7 +84,7 @@ TIMER_EVENTS_INFO[7] = {
     { dayOfWeek = -1, day = -1, hour = 18, minute = 40, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 21, minute = 40, second = 0, tickTime = -1 },
 }
---White Wizard
+--白色魔法师
 TIMER_EVENTS_INFO[8] = {
     { dayOfWeek = -1, day = -1, hour = 01, minute = 00, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 04, minute = 00, second = 0, tickTime = -1 },
@@ -95,7 +95,7 @@ TIMER_EVENTS_INFO[8] = {
     { dayOfWeek = -1, day = -1, hour = 19, minute = 00, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 22, minute = 00, second = 0, tickTime = -1 },
 }
---New Year
+--新年
 TIMER_EVENTS_INFO[9] = {
     { dayOfWeek = -1, day = -1, hour = 01, minute = 20, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 04, minute = 20, second = 0, tickTime = -1 },
@@ -106,7 +106,7 @@ TIMER_EVENTS_INFO[9] = {
     { dayOfWeek = -1, day = -1, hour = 19, minute = 20, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 22, minute = 20, second = 0, tickTime = -1 },
 }
---Rabbits
+--兔子
 TIMER_EVENTS_INFO[10] = {
     { dayOfWeek = -1, day = -1, hour = 01, minute = 40, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 04, minute = 40, second = 0, tickTime = -1 },
@@ -117,7 +117,7 @@ TIMER_EVENTS_INFO[10] = {
     { dayOfWeek = -1, day = -1, hour = 19, minute = 40, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 22, minute = 40, second = 0, tickTime = -1 },
 }
---Summer
+--夏季
 TIMER_EVENTS_INFO[11] = {
     { dayOfWeek = -1, day = -1, hour = 02, minute = 00, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 05, minute = 00, second = 0, tickTime = -1 },
@@ -128,7 +128,7 @@ TIMER_EVENTS_INFO[11] = {
     { dayOfWeek = -1, day = -1, hour = 20, minute = 00, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 23, minute = 00, second = 0, tickTime = -1 },
 }
---Christmas
+--圣诞节
 TIMER_EVENTS_INFO[12] = {
     { dayOfWeek = -1, day = -1, hour = 02, minute = 20, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 05, minute = 20, second = 0, tickTime = -1 },
@@ -140,7 +140,7 @@ TIMER_EVENTS_INFO[12] = {
     { dayOfWeek = -1, day = -1, hour = 23, minute = 20, second = 0, tickTime = -1 },
 }
 
---Mining Stones
+--矿石
 TIMER_EVENTS_INFO[13] = {
     { dayOfWeek = -1, day = -1, hour = 00, minute = 00, second = 0, tickTime = -1 },
     { dayOfWeek = -1, day = -1, hour = 06, minute = 00, second = 0, tickTime = -1 },

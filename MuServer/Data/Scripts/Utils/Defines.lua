@@ -1,5 +1,5 @@
 --[[
-Global defines
+全局定义
 --]]
 
 function GET_ITEM(x, y)

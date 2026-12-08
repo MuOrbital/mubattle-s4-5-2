@@ -16,7 +16,7 @@ CHAOS_MACHINE_CONFIG_COMB_INGREDIENTS[2] = {
 }
 
 --[[
-Config messages
+消息配置
 --]]
 
 local CHAOS_MACHINE_TEXTS = { }
@@ -73,7 +73,7 @@ CHAOS_MACHINE_TEXTS["Spn"] = {
 }
 
 --[[
-Configs Chaos Machine don't touch if you don't know!
+玛雅合成配置，修改前须了解其用途
 --]]
 
 local ChaosMachineSelectedItem = 0
@@ -346,7 +346,7 @@ function ChaosMachineRenderCombinationPage()
 	local MaxLines = 8
 	local HeightBoxItem = 110
 	
-	--box itens comb
+	--合成物品栏
 	if (ChaosMachineCombinationStatus == 0)
 	then
 		RenderBox(m_Pos.x + 15, m_Pos.y + 110, 160, 100)
@@ -377,7 +377,7 @@ function ChaosMachineRenderCombinationPage()
 	
 	DisableAlphaBlend()
 	
-	--box my itens
+	--我的物品栏
 	RenderBox(m_Pos.x + 15, m_Pos.y + 240 - posYReduce, 160, HeightBoxItem - 10)
 	
 	RenderItensChaosMachine(m_Pos.x + 20, m_Pos.y + 245 - posYReduce, HeightBoxItem, MaxLines)
@@ -730,7 +730,7 @@ function ChaosMachineCheckItens(ItemIndex, Quantity, Level, Exc, Luck, Skill, Li
 		item = nil
 	end
 	
-	--clear stack from client
+	--清除客户端堆栈
 	collectgarbage()
 	
 	if itemFind == 1 and itemQuantity == Quantity

@@ -1,4 +1,4 @@
---[[ Arquivo de Fun��es ]]--
+--[[ 函数文件 ]]--
 
 MAX_INDEX = 512
 MAX_INDEX_BEFORE = 511

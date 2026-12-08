@@ -1,15 +1,15 @@
 --[[
-Arquivo de Fun��es SQL
+SQL 函数文件
 ]]--
 
 --[[
-Get from GameServer SQL functions
+从 GameServer 获取 SQL 函数
 ]]--
 
 db = SQL.new()
 
 --[[
-Declare Database class
+声明 Database 类
 ]]--
 DataBase = {}
 
@@ -27,7 +27,7 @@ function DataBase.Connect(iType,ODBC,User,Password)
 		DataBase.CallRunAfterLoad()
 	end
 
-	--Connect Sql Async
+	--连接异步 SQL 服务
 	if ConnectQueryAsync(ODBC,User,Password) == 0
 	then
 		LogAddC(2,string.format("异步数据库连接失败"))
@@ -35,7 +35,7 @@ function DataBase.Connect(iType,ODBC,User,Password)
 end
 
 function DataBase.Init()
-	--Criar todas as colunas para não haver problemas de SQL.
+	--创建全部所需的列以避免 SQL 错误。
 	
 	--for i = 0 , #COLUMN_RESET do
     --DataBase.CreateColumn(TABLE_RESET, COLUMN_RESET[i], "INT NOT NULL DEFAULT 0")

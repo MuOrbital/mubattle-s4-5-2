@@ -1,6 +1,6 @@
 OpenFolder("Definitions")
 
---descriptions
+--说明
 CUSTOM_DESCRIPTIONS_INFO = {}
 
 CUSTOM_DESCRIPTIONS_INFO[GET_ITEM(14, 511)] = 
@@ -29,7 +29,7 @@ CUSTOM_COLOR_DESCRIPTION =
 
 }
 
---back ground for text description and text 
+--文字说明与正文的背景
 CUSTOM_COLOR_WITH_BACKGROUND_DESCRIPTION = 
 {
 	{ colorID = 22, TextR = 255, TextG = 255, TextB = 255, TextA = 255, BackR = 153, BackG = 153, BackB = 153, BackA = 153 },
@@ -81,7 +81,7 @@ function SetDescriptions(line, ItemIndex, ItemObject)
 		return line
 	end
 
-	--example if you want create
+	--创建配置时可参考的示例
 	if ItemIndex == GET_ITEM(7, 500) or ItemIndex == GET_ITEM(8, 500) or ItemIndex == GET_ITEM(9, 500) or ItemIndex == GET_ITEM(10, 500) or ItemIndex == GET_ITEM(11, 500)
 	then		
 		line = createDescMacro(line, "font normal", 9, 0)

@@ -1,5 +1,5 @@
 --[[
-Command Configs
+命令配置
 ]]--
 COMMAND_EVO = "/evo"
 EVO_SWITCH = 1
@@ -8,10 +8,10 @@ EVO_RESETS = 0
 EVO_MRESETS = 0
 EVO_VIP = 0
 EVO_MONEY = 0
-EVO_LIMIT = 2 --Limit max evo
+EVO_LIMIT = 2 --进化次数上限
 
 --[[
-Message Configs
+消息配置
 ]]--
 
 EVO_MESSAGE = {}

@@ -1,5 +1,5 @@
 -----------------------------------------------------
--- Character Reward By: Waal
+-- 角色奖励系统，作者 Waal
 -----------------------------------------------------
 
 CharacterReward = {}
@@ -10,12 +10,12 @@ CharacterReward.Config = {
     ZenReward = 500000,
 
     Stats = {
-        [0] = {Str = 18, Agi = 18, Vit = 15, Ene = 30},  -- Dark Wizard
-        [1] = {Str = 28, Agi = 20, Vit = 25, Ene = 10},  -- Dark Knight
-        [2] = {Str = 22, Agi = 25, Vit = 20, Ene = 15},  -- Elf
-        [3] = {Str = 26, Agi = 26, Vit = 26, Ene = 26},  -- Magic Gladiator
-        [4] = {Str = 26, Agi = 20, Vit = 20, Ene = 15},  -- Dark Lord
-        [5] = {Str = 21, Agi = 21, Vit = 18, Ene = 23},  -- Summoner
+        [0] = {Str = 18, Agi = 18, Vit = 15, Ene = 30},  -- 魔法师
+        [1] = {Str = 28, Agi = 20, Vit = 25, Ene = 10},  -- 暗黑骑士
+        [2] = {Str = 22, Agi = 25, Vit = 20, Ene = 15},  -- 弓箭手
+        [3] = {Str = 26, Agi = 26, Vit = 26, Ene = 26},  -- 魔剑士
+        [4] = {Str = 26, Agi = 20, Vit = 20, Ene = 15},  -- 圣导师
+        [5] = {Str = 21, Agi = 21, Vit = 18, Ene = 23},  -- 召唤术师
     },
 
     Items = {

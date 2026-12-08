@@ -1,9 +1,9 @@
 --[[
     +--------------------------------------------------------------------+
-    | Roleta Russa - Configurações                                       |
+    俄罗斯轮盘活动配置
     |--------------------------------------------------------------------|
     | Criado por: Mineiro                                                |
-    | Descrição: Configurações e mensagens do evento Roleta Russa       |
+    俄罗斯轮盘活动的配置和消息
     +--------------------------------------------------------------------+
 --]]
 
@@ -14,13 +14,13 @@ RoletaRussa_Config = {
     JoinTime        = 120,
     MinPlayers      = 2,
     MaxPlayers      = 50,
-    ChanceSurvive   = 40,           -- % de chance de sobreviver a cada rodada
-    GMLevel         = 2,            -- nível mínimo de autoridade/ctlcode para abrir
-    EventMap        = 33,           -- Número do mapa
-    EventX          = 250,          -- Coordenada X
-    EventY          = 155,          -- Coordenada Y
-    DeathEffectID   = 58,           -- ID do efeito
-    AUTO_START = nil,               -- Evento Automático (in dev)
+    ChanceSurvive   = 40,           -- 每轮存活概率（百分比）
+    GMLevel         = 2,            -- 开启活动所需的最低权限等级（ctlcode）
+    EventMap        = 33,           -- 地图编号
+    EventX          = 250,          -- X 坐标
+    EventY          = 155,          -- Y 坐标
+    DeathEffectID   = 58,           -- 效果 ID
+    AUTO_START = nil,               -- 自动活动（开发中）
 }
 
 RoletaRussa_Messages = {}

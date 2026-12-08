@@ -1,5 +1,5 @@
 --[[
-Configs
+配置
 --]]
 
 local CUSTOM_MONSTER_CONFIG = { 
@@ -8,7 +8,7 @@ local CUSTOM_MONSTER_CONFIG = {
 
 
 --[[
-System working don't touch
+系统运行代码，请保留
 --]]
 function StartLoadMonster()
 	for i = 1, #CUSTOM_MONSTER_CONFIG do

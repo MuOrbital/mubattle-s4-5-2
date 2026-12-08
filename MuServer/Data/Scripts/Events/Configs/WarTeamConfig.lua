@@ -1,78 +1,78 @@
 WarTeam_Config = {
-    -- ================== ESTE EVENTO AINDA NÃO ESTÁ EM FUNCIONAMENTO ==================
+    -- ================== 此活动尚未投入运行 ==================
 
-    -- ================== ATIVAÇÃO DO EVENTO ==================
-    Enabled = false,                    -- true = evento ativo | false = desativado
+    -- ================== 活动开关 ==================
+    Enabled = false,                    -- true 开启活动，false 关闭活动
 
-    -- ================== COMANDOS GM ==================
-    GMCommand = "/warteam",            -- Comando que o GM usa para iniciar o evento manualmente
-    GMLevel = 2,                       -- Nível mínimo de GM necessário para usar o comando
+    -- ================== GM 命令 ==================
+    GMCommand = "/warteam",            -- GM 手动开启活动使用的命令
+    GMLevel = 2,                       -- 使用命令所需的最低 GM 等级
 
-    -- ================== PACOTES (NÃO ALTERAR SE NÃO SOUBER) ==================
-    PacketRegisterUI     = 100,        -- Pacote enviado quando abre a interface de registro
-    PacketUpdateLists    = 101,        -- Pacote que atualiza a lista de jogadores registrados
-    PacketStartEvent     = 102,        -- Pacote enviado quando o evento começa
-    PacketScoreUpdate    = 103,        -- Pacote que atualiza o placar (pontos Blue x Red)
-    PacketEventEnd       = 104,        -- Pacote enviado quando o evento termina
-    PacketCaptureBar     = 105,        -- Pacote da barra de captura de base
-    PacketCaptureState   = 106,        -- Pacote que informa quem é o dono atual de cada base
+    -- ================== 数据包（修改前须熟悉协议） ==================
+    PacketRegisterUI     = 100,        -- 打开报名界面时发送的数据包
+    PacketUpdateLists    = 101,        -- 更新已报名玩家列表的数据包
+    PacketStartEvent     = 102,        -- 活动开始时发送的数据包
+    PacketScoreUpdate    = 103,        -- 更新蓝队和红队积分的数据包
+    PacketEventEnd       = 104,        -- 活动结束时发送的数据包
+    PacketCaptureBar     = 105,        -- 基地占领进度条数据包
+    PacketCaptureState   = 106,        -- 同步各基地当前归属的数据包
 
-    -- ================== TEMPO DO EVENTO ==================
-    Duration = 5,                      -- Duração total do evento em MINUTOS (ex: 3 = 3 minutos)
+    -- ================== 活动时长 ==================
+    Duration = 5,                      -- 活动总时长，单位为分钟（例如 3 表示 3 分钟）
 
-    -- ================== REGISTRO DE JOGADORES ==================
-    MinPlayers = 2,                    -- Quantidade mínima de jogadores para o evento iniciar
-    MaxPlayers = 50,                   -- Quantidade máxima de jogadores permitidos no evento
+    -- ================== 玩家报名 ==================
+    MinPlayers = 2,                    -- 活动开始所需的最少玩家数
+    MaxPlayers = 50,                   -- 活动允许的最多玩家数
 
-    -- ================== MAPA E COORDENADAS DOS TIMES ==================
-    -- Time Blue
-    MapA = 6,      Xa = 38,   Ya = 114,     -- Onde o Time Blue nasce no início do evento
-    BaseMapA = 6,  BaseXa = 35, BaseYa = 114, -- Localização da Base do Time Blue
-    BaseNpcA = 710,                         -- Classe do NPC da Base Blue
-    BaseDirA = 1,                           -- Direção que o NPC da Base Blue fica olhando
+    -- ================== 队伍地图和坐标 ==================
+    -- 蓝队
+    MapA = 6,      Xa = 38,   Ya = 114,     -- 活动开始时的蓝队出生点
+    BaseMapA = 6,  BaseXa = 35, BaseYa = 114, -- 蓝队基地的位置
+    BaseNpcA = 710,                         -- 蓝队基地 NPC 类别
+    BaseDirA = 1,                           -- 蓝队基地 NPC 朝向
 
-    -- Time Red
-    MapB = 6,      Xb = 82,   Yb = 114,     -- Onde o Time Red nasce no início do evento
-    BaseMapB = 6,  BaseXb = 84, BaseYb = 114, -- Localização da Base do Time Red
-    BaseNpcB = 711,                         -- Classe do NPC da Base Red
-    BaseDirB = 1,                           -- Direção que o NPC da Base Red fica olhando
+    -- 红队
+    MapB = 6,      Xb = 82,   Yb = 114,     -- 活动开始时的红队出生点
+    BaseMapB = 6,  BaseXb = 84, BaseYb = 114, -- 红队基地的位置
+    BaseNpcB = 711,                         -- 红队基地 NPC 类别
+    BaseDirB = 1,                           -- 红队基地 NPC 朝向
 
-    -- ================== NPC DE REGISTRO ==================
-    RegisterNpcClass = 255,                -- Classe do NPC onde os jogadores se registram
-    RegisterMap = 0,                       -- Mapa do NPC de registro (0 = Lorencia)
-    RegisterX = 137,                       -- Coordenada X do NPC de registro
-    RegisterY = 122,                       -- Coordenada Y do NPC de registro
-    RegisterDir = 3,                       -- Direção que o NPC de registro fica olhando
+    -- ================== 报名 NPC ==================
+    RegisterNpcClass = 255,                -- 报名 NPC 的类别
+    RegisterMap = 0,                       -- 报名 NPC 所在地图（0 = 勇者大陆）
+    RegisterX = 137,                       -- 报名 NPC 的 X 坐标
+    RegisterY = 122,                       -- 报名 NPC 的 Y 坐标
+    RegisterDir = 3,                       -- 报名 NPC 朝向
 
-    -- ================== TEMPO DE REGISTRO ==================
-    RegisterDuration = 1,                  -- Tempo de registro em MINUTOS (ex: 1 = 1 minuto)
-    RegisterHour = 20,                     -- Hora automática que o evento inicia (formato 24h)
-    RegisterMinute = 0,                    -- Minuto automático que o evento inicia
+    -- ================== 报名时间 ==================
+    RegisterDuration = 1,                  -- 报名时长，单位为分钟（例如 1 表示 1 分钟）
+    RegisterHour = 20,                     -- 活动自动开始的小时（24 小时制）
+    RegisterMinute = 0,                    -- 活动自动开始的分钟
 
-    -- ================== SISTEMA DE PONTOS ==================
-    PointsPerKill = 1,                     -- Quantos pontos o time ganha por kill (matar inimigo)
+    -- ================== 积分规则 ==================
+    PointsPerKill = 1,                     -- 每击杀一名敌方队员获得的积分
 
-    -- ================== CAPTURA DE BASE ==================
-    CaptureTime = 10,                      -- Tempo necessário para capturar uma base (em SEGUNDOS)
-    CaptureRange = 5,                      -- Raio da área de captura (agora é circular - quanto maior, maior o círculo)
+    -- ================== 占领基地 ==================
+    CaptureTime = 10,                      -- 占领基地所需的秒数
+    CaptureRange = 5,                      -- 圆形占领区的半径，数值越大范围越大
 
-    -- ================== MANUTENÇÃO DE BASE (HOLD) ==================
-    HoldPoints = 2,                        -- Quantos pontos o time ganha por intervalo ao manter a base inimiga
-    HoldPointsInterval = 10,               -- Intervalo em SEGUNDOS para dar os pontos de manutenção
-    ShowHoldPointsMessage = false,         -- true = mostra mensagem toda vez que der pontos de hold | false = silencioso
+    -- ================== 持续占领基地 ==================
+    HoldPoints = 2,                        -- 持续占领敌方基地时每次增加的积分
+    HoldPointsInterval = 10,               -- 占领期间两次加分之间的秒数
+    ShowHoldPointsMessage = false,         -- true 每次加分时发消息，false 静默加分
 
-    -- ================== TELEPORTES ==================
-    DefeatedTeleportMap = 6,               -- Mapa para onde o time derrotado é teleportado
-    DefeatedTeleportX = 63,                -- Coordenada X do teleport derrotado
-    DefeatedTeleportY = 114,               -- Coordenada Y do teleport derrotado
+    -- ================== 传送 ==================
+    DefeatedTeleportMap = 6,               -- 败方传送的目标地图
+    DefeatedTeleportX = 63,                -- 败方传送点 X 坐标
+    DefeatedTeleportY = 114,               -- 败方传送点 Y 坐标
 
-    ExitMap = 0,                           -- Mapa para onde todos são teleportados ao final do evento
-    ExitX = 130,                           -- Coordenada X de saída
-    ExitY = 130,                           -- Coordenada Y de saída
+    ExitMap = 0,                           -- 活动结束时全体玩家的目标地图
+    ExitX = 130,                           -- 出口 X 坐标
+    ExitY = 130,                           -- 出口 Y 坐标
 }
 
 -- =====================================================
--- ================== MENSAGENS DO EVENTO ================
+-- ================== 活动消息 ==================
 -- =====================================================
 
 WarTeam_Messages = {}

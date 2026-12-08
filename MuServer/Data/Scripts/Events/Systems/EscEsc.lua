@@ -65,7 +65,7 @@ function EscEsc.SendReminder()
    
     local remaining = math.ceil((EscEsc.EndTime - os.time()) / 60)
     
-    -- CORREÇÃO: Não exibe mais o lembrete quando o tempo estiver acabando
+    -- 修复：临近活动结束时停止显示提醒
     if remaining > 0 then
         EE_Global(3, remaining)
     end
@@ -84,14 +84,14 @@ function EscEsc.End()
     end
     EscEsc.GMIndex = nil
 end
--- ==================== FUNÇÃO DE TRADE (CORRIGIDA) ====================
+-- ==================== 交易处理（已修复） ====================
 function EscEsc.PlayerSendTrade(aIndex, targetIndex)
-    -- IMPORTANTE: Só interfere enquanto o evento estiver ATIVO
+    -- 仅在活动开启时介入交易
     if not EscEsc.Active then
-        return 0 -- permite todos os trades normais
+        return 0 -- 允许所有常规交易
     end
    
-    -- Vitória: jogador deu trade no GM
+    -- 玩家向 GM 发起交易即获胜
     if targetIndex == EscEsc.GMIndex then
         local player = User.new(aIndex)
         local winnerName = player:getName()
@@ -107,7 +107,7 @@ function EscEsc.PlayerSendTrade(aIndex, targetIndex)
         return 0
     end
    
-    return 0 -- permite trade normal entre jogadores
+    return 0 -- 允许玩家间的常规交易
 end
 -- ===================================================================
 function EscEsc.Command(aIndex)

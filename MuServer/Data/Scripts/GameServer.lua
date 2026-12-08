@@ -1,23 +1,23 @@
 --[[
-declare global var
+声明全局变量
 --]]
 
 command = Command.new()
 
 --[[
-Initial System
+初始化系统
 ]]--
 OpenFolder('LuaSystem')
 OpenFolder('Utils')
---Configs
+--配置
 OpenFolder('Configs\\Configs')
 OpenFolder('Configs\\Systems')
 OpenFolder('Configs')
---Events
+--活动
 OpenFolder('Events\\Configs')
 OpenFolder('Events\\Systems')
 OpenFolder('Events')
---Commands
+--命令
 OpenFolder('Commands\\Configs')
 OpenFolder('Commands\\Systems')
 OpenFolder('Commands')

@@ -5,11 +5,11 @@ CUSTOM_EFFECT_SETS_SWITCH = 0
 CUSTOM_SET_EFFECTS = {}
 
 --[[
-this config only detect boots so you need put boots of the set you want put effect
+此配置仅检查靴子，请填写目标套装的靴子以启用效果。
 
-EffectType, 0 = sprite, 1 = particle, 2 = skill
+EffectType：0 为精灵贴图，1 为粒子，2 为技能效果
 ]]--
---AZUL
+--蓝色
 for uniqueseet = 510, 511 do
 CUSTOM_SET_EFFECTS[GET_ITEM_MODEL(11, uniqueseet)] = { 
 	{ BonePlayer = 20, ItemMinLevel =  0, ItemMaxLevel = 15, EffectType = 0, EffectID = 32002, EffectLv = 0, Size =  1.8, R = 0.0, G = 0.5, B = 0.6, PosX = -1, PosY = -1,  PosZ = -1, RandTime = 100 },

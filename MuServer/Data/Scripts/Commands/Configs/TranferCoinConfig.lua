@@ -1,46 +1,46 @@
 --[[
-Configuração de Comandos
+命令配置
 ]]
-TRANSFER_COIN_SWITCH = 0			-- Liga ou Desliga o Sistema
-TRANSFER_COIN_COMMAND = "/transferir" 		-- Comando /transferir <value> <coin> <NickDestinatario> Ex: /transferir 10 Golds Admin
-TRANSFER_COIN_COMMAND_VIP = 1 			-- Level do Vip que pode usar o comando
-TRANSFER_COIN_COMMAND_CONFIRM = "/ok" 		-- Comando para confirmar a transação
-TRANSFER_COIN_COMMAND_CANCEL = "/cancelar" 	-- Comando para cancelar a transação
+TRANSFER_COIN_SWITCH = 0			-- 开启或关闭系统
+TRANSFER_COIN_COMMAND = "/transferir" 		-- 命令 /transferir <value> <coin> <NickDestinatario>，例如 /transferir 10 Golds Admin
+TRANSFER_COIN_COMMAND_VIP = 1 			-- 使用命令所需的 VIP 等级
+TRANSFER_COIN_COMMAND_CONFIRM = "/ok" 		-- 确认交易的命令
+TRANSFER_COIN_COMMAND_CANCEL = "/cancelar" 	-- 取消交易的命令
 --[[
-Configuração de Moedas
+货币配置
 ]]
-TRANSFER_COIN_COUNT = 4 			-- Quantidade de moedas habilitadas (moedas abaixo - Max 4)
-TRANSFER_COIN_COUNT_MIN = 100 			-- Valor mínimo para envio de moedas
+TRANSFER_COIN_COUNT = 4 			-- 已启用的货币种类数（见下方，最多 4 种）
+TRANSFER_COIN_COUNT_MIN = 100 			-- 最低转账金额
 
-TRANSFER_COIN_NAME1 = "wc" 			-- Nome da Moeda 1
-TRANSFER_COIN_NAME2 = "wp" 			-- Nome da Moeda 2
-TRANSFER_COIN_NAME3 = "gp" 			-- Nome da Moeda 3
-TRANSFER_COIN_NAME4 = "pcp" 			-- Nome da Moeda 4
+TRANSFER_COIN_NAME1 = "wc" 			-- 货币 1 的名称
+TRANSFER_COIN_NAME2 = "wp" 			-- 货币 2 的名称
+TRANSFER_COIN_NAME3 = "gp" 			-- 货币 3 的名称
+TRANSFER_COIN_NAME4 = "pcp" 			-- 货币 4 的名称
 
-TRANSFER_COIN_TABLE1 = "CashShopData" 		-- Tabela da Moeda 1
-TRANSFER_COIN_TABLE2 = "CashShopData" 		-- Tabela da Moeda 2
-TRANSFER_COIN_TABLE3 = "CashShopData" 		-- Tabela da Moeda 3
-TRANSFER_COIN_TABLE4 = "PcPointData" 		-- Tabela da Moeda 4
+TRANSFER_COIN_TABLE1 = "CashShopData" 		-- 货币 1 的数据库表
+TRANSFER_COIN_TABLE2 = "CashShopData" 		-- 货币 2 的数据库表
+TRANSFER_COIN_TABLE3 = "CashShopData" 		-- 货币 3 的数据库表
+TRANSFER_COIN_TABLE4 = "PcPointData" 		-- 货币 4 的数据库表
 
-TRANSFER_COIN_COLUMN_ACCOUNT1 = "AccountID" 	-- Coluna da Conta da Moeda 1
-TRANSFER_COIN_COLUMN_ACCOUNT2 = "AccountID" 	-- Coluna da Conta da Moeda 2
-TRANSFER_COIN_COLUMN_ACCOUNT3 = "AccountID" 	-- Coluna da Conta da Moeda 3
-TRANSFER_COIN_COLUMN_ACCOUNT4 = "AccountID" 	-- Coluna da Conta da Moeda 4
+TRANSFER_COIN_COLUMN_ACCOUNT1 = "AccountID" 	-- 货币 1 的账户列
+TRANSFER_COIN_COLUMN_ACCOUNT2 = "AccountID" 	-- 货币 2 的账户列
+TRANSFER_COIN_COLUMN_ACCOUNT3 = "AccountID" 	-- 货币 3 的账户列
+TRANSFER_COIN_COLUMN_ACCOUNT4 = "AccountID" 	-- 货币 4 的账户列
 
-TRANSFER_COIN_COLUMN_COIN1 = "WCoinC" 		-- Coluna de saldo da conta da Moeda 1
-TRANSFER_COIN_COLUMN_COIN2 = "WCoinP" 		-- Coluna de saldo da conta da Moeda 2
-TRANSFER_COIN_COLUMN_COIN3 = "GoblinPoint" 	-- Coluna de saldo da conta da Moeda 3
-TRANSFER_COIN_COLUMN_COIN4 = "PcPoint" 		-- Coluna de saldo da conta da Moeda 4
+TRANSFER_COIN_COLUMN_COIN1 = "WCoinC" 		-- 货币 1 的余额列
+TRANSFER_COIN_COLUMN_COIN2 = "WCoinP" 		-- 货币 2 的余额列
+TRANSFER_COIN_COLUMN_COIN3 = "GoblinPoint" 	-- 货币 3 的余额列
+TRANSFER_COIN_COLUMN_COIN4 = "PcPoint" 		-- 货币 4 的余额列
 
 --[[
-Configuração de Taxa de Envio
+转账手续费配置
 ]]
-TRANSFER_COIN_DISCOUNT = 1 			-- Sistema de TAXA irá descontar moeda do remetente ao enviar
-TRANSFER_COIN_DISCOUNT_COIN = "WCoinC" 		-- Nome da moeda que será exibido na mensagem
-TRANSFER_COIN_DISCOUNT_VALUE = 10 		-- Valor da moeda que irá descontar
-TRANSFER_COIN_DISCOUNT_TABLE = "CashShopData" 	-- Tabela da moeda de desconto
-TRANSFER_COIN_DISCOUNT_COLUMN = "AccountID" 	-- Coluna da Conta da moeda de desconto
-TRANSFER_COIN_DISCOUNT_COLUMN_COIN = "WCoinC" 	-- Coluna da Moeda de desconto
+TRANSFER_COIN_DISCOUNT = 1 			-- 转账时向付款人收取手续费
+TRANSFER_COIN_DISCOUNT_COIN = "WCoinC" 		-- 在提示消息中显示的手续费币种名称
+TRANSFER_COIN_DISCOUNT_VALUE = 10 		-- 扣除的手续费金额
+TRANSFER_COIN_DISCOUNT_TABLE = "CashShopData" 	-- 手续费币种的数据表
+TRANSFER_COIN_DISCOUNT_COLUMN = "AccountID" 	-- 手续费数据表的账户列
+TRANSFER_COIN_DISCOUNT_COLUMN_COIN = "WCoinC" 	-- 手续费数据表的余额列
 
 TRANSFER_COIN_MESSAGES = {  }
 TRANSFER_COIN_MESSAGES["Por"] = {

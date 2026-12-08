@@ -1,7 +1,7 @@
 ﻿GameServerFunctions = {}
 
--- Quando o player dropa um item
--- Se quiser bloquear o drop, retorne 1 na sua função
+-- 玩家丢弃物品时调用
+-- 回调返回 1 可阻止丢弃
 local PlayerDropItem_Handles = {}
 function PlayerDropItem(aIndex, x, y, slot)
     for i = 1, #PlayerDropItem_Handles do
@@ -15,7 +15,7 @@ function GameServerFunctions.PlayerDropItem(callback)
     table.insert(PlayerDropItem_Handles, { callback = callback })
 end
 
--- Quando o player loga ou equipa item
+-- 玩家登录或装备物品时调用
 local CharacterSet_Handles = {}
 function CharacterSet(aIndex)
     for i = 1, #CharacterSet_Handles do
@@ -26,7 +26,7 @@ function GameServerFunctions.CharacterSet(callback)
     table.insert(CharacterSet_Handles, { callback = callback })
 end
 
--- Manipula o dano do personagem
+-- 调整角色伤害
 local PlayerCheckDamage_Handles = {}
 function PlayerCheckDamage(aIndex, TargetIndex, Damage, ShieldDamage, DamageType)
     local newDamage = Damage - ShieldDamage
@@ -40,7 +40,7 @@ function GameServerFunctions.PlayerCheckDamage(callback)
     table.insert(PlayerCheckDamage_Handles, { callback = callback })
 end
 
--- Quando um monstro morre
+-- 怪物死亡时调用
 local MonsterDie_Handles = {}
 function MonsterDie(Player, Monster)
     for i = 1, #MonsterDie_Handles do
@@ -51,8 +51,8 @@ function GameServerFunctions.MonsterDie(callback)
     table.insert(MonsterDie_Handles, { callback = callback })
 end
 
--- Quando o monstro dropa um item para o player
--- Retorno 1 impede o monstro de dropar o item
+-- 怪物向玩家掉落物品时调用
+-- 返回 1 可阻止怪物掉落物品
 local MonsterDieGiveItem_Handles = {}
 function MonsterDieGiveItem(Player, Monster)
     for i = 1, #MonsterDieGiveItem_Handles do
@@ -66,7 +66,7 @@ function GameServerFunctions.MonsterDieGiveItem(callback)
     table.insert(MonsterDieGiveItem_Handles, { callback = callback })
 end
 
--- Quando um player mata outro player
+-- 玩家击杀其他玩家时调用
 local PlayerDie_Handles = {}
 function PlayerDie(aIndex, TargetIndex)
     for i = 1, #PlayerDie_Handles do
@@ -77,7 +77,7 @@ function GameServerFunctions.PlayerDie(callback)
     table.insert(PlayerDie_Handles, { callback = callback })
 end
 
--- Quando um player ataca outro
+-- 玩家攻击其他玩家时调用
 local PlayerAttack_Handles = {}
 function PlayerAttack(aIndex, TargetIndex)
     for i = 1, #PlayerAttack_Handles do
@@ -91,7 +91,7 @@ function GameServerFunctions.PlayerAttack(callback)
     table.insert(PlayerAttack_Handles, { callback = callback })
 end
 
--- Quando o player tenta adicionar ponto em "c"
+-- 玩家尝试在 C 属性面板加点时调用
 local LevelUpPointAdd_Handles = {}
 function LevelUpPointAdd(aIndex, Type)
     for i = 1, #LevelUpPointAdd_Handles do
@@ -105,8 +105,8 @@ function GameServerFunctions.LevelUpPointAdd(callback)
     table.insert(LevelUpPointAdd_Handles, { callback = callback })
 end
 
--- Quando um player envia pedido de trade para outro jogador
--- Retorno 1 impede o envio do pedido de trade
+-- 玩家向其他玩家发送交易请求时调用
+-- 返回 1 可阻止发送交易请求
 local PlayerSendTrade_Handles = {}
 function PlayerSendTrade(aIndex, TargetIndex)
     for i = 1, #PlayerSendTrade_Handles do
@@ -120,8 +120,8 @@ function GameServerFunctions.PlayerSendTrade(callback)
     table.insert(PlayerSendTrade_Handles, { callback = callback })
 end
 
--- Quando o player equipa um ring de transformação
--- Retorno 1 não muda a skin do player
+-- 玩家装备变身戒指时调用
+-- 返回 1 可保留玩家原外观
 local PlayerRingEquiped_Handles = {}
 function PlayerRingEquiped(aIndex)
     for i = 1, #PlayerRingEquiped_Handles do
@@ -135,8 +135,8 @@ function GameServerFunctions.PlayerRingEquiped(callback)
     table.insert(PlayerRingEquiped_Handles, { callback = callback })
 end
 
--- Quando dois players em negociação apertam OK no trade
--- Retorno 1 cancela a negociação
+-- 交易双方都点击确定时调用
+-- 返回 1 可取消交易
 local PlayerTradeOk_Handles = {}
 function PlayerTradeOk(aIndex, TargetIndex)
     for i = 1, #PlayerTradeOk_Handles do
@@ -150,7 +150,7 @@ function GameServerFunctions.PlayerTradeOk(callback)
     table.insert(PlayerTradeOk_Handles, { callback = callback })
 end
 
--- Quando o player desloga
+-- 玩家下线时调用
 local PlayerLogout_Handles = {}
 function PlayerLogout(aIndex, Name, Account)
     for i = 1, #PlayerLogout_Handles do
@@ -161,7 +161,7 @@ function GameServerFunctions.PlayerLogout(callback)
     table.insert(PlayerLogout_Handles, { callback = callback })
 end
 
--- Quando duas guilds estão em War e uma delas marca ponto
+-- 战盟交战期间一方得分时调用
 local GuildWarProc_Handles = {}
 function GuildWarProc(GuildName1, GuildPoints1, GuildName2, GuildPoints2)
     for i = 1, #GuildWarProc_Handles do
@@ -172,7 +172,7 @@ function GameServerFunctions.GuildWarProc(callback)
     table.insert(GuildWarProc_Handles, { callback = callback })
 end
 
--- Quando um player entra na sala
+-- 玩家进入房间时调用
 local EnterCharacter_Handles = {}
 function EnterCharacter(aIndex)
     for i = 1, #EnterCharacter_Handles do
@@ -183,7 +183,7 @@ function GameServerFunctions.EnterCharacter(callback)
     table.insert(EnterCharacter_Handles, { callback = callback })
 end
 
--- Quando um player deleta um personagem
+-- 玩家删除角色时调用
 local DeleteCharacter_Handles = {}
 function DeleteCharacter(aIndex, name)
     for i = 1, #DeleteCharacter_Handles do
@@ -194,7 +194,7 @@ function GameServerFunctions.DeleteCharacter(callback)
     table.insert(DeleteCharacter_Handles, { callback = callback })
 end
 
--- Quando o player é movido usando a função Teleport()
+-- 通过 Teleport() 传送玩家时调用
 local CharacterMove_Handles = {}
 function CharacterMove(aIndex, map, x, y)
     for i = 1, #CharacterMove_Handles do
@@ -208,7 +208,7 @@ function GameServerFunctions.CharacterMove(callback)
     table.insert(CharacterMove_Handles, { callback = callback })
 end
 
--- Quando o player caminha
+-- 玩家行走时调用
 local PlayerMove_Handles = {}
 function PlayerMove(aIndex, map, x, y, sx, sy)
     for i = 1, #PlayerMove_Handles do
@@ -219,8 +219,8 @@ function GameServerFunctions.PlayerMove(callback)
     table.insert(PlayerMove_Handles, { callback = callback })
 end
 
--- Quando o player clica em um NPC
--- Retorno 1 não deixa o NPC abrir
+-- 玩家点击 NPC 时调用
+-- 返回 1 可阻止打开 NPC 界面
 local NpcTalk_Handles = {}
 function NpcTalk(Npc, Player)
     for i = 1, #NpcTalk_Handles do
@@ -234,7 +234,7 @@ function GameServerFunctions.NpcTalk(callback)
     table.insert(NpcTalk_Handles, { callback = callback })
 end
 
--- Quando o player vende um item no NPC
+-- 玩家向 NPC 出售物品时调用
 local PlayerSellItem_Handles = {}
 function PlayerSellItem(aIndex, Position)
     for i = 1, #PlayerSellItem_Handles do
@@ -248,7 +248,7 @@ function GameServerFunctions.PlayerSellItem(callback)
     table.insert(PlayerSellItem_Handles, { callback = callback })
 end
 
--- ====================== PLAYER BUY ITEM (Compra no NPC) ======================
+-- ====================== 玩家从 NPC 购买物品 ======================
 local PlayerBuyItem_Handles = {}
 
 function PlayerBuyItem(aIndex, ShopIndex, Slot)
@@ -265,8 +265,8 @@ function GameServerFunctions.PlayerBuyItem(callback)
     table.insert(PlayerBuyItem_Handles, { callback = callback })
 end
 
--- Quando o player repara um item
--- Retorno 1 impede que o item seja reparado
+-- 玩家修理物品时调用
+-- 返回 1 可阻止修理
 local PlayerRepairItem_Handles = {}
 function PlayerRepairItem(aIndex, Position)
     for i = 1, #PlayerRepairItem_Handles do
@@ -280,8 +280,8 @@ function GameServerFunctions.PlayerRepairItem(callback)
     table.insert(PlayerRepairItem_Handles, { callback = callback })
 end
 
--- Quando o player tenta caminhar
--- Retorno 1 impede de caminhar
+-- 玩家尝试移动时调用
+-- 返回 1 可阻止移动
 local PlayerCanMove_Handles = {}
 function PlayerCanMove(aIndex)
     for i = 1, #PlayerCanMove_Handles do
@@ -311,7 +311,7 @@ function GameServerFunctions.PlayerMoveItem(callback)
     table.insert(PlayerMoveItem_Handles, { callback = callback })
 end
 
--- Quando o player abre o baú
+-- 玩家打开仓库时调用
 local PlayerVaultOpen_Handles = {}
 function PlayerVaultOpen(aIndex)
     for i = 1, #PlayerVaultOpen_Handles do
@@ -323,8 +323,8 @@ function GameServerFunctions.PlayerVaultOpen(callback)
     table.insert(PlayerVaultOpen_Handles, { callback = callback })
 end
 
--- Quando um player declara war a uma guild
--- Retorno 1 impede de declarar war
+-- 玩家向另一战盟宣战时调用
+-- 返回 1 可阻止宣战
 local DeclareWar_Handles = {}
 function DeclareWar(aIndex)
     for i = 1, #DeclareWar_Handles do
@@ -338,8 +338,8 @@ function GameServerFunctions.DeclareWar(callback)
     table.insert(DeclareWar_Handles, { callback = callback })
 end
 
--- Quando um player usa uma jóia
--- Retorno 1 não permite o uso da joia
+-- 玩家使用宝石时调用
+-- 返回 1 可阻止使用宝石
 local PlayerUseItem_Handles = {}
 function PlayerUseItem(aIndex, SourceSlot, TargetSlot)
     for i = 1, #PlayerUseItem_Handles do
@@ -353,7 +353,7 @@ function GameServerFunctions.PlayerUseItem(callback)
     table.insert(PlayerUseItem_Handles, { callback = callback })
 end
 
--- Quando o player fecha o baú
+-- 玩家关闭仓库时调用
 local PlayerVaultClose_Handles = {}
 function PlayerVaultClose(aIndex)
     for i = 1, #PlayerVaultClose_Handles do
@@ -365,8 +365,8 @@ function GameServerFunctions.PlayerVaultClose(callback)
     table.insert(PlayerVaultClose_Handles, { callback = callback })
 end
 
--- Quando o player envia pedido de TradeX
--- Retorno 1 impede o envio do pedido
+-- 玩家发送 TradeX 请求时调用
+-- 返回 1 可阻止发送请求
 local PlayerSendTradeX_Handles = {}
 function PlayerSendTradeX(aIndex, TargetIndex)
     for i = 1, #PlayerSendTradeX_Handles do
@@ -380,8 +380,8 @@ function GameServerFunctions.PlayerSendTradeX(callback)
     table.insert(PlayerSendTradeX_Handles, { callback = callback })
 end
 
--- Quando dois players usando TradeX clicam aceitar
--- Retorno 1 cancela a negociação
+-- 使用 TradeX 的双方都点击接受时调用
+-- 返回 1 可取消交易
 local PlayerTradeXOk_Handles = {}
 function PlayerTradeXOk(aIndex, TargetIndex)
     for i = 1, #PlayerTradeXOk_Handles do
@@ -395,8 +395,8 @@ function GameServerFunctions.PlayerTradeXOk(callback)
     table.insert(PlayerTradeXOk_Handles, { callback = callback })
 end
 
--- Quando o player tenta equipar um item no slot Element
--- Retorno 1 impede de equipar
+-- 玩家尝试在元素装备栏放入物品时调用
+-- 返回 1 可阻止装备
 local ElementSlot_Handles = {}
 function CanEquipElementSlot(aIndex)
     for i = 1, #ElementSlot_Handles do
@@ -410,8 +410,8 @@ function GameServerFunctions.CanEquipElementSlot(callback)
     table.insert(ElementSlot_Handles, { callback = callback })
 end
 
--- Quando o player abre uma lojinha
--- Retorno 1 impede de abrir
+-- 玩家打开个人商店时调用
+-- 返回 1 可阻止打开
 local PlayerOpenShop_Handles = {}
 function PlayerOpenShop(aIndex)
     for i = 1, #PlayerOpenShop_Handles do
@@ -425,8 +425,8 @@ function GameServerFunctions.PlayerOpenShop(callback)
     table.insert(PlayerOpenShop_Handles, { callback = callback })
 end
 
--- Quando o player fecha uma lojinha
--- Retorno 1 impede de fechar
+-- 玩家关闭个人商店时调用
+-- 返回 1 可阻止关闭
 local PlayerCloseShop_Handles = {}
 function PlayerCloseShop(aIndex)
     for i = 1, #PlayerCloseShop_Handles do
@@ -440,8 +440,8 @@ function GameServerFunctions.PlayerCloseShop(callback)
     table.insert(PlayerCloseShop_Handles, { callback = callback })
 end
 
--- Quando o player tenta equipar um item
--- Retorno 1 impede de equipar
+-- 玩家尝试装备物品时调用
+-- 返回 1 可阻止装备
 local PlayerCanEquipItem_Handles = {}
 function PlayerCanEquipItem(aIndex, SourceSlot, TargetSlot)
     for i = 1, #PlayerCanEquipItem_Handles do
@@ -455,7 +455,7 @@ function GameServerFunctions.PlayerCanEquipItem(callback)
     table.insert(PlayerCanEquipItem_Handles, { callback = callback })
 end
 
--- Packets que vem do cliente
+-- 来自客户端的数据包
 local GameServerProtocol_Handles = {}
 function GameServerProtocol(aIndex, Packet, PacketName)
 	for i = 1, #GameServerProtocol_Handles do
@@ -472,7 +472,7 @@ function GameServerFunctions.GameServerProtocol(callback)
 	table.insert(GameServerProtocol_Handles, { callback = callback })
 end
 
--- Recebe o HWID do player quando ele loga
+-- 在玩家登录时接收其硬件 ID
 local MacAddressPlayer_Handles = {}
 function MacAddressPlayer(aIndex, HWID)
     for i = 1, #MacAddressPlayer_Handles do
@@ -483,8 +483,8 @@ function GameServerFunctions.MacAddressPlayer(callback)
     table.insert(MacAddressPlayer_Handles, { callback = callback })
 end
 
--- Detectar quando o player está usando a skill da fenrir
--- Caso retorne 1 não deixará quebrar ou reduzir a durabilidade de itens do target
+-- 检测玩家是否使用芬里尔技能
+-- 返回 1 可保护目标装备，避免损坏或损耗耐久度
 local PlayerAttackFenrirSkill_Handles = {}
 function PlayerAttackFenrirSkill(aIndex, TargetIndex)
     for i = 1, #PlayerAttackFenrirSkill_Handles do
@@ -498,7 +498,7 @@ function GameServerFunctions.PlayerAttackFenrirSkill(callback)
     table.insert(PlayerAttackFenrirSkill_Handles, { callback = callback })
 end
 
--- Quando um jogador está renascendo através do Type 5
+-- 玩家通过 Type 5 重生时调用
 local RespawnUser_Handles = {}
 function RespawnUser(aIndex)
     for i = 1, #RespawnUser_Handles do
@@ -509,7 +509,7 @@ function GameServerFunctions.RespawnUser(callback)
     table.insert(RespawnUser_Handles, { callback = callback })
 end
 
--- Quando o sistema da monster Reload
+-- 重新加载怪物时调用
 local MonsterReload_Handles = {}
 function MonsterReload()
     for i = 1, #MonsterReload_Handles do
@@ -520,7 +520,7 @@ function GameServerFunctions.MonsterReload(callback)
     table.insert(MonsterReload_Handles, { callback = callback })
 end
 
--- Chaos Machine Genesis
+-- Genesis 玛雅合成
 local ChaosMachineGenesis_Handles = {}
 function ChaosMachineGenesisMix(aIndex)
     for i = 1, #ChaosMachineGenesis_Handles do
@@ -531,7 +531,7 @@ function GameServerFunctions.ChaosMachineGenesisMix(callback)
     table.insert(ChaosMachineGenesis_Handles, { callback = callback })
 end
 
--- Quando executa apenas o reload do lua
+-- 仅重新加载 Lua 时调用
 local ReloadLuaMonster_Handles = {}
 function ReloadLuaMonster()
     for i = 1, #ReloadLuaMonster_Handles do
@@ -542,7 +542,7 @@ function GameServerFunctions.ReloadLuaMonster(callback)
     table.insert(ReloadLuaMonster_Handles, { callback = callback })
 end
 
--- Quando o player envia party
+-- 玩家发出组队邀请时调用
 local PlayerSendParty_Handles = {}
 function PlayerSendParty(aIndex, TargetIndex)
     for i = 1, #PlayerSendParty_Handles do
@@ -556,7 +556,7 @@ function GameServerFunctions.PlayerSendParty(callback)
     table.insert(PlayerSendParty_Handles, { callback = callback })
 end
 
--- Quando BC, DS, CC dá reward ao player
+-- 血色城堡、恶魔广场、赤色要塞给玩家发奖时调用
 local RewardNativeEvents_Handles = {}
 function ReceiveEventReward(aIndex, EventType)
     for i = 1, #RewardNativeEvents_Handles do
@@ -570,7 +570,7 @@ function GameServerFunctions.ReceiveEventReward(callback)
     table.insert(RewardNativeEvents_Handles, { callback = callback })
 end
 
--- Sql Async Querys
+-- 异步 SQL 查询
 local QueryAsyncProcess_Handles = {}
 function QueryAsyncProcess(queryName, identification, aIndex)
     for i = 1, #QueryAsyncProcess_Handles do
@@ -584,9 +584,9 @@ function GameServerFunctions.QueryAsyncProcess(callback)
     table.insert(QueryAsyncProcess_Handles, { callback = callback })
 end
 
--- Funções adicionadas que estavam faltando no seu script
+-- 补充脚本缺少的回调
 
--- Quando o player pega um item do chão
+-- 玩家从地上拾取物品时调用
 local PlayerPickItem_Handles = {}
 function PlayerPickItem(aIndex, index)
     for i = 1, #PlayerPickItem_Handles do
@@ -600,7 +600,7 @@ function GameServerFunctions.PlayerPickItem(callback)
     table.insert(PlayerPickItem_Handles, { callback = callback })
 end
 
--- Quando o player envia mensagem no chat
+-- 玩家在聊天频道发言时调用
 local ChatProc_Handles = {}
 function ChatProc(aIndex, text)
     for i = 1, #ChatProc_Handles do
@@ -614,7 +614,7 @@ function GameServerFunctions.ChatProc(callback)
     table.insert(ChatProc_Handles, { callback = callback })
 end
 
--- Bloqueia envio de party (caso o servidor use essa função separada)
+-- 阻止发送组队邀请（适用于单独处理此回调的服务端）
 local BlockSendParty_Handles = {}
 function BlockSendParty(aIndex, TargetIndex)
     for i = 1, #BlockSendParty_Handles do
@@ -628,7 +628,7 @@ function GameServerFunctions.BlockSendParty(callback)
     table.insert(BlockSendParty_Handles, { callback = callback })
 end
 
--- Bloqueia recebimento de party
+-- 阻止接收组队邀请
 local BlockRecParty_Handles = {}
 function BlockRecParty(aIndex, TargetIndex)
     for i = 1, #BlockRecParty_Handles do
@@ -642,7 +642,7 @@ function GameServerFunctions.BlockRecParty(callback)
     table.insert(BlockRecParty_Handles, { callback = callback })
 end
 
--- Verifica valor da lojinha pessoal
+-- 检查个人商店的金额
 local CheckPersonalShopValue_Handles = {}
 function CheckPersonalShopValue(aIndex, ItemIndex, Coin1, Coin2, Coin3, Coin4)
     for i = 1, #CheckPersonalShopValue_Handles do
@@ -657,7 +657,7 @@ function GameServerFunctions.CheckPersonalShopValue(callback)
     table.insert(CheckPersonalShopValue_Handles, { callback = callback })
 end
 
--- Diminui valor da lojinha pessoal
+-- 扣减个人商店金额
 local PersonalShopDecreaseValue_Handles = {}
 function PersonalShopDecreaseValue(aIndex, Coin1, Coin2, Coin3, Coin4)
     for i = 1, #PersonalShopDecreaseValue_Handles do
@@ -668,7 +668,7 @@ function GameServerFunctions.PersonalShopDecreaseValue(callback)
     table.insert(PersonalShopDecreaseValue_Handles, { callback = callback })
 end
 
--- Adiciona valor da lojinha pessoal
+-- 增加个人商店金额
 local PersonalShopAddValue_Handles = {}
 function PersonalShopAddValue(aIndex, Coin1, Coin2, Coin3, Coin4)
     for i = 1, #PersonalShopAddValue_Handles do
@@ -679,7 +679,7 @@ function GameServerFunctions.PersonalShopAddValue(callback)
     table.insert(PersonalShopAddValue_Handles, { callback = callback })
 end
 
--- Verifica chaos box customizada
+-- 检查自定义玛雅合成栏
 local CheckCustomChaosBox_Handles = {}
 function CheckCustomChaosBox(aIndex)
     for i = 1, #CheckCustomChaosBox_Handles do
@@ -690,7 +690,7 @@ function GameServerFunctions.CheckCustomChaosBox(callback)
     table.insert(CheckCustomChaosBox_Handles, { callback = callback })
 end
 
--- Recebe moedas no TradeX
+-- 在 TradeX 中接收货币
 local TradeXReceiveCoins_Handles = {}
 function TradeXReceiveCoins(aIndex, type, value)
     for i = 1, #TradeXReceiveCoins_Handles do
@@ -701,7 +701,7 @@ function GameServerFunctions.TradeXReceiveCoins(callback)
     table.insert(TradeXReceiveCoins_Handles, { callback = callback })
 end
 
--- Abre lojinha pessoal
+-- 打开个人商店
 local PlayerOpenPersonalShop_Handles = {}
 function PlayerOpenPersonalShop(aIndex)
     for i = 1, #PlayerOpenPersonalShop_Handles do
@@ -715,7 +715,7 @@ function GameServerFunctions.PlayerOpenPersonalShop(callback)
     table.insert(PlayerOpenPersonalShop_Handles, { callback = callback })
 end
 
--- Processo de auto reset do player
+-- 处理玩家自动转生
 local AutoResetPlayerProc_Handles = {}
 function AutoResetPlayerProc(aIndex)
     for i = 1, #AutoResetPlayerProc_Handles do

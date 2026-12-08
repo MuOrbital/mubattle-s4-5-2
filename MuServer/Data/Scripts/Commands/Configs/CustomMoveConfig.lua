@@ -1,13 +1,13 @@
 CUSTOM_MOVE_CONFIG = {
     Enabled = true,
-    GMLevelOverride = 32,                -- GM com esse nível ou superior ignora restrições
-    ShowSuccessMsg = true,               -- mostra mensagem de sucesso ao teleportar
-    SuccessMessageColor = 3,             -- 1=amarelo, 2=vermelho, 3=azul, etc
-    LogTeleports = true,                 -- registra no log cada teleporte usado
+    GMLevelOverride = 32,                -- 达到该权限等级的 GM 可忽略限制
+    ShowSuccessMsg = true,               -- 传送成功后显示提示
+    SuccessMessageColor = 3,             -- 1=黄色，2=红色，3=蓝色，依此类推
+    LogTeleports = true,                 -- 每次使用传送都写入日志
 }
 
 CUSTOM_MOVES = {
-    --comando 		mapa   x   	y 	minLevel  maxLevel 	AccountLevel  allowPKMove  requiredGMLevel
+    --命令    地图    X    Y    最低等级    最高等级    账户等级    允许红名传送    所需 GM 等级
     { "/bar",           0,     124, 	131,  	1, 	  400, 		0, 	      0, 	   0 },
     { "/igreja",        2,     209, 	27,  	1, 	  400, 		0, 	      0, 	   0 },
     { "/chaosmachine",  3,     179, 	102,  	1, 	  400, 		0, 	      0,  	   0 },

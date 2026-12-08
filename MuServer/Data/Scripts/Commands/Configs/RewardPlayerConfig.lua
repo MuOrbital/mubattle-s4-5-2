@@ -1,8 +1,8 @@
 --[[
-Command Config
+命令配置
 ]]--
---this command is only staff
---/premiar <nick> <number config> <coins amount>
+--此命令仅供管理人员使用
+--/premiar <nick> <number config> <coins amount>（角色名、配置编号、货币数量）
 REWARD_PLAYERS_SWITCH = 1
 REWARD_PLAYERS_COMMAND = '/premiar'
 REWARD_ANNOUNCE_GLOBAL = 1
@@ -15,9 +15,9 @@ REWARD_PLAYERS_CONFIGS[3] = {Table = 'CashShopData', Column = 'GoblinPoint', Whe
 REWARD_PLAYERS_CONFIGS[4] = {Table = 'PcPointData', Column = 'PcPoint', Where = 'AccountID', CoinName = 'PcPoint', MaxReward = 5,}
 
 --[[
-Command Message
+命令提示消息
 ]]--
---Global users message
+--全服玩家消息
 REWARD_PLAYERS_GLOBAL_MESSAGES = { }
 
 REWARD_PLAYERS_GLOBAL_MESSAGES['Por'] = {
@@ -35,7 +35,7 @@ REWARD_PLAYERS_GLOBAL_MESSAGES['Spn'] = {
 [2] = '[ %s ] 获得 [%d %s]',
 }
 
---Staff message
+--管理人员消息
 REWARD_PLAYERS_MESSAGES = {}
 
 REWARD_PLAYERS_MESSAGES['Por'] = {

@@ -1,12 +1,12 @@
 -- EscEscConfig.lua
--- Configuração do Evento Esconde-Esconde
+-- 捉迷藏活动配置
 
 ESCESC_CONFIG = {
     Enabled = true,
     Command = "/escesc",
     GMLevel = 32,
-    MaxDuration = 5,           -- minutos
-    ReminderInterval = 1,       -- minutos entre lembretes
+    MaxDuration = 5,           -- 分钟
+    ReminderInterval = 1,       -- 提醒间隔（分钟）
 }
 
 ESCESC_MESSAGES = {}

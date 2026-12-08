@@ -1,50 +1,50 @@
 --[[
     ╔════════════════════════════════════════════════════════════════════╗
-    ║               MuFC Event Script - MuOrbital Season 4               ║
+    MuOrbital 第四赛季 MuFC 活动脚本
     ║════════════════════════════════════════════════════════════════════║
     ║ Criado por: Mineiro MuOnline                                       ║
     ║ Site: https://youtube.com/@mineiromuonline                         ║
     ║ 						                         ║
-    ║ Emulador: Rox Gaming - MuOnline Developer                          ║
+    模拟器：Rox Gaming - MuOnline Developer
     ║ Site: https://roxgaming.net 		                         ║
     ║ 				 		                         ║
-    ║ Servidor: MuOrbital Season 4                                       ║
+    服务器：MuOrbital 第四赛季
     ║ Site: https://orbital-muonline.net                                 ║
     ║                                                                    ║
-    ║ Descrição: Script para o evento MuFC, um torneio PvP com suporte   ║
-    ║ a diferentes classes, configurações automáticas e premiações.      ║
+    MuFC 是玩家对战锦标赛，支持多种职业、
+    自动开启活动和分配奖励。
     ╚════════════════════════════════════════════════════════════════════╝
 --]]
 
 MUFC_CONFIG = {
-MUFC_SWITCH = 1,                    		-- Event Ativo: 0 = desabilitado, 1 = habilitado
-COMMAND_OPEN = "/abrirpvp",       		-- Comando para abrir manualmente o evento /abrirmufc index (1, 2, 3...)
-COMMAND_CANCEL = "/cancelarpvp",  		-- Comando para cancelar o evento
-COMMAND_JOIN = "/irpvp",       			-- Comando para os players entrarem no evento
-JOIN_TIME = 120,                  		-- Tempo em segundos que o comando ficará disponível
-REMAIN_TIME_MESSAGE = 2,			-- Tempo em segundos que irá repetir comando e tempo no global
-WAITING_ROOM = {MAP = 6, X = 50, Y = 216}, 	-- Area de espera (recomendado uma SafeZone)
-BATTLE_AREA = { MAP = 6, X = 18, Y = 165}, 	-- Area de Combate 1x1 (recomendado uma área onde jogadores não podem ir sozinhos)   
-MIN_USERS = 2,  				-- Quantidade de mínima de usuários para o evento acontecer
-ROUNDS = 3,  					-- Quantidade de rounds por x1
-MINIMUM_LEVEL = 400,				-- Level Mínimo para participar do Evento
-BK_DISABLED_SHIELD = 1, 	   	        -- Bloqueio de Shield no BK (1 = Nao entra com Shield / se Equipar no Evento é desclassificado)
-BLOCK_ITEM_VISUAL = 0, --Somente Rox e OgocX    -- Bloqueio de Itens Visuais (1 = Nao entra com Itens Visuais / se Equipar no Evento é desclassificado)
-REMOVE_BUFFS = 1,              			-- Remove Buffs ao entrar no Evento
+MUFC_SWITCH = 1,                    		-- 活动开关：0 禁用，1 启用
+COMMAND_OPEN = "/abrirpvp",       		-- 手动开启活动的命令 /abrirmufc index（1、2、3……）
+COMMAND_CANCEL = "/cancelarpvp",  		-- 取消活动的命令
+COMMAND_JOIN = "/irpvp",       			-- 玩家报名参加活动的命令
+JOIN_TIME = 120,                  		-- 报名命令开放时长（秒）
+REMAIN_TIME_MESSAGE = 2,			-- 全服重复播报命令和剩余时间的间隔（秒）
+WAITING_ROOM = {MAP = 6, X = 50, Y = 216}, 	-- 等候区（建议选择安全区）
+BATTLE_AREA = { MAP = 6, X = 18, Y = 165}, 	-- 一对一战斗区（建议选择玩家无法自行前往的地点）
+MIN_USERS = 2,  				-- 举办活动所需的最少玩家数
+ROUNDS = 3,  					-- 每场一对一对决的回合数
+MINIMUM_LEVEL = 400,				-- 参加活动所需的最低等级
+BK_DISABLED_SHIELD = 1, 	   	        -- 限制 BK 携带盾牌：1 表示携盾者不可入场，入场后装备盾牌会被取消资格
+BLOCK_ITEM_VISUAL = 0, --仅适用于 Rox 与 OgocX。外观装备限制：1 表示穿戴外观装备者不可入场，入场后穿戴会被取消资格
+REMOVE_BUFFS = 1,              			-- 入场时清除增益效果
 
--- Área de configuração dos eventos
--- INDEX:
---	Indes do evento, sempre em ordem crescente sem pular, o comando será usado via index: ex: /abrirmufc 1 (abre o evento de index 1)
--- DAY_OF_MONTH = Dia do Mês, DAY_OF_WEEK = Dia da Semana (1 Seg, 2 Ter,...), HOUR = Hora, MINUTE = Minuto, ANNOUNCE_TIME = Anuncio em minutos (ex: MuFC SM X SM começa em 5 minutos)
--- Class:
---     -1 = "All Classes",
---	0 = "Dark Wizard (DW)",
---	1 = "Dark Knight (DK)",
---	2 = "Fairy Elf (FE)",
---	3 = "Magic Gladiator (MG)",
---	4 = "Dark Lord (DL)",
---	5 = "Summoner (SU)",
---	6 = "Rage Fighter (RF)"
+-- 活动配置
+-- 活动编号
+--	活动从小到大连续编号，通过编号执行命令。例如 /abrirmufc 1 开启 1 号活动。
+-- DAY_OF_MONTH 为每月几号，DAY_OF_WEEK 为星期（1 周一、2 周二……），HOUR 为时，MINUTE 为分，ANNOUNCE_TIME 为提前公告的分钟数（例如提前 5 分钟公告 MuFC SM 对 SM）。
+-- 职业
+--     -1 = 所有职业
+--	0 = 魔法师（DW）
+--	1 = 剑士（DK）
+--	2 = 弓箭手（FE）
+--	3 = 魔剑士（MG）
+--	4 = 圣导师（DL）
+--	5 = 召唤术师（SU）
+--	6 = 格斗家（RF）
 AUTO_START = {
     {INDEX = 1, NAME = "竞技场 弓箭手 vs 弓箭手", 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 1, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 2},
     {INDEX = 2, NAME = "竞技场 魔剑士 vs 魔剑士", 	 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 2, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 3},
@@ -55,7 +55,7 @@ AUTO_START = {
     {INDEX = 7, NAME = "竞技场 全职业", 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 7, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = -1},
 },
 
--- Área de configuração das premiações
+-- 奖励配置
 REWARDS_BY_INDEX = {
 -- MuFC - ELF
     [1] = {
@@ -113,7 +113,7 @@ REWARDS_BY_INDEX = {
         {Section = 10, ID = 109, Quantity = 1, ItemName = "龙骑士护手·二代"},
         {Section = 11, ID = 109, Quantity = 1, ItemName = "龙骑士靴子·二代"},
     },
--- Rei do PvP - All Classes
+-- PvP 之王：全部职业
     [7] = {
         {Section = 4, ID = 111, Quantity = 1, ItemName = "风灵之弓·二代"},
         {Section = 7, ID = 111, Quantity = 1, ItemName = "风灵头盔·二代"},
@@ -160,7 +160,7 @@ REWARDS_BY_INDEX = {
     }
 },
   
--- MENSAGENS
+-- 消息
 MESSAGES = {
     COUNTDOWN_ANNOUNCE = "活动 [ %s ] 将在 %d 分钟后开始！",
     OPEN_ANNOUNCE1 = "[ %s ] - 已开放",

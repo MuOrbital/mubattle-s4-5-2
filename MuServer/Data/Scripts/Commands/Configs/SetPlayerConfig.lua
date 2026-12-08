@@ -1,5 +1,5 @@
 --[[
-    Command Config
+    命令配置
 ]]
 SET_PLAYER_COMMAND_SWITCH = 0
 SET_PLAYER_COMMAND_GAME_MASTER_LEVEL = 2
@@ -15,7 +15,7 @@ SET_PLAYER_COMMAND_MASTERPOINT_SYNTAX = '/setmasterpoint' --/setmasterpoint <pla
 SET_PLAYER_COMMAND_EFFECT_SYNTAX = '/setbuff' --/seteffect <player> <effectid> <time>
 
 --[[
-    Command Messages
+    命令提示消息
 ]]
 
 SET_PLAYER_COMMAND_MESSAGES = {}
