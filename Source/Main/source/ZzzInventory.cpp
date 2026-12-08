@@ -430,8 +430,19 @@ void RenderFlameEdges(float iPos_x, float fsy, float fWidth, float fHeight, SIZE
 	DisableAlphaBlend();
 }
 
-void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG)
+void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG, int equipmentNameLine)
 {
+	// An explicit line break in a translated equipment name belongs to the title.
+	char name[sizeof(TextList[0])];
+	std::vector<const char*> nameParts;
+	if (equipmentNameLine >= 0 && strpbrk(TextList[equipmentNameLine], "\r\n"))
+	{
+		strcpy_s(name, TextList[equipmentNameLine]);
+		char* context = nullptr;
+		for (char* part = strtok_s(name, "\r\n", &context); part; part = strtok_s(nullptr, "\r\n", &context))
+			nameParts.push_back(part);
+	}
+
 	SIZE TextSize = { 0, 0 };
 	int TextLine = 0; int EmptyLine = 0;
 	float fWidth = 0; float fHeight = 0;
@@ -452,6 +463,17 @@ void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSo
 			g_pRenderText->SetFont(g_hFont);
 		}
 
+		if (i == equipmentNameLine && !nameParts.empty())
+		{
+			for (const char* part : nameParts)
+			{
+				g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), part, lstrlen(part), &TextSize);
+				fWidth = max(fWidth, (float)TextSize.cx);
+				++TextLine;
+			}
+			continue;
+		}
+
 		g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), TextList[i], lstrlen(TextList[i]), &TextSize);
 
 		if (fWidth < TextSize.cx)
@@ -467,8 +489,19 @@ void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSo
 		}
 	}
 
-	fHeight = TextSize.cy * TextLine + TextSize.cy / 2.0f * EmptyLine;
-	fHeight /= g_fScreenRate_y / 1.1f;
+	const float lineHeight = TextSize.cy / g_fScreenRate_y;
+	const float screenHeight = WindowHeight / g_fScreenRate_y;
+	float spacing = 1.1f;
+	float emptyLineHeight = 0.5f;
+	if (equipmentNameLine >= 0 && lineHeight > 0 && TextLine > 0)
+	{
+		// Use the inter-section gaps first when a dense tooltip nearly fills the screen.
+		const float availableLines = screenHeight / lineHeight;
+		if (EmptyLine > 0)
+			emptyLineHeight = max(0.0f, min(0.5f, (availableLines / spacing - TextLine) / EmptyLine));
+		spacing = max(1.0f, min(spacing, availableLines / (TextLine + EmptyLine * emptyLineHeight)));
+	}
+	fHeight = lineHeight * (TextLine + EmptyLine * emptyLineHeight) * spacing;
 	EnableAlphaTest();
 	fWidth /= g_fScreenRate_x;
 	if (Tab > 0)
@@ -494,6 +527,11 @@ void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSo
 	{
 		fsy = sy;
 	}break;
+	}
+
+	if (equipmentNameLine >= 0)
+	{
+		fsy = max(0.0f, min(fsy, screenHeight - fHeight));
 	}
 
 	if (bUseBG == TRUE && TextNum > 0)
@@ -582,10 +620,11 @@ void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSo
 		}
 
 		float fHeight = 0;
-		if (TextList[i][0] == 0x0a || (TextList[i][0] == ' ' && TextList[i][1] == 0x00))
+		if ((i != equipmentNameLine || nameParts.empty()) &&
+			(TextList[i][0] == '\n' || (TextList[i][0] == ' ' && TextList[i][1] == '\0')))
 		{
 			g_pMultiLanguage->_GetTextExtentPoint32(g_pRenderText->GetFontDC(), TextList[i], lstrlen(TextList[i]), &TextSize);
-			fHeight = (float)TextSize.cy / g_fScreenRate_y / (TextList[i][0] == 0x0a ? 2.0f : 1.0f);
+			fHeight = (float)TextSize.cy / g_fScreenRate_y * (TextList[i][0] == '\n' ? emptyLineHeight : 1.0f);
 		}
 		else
 		{
@@ -651,10 +690,19 @@ void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSo
 				g_pRenderText->SetBgColor(0);
 			}
 			SIZE TextSize;
+			if (i == equipmentNameLine && !nameParts.empty())
+			{
+				for (const char* part : nameParts)
+				{
+					g_pRenderText->RenderText(fsx, fsy, part, fWidth - 2, 0, iSort, &TextSize);
+					fsy += TextSize.cy * spacing;
+				}
+				continue;
+			}
 			g_pRenderText->RenderText(fsx, fsy, TextList[i], (fWidth - 2), 0, iSort, &TextSize);
 			fHeight = TextSize.cy;
 		}
-		fsy += fHeight * 1.1f;
+		fsy += fHeight * spacing;
 	}
 
 	glColor4f(1.0f, 1.0f, 1.0f, 1.0f);
@@ -2277,6 +2325,13 @@ void GetSpecialOptionText(int Type, char* Text, BYTE Option, BYTE Value, int iMa
 	}
 }
 
+void SetEquipmentTeamLine(int line)
+{
+	strcpy_s(TextList[line], u8"\u706b\u9f99\u738b\u56e2\u961f");
+	TextListColor[line] = TEXT_COLOR_WHITE;
+	TextBold[line] = false;
+}
+
 void RenderItemInfo(int sx, int sy, ITEM* ip, bool Sell, int Inventype, bool bItemTextListBoxUse)
 {
 	if (ip->Type == -1)
@@ -2865,9 +2920,16 @@ void RenderItemInfo(int sx, int sy, ITEM* ip, bool Sell, int Inventype, bool bIt
 	}
 
 
+	const int equipmentNameLine = p->m_byItemSlot < MAX_EQUIPMENT ? TextNum : -1;
 	TextListColor[TextNum] = Color; TextBold[TextNum] = true; TextNum++;
-	sprintf(TextList[TextNum], "\n"); TextNum++; SkipNum++;
-
+	if (equipmentNameLine >= 0)
+		SetEquipmentTeamLine(TextNum);
+	else
+	{
+		strcpy_s(TextList[TextNum], "\n");
+		++SkipNum;
+	}
+	++TextNum;
 
 	{
 		std::string l1, l2;
@@ -6078,15 +6140,8 @@ void RenderItemInfo(int sx, int sy, ITEM* ip, bool Sell, int Inventype, bool bIt
 		}
 	}
 
-	bool isrendertooltip = true;
-
-	if (isrendertooltip)
-	{
-		if (bItemTextListBoxUse)
-			RenderTipTextList(sx, sy, TextNum, 0, RT3_SORT_CENTER, STRP_BOTTOMCENTER);
-		else
-			RenderTipTextList(sx, sy, TextNum, 0);
-	}
+	RenderTipTextList(sx, sy, TextNum, 0, RT3_SORT_CENTER,
+		bItemTextListBoxUse ? STRP_BOTTOMCENTER : STRP_NONE, TRUE, equipmentNameLine);
 }
 
 void RenderRepairInfo(int sx, int sy, ITEM* ip, bool Sell)

@@ -522,6 +522,7 @@ namespace giPetManager
 			}
 		}
 
+		const int equipmentNameLine = TextNum;
 		TextListColor[TextNum] = TEXT_COLOR_BLUE; TextBold[TextNum] = true;
 		if (pItem->Type == ITEM_HELPER + 4)
 		{
@@ -537,8 +538,7 @@ namespace giPetManager
 			sprintf(TextList[TextNum], GlobalText[1214]); TextNum++; SkipNum++;
 		}
 
-		TextListColor[TextNum] = TEXT_COLOR_WHITE;
-		sprintf(TextList[TextNum], "\n"); TextNum++; SkipNum++;
+		SetEquipmentTeamLine(TextNum++);
 		sprintf(TextList[TextNum], "\n"); TextNum++; SkipNum++;
 		sprintf(TextList[TextNum], GlobalText[201], pPetInfo->m_dwExp1, pPetInfo->m_dwExp2); TextNum++; SkipNum++;
 		sprintf(TextList[TextNum], "%s : %d", GlobalText[368], pPetInfo->m_wLevel); TextNum++; SkipNum++;
@@ -632,7 +632,7 @@ namespace giPetManager
 
 		if (isrendertooltip)
 		{
-			RenderTipTextList(sx, sy, TextNum, 0);
+			RenderTipTextList(sx, sy, TextNum, 0, RT3_SORT_CENTER, STRP_NONE, TRUE, equipmentNameLine);
 		}
 
 		return true;
