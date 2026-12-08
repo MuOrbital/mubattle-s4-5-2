@@ -1,133 +1,133 @@
-//Index   ItemIndex   ItemLevel   MonsterClass 	 TopHitCount SpecialValue   Comment
-0         7179        0           *		 -1           *              //Box of Luck
-1         *           *           55             3            *              //Skeleton King
-2         *           *           42             3            *              //Red Dragon
-3         7179        1           *              -1           *              //Star of Christmas
-4         7179        3           *              -1           *              //Heart of Love
-5         7179        5           *              -1           *              //Silver Medal
-6         7179        6           *              -1           *              //Gold Medal
-7         7179        8           *              -1           *              //Box of Kundun 1
-8         7179        9           *              -1           *              //Box of Kundun 2
-9         7179        10          *              -1           *              //Box of Kundun 3
-10        7179        11          *              -1           *              //Box of Kundun 4
-11        7179        12          *              -1           *              //Box of Kundun 5
-12        *           *           *              -1           0              //Blood Castle 1
-13        *           *           *              -1           1              //Blood Castle 2
-14        *           *           *              -1           2              //Blood Castle 3
-15        *           *           *              -1           3              //Blood Castle 4
-16        *           *           *              -1           4              //Blood Castle 5
-17        *           *           *              -1           5              //Blood Castle 6
-18        *           *           *              -1           6              //Blood Castle 7
-19        *           *           *              -1           7              //Blood Castle 8
-20        *           *           *              -1           8              //Chaos Castle 1
-21        *           *           *              -1           9              //Chaos Castle 2
-22        *           *           *              -1           10             //Chaos Castle 3
-23        *           *           *              -1           11             //Chaos Castle 4
-24        *           *           *              -1           12             //Chaos Castle 5
-25        *           *           *              -1           13             //Chaos Castle 6
-26        *           *           *              -1           14             //Chaos Castle 7
-27        *           *           135            3            *              //White Wizard
-28        *           *           *              -1           15             //Starter Ring 40
-29        *           *           *              -1           16             //Starter Ring 80
-30        7179        7           *              -1           *              //Box of Heaven
-31        7179        13          *              -1           *              //Blue Heart
-32        *           *           275             3            200            //Kundun
-33        *           *           295            3            201            //Erohim
-34        *           *           *              -1           17             //Senior Mix
-35        6176        *           *              -1           *              //Red Ribbon Box
-36        6177        *           *              -1           *              //Green Ribbon Box
-37        6178        *           *              -1           *              //Blue Ribbon Box
-38        7200        0           *              -1           *              //Pink Chocolate Box
-39        7201        0           *              -1           *              //Red Chocolate Box
-40        7202        0           *              -1           *              //Blue Chocolate Box
-41        7200        1           *              -1           *              //Purple Candy Box
-42        7201        1           *              -1           *              //Red Candy Box
-43        7202        1           *              -1           *              //Blue Candy Box
-44        *           *           340            3            *              //Dark Elf
-45        *           *           349            3            202            //Balgass
-46        *           *           362            3            *              //Maya Hand Left
-47        *           *           363            3            *              //Maya Hand Right
-48        *           *           361            3            203            //Nightmare
-49        7213        *           *              -1           *              //Halloween Pumpkin
-50        *           *           365            3            *              //Fortune Pouch
-51        7220        *           *              -1           *              //Game Master Box
-52        7223        *           *              -1           *              //Green Mistery Box
-53        7224        *           *              -1           *              //Pink Mistery Box
-54        7225        *           *              -1           *              //Purple Mistery Box
-55        *           *           *              -1           18             //Leo the Helper
-56        *           *           *              -1           19             //Illusion Temple 1
-57        *           *           *              -1           20             //Illusion Temple 2
-58        *           *           *              -1           21             //Illusion Temple 3
-59        *           *           *              -1           22             //Illusion Temple 4
-60        *           *           *              -1           23             //Illusion Temple 5
-61        *           *           *              -1           24             //Illusion Temple 6
-62        *           *           413            3            *              //Lunar Rabbit
-63        7252        *           *              -1           *              //Cherry Blossom Box
-64        *           *           *              -1           25             //Cherry Blossom Mix 1
-65        *           *           *              -1           26             //Cherry Blossom Mix 2
-66        *           *           *              -1           27             //Cherry Blossom Mix 3
-67        *           *           459            3            204            //Selupan
-68        *           *           463            3            *              //Fire Flame Ghost
-69        *           *           *              -1           28             //Santa Claus
-70        *           *           *              -1           29             //Lucky Coin 1
-71        *           *           *              -1           30             //Lucky Coin 2
-72        *           *           *              -1           31             //Lucky Coin 3
-73        *           *           *              -1           32             //Chaos Card Mix 1 
-74        *           *           *              -1           33             //Chaos Card Mix 2
-75        *           *           *              -1           34             //Chaos Card Mix 3
-76        *           *           *              -1           35             //Chaos Card Mix 4
-77        *           *           *              -1           36             //Chaos Card Mix 5
-78        *           *           *              -1           37             //Double Goer Silver Chest 1
-79        *           *           *              -1           38             //Double Goer Silver Chest 2
-80        *           *           *              -1           39             //Double Goer Silver Chest 3
-81        *           *           *              -1           40             //Double Goer Silver Chest 4
-82        *           *           *              -1           41             //Double Goer Silver Chest 5
-83        *           *           *              -1           42             //Double Goer Golden Chest 1
-84        *           *           *              -1           43             //Double Goer Golden Chest 2
-85        *           *           *              -1           44             //Double Goer Golden Chest 3
-86        *           *           *              -1           45             //Double Goer Golden Chest 4
-87        *           *           *              -1           46             //Double Goer Golden Chest 5
-88        *           *           *              -1           47             //Imperial Guardian Side Boss 1
-89        *           *           *              -1           48             //Imperial Guardian Side Boss 2
-90        *           *           *              -1           49             //Imperial Guardian Side Boss 3
-91        *           *           *              -1           50             //Imperial Guardian Side Boss 4
-92        *           *           *              -1           51             //Imperial Guardian Side Boss 5
-93        *           *           *              -1           52             //Imperial Guardian Main Boss 1
-94        *           *           *              -1           53             //Imperial Guardian Main Boss 2
-95        *           *           *              -1           54             //Imperial Guardian Main Boss 3
-96        *           *           *              -1           55             //Imperial Guardian Main Boss 4
-97        *           *           *              -1           56             //Imperial Guardian Main Boss 5
-98        7179        14          *              -1           *              //Blue Luck Pouch
-99        7179        15          *              -1           *              //Red Luck Pouch
-100       7291        *           *              -1           *              //Golden Box
-101       7292        *           *              -1           *              //Silver Box
-102       7309        *           *              -1           *              //Shining Jewelry Case
-103       7310        *           *              -1           *              //Elegant Jewelry Case
-104       7311        *           *              -1           *              //Steel Jewelry Case
-105       7312        *           *              -1           *              //Old Jewelry Case
-106       *           *           561            3            205            //Medusa
-107       *           *           *              -1           57             //Crywolf
-108       *           *           43             3            *              //Golden Budge Dragon
-109       *           *           78             3            *              //Golden Goblin
-110       *           *           54             3            *              //Golden Soldier
-111       *           *           53             3            *              //Golden Titan
-112       *           *           79             3            *              //Golden Dragon
-113       *           *           80             3            *              //Golden Lizard King
-114       *           *           81             3            *              //Golden Vepar
-115       *           *           82             3            *              //Golden Tantalos
-116       *           *           83             3            *              //Golden Iron Wheel
-117       *           *           502            3            *              //Golden Rabbit
-118       *           *           493            3            *              //Golden Dark Knight
-119       *           *           494            3            *              //Golden Devil
-120       *           *           495            3            *              //Golden Stone Golem
-121       *           *           496            3            *              //Golden Crust
-122       *           *           497            3            *              //Golden Satyros
-123       *           *           498            3            *              //Golden Twin Tail
-124       *           *           499            3            *              //Golden Iron Knight
-125       *           *           500            3            *              //Golden Napin
-126       *           *           501            3            *              //Golden Great Dragon
-127	  7319        *           *		-1	      *              //Box of Diamond
-128	  *           *           *             -1	      60             //Master Resets
-300       *           *           *             -1	      300            //Cria��o de Maria
-301       *           *           *             -1	      301            //Cria��o de Demon
+//编号   物品编号   物品等级   怪物类别 	 最高伤害人数 特殊数值   备注
+0         7179        0           *		 -1           *              //幸运宝箱
+1         *           *           55             3            *              //骷髅王
+2         *           *           42             3            *              //红龙
+3         7179        1           *              -1           *              //圣诞之星
+4         7179        3           *              -1           *              //爱情之心
+5         7179        5           *              -1           *              //银质勋章
+6         7179        6           *              -1           *              //金质勋章
+7         7179        8           *              -1           *              //昆顿宝箱 1
+8         7179        9           *              -1           *              //昆顿宝箱 2
+9         7179        10          *              -1           *              //昆顿宝箱 3
+10        7179        11          *              -1           *              //昆顿宝箱 4
+11        7179        12          *              -1           *              //昆顿宝箱 5
+12        *           *           *              -1           0              //血色城堡 1
+13        *           *           *              -1           1              //血色城堡 2
+14        *           *           *              -1           2              //血色城堡 3
+15        *           *           *              -1           3              //血色城堡 4
+16        *           *           *              -1           4              //血色城堡 5
+17        *           *           *              -1           5              //血色城堡 6
+18        *           *           *              -1           6              //血色城堡 7
+19        *           *           *              -1           7              //血色城堡 8
+20        *           *           *              -1           8              //赤色要塞 1
+21        *           *           *              -1           9              //赤色要塞 2
+22        *           *           *              -1           10             //赤色要塞 3
+23        *           *           *              -1           11             //赤色要塞 4
+24        *           *           *              -1           12             //赤色要塞 5
+25        *           *           *              -1           13             //赤色要塞 6
+26        *           *           *              -1           14             //赤色要塞 7
+27        *           *           135            3            *              //白色魔法师
+28        *           *           *              -1           15             //新手戒指 40
+29        *           *           *              -1           16             //新手戒指 80
+30        7179        7           *              -1           *              //天堂宝箱
+31        7179        13          *              -1           *              //蓝色爱心
+32        *           *           275             3            200            //魔王昆顿
+33        *           *           295            3            201            //炼狱魔王
+34        *           *           *              -1           17             //高级合成
+35        6176        *           *              -1           *              //红丝带箱
+36        6177        *           *              -1           *              //绿丝带箱
+37        6178        *           *              -1           *              //蓝丝带箱
+38        7200        0           *              -1           *              //粉红色宝箱
+39        7201        0           *              -1           *              //红色宝箱
+40        7202        0           *              -1           *              //蓝色宝箱
+41        7200        1           *              -1           *              //紫色糖果箱
+42        7201        1           *              -1           *              //红色糖果箱
+43        7202        1           *              -1           *              //蓝色糖果箱
+44        *           *           340            3            *              //黑暗精灵
+45        *           *           349            3            202            //巴卡斯司令官
+46        *           *           362            3            *              //玛雅左手
+47        *           *           363            3            *              //玛雅右手
+48        *           *           361            3            203            //咒怨魔王
+49        7213        *           *              -1           *              //万圣节南瓜
+50        *           *           365            3            *              //福袋
+51        7220        *           *              -1           *              //GM 宝箱
+52        7223        *           *              -1           *              //绿色神秘箱
+53        7224        *           *              -1           *              //粉色神秘箱
+54        7225        *           *              -1           *              //紫色神秘箱
+55        *           *           *              -1           18             //雷奥导师
+56        *           *           *              -1           19             //幻影寺院 1
+57        *           *           *              -1           20             //幻影寺院 2
+58        *           *           *              -1           21             //幻影寺院 3
+59        *           *           *              -1           22             //幻影寺院 4
+60        *           *           *              -1           23             //幻影寺院 5
+61        *           *           *              -1           24             //幻影寺院 6
+62        *           *           413            3            *              //月兔
+63        7252        *           *              -1           *              //樱花宝箱
+64        *           *           *              -1           25             //樱花合成 1
+65        *           *           *              -1           26             //樱花合成 2
+66        *           *           *              -1           27             //樱花合成 3
+67        *           *           459            3            204            //冰霜巨蛛
+68        *           *           463            3            *              //火花幽灵
+69        *           *           *              -1           28             //圣诞老人
+70        *           *           *              -1           29             //幸运硬币 1
+71        *           *           *              -1           30             //幸运硬币 2
+72        *           *           *              -1           31             //幸运硬币 3
+73        *           *           *              -1           32             //玛雅卡片合成 1
+74        *           *           *              -1           33             //玛雅卡片合成 2
+75        *           *           *              -1           34             //玛雅卡片合成 3
+76        *           *           *              -1           35             //玛雅卡片合成 4
+77        *           *           *              -1           36             //玛雅卡片合成 5
+78        *           *           *              -1           37             //生魂广场白银宝箱 1
+79        *           *           *              -1           38             //生魂广场白银宝箱 2
+80        *           *           *              -1           39             //生魂广场白银宝箱 3
+81        *           *           *              -1           40             //生魂广场白银宝箱 4
+82        *           *           *              -1           41             //生魂广场白银宝箱 5
+83        *           *           *              -1           42             //生魂广场黄金宝箱 1
+84        *           *           *              -1           43             //生魂广场黄金宝箱 2
+85        *           *           *              -1           44             //生魂广场黄金宝箱 3
+86        *           *           *              -1           45             //生魂广场黄金宝箱 4
+87        *           *           *              -1           46             //生魂广场黄金宝箱 5
+88        *           *           *              -1           47             //帝国要塞次要首领 1
+89        *           *           *              -1           48             //帝国要塞次要首领 2
+90        *           *           *              -1           49             //帝国要塞次要首领 3
+91        *           *           *              -1           50             //帝国要塞次要首领 4
+92        *           *           *              -1           51             //帝国要塞次要首领 5
+93        *           *           *              -1           52             //帝国要塞主首领 1
+94        *           *           *              -1           53             //帝国要塞主首领 2
+95        *           *           *              -1           54             //帝国要塞主首领 3
+96        *           *           *              -1           55             //帝国要塞主首领 4
+97        *           *           *              -1           56             //帝国要塞主首领 5
+98        7179        14          *              -1           *              //蓝色福袋
+99        7179        15          *              -1           *              //红色福袋
+100       7291        *           *              -1           *              //金箱子
+101       7292        *           *              -1           *              //银箱子
+102       7309        *           *              -1           *              //闪耀的宝石盒
+103       7310        *           *              -1           *              //精炼的宝石盒
+104       7311        *           *              -1           *              //铁制宝石盒
+105       7312        *           *              -1           *              //陈旧的宝石盒
+106       *           *           561            3            205            //美杜莎
+107       *           *           *              -1           57             //狼魂要塞
+108       *           *           43             3            *              //黄金幼龙
+109       *           *           78             3            *              //黄金哥布林
+110       *           *           54             3            *              //黄金斗士
+111       *           *           53             3            *              //泰坦
+112       *           *           79             3            *              //黄金龙
+113       *           *           80             3            *              //黄金巫师王
+114       *           *           81             3            *              //黄金美人鱼
+115       *           *           82             3            *              //黄金破坏骑士
+116       *           *           83             3            *              //黄金铁轮
+117       *           *           502            3            *              //黄金兔子
+118       *           *           493            3            *              //黄金暗黑骑士
+119       *           *           494            3            *              //黄金恶魔
+120       *           *           495            3            *              //黄金石巨人
+121       *           *           496            3            *              //黄金恶灵
+122       *           *           497            3            *              //黄金半兽人
+123       *           *           498            3            *              //黄金独步妖
+124       *           *           499            3            *              //黄金冰铁剑魂
+125       *           *           500            3            *              //黄金巨人
+126       *           *           501            3            *              //黄金巨龙
+127	  7319        *           *		-1	      *              //钻石箱
+128	  *           *           *             -1	      60             //大师转生
+300       *           *           *             -1	      300            //合成 Maria
+301       *           *           *             -1	      301            //合成 Demon
 end

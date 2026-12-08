@@ -1,5 +1,5 @@
 OpenFolder("Definitions")
----Requisitos de RESETS para entrar no Eventos
+---参加活动所需的转生次数
 BLOOD_CASTLE = {
 	{Index = 0, CommonMinLevel = 0, CommonMaxLevel = 5, SpecialMinLevel = 1, SpecialMaxLevel = 4},
 	{Index = 1, CommonMinLevel = 6, CommonMaxLevel = 10, SpecialMinLevel = 5, SpecialMaxLevel = 8},
@@ -29,7 +29,7 @@ CHAOS_CASTLE = {
 }
 ------------------------------------
 
----Requisitos de Level para entrar no Illusion Temple
+---进入幻影寺院所需的等级
 ILLUSION_TEMPLE = {
 	{Index = 0, MinLevel = 1, MaxLevel = 5},
 	{Index = 1, MinLevel = 6, MaxLevel = 10},

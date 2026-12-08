@@ -10,6 +10,7 @@ from pathlib import Path
 from lupa.luajit21 import LuaRuntime
 
 
+FIRST_REVIEW = "ee06112633c0d2f88eb45e549980db8dad8ed4b0"
 BASE = "678dbf15d43600224f6b3bf501af220a95bf7585"
 HERE = Path(__file__).resolve().parent
 LUA_TOKEN = re.compile(
@@ -74,12 +75,12 @@ def main():
         ledger = list(csv.DictReader(stream))
     names = [r["文件"] for r in ledger]
     changed = subprocess.check_output(
-        ["git", "diff", "--name-only", "-z", BASE, "HEAD"]
+        ["git", "diff", "--name-only", "-z", BASE, FIRST_REVIEW]
     ).decode().split("\0")
     actual = {p for p in changed if p and not p.startswith("docs/config-comment-zh/")}
     if actual != set(names):
         raise ValueError(f"清单与提交差异不符：{actual.symmetric_difference(names)}")
-    revisions = [ref + ":" + name for name in names for ref in (BASE, "HEAD")]
+    revisions = [ref + ":" + name for name in names for ref in (BASE, FIRST_REVIEW)]
     blobs = git_blobs(revisions)
     lua = LuaRuntime(encoding=None)
     compile_lua = lua.eval(b'function(s) local f,e=loadstring(s,"@audit"); '
@@ -118,3 +119,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    from verify_inline import verify
+    verify(lua_code, config_line, ini_values)

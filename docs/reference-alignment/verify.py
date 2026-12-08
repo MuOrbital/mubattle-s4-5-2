@@ -38,7 +38,7 @@ def quest_words(blob):
         start += 6 + length
 
 
-# Target record width, header size, checksum key and localized field widths.
+# 以下依次为目标记录宽度、表头大小、校验密钥和各本地化字段的宽度。
 layouts = {
     'item_eng.bmd': (84, 0, 0xe2f1, {0: 30}),
     'skill_eng.bmd': (80, 0, 0x5a18, {0: 32}),
@@ -63,7 +63,7 @@ def verify(path, rows):
             assert row[4] == row[5], (path, row[1])
             old_args, new_args = FORMAT.findall(row[3]), FORMAT.findall(row[5])
             if path == 'Cliente/Data/Local/Text.txt' and row[1] == '1620':
-                # The final argument in the sole caller is an optional empty string.
+                # 唯一调用点的最后一个参数可选，传入值为空字符串。
                 source = Path('Source/Main/source/ZzzInventory.cpp').read_bytes()
                 assert source.count(b'GlobalText[1620]') == 1
                 assert b'GlobalText[1620], Text2, Text, "")' in source

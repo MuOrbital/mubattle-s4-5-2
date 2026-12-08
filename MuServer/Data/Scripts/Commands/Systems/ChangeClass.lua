@@ -1,4 +1,4 @@
---[[ Change Class System ]]--
+--[[ 转职系统 ]]--
 ChangeClass = {}
 
 function ChangeClass.Command(aIndex, Arguments, Type)
@@ -115,7 +115,7 @@ function ChangeClass.Command(aIndex, Arguments, Type)
     end
 
     if refresh == 1 then
-        -- Dele��o da tabela CustomAttack
+        -- 删除 CustomAttack 表中的记录
         local CharacterName = player:getName()
         local db = DataBase.getDb()
         if db then
@@ -126,7 +126,7 @@ function ChangeClass.Command(aIndex, Arguments, Type)
             db:clear()
         end
 
-        -- Aplica��o da mudan�a de classe
+        -- 应用职业变更
         player:setClass(class)
         player:setDbClass(dbclass)
         player:setChangeUP(dbclass % 16)
@@ -139,7 +139,7 @@ function ChangeClass.Command(aIndex, Arguments, Type)
         ResetQuest(aIndex)
         GCQuestInfoSend(aIndex)
 
-        -- Refresh do personagem
+        -- 刷新角色
         ClearViewPort(aIndex)
         MakePreview(aIndex)
         ClearAllBuff(aIndex)
@@ -147,7 +147,7 @@ function ChangeClass.Command(aIndex, Arguments, Type)
         ViewportCreate(aIndex)
         CalCharacter(aIndex)
 
-        -- Desconex�o do personagem (igual ao CharFull)
+        -- 断开角色连接（与 CharFull 相同）
         --CloseChar(aIndex, 1)
         --SendMessage(string.format("Desconectando Personagem"), aIndex, 1)
     end

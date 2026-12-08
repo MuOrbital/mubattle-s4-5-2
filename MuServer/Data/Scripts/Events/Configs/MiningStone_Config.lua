@@ -1,51 +1,51 @@
 --[[
     +--------------------------------------------------------------------+
-    � Mining Stones Script - MuBattle Season 4 				 �
-    �--------------------------------------------------------------------�
-    � Criado por: Mineiro MuOnline 					 �
-    � Site: https://youtube.com/@mineiromuonline 			 �
-    � Contato WhatsApp: 31 9 8255 6150 (Mineiro) 			 �
-    � 									 �
-    � Emulador: Surce Pr�pria MuBattle - Lua OgocX 			 �
-    � Site: https://playmubattle.com/site/ 				 �
-    � 									 �
-    � Descri��o: Script para evento MiningStone, Pedras aparecem no mapa �
-    � os players mineiram por tempo X e recebem recomensas 	 	 �
+    ¦ MuBattle 第四赛季采矿活动脚本 ¦
+    ¦--------------------------------------------------------------------¦
+    ¦ Criado por: Mineiro MuOnline 					 ¦
+    ¦ Site: https://youtube.com/@mineiromuonline 			 ¦
+    ¦ Contato WhatsApp: 31 9 8255 6150 (Mineiro) 			 ¦
+    ¦ 									 ¦
+    ¦ 模拟器：MuBattle 自有源码，Lua 由 OgocX 提供 ¦
+    ¦ Site: https://playmubattle.com/site/ 				 ¦
+    ¦ 									 ¦
+    ¦ 采矿活动在地图中生成矿石。 ¦
+    ¦ 玩家采矿达到指定时长后获得奖励。 ¦
     +--------------------------------------------------------------------+
 --]]
 
 MiningStone_Config = {
-    Enabled = true, 				-- true = Ativa / False = Desativa o sistema
-    Packet = 0x34, 				-- Packet de informa��es (do cliente deve ser igual)
-    Command = "/mining", 			-- Comando GM para iniciar manualmente
-    GMLevel = 2, 				-- Level de permiss�o de GM para usar o comando 2 = Ctlcode 32
-    Duration = 20, 				-- Tempo de dura��o do Evento em Minutos
-    MiningTime = 50, 				-- Tempo necess�rio para completar a minera��o (segundos) - (No cliente deve ser igual)
-    MiningRange = 4, 				-- Dist�ncia m�xima permitida a se afastar da stones
-    StonesPerMap = 20, 				-- Quantidade de stones por mapa
-    MonsterClass = 708, 			-- ID da classe do monstro (stone)
-    MapType = 1, 				-- 0 = spawn em TODOS os mapas acima | 1 = spawn em APENAS 1 mapa aleat�rio da lista
-    ShowMapInStartMessage = 0,      		-- 0 = n�o exibe nome do mapa na mensagem de in�cio | 1 = exibe Nome (apenas se MapType = 1)
-    ShowLocationInMiningMessage = 3,		-- 0 = sem localiza��o | 1 = s� mapa | 2 = mapa + X (Y=***) | 3 = mapa + X + Y completo
-    ShowRemainingStonesMessage = 1,		-- 0 = n�o exibe quantas stones faltam | 1 = exibe junto da mensagem de sucesso
-    DropsPerStone = 5, 				-- quantidade de itens dropados por pedra minerada com sucesso
+    Enabled = true, 				-- true 启用系统，false 关闭系统
+    Packet = 0x34, 				-- 信息包编号，须与客户端一致
+    Command = "/mining", 			-- GM 手动开启活动的命令
+    GMLevel = 2, 				-- 使用命令所需的 GM 权限等级，2 对应 Ctlcode 32
+    Duration = 20, 				-- 活动持续时间（分钟）
+    MiningTime = 50, 				-- 完成采矿所需的秒数，须与客户端一致
+    MiningRange = 4, 				-- 玩家可离开矿石的最远距离
+    StonesPerMap = 20, 				-- 每张地图的矿石数量
+    MonsterClass = 708, 			-- 矿石的怪物类别 ID
+    MapType = 1, 				-- 0 在上述所有地图生成，1 仅在列表中随机选一张地图生成
+    ShowMapInStartMessage = 0,      		-- 0 开始消息中隐藏地图名，1 显示地图名（仅在 MapType = 1 时适用）
+    ShowLocationInMiningMessage = 3,		-- 0 隐藏位置，1 仅显示地图，2 显示地图和 X（Y=***），3 显示地图和完整 X、Y 坐标
+    ShowRemainingStonesMessage = 1,		-- 0 隐藏剩余矿石数量，1 在采矿成功的消息中显示
+    DropsPerStone = 5, 				-- 成功开采一块矿石后掉落的物品数量
     Maps = {
         [0] = "勇者大陆",
         [2] = "冰风谷",
         [3] = "仙踪林",
     },
--- hor�rios autom�ticos de in�cio do evento (DAY_OF_WEEK = Dia da Semana (1 Seg, 2 Ter,...) -1 = todos os dias)
--- ANNOUNCE_TIME = tempo para come�ar notificar no Global (minutos)
+-- 活动自动开始时间。DAY_OF_WEEK 表示星期（1 为周一，2 为周二，以此类推），-1 表示每天。
+-- ANNOUNCE_TIME：提前多少分钟开始发送全服通知
     AUTO_START = {
         {DAY_OF_WEEK = -1, HOUR = 00, MINUTE = 00, ANNOUNCE_TIME = 3},
         {DAY_OF_WEEK = -1, HOUR = 06, MINUTE = 00, ANNOUNCE_TIME = 3},
         {DAY_OF_WEEK = -1, HOUR = 12, MINUTE = 00, ANNOUNCE_TIME = 3},
         {DAY_OF_WEEK = -1, HOUR = 18, MINUTE = 00, ANNOUNCE_TIME = 3},
         --{DAY_OF_WEEK = 1, HOUR = 19, MINUTE = 00, ANNOUNCE_TIME = 3},
-        -- etc...
+        -- 依此类推
     },
   
--- lista de itens dropados ao Mineirar com Sucesso (sorteio por Rate)
+-- 成功采矿后的掉落列表，按 Rate 抽取
     Drops = {
         {Section=14, Index=53, Level=0, Rate=80},
 	{Section=14, Index=96, Level=0, Rate=20},

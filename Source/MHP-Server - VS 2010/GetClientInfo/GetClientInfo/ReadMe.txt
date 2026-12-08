@@ -1,40 +1,40 @@
 ========================================================================
-    CONSOLE APPLICATION : GetMainInfo Project Overview
+    控制台应用程序 GetMainInfo 项目概览
 ========================================================================
 
-AppWizard has created this GetMainInfo application for you.
+AppWizard 生成了 GetMainInfo 应用程序。
 
-This file contains a summary of what you will find in each of the files that
-make up your GetMainInfo application.
+本文说明组成应用程序的各个文件，
+下文以 GetMainInfo 项目为例。
 
 
 GetMainInfo.vcxproj
-    This is the main project file for VC++ projects generated using an Application Wizard.
-    It contains information about the version of Visual C++ that generated the file, and
-    information about the platforms, configurations, and project features selected with the
-    Application Wizard.
+    这是由应用程序向导生成的 VC++ 主项目文件。
+    它记录生成该文件的 Visual C++ 版本，
+    以及创建项目时选择的平台、配置与功能。
+    这些选项来自应用程序向导。
 
 GetMainInfo.vcxproj.filters
-    This is the filters file for VC++ projects generated using an Application Wizard. 
-    It contains information about the association between the files in your project 
-    and the filters. This association is used in the IDE to show grouping of files with
-    similar extensions under a specific node (for e.g. ".cpp" files are associated with the
-    "Source Files" filter).
+    这是应用程序向导为 VC++ 项目生成的筛选器文件。
+    它记录项目文件与筛选器的关联。
+    IDE 根据这些关联将文件分组，
+    例如把扩展名为 .cpp 的文件归入
+    “Source Files”（源文件）节点。
 
 GetMainInfo.cpp
-    This is the main application source file.
+    这是应用程序的主源文件。
 
 /////////////////////////////////////////////////////////////////////////////
-Other standard files:
+其他标准文件
 
 StdAfx.h, StdAfx.cpp
-    These files are used to build a precompiled header (PCH) file
-    named GetMainInfo.pch and a precompiled types file named StdAfx.obj.
+    这些文件用于构建预编译头（PCH），
+    生成 GetMainInfo.pch 和预编译类型文件 StdAfx.obj。
 
 /////////////////////////////////////////////////////////////////////////////
-Other notes:
+其他说明
 
-AppWizard uses "TODO:" comments to indicate parts of the source code you
-should add to or customize.
+AppWizard 使用 TODO: 注释标出
+需要补充或自定义的源代码位置。
 
 /////////////////////////////////////////////////////////////////////////////
