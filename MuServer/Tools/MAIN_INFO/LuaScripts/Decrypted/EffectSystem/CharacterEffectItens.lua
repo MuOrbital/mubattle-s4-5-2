@@ -8,7 +8,7 @@ CUSTOM_EFFECT_INFOS[GET_ITEM_MODEL(0, 511)] = {
 }
 
 function CharacterItensEffect(ObjectStruct, BMDStruct, ItemIndex)
-	--元组内的效果
+	--Effects in tuple
 	effectInfo = CUSTOM_EFFECT_INFOS[ItemIndex]
 	
 	if effectInfo ~= nil

@@ -1,6 +1,6 @@
 CUSTOM_WORLD_INFO =
 {
-	{ MapIndex = 85, WorldFolder = 86, Effect = -1, TextIndex = 4014, TerrainExt = 0, ImageName = "ArenaVIP.tga", Mp3Name = "Data//Music//Aida.mp3" },  	--VIP 竞技场
+	{ MapIndex = 85, WorldFolder = 86, Effect = -1, TextIndex = 4014, TerrainExt = 0, ImageName = "ArenaVIP.tga", Mp3Name = "Data//Music//Aida.mp3" },  	--Arena VIP
 }
 
 function StartLoadCustomWorld()

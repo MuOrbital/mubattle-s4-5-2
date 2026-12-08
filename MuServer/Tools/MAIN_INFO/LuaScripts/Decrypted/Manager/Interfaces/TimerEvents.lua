@@ -26,7 +26,7 @@ TIMER_EVENTS_TEXTS['Spn'] = {
 [4] = 'Actualizar p�gina',
 }
 
---增加活动时请同步调大此值
+--need increase here if have more events
 TIMER_EVENTS_COUNT = 21
 
 TIMER_EVENTS_INFO = {}
@@ -116,12 +116,12 @@ function TimerEvents.RenderFrame()
     local PosX = (640 / 2) - (230 / 2) + GetWideX()
     local PosY = 80
 
-    --绘制窗口
+    --Render Window
     RenderImage(31319, PosX, PosY + 2.0, 222.0, 257.0)
 
     RenderImage(31328, PosX, PosY, 230, 67)
 
-    --关闭
+    --Close
     --RenderImage(32451, PosX + (230 - 36), PosY, 36, 29)
 
     PosY = PosY + 45.0
@@ -139,13 +139,13 @@ function TimerEvents.RenderFrame()
 
     PosY = 80
 
-    --绘制文字
+    --Render Texts
     TimerEvents.RenderText(PosX, PosY)
 
 
     if TimerEventsMaxPages > 0
     then
-        --左
+        --left
         if (MousePosX() >= (PosX + 70) and MousePosX() <= (PosX + 70) + 25)
             and (MousePosY() >= (PosY + 240) and MousePosY() <= (PosY + 240) + 16)
         then
@@ -154,7 +154,7 @@ function TimerEvents.RenderFrame()
             RenderImage2(32343, PosX + 75, PosY + 240, 18.0, 13.0, 0, 0.0, 0.52, 0.18, 1, 1, 1.0)
         end
 
-        --右
+        --right
         if (MousePosX() >= (PosX + 135) and MousePosX() <= (PosX + 135) + 25)
             and (MousePosY() >= (PosY + 240) and MousePosY() <= (PosY + 240) + 16)
         then
@@ -405,7 +405,7 @@ function TimerEvents.UpdateMouse()
 
     if TimerEventsMaxPages > 0
     then
-        --左
+        --left
         if (MouseX >= (PosX + 70) and MouseX <= (PosX + 70) + 25)
             and (MouseY >= (PosY + 240) and MouseY <= (PosY + 240) + 16)
         then
@@ -416,7 +416,7 @@ function TimerEvents.UpdateMouse()
             end
         end
 
-        --右
+        --right
         if (MouseX >= (PosX + 135) and MouseX <= (PosX + 135) + 25)
             and (MouseY >= (PosY + 240) and MouseY <= (PosY + 240) + 16)
         then

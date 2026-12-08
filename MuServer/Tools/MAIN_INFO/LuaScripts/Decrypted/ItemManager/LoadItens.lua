@@ -1,7 +1,7 @@
 OpenFolder("Definitions")
 
 function StartLoadItens()
-	--自定义宝石还须在此添加
+	--CustomJewes também devem ser adicionadas aqui!
 	LoadItem(GET_ITEM_MODEL(14, 244), 050, 050, 050, 'Jewel181') 
 	LoadItem(GET_ITEM_MODEL(14, 245), 050, 050, 050, 'Jewel182') 
 	LoadItem(GET_ITEM_MODEL(14, 246), 050, 050, 050, 'Jewel183') 

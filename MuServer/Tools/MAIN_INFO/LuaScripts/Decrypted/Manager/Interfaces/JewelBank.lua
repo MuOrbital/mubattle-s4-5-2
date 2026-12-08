@@ -1,20 +1,20 @@
--- true 启用系统，false 关闭系统
+-- true Ativa o sistema, false desativa
 JewelBank_Enabled = true
 
--- 界面 ID，须与其他自定义系统的编号区分
+-- Id da interface, n�o pode ser igual a nenhum outro sistema custom
 JewelBank_WindowId = 1
 
--- 系统数据包编号，须与其他系统的编号区分
+-- Numero do Packet usado no sistema (n�o pode ser igual ao de nenhum outro sistema)
 JewelBank_Packet = 0x01
 
--- ListID 须与服务端相同，从 1 连续编号
--- 宝石物品编号
--- 宝石名称
--- 调整物品在界面上的位置
-	-- X 为水平位置：0 表示原位，负数向左，正数向右
-	-- Y 为垂直位置：0 表示原位，负数向上，正数向下
-	-- W 为鼠标悬停时触发物品旋转区域的宽度
-	-- H 为鼠标悬停时触发物品旋转区域的高度
+-- ListID (tem que ser o mesmo da configura��o no servidor)(tem que come�ar no 1 e n�o pode pular)
+-- Index da j�ia
+-- Nome da j�ia
+-- Ajuste de posi��o do item na interface:
+	-- X posi��o horizontal (0 = posi��o original, menor que 0 move para esquerda, mais que 0 move para direita)
+	-- Y posi��o vertical (0 = posi��o original, menor que 0 move para esquerda, mais que 0 move para direita) 
+	-- W largura da area que faz o item girar com mouse em cima
+	-- H altura da area que faz o item girar com mouse em cima
 JewelBank_Jewels = {
 {ListID = 1, Index = GET_ITEM(12, 15), Nome = "玛雅之石",			Position = {X = 2, Y = -3, W = 13, H = 13}},
 {ListID = 2, Index = GET_ITEM(14, 13), Nome = "祝福宝石",			Position = {X = 2, Y =  0, W = 13, H = 13}},
@@ -37,7 +37,7 @@ JewelBank_Jewels = {
 {ListID = 18, Index = GET_ITEM(14, 251), Nome = "戒指生命宝石",		Position = {X = 2, Y =  0, W = 13, H = 13}},
 {ListID = 19, Index = GET_ITEM(14, 252), Nome = "生命属性移除宝石",		Position = {X = 2, Y =  0, W = 13, H = 13}},
 }
--- 系统文本
+-- Textos do sistema
 JewelBank_Texts = {}
 JewelBank_Texts["Por"] = {
 [1] = " Banco de Joias     ",
@@ -60,7 +60,7 @@ JewelBank_Texts["Spn"] = {
 
 
 
--- 代码开始，修改前请确认了解其用途 --
+-- IN�CIO DO C�DIGO, S� MEXA SE SOUBER O QUE EST� FAZENDO --
 JewelBank = {}
 JewelBank_Buttons = {}
 JewelBank_WorkArea = {X1 = 260, X2 = 450, Y1 = 0, Y2 = 429}
@@ -307,7 +307,7 @@ function JewelBank.BeforeInterface()
 			RenderImage(31270, 426-JewelBank_WindowOffset + (2*GetWideX()), y, 7, 5)
 		end
 		RenderImage(31271, 426-JewelBank_WindowOffset + (2*GetWideX()), 397, 7, 3)
-		RenderImage(31272, 422-JewelBank_WindowOffset + (2*GetWideX()), (192+JewelBank_ScrollBar.Pos), 15, 30)	-- 滚动条
+		RenderImage(31272, 422-JewelBank_WindowOffset + (2*GetWideX()), (192+JewelBank_ScrollBar.Pos), 15, 30)	-- scrollbar
 			
 		local ItemY = 223
 		for i in ipairs(JewelBank_List) do

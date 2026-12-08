@@ -1,4 +1,4 @@
----请在客户端中使用此脚本的加密版本
+---Mantenha este script sempre Encriptado no Cliente
 local HEADCODE_HWID = 0xF1
 
 local hardwareID = GetHardwareId() or "N/A"

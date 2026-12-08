@@ -161,7 +161,7 @@ function InterfaceController.LoadImages(callback)
 end
 
 --[[
-文件夹加载调用须保留在此处
+CALL FOLDER NEED STAY HERE
 --]]
 OpenFolder("Definitions")
 OpenFolder("Interfaces")

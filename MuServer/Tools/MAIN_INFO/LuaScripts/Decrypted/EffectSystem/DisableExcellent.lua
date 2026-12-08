@@ -1,8 +1,8 @@
 OpenFolder("Definitions")
 
 --[[
-    关闭卓越和套装装备的发光效果。
-    关闭卓越和套装装备的发光效果。
+    this disable glow excellent and ancient!
+    desabilita glow excellent e anciente!
 ]]--
 DISABLE_EXCELLENT_ITEMS = {
     { ItemIndex = GET_ITEM_MODEL(0, 511) },
