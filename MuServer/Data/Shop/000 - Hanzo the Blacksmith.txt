@@ -1,33 +1,33 @@
-//Section   	Type    Level   Dur     Skill   Luck    Option  ExcOp   Coment
-7		1	7	255	0	1	0	0	// Dragon Helm
-7		16	7	255	0	1	1	0	// Black Dragon Helm
-7		17	7	255	0	1	1	0	// Dark Phoenix Helm
-0		14	7	255	1	1	1	0	// Lighting Sword
-0		13	7	255	1	1	1	0	// Double Blade
-8		1	7	255	0	1	1	0	// Dragon Armor
-8		16	7	255	0	1	1	0	// Black Dragon Armor
-8		17	7	255	0	1	1	0	// Dark Phoenix Armor
-0		16	7	255	1	1	1	0	// Sword of Destruction
-0		19	7	255	1	1	1	0	// Divine Sword of Archangel
-9		1	7	255	0	1	1	0	// Dragon Pants
-9		16	7	255	0	1	1	0	// Black Dragon Pants
-9		17	7	255	0	1	1	0	// Dark Phoenix Pants
-10		1	7	255	0	1	1	0	// Dragon Gloves
-10		16	7	255	0	1	1	0	// Black Dragon Gloves
-10		17	7	255	0	1	1	0	// Dark Phoenix Gloves
-0		20	7	255	1	1	1	0	// Knight Blade
-0		20	7	255	1	1	1	0	// Knight Blade
-11		1	7	255	0	1	1	0	// Dragon Boots
-11		16	7	255	0	1	1	0	// Black Dragon Boots
-11		17	7	255	0	1	1	0	// Dark Phoenix Boots
+//组号   	类型    等级   耐久度     技能   幸运    追加属性  卓越属性   备注
+7		1	7	255	0	1	0	0	// 龙王之盔
+7		16	7	255	0	1	1	0	// 黑龙王之盔
+7		17	7	255	0	1	1	0	// 黑凤凰之盔
+0		14	7	255	1	1	1	0	// 雷神之剑
+0		13	7	255	1	1	1	0	// 真红之剑
+8		1	7	255	0	1	1	0	// 龙王之铠
+8		16	7	255	0	1	1	0	// 黑龙王之铠
+8		17	7	255	0	1	1	0	// 黑凤凰之铠
+0		16	7	255	1	1	1	0	// 破坏之剑
+0		19	7	255	1	1	1	0	// 大天使之剑
+9		1	7	255	0	1	1	0	// 龙王护腿
+9		16	7	255	0	1	1	0	// 黑龙王护腿
+9		17	7	255	0	1	1	0	// 黑凤凰护腿
+10		1	7	255	0	1	1	0	// 龙王护手
+10		16	7	255	0	1	1	0	// 黑龙王护手
+10		17	7	255	0	1	1	0	// 黑凤凰护手
+0		20	7	255	1	1	1	0	// 断月之光
+0		20	7	255	1	1	1	0	// 断月之光
+11		1	7	255	0	1	1	0	// 龙王之靴
+11		16	7	255	0	1	1	0	// 黑龙王之靴
+11		17	7	255	0	1	1	0	// 黑凤凰之靴
 0		29	7	255	1	1	1	0	// 
-12		7	0	0	1	1	1	0	// Orb of Twisting Slash
-12		12	0	0	1	1	1	0	// Orb of Rageful Blow
-12		19	0	0	1	1	1	0	// Orb of Death Stab
-12		14	0	0	1	1	1	0	// Orb of Greater Fortitude
-12		13	0	0	1	1	1	0	// Orb of Impale
-12		44	0	0	1	1	1	0	// Crystal of Destruction
-12		16	0	255	0	0	0	0	// Orb of Fire Slash
-12		47	0	255	0	0	0	0	// Crystal of Flame Strike
-15		29	0	255	0	0	0	0	// Scroll of Gigantic Storm
+12		7	0	0	1	1	1	0	// 霹雳回旋斩之石
+12		12	0	0	1	1	1	0	// 雷霆裂闪之石
+12		19	0	0	1	1	1	0	// 袭风刺之石
+12		14	0	0	1	1	1	0	// 生命之光技能石
+12		13	0	0	1	1	1	0	// 钻云枪之石
+12		44	0	0	1	1	1	0	// 破坏一击之石
+12		16	0	255	0	0	0	0	// 玄月斩之石
+12		47	0	255	0	0	0	0	// 火剑袭之石
+15		29	0	255	0	0	0	0	// 闪电轰顶法书
 end

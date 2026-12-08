@@ -1,4 +1,4 @@
-//Index   Value   Encrypt   MaxDelay   MinCount   MaxCount
+//编号   数值   加密   最大延迟   最小数量   最大数量
 0         *       0         0          0          0
 1         *       0         0          0          0
 2         *       0         0          0          0

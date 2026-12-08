@@ -1,4 +1,4 @@
-//Section   Type   Level   Dur   Skill   Luck   Option   Excellent	Coment
+//组号   类型   等级   耐久度   技能   幸运   追加属性   卓越属性	备注
 7           39     2       0     0       1      1        0
 8           39     2       0     0       1      1        0
 9           39     2       0     0       1      1        0

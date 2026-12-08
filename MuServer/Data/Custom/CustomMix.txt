@@ -1,11 +1,11 @@
 0
-//Index   MixMoney   MixRate_AL0   MixRate_AL1   MixRate_AL2   MixRate_AL3
-180	  100000     50	           70		 70	       70                  //Criação de Demon (Devil)
-181	  100000     50	           70		 70	       70                  //Criação de Maria (Spirit Angel)
+//编号   合成费用   合成概率_AL0   合成概率_AL1   合成概率_AL2   合成概率_AL3
+180	  100000     50	           70		 70	       70                  //合成 Demon（Devil）
+181	  100000     50	           70		 70	       70                  //合成 Maria（Spirit Angel）
 end
 
 1
-//Index   Group   Count   ItemIndex 	ItemLevel   ItemOption1   ItemOption2   ItemOption3   ItemNewOption   ItemSetOption
+//编号   组号   数量   物品编号 	物品等级   物品属性1   物品属性2   物品属性3   物品卓越属性   物品套装属性
 180	  0	  10	  6656		-1		  -1		-1	      -1	    -1		    -1
 180	  0	  1	  6159		-1		  -1		-1	      -1	    -1		    -1
 181	  0	  10	  6657		-1		  -1		-1	      -1	    -1		    -1
@@ -13,7 +13,7 @@ end
 end
 
 2
-//Index   Group   BagSpecial
+//编号   组号   特殊掉落包
 180	  0	  300
 181	  0	  301
 end

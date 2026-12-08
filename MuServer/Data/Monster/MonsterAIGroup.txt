@@ -1,5 +1,5 @@
 0
-//Number   Guid   Monster   Rank   StartAI   AI1   AI2   AI3   CreateType   Map   X      Y      Dir   RegenType
+//编号   Guid   怪物   名次   初始AI   AI1   AI2   AI3   创建类型   地图   X      Y      朝向   重生类型
 1          0      340       0      10        11    31    2     0            34    110    77     *     1
 1          1      341       *      10        1     1     1     0            34    108    73     *     1
 1          2      341       *      10        1     1     1     0            34    110    73     *     1

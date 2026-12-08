@@ -1,3 +1,3 @@
-//MinLevel   MaxLevel   MinMasterLevel   MaxMasterLevel   MinReset   MaxReset   MinMasterReset   MaxMasterReset   ExperienceRate
+//最低等级   最高等级   最低大师等级   最高大师等级   最少转生次数   最多转生次数   最低大师转生数   最高大师转生数   经验倍率
 //*	     *		*		 *		  0	     5		*		 *		  100
 end

@@ -1,11 +1,11 @@
 [GameServerInfo]
 ;==================================================
-; Disable Wing Mix Settings
+; 翅膀合成禁用选项
 ;==================================================
 DisableWingMixSU = 0
 
 ;==================================================
-; Chaos Item Mix Settings
+; 玛雅装备合成
 ;==================================================
 ChaosItemMixRate_AL0 = -1
 ChaosItemMixRate_AL1 = -1
@@ -13,7 +13,7 @@ ChaosItemMixRate_AL2 = -1
 ChaosItemMixRate_AL3 = -1
 
 ;==================================================
-; Devil Square Mix Settings
+; 恶魔广场通行证合成
 ;==================================================
 DevilSquareMixRate1_AL0 = 80
 DevilSquareMixRate1_AL1 = 80
@@ -45,7 +45,7 @@ DevilSquareMixRate7_AL2 = 70
 DevilSquareMixRate7_AL3 = 70
 
 ;==================================================
-; Plus Item Mix Settings
+; 物品强化合成
 ;==================================================
 PlusItemLevelMixRate1_AL0 = 60
 PlusItemLevelMixRate1_AL1 = 60
@@ -73,7 +73,7 @@ PlusItemLevelMixRate6_AL2 = 100
 PlusItemLevelMixRate6_AL3 = 100
 
 ;==================================================
-; Dinorant Mix Settings
+; 彩云兽合成
 ;==================================================
 DinorantMixRate_AL0 = 70
 DinorantMixRate_AL1 = 70
@@ -81,7 +81,7 @@ DinorantMixRate_AL2 = 70
 DinorantMixRate_AL3 = 70
 
 ;==================================================
-; Fruit Mix Settings
+; 果实合成
 ;==================================================
 FruitMixRate_AL0 = 90
 FruitMixRate_AL1 = 90
@@ -89,7 +89,7 @@ FruitMixRate_AL2 = 90
 FruitMixRate_AL3 = 90
 
 ;==================================================
-; Wing2 Mix Settings
+; 二代翅膀合成
 ;==================================================
 Wing2MixRate_AL0 = -1
 Wing2MixRate_AL1 = -1
@@ -97,7 +97,7 @@ Wing2MixRate_AL2 = -1
 Wing2MixRate_AL3 = -1
 
 ;==================================================
-; Blood Castle Mix Settings
+; 血色城堡通行证合成
 ;==================================================
 BloodCastleMixRate1_AL0 = 80
 BloodCastleMixRate1_AL1 = 80
@@ -133,7 +133,7 @@ BloodCastleMixRate8_AL2 = 80
 BloodCastleMixRate8_AL3 = 80
 
 ;==================================================
-; Wing1 Mix Settings
+; 一代翅膀合成
 ;==================================================
 Wing1MixRate_AL0 = -1
 Wing1MixRate_AL1 = -1
@@ -141,7 +141,7 @@ Wing1MixRate_AL2 = -1
 Wing1MixRate_AL3 = -1
 
 ;==================================================
-; Pet Mix Settings
+; 宠物合成
 ;==================================================
 PetMixRate_AL0 = 60
 PetMixRate_AL1 = 60
@@ -149,7 +149,7 @@ PetMixRate_AL2 = 60
 PetMixRate_AL3 = 60
 
 ;==================================================
-; Piece of Horn Mix Settings
+; 兽角碎片合成
 ;==================================================
 PieceOfHornMixRate_AL0 = 70
 PieceOfHornMixRate_AL1 = 70
@@ -157,7 +157,7 @@ PieceOfHornMixRate_AL2 = 70
 PieceOfHornMixRate_AL3 = 70
 
 ;==================================================
-; Broken Horn Mix Settings
+; 折断的角合成
 ;==================================================
 BrokenHornMixRate_AL0 = 50
 BrokenHornMixRate_AL1 = 50
@@ -165,7 +165,7 @@ BrokenHornMixRate_AL2 = 50
 BrokenHornMixRate_AL3 = 50
 
 ;==================================================
-; Horn of Fenrir Mix Settings
+; 芬里尔之角合成
 ;==================================================
 HornOfFenrirMixRate_AL0 = 30
 HornOfFenrirMixRate_AL1 = 30
@@ -173,7 +173,7 @@ HornOfFenrirMixRate_AL2 = 30
 HornOfFenrirMixRate_AL3 = 30
 
 ;==================================================
-; Horn of Fenrir Upgrade Mix Settings
+; 芬里尔之角升级合成
 ;==================================================
 HornOfFenrirUpgradeMixRate_AL0 = -1
 HornOfFenrirUpgradeMixRate_AL1 = -1
@@ -181,7 +181,7 @@ HornOfFenrirUpgradeMixRate_AL2 = -1
 HornOfFenrirUpgradeMixRate_AL3 = -1
 
 ;==================================================
-; Shield Potion Mix Settings
+; 护盾药水合成
 ;==================================================
 ShieldPotionMixRate1_AL0 = 50
 ShieldPotionMixRate1_AL1 = 50
@@ -197,7 +197,7 @@ ShieldPotionMixRate3_AL2 = 30
 ShieldPotionMixRate3_AL3 = 30
 
 ;==================================================
-; Jewel of Harmony Item Purity Mix Settings
+; 再生宝石提炼
 ;==================================================
 JewelOfHarmonyItemPurityMixRate_AL0 = 100
 JewelOfHarmonyItemPurityMixRate_AL1 = 100
@@ -205,7 +205,7 @@ JewelOfHarmonyItemPurityMixRate_AL2 = 100
 JewelOfHarmonyItemPurityMixRate_AL3 = 100
 
 ;==================================================
-; Jewel of Harmony Item Smelt Mix Settings
+; 强化宝石冶炼
 ;==================================================
 JewelOfHarmonyItemSmeltMixRate1_AL0 = 50
 JewelOfHarmonyItemSmeltMixRate1_AL1 = 50
@@ -217,7 +217,7 @@ JewelOfHarmonyItemSmeltMixRate2_AL2 = 100
 JewelOfHarmonyItemSmeltMixRate2_AL3 = 100
 
 ;==================================================
-; Jewel of Harmony Item Restore Mix Settings
+; 还原再生属性
 ;==================================================
 JewelOfHarmonyItemRestoreMixRate_AL0 = 100
 JewelOfHarmonyItemRestoreMixRate_AL1 = 100
@@ -225,7 +225,7 @@ JewelOfHarmonyItemRestoreMixRate_AL2 = 100
 JewelOfHarmonyItemRestoreMixRate_AL3 = 100
 
 ;==================================================
-; Item380 Mix Settings
+; 380 级物品合成
 ;==================================================
 Item380MixRate1_AL0 = 50
 Item380MixRate1_AL1 = 50
@@ -237,7 +237,7 @@ Item380MixRate2_AL2 = 70
 Item380MixRate2_AL3 = 70
 
 ;==================================================
-; Illusion Temple Mix Settings
+; 幻影寺院通行证合成
 ;==================================================
 IllusionTempleMixRate1_AL0 = 70
 IllusionTempleMixRate1_AL1 = 70
@@ -265,7 +265,7 @@ IllusionTempleMixRate6_AL2 = 70
 IllusionTempleMixRate6_AL3 = 70
 
 ;==================================================
-; Feather Of Condor Mix Settings
+; 神鹰之羽合成
 ;==================================================
 FeatherOfCondorMixRate_AL0 = -1
 FeatherOfCondorMixRate_AL1 = -1
@@ -273,7 +273,7 @@ FeatherOfCondorMixRate_AL2 = -1
 FeatherOfCondorMixRate_AL3 = -1
 
 ;==================================================
-; Wing3 Mix Settings
+; 三代翅膀合成
 ;==================================================
 Wing3MixRate_AL0 = 100
 Wing3MixRate_AL1 = 100
@@ -281,7 +281,7 @@ Wing3MixRate_AL2 = 100
 Wing3MixRate_AL3 = 100
 
 ;==================================================
-; Socket Item Create Seed Mix Settings
+; 镶嵌物品合成：制作荧光宝石
 ;==================================================
 SocketItemCreateSeedMixRate_AL0 = -1
 SocketItemCreateSeedMixRate_AL1 = -1
@@ -289,7 +289,7 @@ SocketItemCreateSeedMixRate_AL2 = -1
 SocketItemCreateSeedMixRate_AL3 = -1
 
 ;==================================================
-; Socket Item Create Seed Sphere Mix Settings
+; 镶嵌物品合成：制作荧光宝石镶嵌体
 ;==================================================
 SocketItemCreateSeedSphereMixRate_AL0 = -1
 SocketItemCreateSeedSphereMixRate_AL1 = -1
@@ -297,7 +297,7 @@ SocketItemCreateSeedSphereMixRate_AL2 = -1
 SocketItemCreateSeedSphereMixRate_AL3 = -1
 
 ;==================================================
-; Socket Item Destroy Seed Mix Settings
+; 镶嵌物品合成：移除荧光宝石
 ;==================================================
 SocketItemDestroySeedMixRate_AL0 = 0
 SocketItemDestroySeedMixRate_AL1 = 0

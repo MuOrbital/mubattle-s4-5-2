@@ -1,5 +1,5 @@
 0
-//Index   Name                                 TargetType   ScopeType   ScopeValue   Delay   Slot1   Slot2   Slot3   Slot4   Slot5
+//编号   名称                                 目标类型   范围类型   范围值   延迟   栏位1   栏位2   栏位3   栏位4   栏位5
 1         "Monster Skill Unit"                 1            0           6            300     1       *       *       *       * 
 2         "Monster Skill Unit"                 1            0           6            300     14      7       *       *       * 
 3         "Monster Skill Unit"                 1            0           6            300     11      *       *       *       * 

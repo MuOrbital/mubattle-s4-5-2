@@ -1,29 +1,29 @@
-//Section       Type    Level   Dur     Skill   Luck    Option  ExcOp	Coment
-7		25	7	255	0	1	1	0	// Light Plate Mask
-7		26	7	255	0	1	1	0	// Adamantine Mask
-7		27	7	255	0	1	1	0	// Dark Steel Mask
-2		8	7	255	1	1	1	0	// Battle Scepter
-2		9	7	255	1	1	1	0	// Master Scepter
-8		25	7	255	0	1	1	0	// Light Plate Armor
-8		26	7	255	0	1	1	0	// Adamantine Armor
-8		27	7	255	0	1	1	0	// Dark Steel Armor
-2		10	7	255	1	1	1	0	// Great Scepter
-2		11	7	255	1	1	1	0	// Lord Scepter
-9		25	7	255	0	1	1	0	// Light Plate Pants
-9		26	7	255	0	1	1	0	// Adamantine Pants
-9		27	7	255	0	1	1	0	// Dark Steel Pants
-10		25	7	255	0	1	1	0	// Light Plate Gloves
-10		26	7	255	0	1	1	0	// Adamantine Gloves
-10		27	7	255	0	1	1	0	// Dark Steel Gloves
-12		21	0	255	0	0	1	0	// Scroll of FireBurst
-12		23	0	255	0	0	1	0	// Scroll of Critical Damage
-11		25	7	255	0	1	1	0	// Light Plate Boots
-11		26	7	255	0	1	1	0	// Adamantine Boots
-11		27	7	255	0	1	1	0	// Dark Steel Boots
-12		24	0	0	0	0	0	0	// Scroll of Electric Spark
-12		22	0	0	0	0	0	0	// Scroll of Summon
-12		35	0	0	0	0	0	0	// Scroll of Fire Scream
-12		48	0	0	0	0	0	0	// Scroll of Chaotic Diseier
-13		4	0	255	0	0	0	0	// Scroll of Chaotic Diseier
-13		5	0	255	0	0	0	0	// Scroll of Chaotic Diseier
+//组号       类型    等级   耐久度     技能   幸运    追加属性  卓越属性	备注
+7		25	7	255	0	1	1	0	// 圣元之盔
+7		26	7	255	0	1	1	0	// 圣魂之盔
+7		27	7	255	0	1	1	0	// 神圣之盔
+2		8	7	255	1	1	1	0	// 战斗权杖
+2		9	7	255	1	1	1	0	// 征服权杖
+8		25	7	255	0	1	1	0	// 圣元之铠
+8		26	7	255	0	1	1	0	// 圣魂之铠
+8		27	7	255	0	1	1	0	// 神圣之铠
+2		10	7	255	1	1	1	0	// 圣剑权杖
+2		11	7	255	1	1	1	0	// 王者权杖
+9		25	7	255	0	1	1	0	// 圣元护腿
+9		26	7	255	0	1	1	0	// 圣魂护腿
+9		27	7	255	0	1	1	0	// 神圣护腿
+10		25	7	255	0	1	1	0	// 圣元护手
+10		26	7	255	0	1	1	0	// 圣魂护手
+10		27	7	255	0	1	1	0	// 神圣护手
+12		21	0	255	0	0	1	0	// 星云火链卷轴
+12		23	0	255	0	0	1	0	// 致命圣印卷轴
+11		25	7	255	0	1	1	0	// 圣元之靴
+11		26	7	255	0	1	1	0	// 圣魂之靴
+11		27	7	255	0	1	1	0	// 神圣之靴
+12		24	0	0	0	0	0	0	// 圣极光卷轴
+12		22	0	0	0	0	0	0	// 星云召唤卷轴
+12		35	0	0	0	0	0	0	// 火舞旋风卷轴
+12		48	0	0	0	0	0	0	// 黑暗之力卷轴
+13		4	0	255	0	0	0	0	// 黑暗之力卷轴
+13		5	0	255	0	0	0	0	// 黑暗之力卷轴
 end

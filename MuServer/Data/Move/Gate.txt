@@ -1,4 +1,4 @@
-//Index   Flag   Map   X      Y      TX      TY      TargetGate   TargetDir   MinLevel   MaxLevel   MinReset   MaxReset   AccountLevel
+//编号   标志   地图   X      Y      TX      TY      目标传送门   目标朝向   最低等级   最高等级   最少转生次数   最多转生次数   账户等级
 1         1      0     121    232    123     233     2            0           20         400        *          *          0
 2         2      1     107    247    110     247     0            1           20         400        *          *          0
 3         1      1     108    248    109     248     4            0           0          400        *          *          0

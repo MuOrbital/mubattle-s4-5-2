@@ -1,11 +1,11 @@
 [GameServerInfo]
 ;==================================================
-; Verify Settings
+; 验证设置
 ;==================================================
 CustomerName = 
 
 ;==================================================
-; Server Settings
+; 服务器设置
 ;==================================================
 ServerName = GameServerCS
 ServerCode = 19
@@ -17,7 +17,7 @@ ServerMaxUserNumber = 1000
 CloseDelay = 0
 
 ;==================================================
-; Connection Settings
+; 连接设置
 ;==================================================
 DataServerAddress = 127.0.0.1
 DataServerPort = 55960
@@ -27,7 +27,7 @@ ConnectServerAddress = 127.0.0.1
 ConnectServerPort = 55557
 
 ;==================================================
-; Log Settings
+; 日志设置
 ;==================================================
 WriteChatLog = 1
 WriteCommandLog = 1
@@ -38,7 +38,7 @@ WriteCashShopLog = 1
 WriteChaosMixLog = 1
 
 ;==================================================
-; Hack Settings
+; 反作弊设置
 ;==================================================
 CheckSpeedHack = 0
 CheckSpeedHackTolerance = 0
@@ -50,7 +50,7 @@ CheckAutoComboHack = 0
 CheckAutoComboHackTolerance = 0
 
 ;==================================================
-; Common Settings
+; 通用设置
 ;==================================================
 MaxItemOption = 7
 MaxIpConnection = 10
@@ -59,7 +59,7 @@ SetItemAcceptHarmonySwitch = 0
 SocketItemHarmonySwitch = 0
 
 ;==================================================
-; Helper Settings (MuHelper oficial)
+; 官方奇迹助手（MuHelper）设置
 ;==================================================
 HelperSwitch = 1
 HelperActiveLevel = 80
@@ -71,18 +71,18 @@ HelperActiveMoney4 = 100
 HelperActiveMoney5 = 120
 
 ;==================================================
-; Monster Settings
+; 怪物设置
 ;==================================================
 MonsterLifeRate = 100
 
 ;==================================================
-; HealthBar Settings
+; 血条设置
 ;==================================================
 MonsterHealthBarSwitch = 1
 PlayerHealthBarSwitch = 1
 
 ;==================================================
-; PK Settings
+; PK 设置
 ;==================================================
 NonPK = 0
 PKLimitFree = 10000
@@ -90,22 +90,22 @@ PKDownTime1 = 3600
 PKDownTime2 = 3600
 
 ;==================================================
-; Trade Settings
+; 交易设置
 ;==================================================
 TradeSwitch = 1
 
 ;==================================================
-; Personal Shop Settings
+; 个人商店设置
 ;==================================================
 PersonalShopSwitch = 1
 
 ;==================================================
-; Duel Settings
+; 决斗设置
 ;==================================================
 DuelSwitch = 0
 
 ;==================================================
-; Guild Settings
+; 战盟设置
 ;==================================================
 GuildCreateSwitch = 1
 GuildDeleteSwitch = 1
@@ -117,7 +117,7 @@ GuildAllianceMaxCount = 1
 GuildOwnerDestroyLimit = 100
 
 ;==================================================
-; Elf Buffer Settings
+; 精灵辅助 NPC 设置
 ;==================================================
 ElfBufferMaxLevel_AL0 = 200
 ElfBufferMaxLevel_AL1 = 200
@@ -133,7 +133,7 @@ ElfBufferDefenseConstA = 45
 ElfBufferDefenseConstB = 3
 
 ;==================================================
-; Experience Settings
+; 经验设置
 ;==================================================
 AddExperienceRate_AL0 = 1000
 AddExperienceRate_AL1 = 1000
@@ -153,7 +153,7 @@ AddEventExperienceRate_AL2 = 1000
 AddEventExperienceRate_AL3 = 1000
 
 ;==================================================
-; Item Drop Settings
+; 物品掉落设置
 ;==================================================
 ItemDropTime = 30
 ItemDropRate_AL0 = 70
@@ -162,7 +162,7 @@ ItemDropRate_AL2 = 70
 ItemDropRate_AL3 = 70
 
 ;==================================================
-; Money Drop Settings
+; 金币掉落设置
 ;==================================================
 MoneyDropTime = 30
 MoneyAmountDropRate_AL0 = 70
@@ -171,9 +171,9 @@ MoneyAmountDropRate_AL2 = 70
 MoneyAmountDropRate_AL3 = 70
 
 ;==================================================
-; Advanced Money Drop Settings
-; If > 0 enable the system
-; Money Drop = (MoneyValue*MonterLevel) + % ItemBonus
+; 高级金币掉落设置
+; 大于 0 时启用此系统
+; 金币掉落公式：(MoneyValue*MonterLevel) + % ItemBonus
 ;==================================================
 MoneyValue_AL0 = 10
 MoneyValue_AL1 = 10
@@ -181,7 +181,7 @@ MoneyValue_AL2 = 10
 MoneyValue_AL3 = 10
 
 ;==================================================
-; Item Durability Settings
+; 物品耐久度
 ;==================================================
 WeaponDurabilityRate = 1000000
 ArmorDurabilityRate = 1000000
@@ -192,7 +192,7 @@ RingDurabilityRate = 1000000
 PetDurabilityRate = 1000000
 
 ;==================================================
-; Trade Item Block Settings
+; 禁止交易的物品
 ;==================================================
 TradeItemBlock = 0
 TradeItemBlockExc = 0
@@ -201,7 +201,7 @@ TradeItemBlockHarmony = 0
 TradeItemBlockSell = 0
 
 ;==================================================
-; Level Up Settings
+; 升级设置
 ;==================================================
 MaxLevelUp = 1
 MaxLevelUpEvent = 1
@@ -218,7 +218,7 @@ SULevelUpPoint = 5
 PlusStatPoint = 0
 
 ;==================================================
-; Create Character Settings
+; 创建角色
 ;==================================================
 CharacterCreateSwitch = 1
 MGCreateType = 0				
@@ -238,7 +238,7 @@ SUCreateLevel_AL2 = 0
 SUCreateLevel_AL3 = 0
 
 ;==================================================
-; Shield Gauge Settings
+; 护盾值
 ;==================================================
 ShieldGaugeRate = 90
 ShieldGaugeConstA = 12
@@ -247,14 +247,14 @@ ShieldGaugeAttackRate = 2
 ShieldGaugeAttackComboMiss = 0
 
 ;==================================================
-; Master Skill Tree Settings
+; 大师技能树
 ;==================================================
 MasterSkillTree = 1
 MasterSkillTreePoint = 1
 MasterSkillTreeMaxLevel = 200
 
 ;==================================================
-; Gens System Settings
+; 家族系统
 ;==================================================
 GensSystemSwitch = 0
 GensSystemGuildLock = 0
@@ -271,7 +271,7 @@ GensSystemStartRewardDay = 1
 GensSystemFinalRewardDay = 7
 
 ;==================================================
-; Pc Point Settings
+; PC 积分
 ;==================================================
 PcPointSwitch = 1
 PcPointMaxPoint = 32000
@@ -282,7 +282,7 @@ PcPointPointValue_AL2 = 1
 PcPointPointValue_AL3 = 1
 
 ;==================================================
-; Cash Shop Settings
+; 道具商城
 ;==================================================
 CashShopSwitch = 1
 CashShopScriptVersion1 = 512
@@ -298,7 +298,7 @@ CashShopGoblinPointValue_AL2 = 0
 CashShopGoblinPointValue_AL3 = 0
 
 ;==================================================
-; Party Settings
+; 组队设置
 ;==================================================
 PartyReconnectTime = 3000000
 PartyGeneralExperience1 = 100
@@ -313,7 +313,7 @@ PartySpecialExperience4 = 100
 PartySpecialExperience5 = 100
 
 ;==================================================
-; Potion Settings
+; 药水设置
 ;==================================================
 ApplePotionRate = 10
 SmallLifePotionRate = 20
@@ -336,7 +336,7 @@ EliteManaPotionRate = 100
 EliteShieldPotionRate = 65
 
 ;==================================================
-; Transformation Ring Settings
+; 变身戒指
 ;==================================================
 TransformationRing1 = 2
 TransformationRing2 = 7
@@ -346,7 +346,7 @@ TransformationRing5 = 9
 TransformationRing6 = 41
 
 ;==================================================
-; Jewel Settings
+; 宝石设置
 ;==================================================
 SoulSuccessRate_AL0 = 50
 SoulSuccessRate_AL1 = 50
@@ -378,7 +378,7 @@ AddLuckSuccessRate2_AL2 = 20
 AddLuckSuccessRate2_AL3 = 20
 
 ;==================================================
-; Fruit Settings
+; 果实设置
 ;==================================================
 FruitAddPointMin = 1
 FruitAddPointMax = 3
@@ -394,14 +394,14 @@ FruitSubPointSuccessRate_AL2 = -1
 FruitSubPointSuccessRate_AL3 = -1
 
 ;==================================================
-; Remover Recuo
-; Remove o recuo/empurrao das skills
+; 移除击退
+; 移除技能的击退效果
 ;==================================================
 DisableLightningEffect  = 1
 DisableCycloneEffect  = 1
 
 ;==================================================
-; Custom Online User
+; 自定义在线人数
 ;==================================================
 OnlineGmSwitch = 1
 OnlineUserSwitch = 1

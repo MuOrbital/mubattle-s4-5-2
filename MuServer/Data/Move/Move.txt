@@ -1,4 +1,4 @@
-//Index   Name                    RequireMoney   MinLevel   MaxLevel   MinReset   MaxReset   AccountLevel   Gate
+//编号   名称                    所需金币   最低等级   最高等级   最少转生次数   最多转生次数   账户等级   传送门
 1         "Arena"                 2000           50         400        *          *          0              50
 2         "Lorencia"              2000           10         400        *          *          0              17
 3         "Noria"                 2000           10         400        *          *          0              27

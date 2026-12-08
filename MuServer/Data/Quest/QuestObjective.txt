@@ -1,4 +1,4 @@
-//Number   Type   Index   Quantity   Level   Option1   Option2   Option3   NewOption   DropMinLevel   DropMaxLevel   ItemDropRate   RequireIndex   RequireState   DW      DK      FE      MG      DL      SU
+//编号   类型   编号   数量   等级   追加属性1   追加属性2   追加属性3   卓越属性   最低掉落等级   最高掉落等级   物品掉落率   所需编号   所需状态   DW      DK      FE      MG      DL      SU
 0          2      0       1000000    0       0         0         0         0           *              *              *              0              0              1       1       1       0       0       1
 0          2      0       1000000    0       0         0         0         0           *              *              *              0              3              1       1       1       0       0       1
 0          1      7191    1          0       0         0         0         0           45             60             1000           0              1              1       1       1       0       0       1

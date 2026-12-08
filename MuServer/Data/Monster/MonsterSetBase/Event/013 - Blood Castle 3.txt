@@ -1,68 +1,68 @@
 0
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
-232            13             00         010            009            01             //Archangel
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
+232            13             00         010            009            01             //大天使
 end
 
 
 1
-//Monster      MapNumber      Range      BeginPosX      BeginPosY      EndPosX      EndPosY      Direction      Quantity      Comment
+//怪物      地图编号      范围      起点X      起点Y      终点X      终点Y      朝向      数量      备注
 end
 
 
 2
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
 end
 
 
 3
-//Monster      MapNumber      Range      BeginPosX      BeginPosY      EndPosX      EndPosY      Direction     Quantity      Value      Comment
+//怪物      地图编号      范围      起点X      起点Y      终点X      终点Y      朝向     数量      数值      备注
 end
 
 
 4
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
-096            13             30         014            034            02             //Chief Skeleton Warrior
-096            13             30         014            038            02             //Chief Skeleton Warrior
-096            13             30         013            035            02             //Chief Skeleton Warrior
-096            13             30         013            028            02             //Chief Skeleton Warrior
-096            13             30         013            039            02             //Chief Skeleton Warrior
-096            13             30         014            027            02             //Chief Skeleton Warrior
-096            13             30         014            024            02             //Chief Skeleton Warrior
-096            13             30         015            031            02             //Chief Skeleton Warrior
-097            13             30         013            045            02             //Chief Skeleton Archer
-097            13             30         013            023            02             //Chief Skeleton Archer
-097            13             30         015            043            02             //Chief Skeleton Archer
-097            13             30         015            039            02             //Chief Skeleton Archer
-097            13             30         014            021            02             //Chief Skeleton Archer
-097            13             30         013            043            02             //Chief Skeleton Archer
-097            13             30         015            026            02             //Chief Skeleton Archer
-098            13             30         015            046            02             //Dark Skull Soldier
-098            13             30         015            063            02             //Dark Skull Soldier
-098            13             30         015            053            02             //Dark Skull Soldier
-098            13             30         013            065            02             //Dark Skull Soldier
-098            13             30         013            067            02             //Dark Skull Soldier
-098            13             30         014            064            02             //Dark Skull Soldier
-098            13             30         014            067            02             //Dark Skull Soldier
-098            13             30         013            053            02             //Dark Skull Soldier
-098            13             30         015            065            02             //Dark Skull Soldier
-098            13             30         015            060            02             //Dark Skull Soldier
-098            13             30         013            057            02             //Dark Skull Soldier
-099            13             30         013            069            02             //Giant Ogre
-099            13             30         014            056            02             //Giant Ogre
-099            13             30         014            070            02             //Giant Ogre
-099            13             30         013            048            02             //Giant Ogre
-099            13             30         013            063            02             //Giant Ogre
-111            13             30         013            078            02             //Red Skeleton Knight
-111            13             30         014            083            02             //Red Skeleton Knight
-111            13             30         014            078            02             //Red Skeleton Knight
-111            13             30         014            054            02             //Red Skeleton Knight
-111            13             30         014            036            02             //Red Skeleton Knight
-111            13             30         015            068            02             //Red Skeleton Knight
-111            13             30         014            047            02             //Red Skeleton Knight
-112            13             30         016            087            02             //Magic Skeleton
-112            13             30         012            081            02             //Magic Skeleton
-112            13             30         013            088            02             //Magic Skeleton
-112            13             30         013            085            02             //Magic Skeleton
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
+096            13             30         014            034            02             //假面武士
+096            13             30         014            038            02             //假面武士
+096            13             30         013            035            02             //假面武士
+096            13             30         013            028            02             //假面武士
+096            13             30         013            039            02             //假面武士
+096            13             30         014            027            02             //假面武士
+096            13             30         014            024            02             //假面武士
+096            13             30         015            031            02             //假面武士
+097            13             30         013            045            02             //假面弓手
+097            13             30         013            023            02             //假面弓手
+097            13             30         015            043            02             //假面弓手
+097            13             30         015            039            02             //假面弓手
+097            13             30         014            021            02             //假面弓手
+097            13             30         013            043            02             //假面弓手
+097            13             30         015            026            02             //假面弓手
+098            13             30         015            046            02             //骷灵战士
+098            13             30         015            063            02             //骷灵战士
+098            13             30         015            053            02             //骷灵战士
+098            13             30         013            065            02             //骷灵战士
+098            13             30         013            067            02             //骷灵战士
+098            13             30         014            064            02             //骷灵战士
+098            13             30         014            067            02             //骷灵战士
+098            13             30         013            053            02             //骷灵战士
+098            13             30         015            065            02             //骷灵战士
+098            13             30         015            060            02             //骷灵战士
+098            13             30         013            057            02             //骷灵战士
+099            13             30         013            069            02             //骷灵兽
+099            13             30         014            056            02             //骷灵兽
+099            13             30         014            070            02             //骷灵兽
+099            13             30         013            048            02             //骷灵兽
+099            13             30         013            063            02             //骷灵兽
+111            13             30         013            078            02             //骷灵骑士
+111            13             30         014            083            02             //骷灵骑士
+111            13             30         014            078            02             //骷灵骑士
+111            13             30         014            054            02             //骷灵骑士
+111            13             30         014            036            02             //骷灵骑士
+111            13             30         015            068            02             //骷灵骑士
+111            13             30         014            047            02             //骷灵骑士
+112            13             30         016            087            02             //骷灵巫师
+112            13             30         012            081            02             //骷灵巫师
+112            13             30         013            088            02             //骷灵巫师
+112            13             30         013            085            02             //骷灵巫师
 end
 
 

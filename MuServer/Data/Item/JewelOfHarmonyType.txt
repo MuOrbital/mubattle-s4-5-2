@@ -1,4 +1,4 @@
-//Section   Type   Level
+//组号   类型   等级
 0	    0	   4
 0	    1	   4
 0	    2	   4
