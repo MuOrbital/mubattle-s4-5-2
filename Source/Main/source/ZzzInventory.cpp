@@ -431,10 +431,8 @@ void RenderFlameEdges(float iPos_x, float fsy, float fWidth, float fHeight, SIZE
 }
 
 // Coordinates and corner radii here are framebuffer pixels, as in RenderColorRadius.
-static void RenderItemTipBorder(float x, float y, float width, float height, float radius)
+static void RenderItemTipBorder(float left, float top, float w, float h, float radius)
 {
-	const float left = ConvertX(x), top = ConvertY(y);
-	const float w = ConvertX(width), h = ConvertY(height);
 	const float quarterTurn = 1.570796327f;
 	const float arc = radius * quarterTurn;
 	const float perimeter = 2.f * (w + h - 4.f * radius) + 4.f * arc;
@@ -560,11 +558,12 @@ static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int
 		if (itemTip)
 		{
 			fsy = fmaxf(0.f, fminf(fsy, WindowHeight / g_fScreenRate_y - fHeight));
-			const float radius = fminf(5.f, 0.5f * fminf(ConvertX(fWidth), ConvertY(fHeight)));
+			const float widthPx = fWidth * g_fScreenRate_x, heightPx = fHeight * g_fScreenRate_y;
+			const float radius = fminf(5.f, 0.5f * fminf(widthPx, heightPx));
 			glColor4f(0.f, 0.f, 0.f, 1.f);
 			RenderColorRadius(float(iPos_x), fsy, fWidth, fHeight, 0, 0, radius);
 			if (radius > 0.f)
-				RenderItemTipBorder(float(iPos_x), fsy, fWidth, fHeight, radius);
+				RenderItemTipBorder(iPos_x * g_fScreenRate_x, fsy * g_fScreenRate_y, widthPx, heightPx, radius);
 			// Background and border shared the untextured state. Restore the
 			// text renderer through its state cache before drawing the first glyph.
 			EnableAlphaTest();
