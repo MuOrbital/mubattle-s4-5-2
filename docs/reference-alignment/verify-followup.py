@@ -47,6 +47,11 @@ def check_target_values(rows):
                     key = (int.from_bytes(record[:4], 'little'), int.from_bytes(record[80:84], 'little'))
                 for offset, width in widths.items():
                     raw = record[offset:offset+width].split(b'\0')[0]
+                    if filename == 'buffeffect_eng.bmd' and (key, offset) == (81, 58):
+                        field = record[offset:offset+width]
+                        assert field.startswith(b'\xff\xfe')
+                        end = next(i for i in range(2, width, 2) if field[i:i+2] == b'\0\0')
+                        raw = field[2:end].decode('utf-16le').encode()
                     actual.append((f'{key}@{offset}', raw))
         elif filename in ('slide_eng.bmd', 'credit.bmd'):
             decoded = xor(blob)

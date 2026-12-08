@@ -1,0 +1,27 @@
+﻿盘,槽,客户端配置行,预览编号,预览原标签,本版物品名,已确认MuEx物品名,MuEx同号条目,MuEx同号模型,MuEx同号名称,客户端依据,服务端配置行,实际奖品编号,已确认MuOnline物品名,服务端参考位置
+8,1,105,0/104,Sword Archangel,,,,,,本版 84 字节物品记录全零；MuEx 物品主表无该编号，缺预览装备的原始模型/物品表。,261,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,2,106,2/104,Scepter Archangel,,,,,,本版 84 字节物品记录全零；MuEx 物品主表无该编号，缺预览装备的原始模型/物品表。,262,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,3,107,4/104,Bow Archangel,,,,,,本版 84 字节物品记录全零；MuEx 物品主表无该编号，缺预览装备的原始模型/物品表。,263,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,4,108,5/104,Staff Archangel,,,356,apocalypse_staff.bmd,末世之杖,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,264,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,5,109,6/104,Shield Archangel,,,,,,本版 84 字节物品记录全零；MuEx 物品主表无该编号，缺预览装备的原始模型/物品表。,265,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,6,110,12/140,Pack 100 Harmonys,再生宝石组合,再生宝石组合,1363,jos.bmd,再生宝石组合,本版物品表同号名称及 MuEx 对应行一致。只确认物品名。,266,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,7,111,0/104,Sword Archangel,,,,,,本版 84 字节物品记录全零；MuEx 物品主表无该编号，缺预览装备的原始模型/物品表。,267,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,8,112,2/104,Scepter Archangel,,,,,,本版 84 字节物品记录全零；MuEx 物品主表无该编号，缺预览装备的原始模型/物品表。,268,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,9,113,4/104,Bow Archangel,,,,,,本版 84 字节物品记录全零；MuEx 物品主表无该编号，缺预览装备的原始模型/物品表。,269,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,10,114,5/104,Staff Archangel,,,356,apocalypse_staff.bmd,末世之杖,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,270,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,11,115,6/104,Shield Archangel,,,,,,本版 84 字节物品记录全零；MuEx 物品主表无该编号，缺预览装备的原始模型/物品表。,271,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+8,12,116,12/140,Pack 100 Harmonys,再生宝石组合,再生宝石组合,1363,jos.bmd,再生宝石组合,本版物品表同号名称及 MuEx 对应行一致。只确认物品名。,272,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,1,119,7/104,Helm Archangel [M],,,540,HelmMale104_fight.bmd,黑暗天使突击之盔,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,275,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,2,120,8/104,Armor Archangel [M],,,703,ArmorMale104.bmd,黑暗天使突击之铠,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,276,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,3,121,9/104,Pants Archangel [M],,,875,PantMale104.bmd,黑暗天使突击护腿,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,277,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,4,122,10/104,Gloves Archangel [M],,,,,,本版 84 字节物品记录全零；MuEx 物品主表无该编号，缺预览装备的原始模型/物品表。,278,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,5,123,11/104,Boots Archangel [M],,,1198,BootMale104.bmd,黑暗天使突击之靴,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,279,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,6,124,12/140,Pack 100 Harmonys,再生宝石组合,再生宝石组合,1363,jos.bmd,再生宝石组合,本版物品表同号名称及 MuEx 对应行一致。只确认物品名。,280,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,7,125,7/105,Helm Archangel [F],,,541,HelmMale112_knight.bmd,圣天使骑士之盔,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,281,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,8,126,8/105,Armor Archangel [F],,,704,ArmorMale112.bmd,圣天使骑士之铠,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,282,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,9,127,9/105,Pants Archangel [F],,,876,PantMale112.bmd,圣天使骑士护腿,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,283,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,10,128,10/105,Gloves Archangel [F],,,1038,GloveMale112.bmd,圣天使骑士护手,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,284,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,11,129,11/105,Boots Archangel [F],,,1199,BootMale112.bmd,圣天使骑士靴子,本版 84 字节物品记录全零；MuEx 同号有另一名称和模型，未建立与预览装备的模型绑定。,285,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+9,12,130,12/140,Pack 100 Harmonys,再生宝石组合,再生宝石组合,1363,jos.bmd,再生宝石组合,本版物品表同号名称及 MuEx 对应行一致。只确认物品名。,286,0/26,虚伪之剑,MuOnline/Data/lang/kor/item(Kor).txt L70
+12,7,168,5/19,Storm Blitz Stick,风影之杖,风影之杖,314,staff20.bmd,风影之杖,本版物品表同号名称及 MuEx 对应行一致。只确认物品名。,325,5/12,死神之杖,MuOnline/Data/lang/kor/item(Kor).txt L386
+12,12,173,5/19,Storm Blitz Stick,风影之杖,风影之杖,314,staff20.bmd,风影之杖,本版物品表同号名称及 MuEx 对应行一致。只确认物品名。,330,5/12,死神之杖,MuOnline/Data/lang/kor/item(Kor).txt L386

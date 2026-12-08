@@ -163,7 +163,9 @@ def main():
         if before == '尚未完成跨号调查':
             assert investigation == '本轮追踪' and status != before
     assert sum(r[2] == '尚未完成跨号调查' for r in rows) == 173
-    assert sum(r[4] == '已逐字配对' for r in rows) == 27
+    assert sum(r[4] == '已逐字配对' for r in rows if r[3] != 'ec3d20e3 后续追踪') == 27
+    assert [(r[0], r[1]) for r in rows if r[3] == 'ec3d20e3 后续追踪'] == [
+        ('Cliente/Data/Local/Eng/BuffEffect_eng.bmd', '81@58')]
     model = 'Data/Item/skeletonpet.bmd'
     assert (client / model).read_bytes() == (Path('Cliente') / model).read_bytes()
     assert hashlib.sha256((client / model).read_bytes()).hexdigest() == '05f7456f0023fc39325fe3e802d8d62b5617b3e0aaeaf0f41fc32468a0af9ddd'
@@ -178,7 +180,7 @@ def main():
             assert len(data) == int(record[1]) and hashlib.sha256(data).hexdigest() == record[digest_column], record[0]
     verify_dynamic(client, entries)
     verify_products(server, client)
-    print('521 determinations, 173 cross-ID investigations, 27 confirmed table keys')
+    print('521 determinations, 173 cross-ID investigations, 27 keys confirmed at ec3d20e3, 1 since')
 
 
 if __name__ == '__main__':

@@ -2739,9 +2739,9 @@ Source/Main/source/NewUIOptionWindow.cpp,75,RenderText,,0,动态输入，查调�
 Source/Main/source/NewUIOptionWindow.cpp,705,RenderText,,1,本地调用点，未建立唯一参考键
 Source/Main/source/NewUIOptionWindow.cpp,711,RenderText,,1,本地调用点，未建立唯一参考键
 Source/Main/source/NewUIOptionWindow.cpp,717,RenderText,,1,本地调用点，未建立唯一参考键
-Source/Main/source/NewUIOptionWindow.cpp,771,RenderText,,2,本地调用点，未建立唯一参考键
-Source/Main/source/NewUIOptionWindow.cpp,772,RenderText,,2,本地调用点，未建立唯一参考键
-Source/Main/source/NewUIOptionWindow.cpp,773,RenderText,,2,本地调用点，未建立唯一参考键
+Source/Main/source/NewUIOptionWindow.cpp,771,RenderText,386,0,OptionWin.h OW_BTN 0–2 与 OptionWin.cpp 214，本版同一复选状态；MuEx Text.bmd ID 386
+Source/Main/source/NewUIOptionWindow.cpp,772,RenderText,387,0,OptionWin.h OW_BTN 0–2 与 OptionWin.cpp 214，本版同一复选状态；MuEx Text.bmd ID 387
+Source/Main/source/NewUIOptionWindow.cpp,773,RenderText,919,0,OptionWin.h OW_BTN 0–2 与 OptionWin.cpp 214，本版同一复选状态；MuEx Text.bmd ID 919
 Source/Main/source/NewUIOptionWindow.cpp,774,RenderText,,2,本地调用点，未建立唯一参考键
 Source/Main/source/NewUIOptionWindow.cpp,782,RenderText,,2,本地调用点，未建立唯一参考键
 Source/Main/source/NewUIOptionWindow.cpp,783,RenderText,,2,本地调用点，未建立唯一参考键
@@ -3513,8 +3513,8 @@ Source/Main/source/ZzzTexture.cpp,250,MessageBox,,1,本地调用点，未建立�
 Source/Main/source/_types.h,35,TextOutA,,0,动态输入，查调用数据源
 Source/Main/source/resource.rc,121,UI resource,,1,本地调用点，未建立唯一参考键
 Source/Main/source/resource.rc,125,UI resource,,1,本地调用点，未建立唯一参考键
-Source/Main/source/w_BuffScriptLoader.cpp,108,MessageBox,,0,动态输入，查调用数据源
-Source/Main/source/w_BuffScriptLoader.cpp,146,MessageBox,,0,动态输入，查调用数据源
+Source/Main/source/w_BuffScriptLoader.cpp,129,MessageBox,,0,动态输入，查调用数据源
+Source/Main/source/w_BuffScriptLoader.cpp,166,MessageBox,,0,动态输入，查调用数据源
 Source/Main/source/w_CursedTemple.cpp,1007,AddText,2367,0,键见 entries.csv
 Source/Main/source/w_CursedTemple.cpp,1010,AddText,2368,0,键见 entries.csv
 Source/Main/source/w_CursedTemple.cpp,1014,AddText,,0,动态输入，查调用数据源

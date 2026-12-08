@@ -39,7 +39,7 @@ public:
 	BYTE	s_BuffClassType;
 	BYTE	s_NoticeType;
 	BYTE	s_ClearType;
-	char	s_BuffDescript[MAX_DESCRIPT_LENGTH];
+
 	std::list<std::string> s_BuffDescriptlist;
 };
 

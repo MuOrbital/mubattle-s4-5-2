@@ -7150,7 +7150,7 @@ Cliente/Data/Local/Eng/BuffEffect_eng.bmd,79@58,相同,最大生命力增加 +70
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,80@5,相同,樱花花瓣,樱花花瓣,樱花花瓣,MuEx/Data/Local/BuffEffect.bmd #80 +5,,12,8
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,80@58,相同,攻击力提升 +40,攻击力提升 +40,攻击力提升 +40,MuEx/Data/Local/BuffEffect.bmd #80 +58,,19,14
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,81@5,修改,狂暴战士,狂暴术,狂暴术,MuEx/Data/Local/BuffEffect.bmd #81 +5,,9,6
-Cliente/Data/Local/Eng/BuffEffect_eng.bmd,81@58,待核,提升诅咒、魔攻、攻击和最大魔法值/降低防御和最大生命值,"提升诅咒能力,魔法攻击力/提升攻击力,增加最大魔法值/降低防御，最高生命值",提升诅咒、魔攻、攻击和最大魔法值/降低防御和最大生命值,MuEx/Data/Local/BuffEffect.bmd #81 +58,UTF-8超出字段,79,70
+Cliente/Data/Local/Eng/BuffEffect_eng.bmd,81@58,修改,提升诅咒、魔攻、攻击和最大魔法值/降低防御和最大生命值,"提升诅咒能力,魔法攻击力/提升攻击力,增加最大魔法值/降低防御，最高生命值","提升诅咒能力,魔法攻击力/提升攻击力,增加最大魔法值/降低防御，最高生命值",MuEx/Data/Local/BuffEffect.bmd #81 +58,,103,70
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,82@5,相同,魔力强化,魔力强化,魔力强化,MuEx/Data/Local/BuffEffect.bmd #82 +5,,12,8
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,82@58,相同,提升最小魔法攻击力,提升最小魔法攻击力,提升最小魔法攻击力,MuEx/Data/Local/BuffEffect.bmd #82 +58,,27,18
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,83@5,相同,火剑袭,火剑袭,火剑袭,MuEx/Data/Local/BuffEffect.bmd #83 +5,,9,6

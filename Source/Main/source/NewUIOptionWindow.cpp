@@ -768,9 +768,9 @@ void SEASON3B::CNewUIOptionWindow::RenderContents()
 
 	if (m_ActiveTab == TAB_GAME)
 	{
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 26 + m_NewY, m_bAutoAttack ? u8"关闭自动攻击" : u8"开启自动攻击");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 44 + m_NewY, m_bWhisperSound ? u8"关闭私聊提示音" : u8"开启私聊提示音");
-		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 62 + m_NewY, m_bSlideHelp ? u8"关闭滚动提示" : u8"开启滚动提示");
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 26 + m_NewY, GlobalText[386]);
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 44 + m_NewY, GlobalText[387]);
+		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 62 + m_NewY, GlobalText[919]);
 		g_pRenderText->RenderText(m_Pos.x + 30, m_Pos.y + 80 + m_NewY, m_Music ? u8"关闭背景音乐" : u8"开启背景音乐");
 		RenderOptionSliderText(m_Pos.x + 50, m_Pos.y + 100 + m_NewY, u8"音乐音量", m_iMusicVolumeLevel, 10);
 		RenderOptionSliderText(m_Pos.x + 50, m_Pos.y + 135 + m_NewY, GlobalText[389], m_iVolumeLevel, 9);

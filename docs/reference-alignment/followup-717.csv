@@ -302,7 +302,7 @@ Cliente/Data/Local/Eng/socketitem_eng.bmd,35@8,同键的身份字段不同,经�
 Cliente/Data/Local/Eng/socketitem_eng.bmd,37@8,同键的身份字段不同,经查无同端对应,MuEx/Data/Local/socketitem.bmd 全表，双方种子类型与 ID,土属性的 智力提升 本地种子 37，参考土种子仅有 36 体力提升；未找到同种效果的土属性种子
 Cliente/Data/Local/Eng/movereq_eng.bmd,"(26, 118)@4",无同键参考,已逐字配对,MuEx/Data/Local/Text.bmd ID 1851 / MuEx/Data/Local/movereq.bmd,"双方 Data/Gate.bmd 第 118 号均解为地图 34、矩形 (229,37)–(239,46)，MapManager.cpp:1770–1772 取 1851；MuEx/RPK/DataMap.txt L69 同地图中文名；参考没有此传送菜单行"
 Cliente/Data/Local/Eng/Dialog_eng.bmd,0@0,同键的身份字段不同,实体或效果不对应,MuEx/Data/Local/Dialog.bmd #1 +0,同键的身份字段不同；本版「有什么需要帮助的吗？」，同端候选「」
-Cliente/Data/Local/Eng/BuffEffect_eng.bmd,81@58,UTF-8超出字段,字段容量不兼容,MuEx/Data/Local/BuffEffect.bmd #81 +58,参考 UTF8 为 103 字节，目标字段容量 100（含 NUL）
+Cliente/Data/Local/Eng/BuffEffect_eng.bmd,81@58,UTF-8超出字段,已逐字配对,MuEx/Data/Local/BuffEffect.bmd #81 +58,第81条说明用带 BOM 的 UTF-16LE 存入原 100 字节字段，加载为 UTF-8 后按两个斜杠分行。
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,106@5,同键的身份字段不同,已逐字配对,MuEx/Data/Local/BuffEffect.bmd #106 +5；_enum.h，双方 BuffEffect.bmd 原记录,106 为同一 PK 罚时 5 分钟禁移动窗、类别 55，物品码均超出有效物品索引
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,106@58,同键的身份字段不同,已逐字配对,MuEx/Data/Local/BuffEffect.bmd #106 +58；_enum.h，双方 BuffEffect.bmd 原记录,106 为同一 PK 罚时 5 分钟禁移动窗、类别 55，物品码均超出有效物品索引
 Cliente/Data/Local/Eng/BuffEffect_eng.bmd,119@5,同键的身份字段不同,已逐字配对,MuEx/Data/Local/BuffEffect.bmd #116 +5；_enum.h，双方 BuffEffect.bmd 原记录,同 ID 119、物品 13/116、150%% 掉落率与标志位，图标分组不同

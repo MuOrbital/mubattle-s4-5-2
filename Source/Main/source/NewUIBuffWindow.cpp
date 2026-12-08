@@ -394,10 +394,15 @@ void SEASON3B::CNewUIBuffWindow::RenderBuffTooltip(eBuffClass& eBuffClassType, e
     std::list<std::string> tooltipinfo;
     g_BuffToolTipString(tooltipinfo, eBuffType);
 
-    for (std::list<std::string>::iterator iter = tooltipinfo.begin(); iter != tooltipinfo.end(); ++iter)
+    for (const auto& line : tooltipinfo)
     {
-        std::string& temp = *iter;
-        unicode::_sprintf(TextList[TextNum], temp.c_str());
+        if (TextNum >= _countof(TextList) - 1)
+            break;
+        // The legacy resource uses %% for a displayed percent sign.
+        std::string text = line;
+        for (size_t pos = 0; (pos = text.find("%%", pos)) != std::string::npos; ++pos)
+            text.erase(pos, 1);
+        strcpy_s(TextList[TextNum], text.c_str());
         if (TextNum == 0)
         {
             TextListColor[TextNum] = TEXT_COLOR_BLUE;

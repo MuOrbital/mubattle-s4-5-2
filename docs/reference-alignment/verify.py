@@ -99,6 +99,8 @@ def verify(path, rows):
                 row = edits.pop(f'{key}@{offset}', None)
                 if row:
                     value = row[4].encode() + b'\0'
+                    if filename == 'buffeffect_eng.bmd' and row[1] == '81@58':
+                        value = b'\xff\xfe' + row[4].encode('utf-16le') + b'\0\0'
                     assert len(value) <= width and record[offset:offset+width].split(b'\0')[0] == row[3].encode()
                     expected[pos+offset:pos+offset+len(value)] = xor(value, offset)
         if crc:
