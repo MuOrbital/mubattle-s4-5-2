@@ -562,8 +562,6 @@ void MoveNotices()
 	}
 }
 
-int NoticeInverse = 0;
-
 void RenderNotices()
 {
 
@@ -574,7 +572,9 @@ void RenderNotices()
 
 	EnableAlphaTest();
 
-	g_pRenderText->SetFont(g_hFont);
+	// One 1.6-second pulse for the whole notice stack, independent of frame rate.
+	const DWORD phase = GetTickCount() % 1600;
+	const DWORD intensity = phase < 800 ? phase : 1600 - phase;
 
 	glColor3f(1.f, 1.f, 1.f);
 	for (int i = 0; i < MAX_NOTICE; i++)
@@ -582,19 +582,14 @@ void RenderNotices()
 		NOTICE* n = &Notice[i];
 		if (n->Color == 0)
 		{
-			g_pRenderText->SetBgColor(0, 0, 0, 128);
-
-			if ((NoticeInverse % 10) >= 5)
-			{
-				g_pRenderText->SetTextColor(0xFFu, 0xC8u, 0x50u, 0xFFu);
-			}
-			else
-			{
-				g_pRenderText->SetTextColor(0xFFu, 0xC8u, 0x50u, 0x80u);
-			}
+			g_pRenderText->SetFont(g_hFontBold);
+			g_pRenderText->SetBgColor(0, 0, 0, 176);
+			g_pRenderText->SetTextColor(224 + 31 * intensity / 800,
+				160 + 80 * intensity / 800, 64 + 112 * intensity / 800, 255);
 		}
 		else
 		{
+			g_pRenderText->SetFont(g_hFont);
 			g_pRenderText->SetTextColor(100, 255, 200, 255);
 			g_pRenderText->SetBgColor(0, 0, 0, 128);
 		}
@@ -603,7 +598,7 @@ void RenderNotices()
 		const int y = GetWindowsY - 150 - (MAX_NOTICE - 1 - i) * lineHeight;
 		g_pRenderText->RenderText(setPosCenterX(0), y, n->Text, 0, 0, RT3_WRITE_CENTER);
 	}
-	NoticeInverse += FPS_ANIMATION_FACTOR;
+	g_pRenderText->SetFont(g_hFont);
 }
 
 void CutText(const char* Text, char* Text1, char* Text2, int Length)
