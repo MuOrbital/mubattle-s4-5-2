@@ -154,6 +154,8 @@ void RepairAllGold ( void );
 WORD calcMaxDurability ( const ITEM* ip, ITEM_ATTRIBUTE *p, int Level );
 void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab,int iSort = RT3_SORT_CENTER, int iRenderPoint = STRP_NONE, BOOL bUseBG = TRUE);
 
+void RenderItemTipTextList(int sx, int sy, int textNum, int renderPoint = STRP_NONE);
+
 bool IsCanUseItem();
 bool IsCanTrade();
 //  Party.

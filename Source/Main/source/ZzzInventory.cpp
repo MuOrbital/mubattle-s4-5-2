@@ -430,7 +430,65 @@ void RenderFlameEdges(float iPos_x, float fsy, float fWidth, float fHeight, SIZE
 	DisableAlphaBlend();
 }
 
-void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG)
+// Coordinates and corner radii here are framebuffer pixels, as in RenderColorRadius.
+static void RenderItemTipBorder(float x, float y, float width, float height, float radius)
+{
+	const float left = ConvertX(x), top = ConvertY(y);
+	const float w = ConvertX(width), h = ConvertY(height);
+	const float quarterTurn = 1.570796327f;
+	const float arc = radius * quarterTurn;
+	const float perimeter = 2.f * (w + h - 4.f * radius) + 4.f * arc;
+	const float head = float(fmod(WorldTime, 3600.0) / 3600.0) * perimeter;
+	const float tailLength = fminf(perimeter * 0.20f, 125.f * g_fScreenRate_x);
+	const float leadLength = tailLength * 0.28f;
+	const float thickness = fminf(radius, fminf(2.2f, 1.f + 0.5f * g_fScreenRate_y));
+	const float cx[] = { left+w-radius, left+w-radius, left+radius, left+radius };
+	const float cy[] = { top+radius, top+h-radius, top+h-radius, top+radius };
+
+	// Emit both sides of the thin band together. The same distance function
+	// shades straight runs, corner arcs and the wrap from the last vertex to the first.
+	auto emit = [&](float centerX, float centerY, float nx, float ny, float distance)
+	{
+		float behind = head - distance;
+		if (behind < 0.f) behind += perimeter;
+		const float fade = fminf(behind / tailLength, (perimeter - behind) / leadLength);
+		const float t = fmaxf(0.f, 1.f - fade);
+		const float light = t * t * (3.f - 2.f * t);
+		glColor4f(0.58f + 0.42f*light, 0.44f + 0.51f*light, 0.23f + 0.50f*light, 1.f);
+		glVertex2f(centerX + radius*nx, WindowHeight - (centerY + radius*ny));
+		const float inner = radius - thickness;
+		glColor4f(0.32f + 0.67f*light, 0.23f + 0.59f*light, 0.12f + 0.36f*light, 1.f);
+		glVertex2f(centerX + inner*nx, WindowHeight - (centerY + inner*ny));
+	};
+
+	const int arcSteps = 6;
+	float distance = 0.f;
+	glBegin(GL_TRIANGLE_STRIP);
+	for (int corner = 0; corner < 4; ++corner)
+	{
+		for (int i = 0; i <= arcSteps; ++i)
+		{
+			const float t = float(i) / arcSteps;
+			const float angle = (corner - 1.f + t) * quarterTurn;
+			emit(cx[corner], cy[corner], cosf(angle), sinf(angle), distance + t * arc);
+		}
+		distance += arc;
+		const int next = (corner + 1) % 4;
+		const float dx = cx[next] - cx[corner], dy = cy[next] - cy[corner];
+		const float length = fabsf(dx) + fabsf(dy);
+		const int steps = int(ceilf(length / 5.f));
+		const float nx = cosf(corner * quarterTurn), ny = sinf(corner * quarterTurn);
+		for (int i = 1; i <= steps; ++i)
+		{
+			const float t = float(i) / steps;
+			emit(cx[corner] + t*dx, cy[corner] + t*dy, nx, ny, distance + t*length);
+		}
+		distance += length;
+	}
+	glEnd();
+}
+
+static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG, bool itemTip)
 {
 	SIZE TextSize = { 0, 0 };
 	int TextLine = 0; int EmptyLine = 0;
@@ -473,7 +531,7 @@ void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSo
 	fWidth /= g_fScreenRate_x;
 	if (Tab > 0)
 		fWidth = Tab / g_fScreenRate_x * 2;
-	fWidth += 4;
+	fWidth += itemTip ? 8 : 4;
 	int iPos_x = sx - fWidth * 1.3f;
 	if (iPos_x < 0) iPos_x = 0;
 	if (iPos_x + fWidth > (int)WindowWidth / g_fScreenRate_x)
@@ -481,6 +539,7 @@ void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSo
 		iPos_x = ((int)WindowWidth) / g_fScreenRate_x - fWidth - 1;
 	}
 
+	if (itemTip && iPos_x < 0) iPos_x = 0;
 	float fsx = iPos_x + 1;
 	float fsy = 0.f;
 
@@ -498,7 +557,20 @@ void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSo
 
 	if (bUseBG == TRUE && TextNum > 0)
 	{
-		if (gProtect->m_MainInfo.m_TooltipAnimation != 0)
+		if (itemTip)
+		{
+			fsy = fmaxf(0.f, fminf(fsy, WindowHeight / g_fScreenRate_y - fHeight));
+			const float radius = fminf(5.f, 0.5f * fminf(ConvertX(fWidth), ConvertY(fHeight)));
+			glColor4f(0.f, 0.f, 0.f, 1.f);
+			RenderColorRadius(float(iPos_x), fsy, fWidth, fHeight, 0, 0, radius);
+			if (radius > 0.f)
+				RenderItemTipBorder(float(iPos_x), fsy, fWidth, fHeight, radius);
+			// Background and border shared the untextured state. Restore the
+			// text renderer through its state cache before drawing the first glyph.
+			EnableAlphaTest();
+			glColor4f(1.f, 1.f, 1.f, 1.f);
+		}
+		else if (gProtect->m_MainInfo.m_TooltipAnimation != 0)
 		{
 			glColor4f(0.0f, 0.0f, 0.0f, 1.0f);
 			RenderColor((float)iPos_x - 1, fsy - 1, (float)fWidth + 1, (float)1);
@@ -659,6 +731,16 @@ void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSo
 
 	glColor4f(1.0f, 1.0f, 1.0f, 1.0f);
 	DisableAlphaBlend();
+}
+
+void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG)
+{
+	DrawTipTextList(sx, sy, TextNum, Tab, iSort, iRenderPoint, bUseBG, false);
+}
+
+void RenderItemTipTextList(int sx, int sy, int textNum, int renderPoint)
+{
+	DrawTipTextList(sx, sy, textNum, 0, RT3_SORT_CENTER, renderPoint, TRUE, true);
 }
 
 bool IsCanUseItem()
@@ -6078,15 +6160,7 @@ void RenderItemInfo(int sx, int sy, ITEM* ip, bool Sell, int Inventype, bool bIt
 		}
 	}
 
-	bool isrendertooltip = true;
-
-	if (isrendertooltip)
-	{
-		if (bItemTextListBoxUse)
-			RenderTipTextList(sx, sy, TextNum, 0, RT3_SORT_CENTER, STRP_BOTTOMCENTER);
-		else
-			RenderTipTextList(sx, sy, TextNum, 0);
-	}
+	RenderItemTipTextList(sx, sy, TextNum, bItemTextListBoxUse ? STRP_BOTTOMCENTER : STRP_NONE);
 }
 
 void RenderRepairInfo(int sx, int sy, ITEM* ip, bool Sell)
@@ -6388,7 +6462,7 @@ void RenderRepairInfo(int sx, int sy, ITEM* ip, bool Sell)
 	else
 		sy += p->Height * INVENTORY_SCALE;
 
-	RenderTipTextList(sx, sy, TextNum, 0);
+	RenderItemTipTextList(sx, sy, TextNum);
 }
 
 bool GetAttackDamage(int* iMinDamage, int* iMaxDamage)
