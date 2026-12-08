@@ -54,7 +54,11 @@ public:
 
 	void luaSetName(const std::string& name) const {
 		if (OBJECT_RANGE(this->aIndex)) {
-			std::memcpy(&gObj[aIndex].Name, name.c_str(), sizeof(gObj[aIndex].Name));
+			LPOBJ obj = &gObj[aIndex];
+			const size_t capacity = (obj->Type == OBJECT_MONSTER || obj->Type == OBJECT_NPC) ? sizeof(obj->Name) : 11;
+			if (name.size() < capacity) {
+				strcpy_s(obj->Name, name.c_str());
+			}
 		}
 	};
 

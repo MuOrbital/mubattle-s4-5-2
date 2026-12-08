@@ -801,7 +801,7 @@ void CPersonalShop::CGPShopSearchRecv(PMSG_PSHOP_SEARCH_RECV* lpMsg,int aIndex) 
 
 			info.index[1] = SET_NUMBERLB(lpTarget->Index);
 
-			memcpy(info.name,lpTarget->Name,sizeof(lpTarget->Name));
+			memcpy(info.name, lpTarget->Name, sizeof(info.name));
 
 			memcpy(info.text,lpTarget->PShopText,sizeof(lpTarget->PShopText));
 

@@ -80,7 +80,7 @@ struct SOCKET_ITEM_OPTION_INFO
 	int Index;
 	int Type;
 	int SubIndex;
-	char Name[32];
+	char Name[64];
 	int Rate;
 	int ValueTable[MAX_SOCKET_ITEM_OPTION_TABLE];
 };
@@ -90,7 +90,7 @@ struct SOCKET_ITEM_BONUS_OPTION_INFO
 	int Index;
 	int MinItemSection;
 	int MaxItemSection;
-	char Name[32];
+	char Name[64];
 	int Value;
 	int RequireOptionTypeTable[MAX_SOCKET_ITEM_OPTION_TABLE];
 };
@@ -98,7 +98,7 @@ struct SOCKET_ITEM_BONUS_OPTION_INFO
 struct SOCKET_ITEM_PACKAGE_OPTION_INFO
 {
 	int Index;
-	char Name[32];
+	char Name[64];
 	int Value;
 	int RequireOptionTypeCountTable[MAX_SOCKET_ITEM_OPTION_TYPE];
 };

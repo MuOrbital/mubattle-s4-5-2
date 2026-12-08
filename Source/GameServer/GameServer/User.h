@@ -476,7 +476,8 @@ struct OBJECTSTRUCT
 	WORD Type;
 	BYTE Live;
 	char Account[11];
-	char Name[11];
+	// Internal display name. Character packets have their own 10-byte name fields.
+	char Name[32];
 	char PersonalCode[14];
 	CComboSkill ComboSkill;
 	WORD Class;

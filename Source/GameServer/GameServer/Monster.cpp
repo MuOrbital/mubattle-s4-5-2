@@ -420,7 +420,7 @@ bool gObjSetMonster(int aIndex,int MonsterClass) // OK
 		return 0;
 	}
 
-	memcpy(lpObj->Name,lpInfo->Name,sizeof(lpObj->Name));
+	strcpy_s(lpObj->Name, lpInfo->Name);
 
 	lpObj->Level = lpInfo->Level;
 	lpObj->PhysiSpeed = lpInfo->AttackSpeed;
@@ -3221,7 +3221,7 @@ bool gObjSetBots(int aIndex, int MonsterClass) // OK SACAR LO QUE NO ES NESESARI
 		return 0;
 	}
 
-	memcpy(lpObj->Name, lpInfo->Name, sizeof(lpObj->Name));
+	strcpy_s(lpObj->Name, lpInfo->Name);
 
 	lpObj->Level = lpInfo->Level;
 	lpObj->PhysiSpeed = lpInfo->AttackSpeed;

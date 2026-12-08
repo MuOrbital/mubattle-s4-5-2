@@ -442,7 +442,7 @@ void CInvasionInfo::Draw()
 	DWORD seconds = totalSeconds % 60;
 
 	char text[128];
-	sprintf(text, u8"\u65F6\u95F4\uFF1A%02d:%02d:%02d", hours, minutes, seconds);
+	sprintf_s(text, u8"%s\uFF1A%02u:%02u:%02u", GlobalText[865], hours, minutes, seconds);
 	g_pRenderText->SetFont(g_hFontBold);
 	g_pRenderText->SetTextColor(255, 220, 120, 255);
 	g_pRenderText->RenderText((int)tableX, (int)(tableY + 10.0f), text, (int)tableW, 0, RT3_SORT_CENTER);

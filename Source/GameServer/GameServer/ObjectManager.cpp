@@ -4057,7 +4057,7 @@ bool CObjectManager::CharacterInfoSet(BYTE* aRecv,int aIndex) // OK
 	lpObj->UseGuildMatchingJoin = lpMsg->UseGuildMatchingJoin;
 	#endif
 
-	memcpy(lpObj->Name,lpMsg->name,sizeof(lpObj->Name));
+	strncpy_s(lpObj->Name, lpMsg->name, sizeof(lpMsg->name) - 1);
 
 	lpObj->Map = lpMsg->Map;
 	lpObj->X = lpMsg->X;
