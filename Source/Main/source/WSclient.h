@@ -757,6 +757,18 @@ typedef struct {
 	BYTE		  ShieldDamageL;			
 } PRECEIVE_ATTACK, * LPPRECEIVE_ATTACK;
 
+// EX505 PMSG_DAMAGE_SEND appends the target's server HP after the legacy fields.
+struct PRECEIVE_ATTACK_EX505
+{
+    PRECEIVE_ATTACK attack;
+    DWORD ViewCurHP;
+    DWORD ViewCurSD;
+    DWORD ViewDamageHP;
+    DWORD ViewDamageSD;
+};
+static_assert(offsetof(PRECEIVE_ATTACK_EX505, ViewCurHP) == 12 && sizeof(PRECEIVE_ATTACK_EX505) == 28,
+              "EX505 damage packet layout");
+
 //receive die
 typedef struct {
 	PBMSG_HEADER  Header;

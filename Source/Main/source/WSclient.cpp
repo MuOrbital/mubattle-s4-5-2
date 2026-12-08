@@ -2937,9 +2937,14 @@ void CalcAddPositionFix(OBJECT* o, float x, float y, float z, vec3_t Position)
 }
 
 
-void ReceiveAttackDamage( BYTE *ReceiveBuffer )
+void ReceiveAttackDamage(BYTE* ReceiveBuffer, int size)
 {
 	LPPRECEIVE_ATTACK Data = (LPPRECEIVE_ATTACK)ReceiveBuffer;
+	if (size == sizeof(PRECEIVE_ATTACK_EX505))
+	{
+		const WORD key = MAKEWORD(Data->KeyL, Data->KeyH & 0x7f);
+		gMonsterBar->UpdateMonsterHitLife(key, ((PRECEIVE_ATTACK_EX505*)ReceiveBuffer)->ViewCurHP);
+	}
 
 	if(gMapManager.InChaosCastle())
 	{
@@ -13236,7 +13241,7 @@ BOOL TranslateProtocol( int HeadCode, BYTE *ReceiveBuffer, int Size, BOOL bEncry
         ReceiveChangePlayer(ReceiveBuffer);
 		break;
 	case PACKET_ATTACK://attack character
-        ReceiveAttackDamage(ReceiveBuffer);
+        ReceiveAttackDamage(ReceiveBuffer, Size);
 		break;
 	case 0x18://action character
         ReceiveAction(ReceiveBuffer,Size);
