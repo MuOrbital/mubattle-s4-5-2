@@ -152,8 +152,10 @@ void ConvertChaosTaxGold(DWORD Gold,char *Text);
 int  ConvertRepairGold(int Gold,int Durability, int MaxDurability, short Type, char *Text);
 void RepairAllGold ( void );
 WORD calcMaxDurability ( const ITEM* ip, ITEM_ATTRIBUTE *p, int Level );
-void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab,int iSort = RT3_SORT_CENTER, int iRenderPoint = STRP_NONE, BOOL bUseBG = TRUE, int equipmentNameLine = -1);
+void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab,int iSort = RT3_SORT_CENTER, int iRenderPoint = STRP_NONE, BOOL bUseBG = TRUE);
 void SetEquipmentTeamLine(int line);
+
+void RenderItemTipTextList(int sx, int sy, int textNum, int renderPoint = STRP_NONE, int equipmentNameLine = -1);
 
 bool IsCanUseItem();
 bool IsCanTrade();

@@ -628,12 +628,7 @@ namespace giPetManager
 		if (sy - Height >= 0)
 			sy -= Height;
 
-		bool isrendertooltip = true;
-
-		if (isrendertooltip)
-		{
-			RenderTipTextList(sx, sy, TextNum, 0, RT3_SORT_CENTER, STRP_NONE, TRUE, equipmentNameLine);
-		}
+		RenderItemTipTextList(sx, sy, TextNum, STRP_NONE, equipmentNameLine);
 
 		return true;
 	}
