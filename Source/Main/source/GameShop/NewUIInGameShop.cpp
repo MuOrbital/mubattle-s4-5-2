@@ -200,11 +200,11 @@ void CNewUIInGameShop::RenderTexts()
 	// Script Version Info
 	CListVersionInfo ScriptVer;
 	ScriptVer = g_InGameShopSystem->GetCurrentScriptVer();
-	sprintf(szText, "Script Ver. %d.%d.%d", ScriptVer.Zone, ScriptVer.year, ScriptVer.yearId);
+	sprintf(szText, u8"\u811a\u672c\u7248\u672c %d.%d.%d", ScriptVer.Zone, ScriptVer.year, ScriptVer.yearId);
 	g_pRenderText->RenderText(m_Pos.x + 12, m_Pos.y + 396, szText, 150, 0, RT3_SORT_LEFT);
 
 	ScriptVer = g_InGameShopSystem->GetCurrentBannerVer();
-	sprintf(szText, "Banner Ver. %d.%d.%d", ScriptVer.Zone, ScriptVer.year, ScriptVer.yearId);
+	sprintf(szText, u8"\u516c\u544a\u56fe\u7248\u672c %d.%d.%d", ScriptVer.Zone, ScriptVer.year, ScriptVer.yearId);
 	g_pRenderText->RenderText(m_Pos.x + 12, m_Pos.y + 408, szText, 150, 0, RT3_SORT_LEFT);
 #endif // FOR_WORK
 #endif //KJH_MOD_SHOP_SCRIPT_DOWNLOAD

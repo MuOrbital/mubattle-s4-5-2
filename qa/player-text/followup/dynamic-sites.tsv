@@ -1,0 +1,58 @@
+﻿文件	冻结清单行	出口	结论	生产者和路径
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	86	RenderTexts	方法转发或定义	RenderTexts 的调用及函数声明，文字出现在 170–202。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	165	RenderTexts	方法转发或定义	RenderTexts 的调用及函数声明，文字出现在 170–202。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	174	RenderText	模板已回读，动态商品值依赖目录	GlobalText[3037] + CShopPackage.PackageProductName 或单品名；ShopPackage.cpp 读取目录第四个字段。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	175	RenderText	模板已回读，动态商品值依赖目录	GlobalText[3038] + 价格及 PricUnitName；MsgBoxIGSBuyPackageItem::Initialize 和 BuySelectItem::AddData。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	176	RenderText	模板已回读，动态商品值依赖目录	GlobalText[3039] + 商品使用期限属性，缺值时显示短横。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	180	RenderText	模板已回读	GlobalText[2898] 由 DivideStringByPixel 拆为 m_szNotice 多行。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	194	RenderText	发布版已汉化	Winmain.h 启用 FOR_WORK，Global Release 的商城确认窗口绘制调试字段，见 shop-labels.tsv 和帧 11。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	196	RenderText	发布版已汉化	Winmain.h 启用 FOR_WORK，Global Release 的商城确认窗口绘制调试字段，见 shop-labels.tsv 和帧 11。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	198	RenderText	发布版已汉化	Winmain.h 启用 FOR_WORK，Global Release 的商城确认窗口绘制调试字段，见 shop-labels.tsv 和帧 11。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	200	RenderText	发布版已汉化	Winmain.h 启用 FOR_WORK，Global Release 的商城确认窗口绘制调试字段，见 shop-labels.tsv 和帧 11。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	202	RenderText	发布版已汉化	Winmain.h 启用 FOR_WORK，Global Release 的商城确认窗口绘制调试字段，见 shop-labels.tsv 和帧 11。
+Source/Main/source/GameShop/NewUIInGameShop.cpp	145	RenderText	动态商品值依赖目录	ShopPackage.cpp 第四字段 PackageProductName → 当前展示包 → 商城格子。
+Source/Main/source/MonsterHPBar.cpp	389	RenderText	已追到数值或实体	生命和最大生命经网络 Update/InsertNewHealthBar 后 sprintf_s，阴影。
+Source/Main/source/MonsterHPBar.cpp	391	RenderText	已追到数值或实体	同一生命分数的前景。
+Source/Main/source/MonsterHPBar.cpp	392	RenderText	已追到数值或实体	客户端角色或怪物对象 c->ID。
+Source/Main/source/MonsterHPBar.cpp	434	RenderText	已追到数值或实体	两份服务端生命数值经 FormatNumber 拼接。
+Source/Main/source/MonsterHPBar.cpp	438	RenderText	已追到数值或实体	首领对象 c->ID。
+Source/Main/source/MonsterHPBar.cpp	508	RenderText	已追到数值或实体	服务端 topIndex/topDamage；角色索引匹配 CharactersClient[k].ID，伤害经 FormatNumber，缺实体跳过。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	197	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品编号无效。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	199	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 商品包编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	201	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 展示编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	203	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 价格编号：0。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	205	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 货币类型：%d。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	164	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品编号无效。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	166	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 商品包编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	168	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 展示编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	170	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 价格编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	172	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 货币类型：%d。
+Source/Main/source/GameShop/MsgBoxIGSDeleteItemConfirm.cpp	219	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 仓库编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSDeleteItemConfirm.cpp	221	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 仓库物品编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSDeleteItemConfirm.cpp	223	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品类型：%c。
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	285	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品编号无效。
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	287	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 仓库编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	289	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 仓库物品编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	254	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 商品包编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	256	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 展示编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	258	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 价格编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	260	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	262	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 货币类型：%d。
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	202	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 商品包编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	204	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 展示编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	206	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 价格编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	208	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	210	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 货币类型：%d。
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	200	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品编号无效。
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	202	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 仓库编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	204	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 仓库物品编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	186	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 仓库编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	188	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 仓库物品编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	190	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	192	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品类型：%c。
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	252	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 仓库编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	254	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 仓库物品编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	256	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品编号：%d。
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	258	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 物品类型：%c。
+Source/Main/source/GameShop/NewUIInGameShop.cpp	204	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 脚本版本 %d.%d.%d。
+Source/Main/source/GameShop/NewUIInGameShop.cpp	208	RenderText	发布版已汉化	角色可见的商城字段。上游格式串位置见 shop-labels.tsv，当前标签为 公告图版本 %d.%d.%d。

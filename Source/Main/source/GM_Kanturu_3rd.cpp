@@ -1,4 +1,5 @@
 #include "stdafx.h"
+#include "EventCaption.h"
 #include "UIWindows.h"
 #include "ZzzOpenglUtil.h"
 #include "zzztexture.h"
@@ -1713,14 +1714,11 @@ void M39Kanturu3rd::RenderKanturu3rdResultInterface()
 
 void M39Kanturu3rd::Kanturu3rdSuccess()
 {
-	float fPosX, fPosY, fWidth, fHeight, tu, tv;
+	float fPosX, fPosY, fWidth;
 
 	fWidth = 372.0f;
-	fHeight = 99.0f;
 	fPosX = (640.0f - fWidth) / 2.0f;
 	fPosY = (480.0f - fWidth) / 2.0f;
-	tu = fWidth / 512.f;
-	tv = fHeight / 128.f;
 
 	if (fAlpha <= 1.0f)
 		fAlpha += 0.01f;
@@ -1731,19 +1729,16 @@ void M39Kanturu3rd::Kanturu3rdSuccess()
 	}
 
 	EnableAlphaTest();
-	RenderBitmap(BITMAP_KANTURU_SUCCESS, fPosX, fPosY, fWidth, fHeight, 0.f, 0.f, tu, tv, true, true, fAlpha);
+	DrawEventBanner(BITMAP_KANTURU_SUCCESS, fPosX, fPosY, fWidth, 99, 95, 30, 319, 72, u8"\u574e\u7279\u9c81\u6311\u6218\u6210\u529f", fAlpha);
 }
 
 void M39Kanturu3rd::Kanturu3rdFailed()
 {
-	float fPosX, fPosY, fWidth, fHeight, tu, tv;
+	float fPosX, fPosY, fWidth;
 
 	fWidth = 372.0f;
-	fHeight = 99.0f;
 	fPosX = (640.0f - fWidth) / 2.0f;
 	fPosY = (480.0f - fWidth) / 2.0f;
-	tu = fWidth / 512.f;
-	tv = fHeight / 128.f;
 
 	if (fAlpha <= 1.0f)
 		fAlpha += 0.01f;
@@ -1754,7 +1749,7 @@ void M39Kanturu3rd::Kanturu3rdFailed()
 	}
 
 	EnableAlphaTest();
-	RenderBitmap(BITMAP_KANTURU_FAILED, fPosX, fPosY, fWidth, fHeight, 0.f, 0.f, tu, tv, true, true, fAlpha);
+	DrawEventBanner(BITMAP_KANTURU_FAILED, fPosX, fPosY, fWidth, 99, 95, 30, 319, 72, u8"\u574e\u7279\u9c81\u6311\u6218\u5931\u8d25", fAlpha);
 }
 
 void M39Kanturu3rd::ChangeBackGroundMusic(int World)

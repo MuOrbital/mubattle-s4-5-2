@@ -727,7 +727,7 @@ Cliente/Data/Local/Eng/NpcName_eng.txt	200	修改	足球	MuEx/Data/Local/ NpcNam
 Cliente/Data/Local/Eng/NpcName_eng.txt	204	待核		MuEx/Data/Local/ 	狼类状态	中文或无外文词	MuEx/Data/Local/ 
 Cliente/Data/Local/Eng/NpcName_eng.txt	205	待核		MuEx/Data/Local/ 	沃尔夫阿尔塔1号	中文或无外文词	MuEx/Data/Local/ 
 Cliente/Data/Local/Eng/NpcName_eng.txt	206	待核		MuEx/Data/Local/ 	沃尔夫阿尔塔2	中文或无外文词	MuEx/Data/Local/ 
-Cliente/Data/Local/Eng/NpcName_eng.txt	207	待核		MuEx/Data/Local/ 	沃尔夫阿尔塔3color	外文待复核	MuEx/Data/Local/ 
+Cliente/Data/Local/Eng/NpcName_eng.txt	207	待核		MuEx/Data/Local/ 	神狼护台3	本批中文修订	同号 NPC 207；MuServer/Data/Monster/Monster.txt 207，狼魂要塞第三座护台。
 Cliente/Data/Local/Eng/NpcName_eng.txt	208	待核		MuEx/Data/Local/ 	沃尔夫阿尔塔4	中文或无外文词	MuEx/Data/Local/ 
 Cliente/Data/Local/Eng/NpcName_eng.txt	209	待核		MuEx/Data/Local/ 	沃尔夫阿尔塔5号	中文或无外文词	MuEx/Data/Local/ 
 Cliente/Data/Local/Eng/NpcName_eng.txt	215	修改	保护膜	MuEx/Data/Local/ NpcName.bmd #218 / NpcName(chs).bmd #218	保护膜	中文或无外文词	MuEx/Data/Local/ NpcName.bmd #218 / NpcName(chs).bmd #218
@@ -5116,7 +5116,7 @@ Cliente/Data/Local/Text.txt	3022	相同	鲁内迪	MuEx/Data/Local/Text.bmd ID 30
 Cliente/Data/Local/Text.txt	3023	相同	与穆仁一起度过战乱的精灵女王. 很长时间以来在昆顿的威胁下守卫仙踪林.	MuEx/Data/Local/Text.bmd ID 3023	与穆仁一起度过战乱的精灵女王. 很长时间以来在昆顿的威胁下守卫仙踪林.	中文或无外文词	MuEx/Data/Local/Text.bmd ID 3023
 Cliente/Data/Local/Text.txt	3024	相同	巴卡斯	MuEx/Data/Local/Text.bmd ID 3024	巴卡斯	中文或无外文词	MuEx/Data/Local/Text.bmd ID 3024
 Cliente/Data/Local/Text.txt	3025	相同	昆顿为了占领狼魂要塞与魔界女王联盟而召唤的魔界军团首领.	MuEx/Data/Local/Text.bmd ID 3025	昆顿为了占领狼魂要塞与魔界女王联盟而召唤的魔界军团首领.	中文或无外文词	MuEx/Data/Local/Text.bmd ID 3025
-Cliente/Data/Local/Text.txt	3026	相同	雷穆莉亚New	MuEx/Data/Local/Text.bmd ID 3026	雷穆莉亚New	外文待复核	MuEx/Data/Local/Text.bmd ID 3026
+Cliente/Data/Local/Text.txt	3026	相同	雷穆莉亚New	MuEx/Data/Local/Text.bmd ID 3026	雷穆莉亚（新）	本批中文修订	MuEx Text.bmd #3026 同名同后缀，邻行 3027 为角色说明；保留新旧标记。
 Cliente/Data/Local/Text.txt	3027	相同	使幻术园灭亡的魔导师. 之后, 诱惑安东尼斯使昆顿复活挑起第二魔神战争.	MuEx/Data/Local/Text.bmd ID 3027	使幻术园灭亡的魔导师. 之后, 诱惑安东尼斯使昆顿复活挑起第二魔神战争.	中文或无外文词	MuEx/Data/Local/Text.bmd ID 3027
 Cliente/Data/Local/Text.txt	3028	相同	错误	MuEx/Data/Local/Text.bmd ID 3028	错误	中文或无外文词	MuEx/Data/Local/Text.bmd ID 3028
 Cliente/Data/Local/Text.txt	3029	相同	道具商铺信息下载失败!##请重新连接#Version %d.%d.%d#%s	MuEx/Data/Local/Text.bmd ID 3029	道具商铺信息下载失败！##请重新连接#版本 %d.%d.%d#%s	中文或无外文词	同一全局文本键与参数，按功能语义。MuEx/Data/Local/Text.bmd ID 3029
@@ -7594,7 +7594,7 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd	2008	修改	所以赛克内向天使�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2009	相同	原来如此.	MuEx/Data/Local/QuestWords.bmd #382	原来如此.	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #382
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2010	修改	但恶魔赛克内是算计到战士们的邪恶心理会作怪，使战士们之间反目而做出这一决策的. 天使陆迦德虽然已猜出此目的但非常相信战士们的正义感. 结果果然如恶魔所料，战士们互相反目, 赤色要塞变的更加混乱. 	MuEx/Data/Local/QuestWords.bmd #383	但恶魔赛克内是算计到战士们的邪恶心理会作怪，使战士们之间反目而做出这一决策的. 天使陆迦德虽然已猜出此目的但非常相信战士们的正义感. 结果果然如恶魔所料，战士们互相反目, 赤色要塞变的更加混乱. 	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #383
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2011	修改	原来是天使被恶魔给骗了. 那该如何参与呢? 	MuEx/Data/Local/QuestWords.bmd #384	原来是天使被恶魔给骗了. 那该如何参与呢? 	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #384
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	2012	待核	赤色要塞的参与方法很简单. 在预定的时间内(18:00PM, 20:00PM, 22:00PM)在卫兵铠甲上点右键就可以入场. 	MuEx/Data/Local/QuestWords.bmd #385	赤色要塞的参与方法很简单. 在预定的时间内(12:00AM, 14:00PM, 16:00PM, 18:00PM, 20:00PM, 22:00PM)在卫兵铠甲上点右键就可以入场.	外文待复核	MuEx/Data/Local/QuestWords.bmd #385
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	2012	待核	赤色要塞的参与方法很简单. 在预定的时间内(18:00PM, 20:00PM, 22:00PM)在卫兵铠甲上点右键就可以入场. 	MuEx/Data/Local/QuestWords.bmd #385	赤色要塞开放入场时，右键点击背包中的卫兵铠甲即可进入。开放时间请留意活动倒计时。	本批中文修订	MuEx QuestWords #385/#421 的入场动作；Item.txt 13/29；ChaosCastle.dat 段 1 每三小时 :50，ChaosCastle.cpp EnterEnabled 预警开放。
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2013	相同	参与方法很简单嘛. 那要如何进行呢?	MuEx/Data/Local/QuestWords.bmd #386	参与方法很简单嘛. 那要如何进行呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #386
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2014	修改	入场之后有1分钟的等待时间. 等待时间一过就开始比赛. 比赛开始后参与比赛的战士们与堕落的近卫兵将互相残杀. 	MuEx/Data/Local/QuestWords.bmd #387	入场之后有1分钟的等待时间. 等待时间一过就开始比赛. 比赛开始后参与比赛的战士们与堕落的近卫兵将互相残杀. 	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #387
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2015	相同	还有其他相关知识吗?	MuEx/Data/Local/QuestWords.bmd #388	还有其他相关知识吗?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #388
@@ -7630,7 +7630,7 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd	2044	修改	所以赛克内向天使�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2045	相同	原来如此.	MuEx/Data/Local/QuestWords.bmd #418	原来如此.	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #418
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2046	修改	但恶魔赛克内是算计到战士们的邪恶心理会作怪，使战士们之间反目而做出这一决策的. 天使陆迦德虽然已猜出此目的但非常相信战士们的正义感. 结果果然如恶魔所料，战士们互相反目, 赤色要塞变的更加混乱. 	MuEx/Data/Local/QuestWords.bmd #419	但恶魔赛克内是算计到战士们的邪恶心理会作怪，使战士们之间反目而做出这一决策的. 天使陆迦德虽然已猜出此目的但非常相信战士们的正义感. 结果果然如恶魔所料，战士们互相反目, 赤色要塞变的更加混乱. 	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #419
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2047	相同	原来是神仙被恶神给骗了. 那该如何参与呢?	MuEx/Data/Local/QuestWords.bmd #420	原来是神仙被恶神给骗了. 那该如何参与呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #420
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	2048	待核	赤色要塞的参与方法很简单. 在预定的时间内(18:00PM, 20:00PM, 22:00PM)在卫兵铠甲上点右键就可以入场.  	MuEx/Data/Local/QuestWords.bmd #421	赤色要塞的参与方法很简单.在预定的时间内(12:00AM,14:00PM,16:00PM,18:00PM,20:00PM,22:00PM)在卫兵铠甲上点右键就可以入场.	外文待复核	MuEx/Data/Local/QuestWords.bmd #421
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	2048	待核	赤色要塞的参与方法很简单. 在预定的时间内(18:00PM, 20:00PM, 22:00PM)在卫兵铠甲上点右键就可以入场.  	MuEx/Data/Local/QuestWords.bmd #421	赤色要塞开放入场时，右键点击背包中的卫兵铠甲即可进入。开放时间请留意活动倒计时。	本批中文修订	MuEx QuestWords #385/#421 的入场动作；Item.txt 13/29；ChaosCastle.dat 段 1 每三小时 :50，ChaosCastle.cpp EnterEnabled 预警开放。
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2049	相同	参与方法很简单嘛. 那要如何进行呢?	MuEx/Data/Local/QuestWords.bmd #422	参与方法很简单嘛. 那要如何进行呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #422
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2050	修改	入场之后有1分钟的等待时间. 等待时间一过就开始比赛. 比赛开始后参与比赛的战士们与堕落的近卫兵将互相残杀.  	MuEx/Data/Local/QuestWords.bmd #423	入场之后有1分钟的等待时间. 等待时间一过就开始比赛. 比赛开始后参与比赛的战士们与堕落的近卫兵将互相残杀.  	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #423
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	2051	相同	还有其他相关知识吗?	MuEx/Data/Local/QuestWords.bmd #424	还有其他相关知识吗?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #424
@@ -8069,7 +8069,7 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd	4008	修改	他羡慕精灵之树所�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4009	相同	…….	MuEx/Data/Local/QuestWords.bmd #857	…….	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #857
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4010	相同	但在鬼灵之树消失的空间每过一段时间就陆续出现怪物, 仙踪林女王考虑许久之后在此处造出了训练场, 使战士们可以训练且可以消灭怪物.	MuEx/Data/Local/QuestWords.bmd #858	但在鬼灵之树消失的空间每过一段时间就陆续出现怪物, 仙踪林女王考虑许久之后在此处造出了训练场, 使战士们可以训练且可以消灭怪物.	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #858
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4011	相同	原来如此. 那么如何参与呢?	MuEx/Data/Local/QuestWords.bmd #859	原来如此. 那么如何参与呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #859
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	4012	待核	恶魔广场的参与方法很简单. 从凌晨0点开始每2个小时进行一次. 您带着符合您等级的恶魔广场入场券在恶魔广场开始前5分钟找仙踪林的'卡隆'申请参与, '卡隆'就会送您到恶魔广场. 	MuEx/Data/Local/QuestWords.bmd #860	恶魔广场的参与方法很简单. 从凌晨3点开始每4个小时(AM 3:00, AM 7:00, AM 11:00, PM 15:00, PM 19:00, PM 23:00)进行一次. 您带着符合您等级的恶魔广场入场券在恶魔广场开始前5分钟找仙踪林的'卡隆'申请参与, '卡隆'就会送您到恶魔广场.	外文待复核	MuEx/Data/Local/QuestWords.bmd #860
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	4012	待核	恶魔广场的参与方法很简单. 从凌晨0点开始每2个小时进行一次. 您带着符合您等级的恶魔广场入场券在恶魔广场开始前5分钟找仙踪林的'卡隆'申请参与, '卡隆'就会送您到恶魔广场. 	MuEx/Data/Local/QuestWords.bmd #860	恶魔广场开放入场时，带上符合等级的入场券，向仙踪林的卡隆申请进入。开放时间请留意活动倒计时。	本批中文修订	MuEx QuestWords #860/#896 的卡隆及入场券；DevilSquare.dat 段 1 每三小时 :30，DevilSquare.cpp EnterEnabled 检查。
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4013	相同	参与方法好简单啊. 那么如何进行呢?	MuEx/Data/Local/QuestWords.bmd #861	参与方法好简单啊. 那么如何进行呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #861
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4014	修改	入场后将有1分钟的等待时间. 过了这一分钟怪物就会出现. 怪物的攻击将持续10分钟, 消灭怪物时可以得到点数. 获得很多点数就可以领取奖励. 	MuEx/Data/Local/QuestWords.bmd #862	入场后将有1分钟的等待时间. 过了这一分钟怪物就会出现. 怪物的攻击将持续10分钟, 消灭怪物时可以得到点数. 获得很多点数就可以领取奖励. 	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #862
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4015	相同	要完成恶魔广场得注意哪些部分?	MuEx/Data/Local/QuestWords.bmd #863	要完成恶魔广场得注意哪些部分?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #863
@@ -8105,7 +8105,7 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd	4044	修改	他羡慕精灵之树所�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4045	相同	…….	MuEx/Data/Local/QuestWords.bmd #893	…….	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #893
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4046	相同	但在鬼灵之树消失的空间每过一段时间就陆续出现怪物, 仙踪林女王考虑许久之后在此处造出了训练场, 使战士们可以训练且可以消灭怪物.	MuEx/Data/Local/QuestWords.bmd #894	但在鬼灵之树消失的空间每过一段时间就陆续出现怪物, 仙踪林女王考虑许久之后在此处造出了训练场, 使战士们可以训练且可以消灭怪物.	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #894
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4047	相同	原来如此. 那么如何参与呢?	MuEx/Data/Local/QuestWords.bmd #895	原来如此. 那么如何参与呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #895
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	4048	待核	恶魔广场的参与方法很简单. 从凌晨0点开始每2个小时进行一次. 您带着符合您等级的恶魔广场入场券在恶魔广场开始前5分钟找仙踪林的'卡隆'申请参与, '卡隆'就会送您到恶魔广场. 	MuEx/Data/Local/QuestWords.bmd #896	魔广场的参与方法很简单. 从凌晨3点开始每4个小时(AM 3:00, AM 7:00, AM 11:00, PM 15:00, PM 19:00, PM 23:00)进行一次. 您带着符合您等级的恶魔广场入场券在恶魔广场开始前5分钟找仙踪林的'卡隆'申请参与, '卡隆'就会送您到恶魔广场.	外文待复核	MuEx/Data/Local/QuestWords.bmd #896
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	4048	待核	恶魔广场的参与方法很简单. 从凌晨0点开始每2个小时进行一次. 您带着符合您等级的恶魔广场入场券在恶魔广场开始前5分钟找仙踪林的'卡隆'申请参与, '卡隆'就会送您到恶魔广场. 	MuEx/Data/Local/QuestWords.bmd #896	恶魔广场开放入场时，带上符合等级的入场券，向仙踪林的卡隆申请进入。开放时间请留意活动倒计时。	本批中文修订	MuEx QuestWords #860/#896 的卡隆及入场券；DevilSquare.dat 段 1 每三小时 :30，DevilSquare.cpp EnterEnabled 检查。
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4049	相同	参与方法好简单啊. 那么如何进行呢?	MuEx/Data/Local/QuestWords.bmd #897	参与方法好简单啊. 那么如何进行呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #897
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4050	相同	入场后将有1分钟的等待时间. 过了这一分钟怪物就会出现. 怪物的攻击将持续10分钟, 消灭怪物时可以得到点数. 获得很多点数就可以领取奖励.	MuEx/Data/Local/QuestWords.bmd #898	入场后将有1分钟的等待时间. 过了这一分钟怪物就会出现. 怪物的攻击将持续10分钟, 消灭怪物时可以得到点数. 获得很多点数就可以领取奖励.	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #898
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4051	相同	要完成恶魔广场得注意哪些部分?	MuEx/Data/Local/QuestWords.bmd #899	要完成恶魔广场得注意哪些部分?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #899
@@ -8294,7 +8294,7 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd	5008	相同	后来大魔法师艾特�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5009	相同	…….	MuEx/Data/Local/QuestWords.bmd #1082	…….	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1082
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5010	相同	但依靠雷夫的幻影术, 信徒们的灵魂守住了寺院. 信徒们相信自己的灵魂在雷夫回归时重新找到自己的肉身, 死守寺院等待雷夫的回归. 之后联盟军在此处守候等待着雷夫的出现, 幻影教团以'古代的遗产'为诱饵集结给他们增加力量的战士们.	MuEx/Data/Local/QuestWords.bmd #1083	但依靠雷夫的幻影术, 信徒们的灵魂守住了寺院. 信徒们相信自己的灵魂在雷夫回归时重新找到自己的肉身, 死守寺院等待雷夫的回归. 之后联盟军在此处守候等待着雷夫的出现, 幻影教团以'古代的遗产'为诱饵集结给他们增加力量的战士们.	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1083
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5011	相同	原来如此. 那么如何参与呢?	MuEx/Data/Local/QuestWords.bmd #1084	原来如此. 那么如何参与呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1084
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	5012	修改	幻影寺院的的参与方法很简单. 每天从凌晨1点开始每4个小时(AM 1:00, AM 5:00, AM 9:00, PM 13:00, PM 17:00, PM 21:00)进行一次. 参与方法是在幻影寺院开始5分钟前带着适合您等级的血的卷纸找幻术园的'弥拉丘'申请参与, '弥拉丘'就会送您到幻影寺院. 	MuEx/Data/Local/QuestWords.bmd #1085	幻影寺院的的参与方法很简单. 每天从凌晨1点开始每4个小时(AM 1:00, AM 5:00, AM 9:00, PM 13:00, PM 17:00, PM 21:00)进行一次. 参与方法是在幻影寺院开始5分钟前带着适合您等级的血的卷纸找幻术园的'弥拉丘'申请参与, '弥拉丘'就会送您到幻影寺院. 	外文待复核	MuEx/Data/Local/QuestWords.bmd #1085
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	5012	修改	幻影寺院的的参与方法很简单. 每天从凌晨1点开始每4个小时(AM 1:00, AM 5:00, AM 9:00, PM 13:00, PM 17:00, PM 21:00)进行一次. 参与方法是在幻影寺院开始5分钟前带着适合您等级的血的卷纸找幻术园的'弥拉丘'申请参与, '弥拉丘'就会送您到幻影寺院. 	MuEx/Data/Local/QuestWords.bmd #1085	幻影寺院开放入场时，带上符合等级的血的卷纸，向幻术园的弥拉丘申请进入。开放时间请留意活动倒计时。	本批中文修订	MuEx QuestWords #1085/#1115 的入场方式；Item.txt 13/51，Monster.txt 385；IllusionTemple.dat 段 1 从 01:10 起每三小时，IllusionTemple.cpp EnterEnabled。
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5013	相同	参与方法好简单啊. 那么如何进行呢?	MuEx/Data/Local/QuestWords.bmd #1086	参与方法好简单啊. 那么如何进行呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1086
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5014	相同	入场之后在待机室等待直到凑合人数. 两个阵营都达到一定人数就会分为联盟军阵营与幻影教团阵营. 移动更多在自己的阵营出现的圣物就可以胜利.	MuEx/Data/Local/QuestWords.bmd #1087	入场之后在待机室等待直到凑合人数. 两个阵营都达到一定人数就会分为联盟军阵营与幻影教团阵营. 移动更多在自己的阵营出现的圣物就可以胜利.	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1087
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5015	相同	在幻影寺院要注意哪些部分?	MuEx/Data/Local/QuestWords.bmd #1088	在幻影寺院要注意哪些部分?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1088
@@ -8324,7 +8324,7 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd	5038	相同	后来大魔法师艾特�
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5039	相同	…….	MuEx/Data/Local/QuestWords.bmd #1112	…….	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1112
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5040	相同	但依靠雷夫的幻影术, 信徒们的灵魂守住了寺院. 信徒们相信自己的灵魂在雷夫回归时重新找到自己的肉身, 死守寺院等待雷夫的回归. 之后联盟军在此处守候等待着雷夫的出现, 幻影教团以'古代的遗产'为诱饵集结给他们增加力量的战士们.	MuEx/Data/Local/QuestWords.bmd #1113	但依靠雷夫的幻影术, 信徒们的灵魂守住了寺院. 信徒们相信自己的灵魂在雷夫回归时重新找到自己的肉身, 死守寺院等待雷夫的回归. 之后联盟军在此处守候等待着雷夫的出现, 幻影教团以'古代的遗产'为诱饵集结给他们增加力量的战士们.	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1113
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5041	相同	原来如此. 那么如何参与呢?	MuEx/Data/Local/QuestWords.bmd #1114	原来如此. 那么如何参与呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1114
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	5042	修改	幻影寺院的的参与方法很简单. 每天从凌晨1点开始每4个小时(AM 1:00, AM 5:00, AM 9:00, PM 13:00, PM 17:00, PM 21:00)进行一次. 参与方法是在幻影寺院开始5分钟前带着适合您等级的血的卷纸找幻术园的'弥拉丘'申请参与, '弥拉丘'就会送您到幻影寺院.  	MuEx/Data/Local/QuestWords.bmd #1115	幻影寺院的的参与方法很简单. 每天从凌晨1点开始每4个小时(AM 1:00, AM 5:00, AM 9:00, PM 13:00, PM 17:00, PM 21:00)进行一次. 参与方法是在幻影寺院开始5分钟前带着适合您等级的血的卷纸找幻术园的'弥拉丘'申请参与, '弥拉丘'就会送您到幻影寺院.  	外文待复核	MuEx/Data/Local/QuestWords.bmd #1115
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	5042	修改	幻影寺院的的参与方法很简单. 每天从凌晨1点开始每4个小时(AM 1:00, AM 5:00, AM 9:00, PM 13:00, PM 17:00, PM 21:00)进行一次. 参与方法是在幻影寺院开始5分钟前带着适合您等级的血的卷纸找幻术园的'弥拉丘'申请参与, '弥拉丘'就会送您到幻影寺院.  	MuEx/Data/Local/QuestWords.bmd #1115	幻影寺院开放入场时，带上符合等级的血的卷纸，向幻术园的弥拉丘申请进入。开放时间请留意活动倒计时。	本批中文修订	MuEx QuestWords #1085/#1115 的入场方式；Item.txt 13/51，Monster.txt 385；IllusionTemple.dat 段 1 从 01:10 起每三小时，IllusionTemple.cpp EnterEnabled。
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5043	相同	参与方法好简单啊. 那么如何进行呢?	MuEx/Data/Local/QuestWords.bmd #1116	参与方法好简单啊. 那么如何进行呢?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1116
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5044	相同	入场之后在待机室等待直到凑合人数. 两个阵营都达到一定人数就会分为联盟军阵营与幻影教团阵营. 移动更多在自己的阵营出现的圣物就可以胜利.	MuEx/Data/Local/QuestWords.bmd #1117	入场之后在待机室等待直到凑合人数. 两个阵营都达到一定人数就会分为联盟军阵营与幻影教团阵营. 移动更多在自己的阵营出现的圣物就可以胜利.	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1117
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5045	相同	在幻影寺院要注意哪些部分?	MuEx/Data/Local/QuestWords.bmd #1118	在幻影寺院要注意哪些部分?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #1118
@@ -9446,7 +9446,7 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd	20114	修改	….	MuEx/Data/Local/Ques
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20115	相同	在这里。	MuEx/Data/Local/QuestWords.bmd #2491	在这里。	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #2491
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20116	修改	今天的委托已结束。明天再更新任务。辛苦了。	MuEx/Data/Local/QuestWords.bmd #2492	今天的委托已结束。明天再更新任务。辛苦了。	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #2492
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20117	修改	今天还没有委托。这次委托结束24小时候后，才可开始下一个委托。再见。	MuEx/Data/Local/QuestWords.bmd #2493	今天还没有委托。这次委托结束24小时候后，才可开始下一个委托。再见。	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #2493
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	20118	待核	任务错误。委托地区：无委托内容：无委托奖励：无 备注：去找冰风谷的'佣兵公会管理员特蕾西亚'。	MuEx/Data/Local/QuestWords.bmd #2494	请求信息无效;地点:无;任务:无;奖励:无;注:回德维亚斯的Mercenary Guard经理Tercia。	外文待复核	MuEx/Data/Local/QuestWords.bmd #2494
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	20118	待核	任务错误。委托地区：无委托内容：无委托奖励：无 备注：去找冰风谷的'佣兵公会管理员特蕾西亚'。	MuEx/Data/Local/QuestWords.bmd #2494	任务信息有误。委托地区、内容和奖励均为空。请回冰风谷找佣兵公会管理员特蕾西亚。	本批中文修订	MuEx QuestWords #2494 同义，Monster.txt 566 特蕾西亚。双方无静态引用，后备文本。
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20119	待核	还没掌握好您的能力，给你错误的委托书了。提交1级委托书吗？	MuEx/Data/Local/QuestWords.bmd #2495	哦,我不知道你有多强壮,给你一个错误的要求,你能不能把一号机的请求信还给我?	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #2495
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20120	修改	….	MuEx/Data/Local/QuestWords.bmd #2496	….	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #2496
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20121	修改	在这里。	MuEx/Data/Local/QuestWords.bmd #2497	在这里。	中文或无外文词	MuEx/Data/Local/QuestWords.bmd #2497
@@ -9822,7 +9822,7 @@ MuServer/Data/Message.txt	491	待核			%s 赢得%d 祝福之珠	中文或无外�
 MuServer/Data/Message.txt	534	待核			%s的入侵将在%d 分钟开始	中文或无外文词	无同键参考
 MuServer/Data/Message.txt	639	待核			管理员 %s 已上线。	中文或无外文词	无同键参考
 MuServer/Data/Message.txt	640	待核			玩家 %s 已上线。	中文或无外文词	无同键参考
-MuServer/Data/Message.txt	648	待核			命令:<type> /reload 常见	外文待复核	无同键参考
+MuServer/Data/Message.txt	648	待核			重载类型无效。例如：/reload common	本批中文修订	CommandManager.cpp CommandReload 的未知类型分支，common 为有效命令参数。
 MuServer/Data/Message.txt	649	待核			重新装入已成功	中文或无外文词	无同键参考
 MuServer/Data/Message.txt	650	待核			您必须等待%d 秒才能再次使用命令%s	中文或无外文词	无同键参考
 MuServer/Data/Message.txt	651	待核			所需最低水平: %d 要使用命令 %s	中文或无外文词	无同键参考
@@ -9835,7 +9835,7 @@ MuServer/Data/Message.txt	657	待核			[攻击]激活.	中文或无外文词	无
 MuServer/Data/Message.txt	658	待核			[按]使用时间:%d分钟	中文或无外文词	无同键参考
 MuServer/Data/Message.txt	659	待核			[标]已绝.	中文或无外文词	无同键参考
 MuServer/Data/Message.txt	660	待核			[标]时间磨损.	中文或无外文词	无同键参考
-MuServer/Data/Message.txt	661	待核			[OffAttack]你必须激活 /attack 在此之前	外文待复核	无同键参考
+MuServer/Data/Message.txt	661	待核			无法离线挂机。请先开启 /attack，并离开安全区或活动地图。	本批中文修订	CustomAttack.cpp CommandCustomAttackOffline 三个 661 分支；662 单列地图开关。
 MuServer/Data/Message.txt	662	相同	系统提示：当前地图无法使用此功能	MuOnline/Data/lang/Message.txt L859 ID 3646	系统提示：当前地图无法使用此功能	中文或无外文词	MuOnline/Data/lang/Message.txt L859 ID 3646
 MuServer/Data/Message.txt	663	待核			双神事件将在%d 分钟内开始 !	中文或无外文词	无同键参考
 MuServer/Data/Message.txt	664	待核			双人高尔事件开始了!	中文或无外文词	无同键参考

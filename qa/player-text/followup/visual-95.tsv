@@ -1,0 +1,96 @@
+﻿文件	基线图集编号	处置	当前入口或未命中范围	对应实测帧	MuEx 同路径参考	参考SHA256
+Cliente/Data/Interface/cancel.OZJ	725	仅注册	ZzzOpenData.cpp 注册 BITMAP_INTERFACE+13；未找到该取消图对应的绘制，锦标赛仅消费 +11/+12。		同字节	07555f04270355958aff51e66917137533db112ca04bca2cd3577e3d8b6793fb
+Cliente/Data/Interface/cancel2.OZJ	726	仅注册	ZzzOpenData.cpp 注册 BITMAP_INTERFACE+14；未找到该取消图对应的绘制，锦标赛仅消费 +11/+12。		同字节	0793c5bf1bb8b0a28bd9dd1aab47d0dc2b9ed24d00c9998b0f3e99d37dd84f7e
+Cliente/Data/Interface/Failure_kantru.OZT	63	已改实际显示	GM_Kanturu_3rd.cpp Kanturu3rdFailed → 坎特鲁挑战失败	01	同字节	24a2f4b36943fdfb8fa010339f7df55e605efbd59e21648a9f4ee74d86bb8705
+Cliente/Data/Interface/FontTest.OZT	66	活动外的战斗图字待改	ZzzEffectPoint.cpp RenderNumber → ZzzOpenglUtil.cpp Num == -1，Miss 与数字共用一张纹理。需保留三维飘字投影、尺度和淡出并回放。		同路径异版，不能仅凭文件名替换	65ccbf4f0cfb265d057b58af25bd85bef05a7d390844378168e7b3029e736e0b
+Cliente/Data/Interface/hit.OZT	82	活动外的战斗图字待改	ZzzEffectPoint.cpp RenderNumber → ZzzOpenglUtil.cpp Num == -2，Hit 单独纹理。需保留三维飘字投影、尺度和淡出并回放。		同字节	c47e941d9d82463cd0ebacae0ae485c87e58aca270ac3c1ed104c3ab8268dff0
+Cliente/Data/Interface/icon_failure.OZT	97	已改实际显示	NewUICryWolf.cpp Render 索引 10；GMCrywolf1st.cpp Add_Num → 狼魂要塞守护失败	05	同字节	0b6d1cd0a72e4ebe96c5eb68d9ca0c4c4a5b37feeeb35b0621d2a4b7c0e28991
+Cliente/Data/Interface/icon_Rank_exp.OZT	112	已改实际显示	NewUICryWolf.cpp Render 索引 43 → 经验值	04/05	同字节	610671af3747a446bb80726449ff3ff8a48ac3e55a784925fb4b0ab5205cf180
+Cliente/Data/Interface/icon_Rank_rank.OZT	113	已改实际显示	NewUICryWolf.cpp Render 索引 27 → 评价	04/05	同字节	654e4dbdf51cc719fedae811082f43e12c6362d04d2221e3c068dd340117c12c
+Cliente/Data/Interface/icon_success.OZT	116	已改实际显示	NewUICryWolf.cpp Render 索引 11；GMCrywolf1st.cpp Add_Num → 狼魂要塞守护成功	04	同字节	063f80fa668576b02fa4f58601735684012dfc989ff94dea70bdc89fc766de57
+Cliente/Data/Interface/illusion_failure.OZT	117	已改实际显示	NewUICursedTempleResult.cpp RenderResultPanel → 幻影寺院失败	03	同字节	8913626facb3dbe5c528c740e84e8e25555227c5fc28debdbbf710c147849f5e
+Cliente/Data/Interface/illusion_success.OZT	118	已改实际显示	NewUICursedTempleResult.cpp RenderResultPanel → 幻影寺院胜利	02	同字节	25a1ac5a804f4c716d8bb9b5f1f0cb48b6a9089e0bfff9a64efe71074a379226
+Cliente/Data/Interface/kundun.OZT	165	未发现当前显示入口	UIMapName.cpp 地图目录与自定义列表无此 Interface/kundun 资源。		同路径异版，不能仅凭文件名替换	5ed1753deb44d1cd8562fb648ae9437fc735012e8105b43c63ab0d55f1bf7eb8
+Cliente/Data/Interface/LSBg04.OZJ	786	已改实际显示	ZzzScene.cpp StartGame → LOADING_SCENE → CLoadingScene::Render 第四块 → 正在加载	10	同字节	d4e293ef8b73850dcec53464178b86940303cfa2f1bd56987717c5937e393dcd
+Cliente/Data/Interface/m_main_rank.OZT	226	已改实际显示	GMCrywolf1st.cpp View_End_Result；NewUICryWolf.cpp 索引 44 → 狼魂要塞排行	08	同字节	93a5a66d378ef96cb0666229d182d92c1d66db5ac9d6637a2a5256b42a4d5b7a
+Cliente/Data/Interface/newi_top_hit_boss.ozt	boss.png	已改实际显示	MonsterHPBar.cpp m_ShowTopHit 分支 → 首领伤害排行	06	无同路径文件	-
+Cliente/Data/Interface/newui_ctscorevs0.OZT	339	已改实际显示	NewUICursedTempleSystem.cpp RenderScore 两方队徽之间 → 对战	09	同字节	19d591d7eb1f969ee4f7656cbed81b2c90b073abe3d7f2fa5f91b314f50e876c
+Cliente/Data/Interface/newui_item_add_marking_no01.OZT	378	未发现当前显示入口	以共同前缀和四个编号查客户端源码、Lua 注册及交付文本配置。未定位组装该资源名的模板。		同字节	c61f7a2cd93794fab42a24f74b67d42a252e23cd5b4703547e41d1a6036a0922
+Cliente/Data/Interface/newui_item_add_marking_no02.OZT	379	未发现当前显示入口	以共同前缀和四个编号查客户端源码、Lua 注册及交付文本配置。未定位组装该资源名的模板。		同字节	fa2ba47fc9c805e5e179f6953a62da59e4b7e9826194514b0d5411d92df95857
+Cliente/Data/Interface/newui_item_add_marking_no03.OZT	380	未发现当前显示入口	以共同前缀和四个编号查客户端源码、Lua 注册及交付文本配置。未定位组装该资源名的模板。		同字节	b8fee1b8ccc028df1c57571187358170dd1495bed698be1d7adf6e9da57d760c
+Cliente/Data/Interface/newui_item_add_marking_no04.OZT	381	未发现当前显示入口	以共同前缀和四个编号查客户端源码、Lua 注册及交付文本配置。未定位组装该资源名的模板。		同字节	1964d7b45ef6f4a72d75e4959892f82330ca77130cea08462b254e9c61ef1ca9
+Cliente/Data/Interface/ok.OZJ	884	已改实际显示	ZzzInterface.cpp 旧锦标赛按钮普通态，复用 message_ok_b_all → 确认	07	同字节	2d4e12785316451601a4ea5f3e08ae6d998475fd451367f4db8572dc1a57acdc
+Cliente/Data/Interface/ok2.OZJ	885	已改实际显示	ZzzInterface.cpp 旧锦标赛按钮悬停态，复用 message_ok_b_all → 确认	07	同字节	0634602d22f078d6c58c6b42e055aa1e2e06a8a709a4d08b509cd5bffc19c1ba
+Cliente/Data/Interface/partCharge1/ShopDisplay/hot.ozt	492	未发现当前显示入口	NewUIInGameShop.cpp LoadImages 加载 Interface/InGameShop；未在客户端源码、明文 Lua 或交付配置找到 ShopDisplay 路径。		同字节	a17649fe8969b45ab4e9ecd16502037548f915939d6978b033efe5d2754fa1a7
+Cliente/Data/Interface/partCharge1/ShopDisplay/new.ozt	495	未发现当前显示入口	NewUIInGameShop.cpp LoadImages 加载 Interface/InGameShop；未在客户端源码、明文 Lua 或交付配置找到 ShopDisplay 路径。		同字节	a43421c596981cd97b4d2f76484066640f6d47626001b3d079cd8a73b110fd6b
+Cliente/Data/Interface/partCharge1/ShopDisplay/sale.ozt	502	未发现当前显示入口	NewUIInGameShop.cpp LoadImages 加载 Interface/InGameShop；未在客户端源码、明文 Lua 或交付配置找到 ShopDisplay 路径。		同字节	1b34506f791970fac0741f991f063b2ed26372f25abcc8ae59616468e020f083
+Cliente/Data/Interface/santatown.OZT	532	未发现当前显示入口	UIMapName.cpp 地图 62 读取 Local/Eng/ImgsMapName/santatown.tga，该入口已有中文原图。		同路径异版，不能仅凭文件名替换	ad423899641ff16630007f67e3b62a90ae22a19fbda11d3150df86bb3ccb028e
+Cliente/Data/Interface/Success_kantru.OZT	541	已改实际显示	GM_Kanturu_3rd.cpp Kanturu3rdSuccess → 坎特鲁挑战成功	00	同字节	d63b9e403cdec6e11a4766f81dc7e44804a79e38714fd61a418634bc78b992d0
+Cliente/Data/Interface/vs1.OZT	339	未发现当前显示入口	幻影寺院用 newui_ctscorevs0 与 newui_ctscorevs1，未见独立 Interface/vs1 入口。		同字节	19d591d7eb1f969ee4f7656cbed81b2c90b073abe3d7f2fa5f91b314f50e876c
+Cliente/Data/Custom/GuideImages/Guias/bemvindo.ozt	568	未发现当前显示入口	NewUIHelpWindow.cpp 通过四组 GlobalText 及 RenderTipTextList 绘制帮助；明文 Lua、原生源码无 GuideImages/Guias 消费者。		无同路径文件	-
+Cliente/Data/Custom/NewInterface/btn_close_2_v2.ozj	920	未发现当前显示入口	以 btn_close_2_v2 和 Custom/NewInterface 查源与客户端 Lua，无此按钮的注册或绘制。		无同路径文件	-
+Cliente/Data/Custom/WarTeam/PlacarWT.ozt	601	配置关闭	Controller/LoadImages.lua 路径 40003；WarTeam.DrawScore 实际绘制；服务端 Events/Configs/WarTeamConfig.lua Enabled=false。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/AtlansAbbys1.ozt	604	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/AtlansAbbys2.ozt	605	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/AtlansAbbys3.ozt	606	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BalgassRefuge.ozt	609	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BarracksofBalgass.ozt	610	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BloodCastle1.ozt	612	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BloodCastle2.ozt	613	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BloodCastle3.ozt	614	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BloodCastle4.ozt	615	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BloodCastle5.ozt	616	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BloodCastle6.ozt	617	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BloodCastle7.ozt	618	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BloodCastle8.ozt	619	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/BurningKethotum.ozt	620	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ChaosCastle1.ozt	622	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ChaosCastle2.ozt	623	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ChaosCastle3.ozt	624	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ChaosCastle4.ozt	625	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ChaosCastle5.ozt	626	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ChaosCastle7.ozt	627	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Crywolf.ozt	628	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/DeepDungeon1.ozt	630	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/DeepDungeon2.ozt	631	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/DeepDungeon3.ozt	632	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/DevilSquare1.ozt	635	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/DoubleGoer1.ozt	637	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/DoubleGoer2.ozt	638	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/DoubleGoer3.ozt	639	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/DoubleGoer4.ozt	640	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Ferea.ozt	645	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/GrayAida.ozt	646	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/IllusionTemple1.ozt	649	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/IllusionTemple2.ozt	650	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/IllusionTemple3.ozt	651	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/IllusionTemple4.ozt	652	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/IllusionTemple5.ozt	653	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/IllusionTemple6.ozt	654	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ImperialGuardian1.ozt	655	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ImperialGuardian2.ozt	656	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ImperialGuardian3.ozt	657	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ImperialGuardian4.ozt	658	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Kalima1.ozt	660	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Kalima2.ozt	661	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Kalima3.ozt	662	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Kalima4.ozt	663	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Kalima5.ozt	664	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Kalima6.ozt	665	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Kanturu1.ozt	667	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Kanturu2.ozt	668	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Karutan1.ozt	669	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Karutan2.ozt	670	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/KuberaMine.ozt	671	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/LandofTrial.ozt	672	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/LorenMarket.ozt	675	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/NixieLake.ozt	683	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Raklion1.ozt	687	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Raklion2.ozt	688	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ScotchCanyon.ozt	690	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Silent.ozt	691	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/SwampOfDarkness.ozt	694	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/TempleArnil.ozt	696	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/ValleyofLoren.ozt	697	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/VulcanIgnis.ozt	698	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-
+Cliente/Data/Local/Eng/ImgsMapName/Vulcanus.ozt	699	当前地图名清单未引用	UIMapName.cpp Init 固定路径和 Config/CustomMaps.lua ImageName 对照文件名；当前自定义地图 85 只登记 ArenaVIP.tga。		无同路径文件	-

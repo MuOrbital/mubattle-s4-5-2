@@ -3,6 +3,7 @@
 //*****************************************************************************
 
 #include "stdafx.h"
+#include "EventCaption.h"
 #include "LoadingScene.h"
 
 #include "Input.h"
@@ -47,5 +48,7 @@ void CLoadingScene::Render()
 	for (int i = 0; i < LDS_BACK_MAX; ++i)
 	{
 		m_asprBack[i].Render();
-	}
+    }
+    DrawEventCaption(GetWindowsX * (552.f / 800), GetWindowsY * (556.f / 600),
+                     GetWindowsX * (240.f / 800), GetWindowsY * (29.f / 600), u8"\u6b63\u5728\u52a0\u8f7d", g_hFontBold);
 }

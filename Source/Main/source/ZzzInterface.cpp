@@ -8638,14 +8638,9 @@ void RenderTournamentInterface()
 	g_pRenderText->SetFont(g_hFont);
 
 	Width = 70; Height = 20; x = (640 - Width) / 2; y = (480 - Height) / 2 + 50;
-	if (MouseX >= x && MouseX < x + Width && MouseY >= y && MouseY < y + Height)
-	{
-		RenderBitmap(BITMAP_INTERFACE + 12, (float)x, (float)y, (float)Width, (float)Height, 0.f, 0.f, Width / 128.f, Height / 32.f);
-	}
-	else
-	{
-		RenderBitmap(BITMAP_INTERFACE + 11, (float)x, (float)y, (float)Width, (float)Height, 0.f, 0.f, Width / 128.f, Height / 32.f);
-	}
+    const bool hovered = MouseX >= x && MouseX < x + Width && MouseY >= y && MouseY < y + Height;
+    RenderBitmap(BITMAP_BUTTON, (float)x, (float)y, (float)Width, (float)Height,
+                 0.f, hovered ? 30.f / 128.f : 0.f, 54.f / 64.f, 30.f / 128.f);
 
 	glColor3f(1.f, 1.f, 1.f);
 	DisableAlphaBlend();

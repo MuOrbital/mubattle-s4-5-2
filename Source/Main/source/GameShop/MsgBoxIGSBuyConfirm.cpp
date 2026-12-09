@@ -185,20 +185,20 @@ void CMsgBoxIGSBuyConfirm::RenderTexts()
 	g_pRenderText->SetTextColor(255, 0, 0, 255);
 	if( m_wItemCode == 65535 )
 	{
-		sprintf(szText, "Bad Item index");
+		sprintf(szText, u8"\u7269\u54c1\u7f16\u53f7\u65e0\u6548");
 	}
 	else
 	{
-		sprintf(szText, "ItemCode : %d (%d, %d)", m_wItemCode, m_wItemCode/MAX_ITEM_INDEX, m_wItemCode%MAX_ITEM_INDEX);
+		sprintf(szText, u8"\u7269\u54c1\u7f16\u53f7\uff1a%d (%d, %d)", m_wItemCode, m_wItemCode/MAX_ITEM_INDEX, m_wItemCode%MAX_ITEM_INDEX);
 	}
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+10, szText, 200, 0, RT3_SORT_LEFT);
-	sprintf(szText, "Package Seq : %d", m_iPackageSeq);
+	sprintf(szText, u8"\u5546\u54c1\u5305\u7f16\u53f7\uff1a%d", m_iPackageSeq);
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+20, szText, 100, 0, RT3_SORT_LEFT);
-	sprintf(szText, "Display Seq : %d", m_iDisplaySeq);
+	sprintf(szText, u8"\u5c55\u793a\u7f16\u53f7\uff1a%d", m_iDisplaySeq);
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+30, szText, 100, 0, RT3_SORT_LEFT);
-	sprintf(szText, "Price Seq : %d", m_iPriceSeq);
+	sprintf(szText, u8"\u4ef7\u683c\u7f16\u53f7\uff1a%d", m_iPriceSeq);
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+40, szText, 100, 0, RT3_SORT_LEFT);
-	sprintf(szText, "CashType : %d", m_iCashType);
+	sprintf(szText, u8"\u8d27\u5e01\u7c7b\u578b\uff1a%d", m_iCashType);
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+50, szText, 100, 0, RT3_SORT_LEFT);
 #endif // FOR_WORK
 }

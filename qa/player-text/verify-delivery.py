@@ -11,7 +11,7 @@ from pathlib import Path
 QA = Path("qa/player-text")
 REF = Path("docs/reference-alignment")
 sys.path.insert(0, str(REF.resolve()))
-from verify import FORMAT, xor
+from verify import FORMAT, quest_words, xor
 
 spec = importlib.util.spec_from_file_location("increment", REF / "verify-increment.py")
 increment = importlib.util.module_from_spec(spec)
@@ -23,8 +23,8 @@ def rows(name):
         return list(csv.reader(stream, delimiter="\t"))[1:]
 
 
-def base(path):
-    return subprocess.check_output(["git", "show", "678dbf15:" + path.as_posix()])
+def base(path, revision="678dbf15"):
+    return subprocess.check_output(["git", "show", revision + ":" + path.as_posix()])
 
 
 def main():
@@ -62,8 +62,20 @@ def main():
                 new_pos += 53 + size
                 old_pos += 53 + old_size
             assert old_pos == len(raw) and new_pos == len(actual)
+        elif path.name == "QuestWords_eng.bmd":
+            expected = bytearray()
+            edits = {int(key): (before, after) for key, before, after in changes}
+            for key, value, record in quest_words(raw):
+                if key in edits:
+                    before, after = edits.pop(key)
+                    assert before == value
+                    body = after.encode() + b"\0"
+                    record = xor(struct.pack("<ih", key, len(body))) + xor(body)
+                expected.extend(record)
+            assert not edits and actual == expected, path
         elif path.suffix == ".txt":
-            expected = raw
+            # Apply player-field edits over the separately reviewed comment changes.
+            expected = base(path, "40c07e8e")
             for key, before, after in changes:
                 pattern = rb'(?m)^([ \t]*' + key.encode() + rb'[ \t]+[^"\r\n]*")' + re.escape(before.encode()) + b'"'
                 expected, count = re.subn(pattern, lambda m: m[1] + after.encode() + b'"', expected)

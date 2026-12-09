@@ -1,5 +1,5 @@
 ﻿文件	键	处置
-Cliente/Data/Local/Eng/NpcName_eng.txt	207	外文待复核
+Cliente/Data/Local/Eng/NpcName_eng.txt	207	本批中文修订
 MuServer/Data/Item/Item.txt	(13, 42)	快捷键、单位或通用缩写
 MuServer/Data/Item/Item.txt	(13, 104)	快捷键、单位或通用缩写
 MuServer/Data/Item/Item.txt	(13, 105)	快捷键、单位或通用缩写
@@ -256,7 +256,7 @@ Cliente/Data/Local/Text.txt	2982	快捷键、单位或通用缩写
 Cliente/Data/Local/Text.txt	2983	快捷键、单位或通用缩写
 Cliente/Data/Local/Text.txt	2984	快捷键、单位或通用缩写
 Cliente/Data/Local/Text.txt	2985	快捷键、单位或通用缩写
-Cliente/Data/Local/Text.txt	3026	外文待复核
+Cliente/Data/Local/Text.txt	3026	本批中文修订
 Cliente/Data/Local/Text.txt	3031	快捷键、单位或通用缩写
 Cliente/Data/Local/Text.txt	3055	快捷键、单位或通用缩写
 Cliente/Data/Local/Text.txt	3074	快捷键、单位或通用缩写
@@ -410,17 +410,17 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd	295	快捷键、单位或通用缩写
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	1000	专名或示例码
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	1050	专名或示例码
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	1500	快捷键、单位或通用缩写
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	2012	外文待复核
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	2048	外文待复核
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	2012	本批中文修订
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	2048	本批中文修订
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	3018	快捷键、单位或通用缩写
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	3054	快捷键、单位或通用缩写
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	4012	外文待复核
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	4012	本批中文修订
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4018	快捷键、单位或通用缩写
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	4048	外文待复核
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	4048	本批中文修订
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	4054	快捷键、单位或通用缩写
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	5012	外文待复核
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	5012	本批中文修订
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5018	快捷键、单位或通用缩写
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	5042	外文待复核
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	5042	本批中文修订
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	5048	快捷键、单位或通用缩写
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	6010	快捷键、单位或通用缩写
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	6022	快捷键、单位或通用缩写
@@ -432,7 +432,7 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd	19048	外文待复核
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	19824	外文待复核
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20011	快捷键、单位或通用缩写
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20016	快捷键、单位或通用缩写
-Cliente/Data/Local/Eng/QuestWords_eng.bmd	20118	外文待复核
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	20118	本批中文修订
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20806	外文待复核
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20816	外文待复核
 MuServer/Data/Message.txt	22	输入匹配词或命令
@@ -479,8 +479,8 @@ MuServer/Data/Message.txt	135	输入匹配词或命令
 MuServer/Data/Message.txt	209	快捷键、单位或通用缩写
 MuServer/Data/Message.txt	385	快捷键、单位或通用缩写
 MuServer/Data/Message.txt	401	快捷键、单位或通用缩写
-MuServer/Data/Message.txt	648	外文待复核
-MuServer/Data/Message.txt	661	外文待复核
+MuServer/Data/Message.txt	648	本批中文修订
+MuServer/Data/Message.txt	661	本批中文修订
 MuServer/Data/Effect.txt	7	快捷键、单位或通用缩写
 MuServer/Data/Effect.txt	27	快捷键、单位或通用缩写
 MuServer/Data/Effect.txt	28	快捷键、单位或通用缩写

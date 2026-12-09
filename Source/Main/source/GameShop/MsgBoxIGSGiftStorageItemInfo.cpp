@@ -276,16 +276,16 @@ void CMsgBoxIGSGiftStorageItemInfo::RenderTexts()
 	g_pRenderText->SetTextColor(255, 0, 0, 255);
 	if( m_wItemCode == 65535 )
 	{
-		sprintf(szText, "아이템코드가 없습니다.");
+		sprintf(szText, u8"\u7269\u54c1\u7f16\u53f7\u65e0\u6548");
 	}
 	else
 	{
-		sprintf(szText, "ItemCode : %d (%d, %d)", m_wItemCode, m_wItemCode/MAX_ITEM_INDEX, m_wItemCode%MAX_ITEM_INDEX);
+		sprintf(szText, u8"\u7269\u54c1\u7f16\u53f7\uff1a%d (%d, %d)", m_wItemCode, m_wItemCode/MAX_ITEM_INDEX, m_wItemCode%MAX_ITEM_INDEX);
 	}
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+10, szText, 150, 0, RT3_SORT_LEFT);
-	sprintf(szText, "Storage Seq : %d", m_iStorageSeq);
+	sprintf(szText, u8"\u4ed3\u5e93\u7f16\u53f7\uff1a%d", m_iStorageSeq);
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+20, szText, 150, 0, RT3_SORT_LEFT);
-	sprintf(szText, "Storage ItemSeq : %d", m_iStorageItemSeq);
+	sprintf(szText, u8"\u4ed3\u5e93\u7269\u54c1\u7f16\u53f7\uff1a%d", m_iStorageItemSeq);
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+30, szText, 150, 0, RT3_SORT_LEFT);
 #endif // FOR_WORK
 }
