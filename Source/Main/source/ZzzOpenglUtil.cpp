@@ -165,14 +165,15 @@ void SaveScreen()
 
 	GrabFirst = true;
 
-	auto Buffer = new unsigned char[WindowWidth * WindowHeight * 4];
+	const SIZE size = GetDrawableSize();
+	auto Buffer = new unsigned char[size.cx * size.cy * 4];
 	glFinish();
-	glReadPixels(0, 0, WindowWidth, WindowHeight, GL_RGBA, GL_UNSIGNED_BYTE, &Buffer[0]);
+	glReadPixels(0, 0, size.cx, size.cy, GL_RGBA, GL_UNSIGNED_BYTE, &Buffer[0]);
 
-	auto BufferNew = new unsigned char[WindowWidth * WindowHeight * 3];
+	auto BufferNew = new unsigned char[size.cx * size.cy * 3];
 
 	int counter = 0;
-	for (int i = 0; i < WindowWidth * WindowHeight * 4; i += 4)
+	for (int i = 0; i < size.cx * size.cy * 4; i += 4)
 	{
 		BufferNew[counter + 0] = Buffer[i + 0];
 		BufferNew[counter + 1] = Buffer[i + 1];
@@ -184,7 +185,7 @@ void SaveScreen()
 	strcpy(GrabFullPath, "Screenshots\\");
 	CreateDirectoryA(GrabFullPath, 0);
 	strcat(GrabFullPath, GrabFileName);
-	WriteJpeg(GrabFullPath, WindowWidth, WindowHeight, &BufferNew[0], 100);
+	WriteJpeg(GrabFullPath, size.cx, size.cy, &BufferNew[0], 100);
 
 	SAFE_DELETE_ARRAY(Buffer);
 	SAFE_DELETE_ARRAY(BufferNew);
@@ -636,13 +637,44 @@ void EnableLightMap()
 		glEnable(GL_FOG);
 }
 
+// WindowWidth/Height describe the layout cached by the scene. Only the
+// drawable changes when Windows resizes an already running game.
+static SIZE drawableSize = {};
+
+void UpdateDrawableSize(HWND hwnd)
+{
+    RECT client;
+    if (GetClientRect(hwnd, &client) && client.right > 0 && client.bottom > 0)
+        drawableSize = { client.right, client.bottom };
+}
+
+SIZE GetDrawableSize()
+{
+    if (drawableSize.cx > 0)
+        return drawableSize;
+    return { (LONG)WindowWidth, (LONG)WindowHeight };
+}
+
+POINT ClientToLayout(POINT cursor)
+{
+    const SIZE size = GetDrawableSize();
+    // Floor the inverse transform at pixel edges, including captured input outside the window.
+    return { (LONG)floor((double)cursor.x * WindowWidth / size.cx),
+             (LONG)floor((double)cursor.y * WindowHeight / size.cy) };
+}
+
 void glViewport2(int x,int y,int Width,int Height)
 {
    	OpenglWindowX      = x;
    	OpenglWindowY      = y;
    	OpenglWindowWidth  = Width;
    	OpenglWindowHeight = Height;
-    glViewport(x,WindowHeight-(y+Height),Width,Height);
+    const SIZE size = GetDrawableSize();
+    const int left = MulDiv(x, size.cx, WindowWidth);
+    const int right = MulDiv(x + Width, size.cx, WindowWidth);
+    const int top = MulDiv(y, size.cy, WindowHeight);
+    const int bottom = MulDiv(y + Height, size.cy, WindowHeight);
+    glViewport(left, size.cy - bottom, right - left, bottom - top);
 }
 
 extern float g_fScreenRate_x;
@@ -1136,7 +1168,8 @@ void BeginBitmap()
 
 	float aspectRatio = static_cast<float>(WindowWidth) / WindowHeight;
 
-    glViewport(0,0,WindowWidth,WindowHeight);
+    const SIZE size = GetDrawableSize();
+    glViewport(0, 0, size.cx, size.cy);
 	gluPerspective(CameraFOV, aspectRatio, CameraViewNear, CameraViewFar);
 
 	glLoadIdentity();

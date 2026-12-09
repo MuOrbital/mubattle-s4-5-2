@@ -40,6 +40,7 @@ bool CInput::Create(HWND hWnd, long lScreenWidth, long lScreenHeight)
 
 	::GetCursorPos(&m_ptCursor);
 	::ScreenToClient(m_hWnd, &m_ptCursor);
+	m_ptCursor = ClientToLayout(m_ptCursor);
 	m_ptFormerCursor = m_ptCursor;
 
 	m_bLeftHand = false;
@@ -66,6 +67,7 @@ void CInput::Update()
 
 	::GetCursorPos(&m_ptCursor);
 	::ScreenToClient(m_hWnd, &m_ptCursor);
+	m_ptCursor = ClientToLayout(m_ptCursor);
 
 	m_ptCursor.x = LIMIT(m_ptCursor.x, 0, m_lScreenWidth - 1);
 	m_ptCursor.y = LIMIT(m_ptCursor.y, 0, m_lScreenHeight - 1);

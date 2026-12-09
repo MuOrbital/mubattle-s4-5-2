@@ -481,6 +481,7 @@ bool CInvasionInfo::Mouse(MOUSEHOOKSTRUCTEX* Mouse, WPARAM wParam)
 
 	POINT cursor = Mouse->pt;
 	ScreenToClient(g_hWnd, &cursor);
+	cursor = ClientToLayout(cursor);
 	this->m_MouseX = (float)cursor.x / ((g_fScreenRate_x > 0.0f) ? g_fScreenRate_x : 1.0f);
 	this->m_MouseY = (float)cursor.y / ((g_fScreenRate_y > 0.0f) ? g_fScreenRate_y : 1.0f);
 

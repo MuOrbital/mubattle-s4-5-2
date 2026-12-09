@@ -825,6 +825,9 @@ void TrayUpdateTooltip()
 }
 LONG FAR PASCAL WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
 {
+	if (msg == WM_SIZE && wParam != SIZE_MINIMIZED)
+		UpdateDrawableSize(hwnd);
+
 	switch (msg)
 	{
 	case WM_SYSKEYDOWN:
@@ -844,7 +847,7 @@ LONG FAR PASCAL WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
 
 			char szIniFilePath[256 + 20] = "";
 			char szCurrentDir[256];
-	if (szCurrentDir[strlen(szCurrentDir) - 1] == 92)
+			GetCurrentDirectoryA(sizeof(szCurrentDir), szCurrentDir);
 			strcpy(szIniFilePath, szCurrentDir);
 			if (szCurrentDir[strlen(szCurrentDir) - 1] == 92)
 				strcat(szIniFilePath, "config.ini");
@@ -1136,10 +1139,12 @@ LONG FAR PASCAL WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
 	{
 	case WM_MOUSEMOVE:
 	{
-		static int WindowLeft = 640;
-		WindowLeft = WindowWidth / g_fScreenRate_y;
-		MouseX = (float)LOWORD(lParam) / g_fScreenRate_y;
-		MouseY = (float)HIWORD(lParam) / g_fScreenRate_y;
+		if (g_fScreenRate_y <= 0.0f)
+			break;
+		POINT cursor = { (short)LOWORD(lParam), (short)HIWORD(lParam) };
+		cursor = ClientToLayout(cursor);
+		MouseX = (int)(cursor.x / g_fScreenRate_y);
+		MouseY = (int)(cursor.y / g_fScreenRate_y);
 		if (MouseX < 0)
 			MouseX = 0;
 		if (MouseX > GetWindowsX)
@@ -1629,34 +1634,6 @@ BOOL OpenInitFile()
 	default: WindowWidth = 800; WindowHeight = 600; break;
 	}
 
-	if (gProtect->m_MainInfo.m_WideScreenType != 0)
-	{
-		if (m_Resolution > 3)
-		{
-			g_fScreenRate_x = 1.6f;
-			g_fScreenRate_y = 1.6f;
-		}
-		else
-		{
-			g_fScreenRate_x = (float)WindowHeight / 480;
-			g_fScreenRate_y = (float)WindowHeight / 480;
-		}
-	}
-	else
-	{
-		if (m_Resolution > 3)
-		{
-			g_fScreenRate_x = (float)WindowHeight / 480;
-			g_fScreenRate_y = (float)WindowHeight / 480;
-		}
-		else
-		{
-			g_fScreenRate_x = (float)WindowHeight / 480;
-			g_fScreenRate_y = (float)WindowHeight / 480;
-		}
-	}
-
-	GWidescreen.Init();
 	return TRUE;
 }
 BOOL Util_CheckOption(char* lpszCommandLine, unsigned char cOption, char* lpszString)
@@ -3261,27 +3238,6 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 	// 分辨率、音效、账号和帧率由启动器写入注册表与 Data\Custom\config.ini。
 	// 不再弹出 Main.exe 自己的启动设置，避免和启动器各写一份。
 
-	if (gProtect->m_MainInfo.m_WideScreenType != 0)
-	{
-		if (m_Resolution > 3)
-		{
-			g_fScreenRate_x = 1.6f;
-			g_fScreenRate_y = 1.6f;
-		}
-		else
-		{
-			g_fScreenRate_x = (float)WindowHeight / 480;
-			g_fScreenRate_y = (float)WindowHeight / 480;
-		}
-	}
-	else
-	{
-		g_fScreenRate_x = (float)WindowHeight / 480;
-		g_fScreenRate_y = (float)WindowHeight / 480;
-	}
-
-	GWidescreen.Init();
-
 	pMultiLanguage = new CMultiLanguage(g_strSelectedML);
 
 	if (g_iChatInputType == 1)
@@ -3351,6 +3307,17 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PSTR szCmdLin
 		MessageBoxW(NULL, L"\u65e0\u6cd5\u521b\u5efa\u6e38\u620f\u4e3b\u7a97\u53e3\u3002", L"\u9519\u8bef", MB_OK | MB_ICONERROR);
 		return FALSE;
 	}
+
+	// Sprites cache their original pixel layout when the scene is created.
+	// Windows may have granted a smaller client area than the selected mode.
+	UpdateDrawableSize(g_hWnd);
+	const SIZE client = GetDrawableSize();
+	WindowWidth = client.cx;
+	WindowHeight = client.cy;
+	g_fScreenRate_y = (gProtect->m_MainInfo.m_WideScreenType != 0 && m_Resolution > 3)
+		? 1.6f : WindowHeight / 480.0f;
+	g_fScreenRate_x = g_fScreenRate_y;
+	GWidescreen.Init();
 
 	g_ErrorReport.Write("> Start window success.\r\n");
 
