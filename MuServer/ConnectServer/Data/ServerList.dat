@@ -1,4 +1,4 @@
-//ServerCode   ServerName         	  ServerAddress     	 ServerPort   ServerType
+//服务器编号   服务器名称         	  服务器地址     	 服务器端口   服务器类型
 0              "GameServer"   	  	  "26.227.77.8"	         55901        "SHOW"
 19             "GameServerCS"   	  "26.227.77.8"	         55919        "HIDE"
 end

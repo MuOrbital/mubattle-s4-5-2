@@ -1,12 +1,12 @@
 [GameServerInfo]
 ;==================================================
-; Announce Chaos Mix Settings
+; 玛雅合成公告
 ;==================================================
 AnnounceChaosMix = 0
 AnnounceChaosMixText = %s evoluiu %s para +13
 
 ;==================================================
-; Custom Arena Settings
+; 自定义竞技场
 ;==================================================
 CustomArenaSwitch = 0
 CustomArenaVictimScoreDecrease = 0
@@ -32,7 +32,7 @@ CustomArenaText18 = You need to have a maximum of %d Master Resets
 CustomArenaText19 = His class is not allowed in the arena
 
 ;==================================================
-; Custom Event Drop Settings
+; 自定义活动掉落
 ;==================================================
 CustomEventDropSwitch = 1
 CustomEventDropText1 = Atenção [%s] vai começar em %d minuto(s)
@@ -40,7 +40,7 @@ CustomEventDropText2 = Atenção [%s] Iniciado
 CustomEventDropText3 = Atenção [%s] Finalizado
 
 ;==================================================
-; Custom Store Settings
+; 自定义商店
 ;==================================================
 CustomStoreSwitch = 1
 CustomStoreMapZone = -1
@@ -82,7 +82,7 @@ CustomStoreText10 = Você deve ter pelo menos o Level %d para usar /store
 CustomStoreText11 = Você deve ter pelo menos %d Resets para usar /store
 
 ;==================================================
-; Custom Store Offline Settings
+; 自定义离线商店
 ;==================================================
 CustomStoreOfflineSwitch = 1
 CustomStoreOfflineGPGain = 0
@@ -102,7 +102,7 @@ CustomStoreOfflineRequireReset_AL3 = 0
 CustomStoreOfflineCommandSyntax = /offstore
 
 ;==================================================
-; Custom Attack Settings
+; 自定义自动攻击
 ;==================================================
 CustomAttackRangeDisable_AL0 = 10
 CustomAttackRangeDisable_AL1 = 10
@@ -124,7 +124,7 @@ CustomAttackAutoResume_AL2 = 1
 CustomAttackAutoResume_AL3 = 1
 
 ;==================================================
-; Custom Attack Offline Settings
+; 自定义离线攻击
 ;==================================================
 CustomAttackOfflineGPGain = 0
 CustomOffAttackAutoResume_AL0 = 0
@@ -133,7 +133,7 @@ CustomOffAttackAutoResume_AL2 = 1
 CustomOffAttackAutoResume_AL3 = 1
 
 ;==================================================
-; Controle de Camera 3D por VIP
+; 按 VIP 等级控制 3D 视角
 ;==================================================
 Camera3DSwitch_AL0 = 0
 Camera3DSwitch_AL1 = 1

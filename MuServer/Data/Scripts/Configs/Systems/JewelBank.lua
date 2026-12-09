@@ -1,20 +1,20 @@
--- true Ativa o sistema, false Desativa
+-- true 启用系统，false 关闭系统
 JewelBank_Ativado = true
 
--- Numero do Packet usado no sistema (n�o pode ser igual ao de nenhum outro sistema
+-- 此系统的数据包编号，须与其他系统的编号区分
 JewelBank_Packet = 0x01
 
--- Tabela onde fica registrado as informa��es
+-- 保存记录的数据表
 JewelBank_Table = "MEMB_INFO"
 
---Where da conta onde fica as informa��es
+--查询账户信息时使用的 WHERE 字段
 JewelBank_Where = "memb___id"
 
--- ListID (tem que ser o mesmo da configura��o no cliente)(tem que come�ar no 1 e n�o pode pular)
--- Index da j�ia unitaria
--- Index do bundle da j�ia
--- Nome da j�ia
--- Coluna do saldo da joia na MEMB_INFO
+-- ListID 须与客户端配置相同，从 1 连续编号
+-- 单颗宝石的物品编号
+-- 宝石包的物品编号
+-- 宝石名称
+-- MEMB_INFO 中的宝石余额列
 JewelBank_Jewels = {
 [1]	= 	{Index = 6159,	BundleIndex = 6285,  Nome = "玛雅之石",	     Coluna = "ChaosPoints",       CacheName = "ChaosPoints"},
 [2]	= 	{Index = 7181,	BundleIndex = 6174,  Nome = "祝福宝石",	     Coluna = "BlessPoints",       CacheName = "BlessPoints"},
@@ -28,10 +28,10 @@ JewelBank_Jewels = {
 [10] 	=	{Index = 7212,	BundleIndex = 6287,  Nome = "高级进化宝石", Coluna = "HRefiningPoints",   CacheName = "HRefiningPoints"},
 }
 
--- Valor unitario correspondente a cada level de um bundle
+-- 各等级宝石包折合的单颗宝石数量
 JewelBank_BundleValue = {[0] = 10 ,[1] = 20 ,[2] = 30 ,[3] = 40 ,[4] = 50 ,[5] = 60 ,[6] = 70 ,[7] = 80 ,[8] = 90 ,[9] = 100,[10] = 110,[11] = 120,[12] = 130,[13] = 140,[14] = 150,[15] = 160}
 
--- Level do item correspondente ao bot�o escolhido na interface
+-- 界面所选按钮对应的物品等级
 JewelBank_ButtonToLevel = {[3] = 0 ,[4] = 1 ,[5] = 2 ,[6] = 3 ,[7] = 4 ,[8] = 5 ,[9] = 6 ,[10] = 7 ,[11] = 8 ,[12] = 9,[13] = 10,[14] = 11,[15] = 12,[16] = 13,[17] = 14}
 
 JewelBank_Messages = { }
@@ -51,7 +51,7 @@ JewelBank_Messages["Spn"] = {
 [2] = "背包空间不足。",
 }
 
--- IN�CIO DO C�DIGO, S� MEXA SE SOUBER O QUE EST� FAZENDO --
+-- 代码开始，修改前请确认了解其用途 --
 JewelBank = {}
 
 function JewelBank.CreateColumns()

@@ -1,4 +1,4 @@
---[[ SetStats System - By: Victor Jardim 2025]]--
+--[[ SetStats 属性设置系统 - By: Victor Jardim 2025]]--
 
 VKSETSTATUS = {}
 

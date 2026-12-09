@@ -1,48 +1,48 @@
 ========================================================================
-    DYNAMIC LINK LIBRARY : HackClient Project Overview
+    动态链接库 HackClient 项目概览
 ========================================================================
 
-AppWizard has created this HackClient DLL for you.
+AppWizard 生成了 HackClient DLL。
 
-This file contains a summary of what you will find in each of the files that
-make up your HackClient application.
+本文说明组成应用程序的各个文件，
+下文以 HackClient 项目为例。
 
 
 HackClient.vcxproj
-    This is the main project file for VC++ projects generated using an Application Wizard.
-    It contains information about the version of Visual C++ that generated the file, and
-    information about the platforms, configurations, and project features selected with the
-    Application Wizard.
+    这是由应用程序向导生成的 VC++ 主项目文件。
+    它记录生成该文件的 Visual C++ 版本，
+    以及创建项目时选择的平台、配置与功能。
+    这些选项来自应用程序向导。
 
 HackClient.vcxproj.filters
-    This is the filters file for VC++ projects generated using an Application Wizard. 
-    It contains information about the association between the files in your project 
-    and the filters. This association is used in the IDE to show grouping of files with
-    similar extensions under a specific node (for e.g. ".cpp" files are associated with the
-    "Source Files" filter).
+    这是应用程序向导为 VC++ 项目生成的筛选器文件。
+    它记录项目文件与筛选器的关联。
+    IDE 根据这些关联将文件分组，
+    例如把扩展名为 .cpp 的文件归入
+    “Source Files”（源文件）节点。
 
 HackClient.cpp
-    This is the main DLL source file.
+    这是 DLL 的主源文件。
 
-	When created, this DLL does not export any symbols. As a result, it
-	will not produce a .lib file when it is built. If you wish this project
-	to be a project dependency of some other project, you will either need to
-	add code to export some symbols from the DLL so that an export library
-	will be produced, or you can set the Ignore Input Library property to Yes
-	on the General propert page of the Linker folder in the project's Property
-	Pages dialog box.
+	向导创建的 DLL 默认不导出任何符号，
+	因此构建时不会生成 .lib 文件。如要让其他项目
+	将此项目列为依赖，可以
+	添加代码从 DLL 导出符号，使构建时
+	生成导入库，也可以把 Ignore Input Library 设为 Yes。
+	该设置位于项目“属性页”的 Linker（链接器）文件夹下，
+	打开 General（常规）页即可找到。
 
 /////////////////////////////////////////////////////////////////////////////
-Other standard files:
+其他标准文件
 
 StdAfx.h, StdAfx.cpp
-    These files are used to build a precompiled header (PCH) file
-    named HackClient.pch and a precompiled types file named StdAfx.obj.
+    这些文件用于构建预编译头（PCH），
+    生成 HackClient.pch 和预编译类型文件 StdAfx.obj。
 
 /////////////////////////////////////////////////////////////////////////////
-Other notes:
+其他说明
 
-AppWizard uses "TODO:" comments to indicate parts of the source code you
-should add to or customize.
+AppWizard 使用 TODO: 注释标出
+需要补充或自定义的源代码位置。
 
 /////////////////////////////////////////////////////////////////////////////

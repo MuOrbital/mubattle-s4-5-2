@@ -1,4 +1,4 @@
-//Section   Type   OptionIndex1   OptionValue1   OptionIndex2   OptionValue2
+//组号   类型   属性编号1   属性值1   属性编号2   属性值2
 0	    22	   2	          *              1              *
 0	    23	   2	          *              1              *
 0	    35	   2	          *              1              *
@@ -39,7 +39,7 @@
 11	    33	   6	          *              3              *
 11	    43	   6	          *              3              *
 11	    73	   6	          *              3              *
-///Itens Customs
+///自定义物品
 0	    100	   2	          *              1              *
 0	    101	   2	          *              1              *
 0	    102	   2	          *              1              *

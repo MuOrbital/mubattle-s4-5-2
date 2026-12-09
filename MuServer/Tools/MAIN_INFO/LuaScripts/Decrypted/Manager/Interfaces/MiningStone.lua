@@ -1,7 +1,7 @@
 MiningClient = {}
 MiningClient.Active = false
 MiningClient.Start = 0
-MiningClient.Time = 50  --Deve ser o Mesmo do Servidor
+MiningClient.Time = 50  --须与服务端配置相同
 MiningClient.LastPacket = ""
 
 function MiningClient.Protocol(Packet, PacketName)
@@ -40,7 +40,7 @@ function MiningClient.Draw()
     DrawBar(0, 0, 2560, 1440)
     EndDrawBar()
 
-    local barX = 220 + GetWideX() * 1 --Altere para    GetWideX() * 2    se for usar na Rox Gaming
+    local barX = 220 + GetWideX() * 1 --在 Rox Gaming 中使用时改为 GetWideX() * 2
     local barY = 20
     local barWidth = 260
     local barHeight = 22

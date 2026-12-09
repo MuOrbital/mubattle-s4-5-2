@@ -1,62 +1,62 @@
 0
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
-232            15             00         010            009            01             //Archangel
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
+232            15             00         010            009            01             //大天使
 end
 
 
 1
-//Monster      MapNumber      Range      BeginPosX      BeginPosY      EndPosX      EndPosY      Direction      Quantity      Comment
+//怪物      地图编号      范围      起点X      起点Y      终点X      终点Y      朝向      数量      备注
 end
 
 
 2
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
 end
 
 
 3
-//Monster      MapNumber      Range      BeginPosX      BeginPosY      EndPosX      EndPosY      Direction     Quantity      Value      Comment
+//怪物      地图编号      范围      起点X      起点Y      终点X      终点Y      朝向     数量      数值      备注
 end
 
 
 4
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
-119            15             30         014            034            04             //Chief Skeleton Warrior
-119            15             30         014            038            04             //Chief Skeleton Warrior
-119            15             30         013            035            04             //Chief Skeleton Warrior
-119            15             30         013            028            04             //Chief Skeleton Warrior
-119            15             30         015            035            04             //Chief Skeleton Warrior
-119            15             30         014            032            04             //Chief Skeleton Warrior
-119            15             30         015            045            04             //Chief Skeleton Warrior
-119            15             30         015            031            04             //Chief Skeleton Warrior
-120            15             30         013            045            04             //Chief Skeleton Archer
-120            15             30         013            023            04             //Chief Skeleton Archer
-120            15             30         015            043            04             //Chief Skeleton Archer
-120            15             30         015            037            04             //Chief Skeleton Archer
-120            15             30         014            021            04             //Chief Skeleton Archer
-120            15             30         013            043            04             //Chief Skeleton Archer
-120            15             30         015            026            04             //Chief Skeleton Archer
-121            15             30         015            046            04             //Dark Skull Soldier
-121            15             30         014            067            04             //Dark Skull Soldier
-121            15             30         013            053            04             //Dark Skull Soldier
-121            15             30         015            065            04             //Dark Skull Soldier
-121            15             30         015            060            04             //Dark Skull Soldier
-121            15             30         013            057            04             //Dark Skull Soldier
-122            15             30         013            069            04             //Giant Ogre
-122            15             30         014            070            04             //Giant Ogre
-122            15             30         013            048            04             //Giant Ogre
-122            15             30         013            063            04             //Giant Ogre
-123            15             30         013            078            04             //Red Skeleton Knight
-123            15             30         014            083            04             //Red Skeleton Knight
-123            15             30         020            088            04             //Red Skeleton Knight
-123            15             30         014            054            04             //Red Skeleton Knight
-123            15             30         014            036            04             //Red Skeleton Knight
-123            15             30         015            068            04             //Red Skeleton Knight
-123            15             30         014            047            04             //Red Skeleton Knight
-124            15             30         016            087            04             //Magic Skeleton
-124            15             30         013            093            04             //Magic Skeleton
-124            15             30         014            080            04             //Magic Skeleton
-124            15             30         018            081            04             //Magic Skeleton
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
+119            15             30         014            034            04             //假面武士
+119            15             30         014            038            04             //假面武士
+119            15             30         013            035            04             //假面武士
+119            15             30         013            028            04             //假面武士
+119            15             30         015            035            04             //假面武士
+119            15             30         014            032            04             //假面武士
+119            15             30         015            045            04             //假面武士
+119            15             30         015            031            04             //假面武士
+120            15             30         013            045            04             //假面弓手
+120            15             30         013            023            04             //假面弓手
+120            15             30         015            043            04             //假面弓手
+120            15             30         015            037            04             //假面弓手
+120            15             30         014            021            04             //假面弓手
+120            15             30         013            043            04             //假面弓手
+120            15             30         015            026            04             //假面弓手
+121            15             30         015            046            04             //骷灵战士
+121            15             30         014            067            04             //骷灵战士
+121            15             30         013            053            04             //骷灵战士
+121            15             30         015            065            04             //骷灵战士
+121            15             30         015            060            04             //骷灵战士
+121            15             30         013            057            04             //骷灵战士
+122            15             30         013            069            04             //骷灵兽
+122            15             30         014            070            04             //骷灵兽
+122            15             30         013            048            04             //骷灵兽
+122            15             30         013            063            04             //骷灵兽
+123            15             30         013            078            04             //骷灵骑士
+123            15             30         014            083            04             //骷灵骑士
+123            15             30         020            088            04             //骷灵骑士
+123            15             30         014            054            04             //骷灵骑士
+123            15             30         014            036            04             //骷灵骑士
+123            15             30         015            068            04             //骷灵骑士
+123            15             30         014            047            04             //骷灵骑士
+124            15             30         016            087            04             //骷灵巫师
+124            15             30         013            093            04             //骷灵巫师
+124            15             30         014            080            04             //骷灵巫师
+124            15             30         018            081            04             //骷灵巫师
 end
 
 

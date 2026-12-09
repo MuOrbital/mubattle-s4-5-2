@@ -1,11 +1,11 @@
-local SPEED_NORMAL = 420		-- Velocidade máxima sem montaria (coords/seg)
-local SPEED_MOUNT = 420			-- Velocidade máxima com montaria (coords/seg)
-local SPECIAL_MAP = 58 			-- Mapa onde será aplicado o Bonus de Velocidade
-local SPEED_BONUS_SPECIAL_MAP = 40 	-- Bonus adicional no mapa 58 (boss Selupan)
-local SPEED_TOLERANCE = 10.0		-- Tolerância para delay de ping alto
-local SPEED_ENABLE_DEBUG = 0        	-- 0 = Desligado | 1 = Ligado (mostra log de velocidade no GS)
+local SPEED_NORMAL = 420		-- 无坐骑时的最高移动速度（坐标格/秒）
+local SPEED_MOUNT = 420			-- 骑乘时的最高移动速度（坐标格/秒）
+local SPECIAL_MAP = 58 			-- 应用额外移动速度的地图
+local SPEED_BONUS_SPECIAL_MAP = 40 	-- 地图 58（塞尔潘首领）的额外速度加成
+local SPEED_TOLERANCE = 10.0		-- 高延迟连接的容差
+local SPEED_ENABLE_DEBUG = 0        	-- 0 = 关闭，1 = 启用，并在 GS 中记录速度日志
 
---Adicione Pets e montarias inclusive as Customs (que aumentam velocidade de movimento)
+--在此添加能提高移动速度的宠物和坐骑，包括自定义种类
 local MOUNT_ITEMS = {
     GET_ITEM(13, 4),
     GET_ITEM(13, 5),

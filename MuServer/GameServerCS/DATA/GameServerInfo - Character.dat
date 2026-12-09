@@ -1,6 +1,6 @@
 [GameServerInfo]
 ;==================================================
-; Character Damage Rate Settings
+; 角色伤害倍率
 ;==================================================
 DuelDamageRate = 60
 GensDamageRate = 60
@@ -16,7 +16,7 @@ ReflectDamageRatePvP = 100
 ReflectDamageRatePvM = 100
 
 ;==================================================
-; Character Class Damage Rate Settings
+; 各职业伤害倍率
 ;==================================================
 DWDamageRatePvP = 100
 DKDamageRatePvP = 100
@@ -32,7 +32,7 @@ DLDamageRatePvM = 100
 SUDamageRatePvM = 100
 
 ;==================================================
-; Character Class x Class Damage Rate Settings
+; 职业对战伤害倍率
 ;==================================================
 DWDamageRateToDW = 100
 DWDamageRateToDK = 100
@@ -72,7 +72,7 @@ SUDamageRateToDL = 100
 SUDamageRateToSU = 100
 
 ;==================================================
-; Character Stuck Rate Settings
+; 角色受击硬直概率
 ;==================================================
 DWDamageStuckRate = 0
 DKDamageStuckRate = 0
@@ -82,7 +82,7 @@ DLDamageStuckRate = 0
 SUDamageStuckRate = 0
 
 ;==================================================
-; Character Damage Multiplier Settings
+; 角色伤害乘数
 ;==================================================
 DKDamageMultiplierConstA = 10
 DLDamageMultiplierConstA = 20
@@ -90,7 +90,7 @@ DKDamageMultiplierMaxRate = 500
 DLDamageMultiplierMaxRate = 500
 
 ;==================================================
-; Character Dark Spirit Settings
+; 角色天鹰设置
 ;==================================================
 DarkSpiritRangeAttackRate = 30
 DarkSpiritCriticalDamageRate = 30
@@ -110,7 +110,7 @@ DarkSpiritAttackSuccessRateConstB = 16
 DarkSpiritAttackSuccessRateConstC = 1
 
 ;==================================================
-; Character Guardian Inc Damage Settings
+; 守护物增加伤害
 ;==================================================
 SatanIncDamageConstA = 30
 DinorantIncDamageConstA = 15
@@ -119,7 +119,7 @@ DemonIncDamageConstA = 10
 SkeletonIncDamageConstA = 20
 
 ;==================================================
-; Character Guardian Dec Damage Settings
+; 守护物减少伤害
 ;==================================================
 AngelDecDamageConstA = 20
 DinorantDecDamageConstA = 10
@@ -130,45 +130,45 @@ BlueFenrirDecDamageConstA = 10
 MariaDecDamageConstA = 30
 
 ;==================================================
-; Golden Fenrir Inc/Dec Damage Settings
+; 黄金芬里尔的增伤和减伤
 ;==================================================
 GoldenFenrirIncDamageConstA = 100
 GoldenFenrirDecDamageConstA = 100
 
 ;==================================================
-; Character Combo Skill Damage Settings
+; 角色连击伤害
 ;==================================================
 ComboDamageConstA = 2
 ComboDamageConstB = 1
 
 ;==================================================
-; Character Earthquake Skill Damage Settings
+; 地裂技能伤害
 ;==================================================
 EarthquakeDamageConstA = 10
 EarthquakeDamageConstB = 5
 EarthquakeDamageConstC = 10
 
 ;==================================================
-; Character Electric Spark Skill Damage Settings
+; 星云火链技能伤害
 ;==================================================
 ElectricSparkDamageConstA = 10
 ElectricSparkDamageConstB = 250
 
 ;==================================================
-; Character Dark Lord Skill Damage Settings
+; 圣导师技能伤害
 ;==================================================
 DLSkillDamageConstA = 25
 DLSkillDamageConstB = 50
 
 ;==================================================
-; Character Nova Skill Damage Settings
+; 星辰一怒技能伤害
 ;==================================================
 NovaDamageConstA = 20
 NovaDamageConstB = 5
 NovaDamageConstC = 2
 
 ;==================================================
-; Character HP Recovery Settings
+; 角色生命值恢复
 ;==================================================
 DWHPRecoveryRate = 0
 DKHPRecoveryRate = 0
@@ -178,7 +178,7 @@ DLHPRecoveryRate = 0
 SUHPRecoveryRate = 0
 
 ;==================================================
-; Character MP Recovery Settings
+; 角色魔法值恢复
 ;==================================================
 DWMPRecoveryRate = 4
 DKMPRecoveryRate = 4
@@ -188,7 +188,7 @@ DLMPRecoveryRate = 4
 SUMPRecoveryRate = 4
 
 ;==================================================
-; Character BP Recovery Settings
+; 角色技能值（BP）恢复
 ;==================================================
 DWBPRecoveryRate = 3
 DKBPRecoveryRate = 5
@@ -198,7 +198,7 @@ DLBPRecoveryRate = 3
 SUBPRecoveryRate = 3
 
 ;==================================================
-; Character SD Recovery Settings
+; 角色护盾值（SD）恢复
 ;==================================================
 DWSDRecoveryRate = 4
 DKSDRecoveryRate = 4
@@ -208,7 +208,7 @@ DLSDRecoveryRate = 4
 SUSDRecoveryRate = 4
 
 ;==================================================
-; Character Plasma Storm Skill Damage Settings
+; 等离子风暴技能伤害
 ;==================================================
 DWPlasmaStormDamageConstA = 5
 DWPlasmaStormDamageConstB = 5
@@ -237,7 +237,7 @@ SUPlasmaStormDamageConstC = 7
 SUPlasmaStormDamageConstD = 3
 
 ;==================================================
-; Character Damage Settings
+; 角色伤害
 ;==================================================
 DWPhysiDamageMinConstA = 6
 DWPhysiDamageMaxConstA = 4
@@ -273,7 +273,7 @@ SUMagicDamageMinConstA = 9
 SUMagicDamageMaxConstA = 4
 
 ;==================================================
-; Character Attack Success Rate Settings
+; 角色攻击成功率
 ;==================================================
 DWAttackSuccessRateConstA = 5
 DWAttackSuccessRateConstB = 3
@@ -302,7 +302,7 @@ SUAttackSuccessRateConstC = 2
 SUAttackSuccessRateConstD = 4
 
 ;==================================================
-; Character Attack Success Rate PvP Settings
+; 玩家对战攻击成功率
 ;==================================================
 DWAttackSuccessRatePvPConstA = 3
 DWAttackSuccessRatePvPConstB = 1
@@ -330,7 +330,7 @@ SUAttackSuccessRatePvPConstC = 35
 SUAttackSuccessRatePvPConstD = 10
 
 ;==================================================
-; Character Speed Settings
+; 角色速度
 ;==================================================
 DWPhysiSpeedConstA = 20
 DWMagicSpeedConstA = 10
@@ -346,7 +346,7 @@ SUPhysiSpeedConstA = 20
 SUMagicSpeedConstA = 20
 
 ;==================================================
-; Character Defense Success Rate Settings
+; 角色防御成功率
 ;==================================================
 DWDefenseSuccessRateConstA = 3
 DKDefenseSuccessRateConstA = 3
@@ -356,7 +356,7 @@ DLDefenseSuccessRateConstA = 7
 SUDefenseSuccessRateConstA = 4
 
 ;==================================================
-; Character Defense Success Rate PvP Settings
+; 玩家对战防御成功率
 ;==================================================
 DWDefenseSuccessRatePvPConstA = 2
 DWDefenseSuccessRatePvPConstB = 1
@@ -378,7 +378,7 @@ SUDefenseSuccessRatePvPConstB = 1
 SUDefenseSuccessRatePvPConstC = 2
 
 ;==================================================
-; Character Defense Settings
+; 角色防御力
 ;==================================================
 DWDefenseConstA = 4
 DKDefenseConstA = 3

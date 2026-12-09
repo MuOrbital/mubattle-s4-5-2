@@ -1,4 +1,4 @@
---Configura��es Comando Char Full
+--Char Full 命令配置
 
 CHARFULL_COMMAND = "/bonus"
 CHARFULL_COMMAND_SWITCH = 1

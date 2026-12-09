@@ -44,10 +44,10 @@ function PotionInfinita.Run()
             for slot = 12, 75 do
                 if pInv:isItem(slot) ~= 0 then
                     if pInv:getIndex(slot) == PotionInfinita_Index then
-                        -- Verifica a durabilidade do item
+                        -- 检查物品耐久度
                         local durability = pInv:getDurability(slot)
                         if durability <= 215 then
-                            -- Restaura a durabilidade para 255
+                            -- 将耐久度恢复为 255
                             pInv:setDurability(slot, 255)
                         end
                     end

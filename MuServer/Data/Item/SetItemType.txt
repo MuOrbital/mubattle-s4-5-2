@@ -1,170 +1,170 @@
-//Index   StatType   OptionIndex1   OptionIndex2   Comment
-2         0          21             0              //Rapier
-14        0          11             0              //Lighting Sword
-32        0          37             38             //Sacred Glove
-1025      0          1              0              //Morning Star
-2053      1          29             0              //Silver Bow
-2057      1          23             0              //Golden Crossbow
-2560      2          13             0              //Skull Staff
-3072      3          2              0              //Small Shield
-3078      3          17             0              //Skull Shield
-3081      3          5              0              //Plate Shield
-3584      3          4              0              //Bronze Helm
-3585      3          11             12             //Dragon Helm
-3586      3          13             14             //Pad Helm
-3587      3          19             20             //Legendary Helm
-3588      3          16             0              //Bone Helm
-3589      3          1              2              //Leather Helm
-3590      3          5              6              //Scale Helm
-3591      3          17             0              //Sphinx Mask
-3592      3          8              0              //Brass Helm
-3593      3          10             0              //Plate Helm
-3594      3          21             22             //Vine Helm
-3595      3          23             0              //Silk Helm
-3596      3          25             0              //Wind Helm
-3597      3          28             0              //Spirit Helm
-3598      3          0              30             //Guardian Helm
-3610      3          33             0              //Adamantine Mask
-3624      3          35             36             //Red Wing Helm
-3643      3          37             0              //Sacred Fire Helm
-3646      3          39             0              //Scale Helm
-3647      3          40             0              //Silk Helm
-3648      3          41             0              //Sphinx Helm
-3649      3          42             0              //Violent Wind Helm
-3650      3          43             0              //Dark Soul Helm
-3651      3          44             0              //Dragon Helm
-3652      3          45             0              //Guardian Helm
-3653      3          46             0              //Legendary Helm
-3654      3          47             0              //Red Wing Helm
-3656      3          49             0              //Storm Jahad Helm
-4096      3          3              0              //Bronze Armor
-4097      3          0              12             //Dragon Armor
-4098      3          13             0              //Pad Armor
-4099      3          19             20             //Legendary Armor
-4100      3          15             16             //Bone Armor
-4101      3          1              0              //Leather Armor
-4102      3          5              6              //Scale Armor
-4103      3          17             18             //Sphinx Armor
-4104      3          7              0              //Brass Armor
-4105      3          9              10             //Plate Armor
-4106      3          22             0              //Vine Armor
-4107      3          23             0              //Silk Armor
-4108      3          25             0              //Wind Armor
-4109      3          27             0              //Spirit Armor
-4110      3          29             30             //Guardian Armor
-4111      3          31             32             //Storm Crow Armor
-4122      3          33             0              //Adamantine Armor
-4136      3          0              36             //Red Wing Armor
-4155      3          37             38             //Sacred Fire Armor
-4158      3          39             0              //Scale Armor
-4159      3          40             0              //Silk Armor
-4160      3          41             0              //Sphinx Armor
-4161      3          42             0              //Violent Wind Armor
-4162      3          43             0              //Dark Soul Armor
-4163      3          44             0              //Dragon Armor
-4164      3          45             0              //Guardian Armor
-4165      3          46             0              //Legendary Armor
-4166      3          47             0              //Red Wing Armor
-4167      3          48             0              //Atlans Armor
-4168      3          49             0              //Storm Jahad Armor
-4608      3          3              4              //Bronze Pants
-4609      3          0              12             //Dragon Pants
-4610      3          13             14             //Pad Pants
-4611      3          0              20             //Legendary Pants
-4612      3          15             0              //Bone Pants
-4613      3          1              2              //Leather Pants
-4614      3          5              6              //Scale Pants
-4615      3          17             18             //Sphinx Pants
-4616      3          7              8              //Brass Pants
-4617      3          10             0              //Plate Pants
-4618      3          21             22             //Vine Pants
-4619      3          23             24             //Silk Pants
-4620      3          25             26             //Wind Pants
-4621      3          27             28             //Spirit Pants
-4622      3          0              30             //Guardian Pants
-4623      3          31             32             //Storm Crow Pants
-4634      3          33             34             //Adamantine Pants
-4648      3          35             0              //Red Wing Pants
-4667      3          37             38             //Sacred Fire Pants
-4670      3          39             0              //Scale Pants
-4671      3          40             0              //Silk Pants
-4672      3          41             0              //Sphinx Pants
-4673      3          42             0              //Violent Wind Pants
-4674      3          43             0              //Dark Soul Pants
-4675      3          44             0              //Dragon Pants
-4676      3          45             0              //Guardian Pants
-4677      3          46             0              //Legendary Pants
-4678      3          47             0              //Red Wing Pants
-4679      3          48             0              //Atlans Pants
-4680      3          49             0              //Storm Jahad Pants
-5120      3          4              0              //Bronze Gloves
-5121      3          11             0              //Dragon Gloves
-5122      3          13             0              //Pad Gloves
-5123      3          19             0              //Legendary Gloves
-5124      3          16             0              //Bone Gloves
-5125      3          1              0              //Leather Gloves
-5126      3          6              0              //Scale Gloves
-5127      3          17             0              //Sphinx Gloves
-5128      3          7              0              //Brass Gloves
-5129      3          9              0              //Plate Gloves
-5130      3          21             0              //Vine Gloves
-5131      3          23             24             //Silk Gloves
-5132      3          25             0              //Wind Gloves
-5133      3          27             0              //Spirit Gloves
-5134      3          29             0              //Guardian Gloves
-5135      3          0              32             //Storm Crow Gloves
-5146      3          0              34             //Adamantine Gloves
-5160      3          35             36             //Red Wing Gloves
-5182      3          39             0              //Scale Gloves
-5183      3          40             0              //Silk Gloves
-5184      3          41             0              //Sphinx Gloves
-5185      3          42             0              //Violent Wind Gloves
-5186      3          43             0              //Dark Soul Gloves
-5187      3          44             0              //Dragon Gloves
-5188      3          45             0              //Guardian Gloves
-5189      3          46             0              //Legendary Gloves
-5190      3          47             0              //Red Wing Gloves
-5191      3          48             0              //Atlans Gloves
-5632      3          3              0              //Bronze Boots
-5633      3          11             0              //Dragon Boots
-5634      3          14             0              //Pad Boots
-5635      3          0              20             //Legendary Boots
-5636      3          15             16             //Bone Boots
-5637      3          1              2              //Leather Boots
-5638      3          6              0              //Scale Boots
-5639      3          17             18             //Sphinx Boots
-5640      3          7              0              //Brass Boots
-5641      3          9              0              //Plate Boots
-5642      3          21             22             //Vine Boots
-5643      3          24             0              //Silk Boots
-5644      3          25             26             //Wind Boots
-5645      3          28             0              //Spirit Boots
-5646      3          29             30             //Guardian Boots
-5647      3          31             0              //Storm Crow Boots
-5658      3          0              34             //Adamantine Boots
-5672      3          0              36             //Red Wing Boots
-5691      3          38             0              //Sacred Fire Boots
-5694      3          39             0              //Scale Boots
-5695      3          40             0              //Silk Boots
-5696      3          41             0              //Sphinx Boots
-5697      3          42             0              //Violent Wind Boots
-5698      3          43             0              //Dark Soul Boots
-5699      3          44             0              //Dragon Boots
-5700      3          45             0              //Guardian Boots
-5701      3          46             0              //Legendary Boots
-5702      3          47             0              //Red Wing Boots
-5703      3          48             0              //Atlans Boots
-5704      3          49             0              //Storm Jahad Boots
-6664      1          1              0              //Ring of Ice
-6665      3          9              33             //Ring of Poison
-6668      2          5              0              //Pendant of Lighting
-6669      0          7              0              //Pendant of Fire
-6677      2          19             32             //Ring of Fire
-6678      0          21             12             //Ring of Earth
-6679      1          9              0              //Ring of Wind
-6680      2          13             35             //Ring of Magic
-6681      0          13             34             //Pendant of Ice
-6682      1          15             0              //Pendant of Wind
-6683      3          31             0              //Pendant of Water
-6684      *          29             0              //Pendant of Ability
+//编号   属性类型   属性编号1   属性编号2   备注
+2         0          21             0              //西洋剑
+14        0          11             0              //雷神之剑
+32        0          37             38             //神圣拳套
+1025      0          1              0              //流星槌
+2053      1          29             0              //银翼之弓
+2057      1          23             0              //黄金石弩
+2560      2          13             0              //骷髅杖
+3072      3          2              0              //圆盾
+3078      3          17             0              //骷髅之盾
+3081      3          5              0              //远古之盾
+3584      3          4              0              //青铜盔
+3585      3          11             12             //龙王之盔
+3586      3          13             14             //革盔
+3587      3          19             20             //传说之盔
+3588      3          16             0              //骷髅头盔
+3589      3          1              2              //皮盔
+3590      3          5              6              //翡翠盔
+3591      3          17             0              //魔王之盔
+3592      3          8              0              //黄金盔
+3593      3          10             0              //白金盔
+3594      3          21             22             //藤盔
+3595      3          23             0              //天蚕之盔
+3596      3          25             0              //风之盔
+3597      3          28             0              //精灵之盔
+3598      3          0              30             //女神之盔
+3610      3          33             0              //圣魂之盔
+3624      3          35             36             //红翼之盔
+3643      3          37             0              //圣火头盔
+3646      3          39             0              //翡翠盔
+3647      3          40             0              //天蚕之盔
+3648      3          41             0              //斯芬克斯头盔
+3649      3          42             0              //飓风之盔
+3650      3          43             0              //黑炎之盔
+3651      3          44             0              //龙王之盔
+3652      3          45             0              //女神之盔
+3653      3          46             0              //传说之盔
+3654      3          47             0              //红翼之盔
+3656      3          49             0              //风暴贾哈德头盔
+4096      3          3              0              //青铜铠
+4097      3          0              12             //龙王之铠
+4098      3          13             0              //革铠
+4099      3          19             20             //传说之铠
+4100      3          15             16             //骷髅铠
+4101      3          1              0              //皮铠
+4102      3          5              6              //翡翠铠
+4103      3          17             18             //魔王之铠
+4104      3          7              0              //黄金铠
+4105      3          9              10             //白金铠
+4106      3          22             0              //藤铠
+4107      3          23             0              //天蚕之铠
+4108      3          25             0              //风之铠
+4109      3          27             0              //精灵之铠
+4110      3          29             30             //女神之铠
+4111      3          31             32             //亚特兰蒂斯之铠
+4122      3          33             0              //圣魂之铠
+4136      3          0              36             //红翼之铠
+4155      3          37             38             //圣火铠甲
+4158      3          39             0              //翡翠铠
+4159      3          40             0              //天蚕之铠
+4160      3          41             0              //魔王之铠
+4161      3          42             0              //飓风之铠
+4162      3          43             0              //黑炎之铠
+4163      3          44             0              //龙王之铠
+4164      3          45             0              //女神之铠
+4165      3          46             0              //传说之铠
+4166      3          47             0              //红翼之铠
+4167      3          48             0              //亚特兰蒂斯铠甲
+4168      3          49             0              //风暴贾哈德铠甲
+4608      3          3              4              //青铜护腿
+4609      3          0              12             //龙王护腿
+4610      3          13             14             //革护腿
+4611      3          0              20             //传说之护腿
+4612      3          15             0              //骷髅护腿
+4613      3          1              2              //皮护腿
+4614      3          5              6              //翡翠护腿
+4615      3          17             18             //魔王之护腿
+4616      3          7              8              //黄金护腿
+4617      3          10             0              //白金护腿
+4618      3          21             22             //藤护腿
+4619      3          23             24             //天蚕之护腿
+4620      3          25             26             //风之护腿
+4621      3          27             28             //精灵之护腿
+4622      3          0              30             //女神之护腿
+4623      3          31             32             //亚特兰蒂斯之护腿
+4634      3          33             34             //圣魂护腿
+4648      3          35             0              //红翼之护腿
+4667      3          37             38             //圣火护腿
+4670      3          39             0              //翡翠护腿
+4671      3          40             0              //天蚕之护腿
+4672      3          41             0              //魔王之护腿
+4673      3          42             0              //飓风之护腿
+4674      3          43             0              //黑炎护腿
+4675      3          44             0              //龙王护腿
+4676      3          45             0              //女神之护腿
+4677      3          46             0              //传说之护腿
+4678      3          47             0              //红翼之护腿
+4679      3          48             0              //亚特兰蒂斯护腿
+4680      3          49             0              //风暴贾哈德护腿
+5120      3          4              0              //青铜护手
+5121      3          11             0              //龙王护手
+5122      3          13             0              //革护手
+5123      3          19             0              //传说之护手
+5124      3          16             0              //骷髅护手
+5125      3          1              0              //皮护手
+5126      3          6              0              //翡翠护手
+5127      3          17             0              //魔王之护手
+5128      3          7              0              //黄金护手
+5129      3          9              0              //白金护手
+5130      3          21             0              //藤护手
+5131      3          23             24             //天蚕之护手
+5132      3          25             0              //风之护手
+5133      3          27             0              //精灵之护手
+5134      3          29             0              //女神之护手
+5135      3          0              32             //亚特兰蒂斯之护手
+5146      3          0              34             //圣魂护手
+5160      3          35             36             //红翼之护手
+5182      3          39             0              //翡翠护手
+5183      3          40             0              //天蚕之护手
+5184      3          41             0              //魔王之护手
+5185      3          42             0              //飓风之护手
+5186      3          43             0              //黑炎护手
+5187      3          44             0              //龙王护手
+5188      3          45             0              //女神之护手
+5189      3          46             0              //传说之护手
+5190      3          47             0              //红翼之护手
+5191      3          48             0              //亚特兰蒂斯护手
+5632      3          3              0              //青铜靴
+5633      3          11             0              //龙王之靴
+5634      3          14             0              //革靴
+5635      3          0              20             //传说之靴
+5636      3          15             16             //骷髅靴
+5637      3          1              2              //皮靴
+5638      3          6              0              //翡翠靴
+5639      3          17             18             //魔王之靴
+5640      3          7              0              //黄金靴
+5641      3          9              0              //白金靴
+5642      3          21             22             //藤靴
+5643      3          24             0              //天蚕之靴
+5644      3          25             26             //风之靴
+5645      3          28             0              //精灵之靴
+5646      3          29             30             //女神之靴
+5647      3          31             0              //亚特兰蒂斯之靴
+5658      3          0              34             //圣魂之靴
+5672      3          0              36             //红翼之靴
+5691      3          38             0              //圣火靴子
+5694      3          39             0              //翡翠靴
+5695      3          40             0              //天蚕之靴
+5696      3          41             0              //魔王之靴
+5697      3          42             0              //飓风之靴
+5698      3          43             0              //黑炎之靴
+5699      3          44             0              //龙王之靴
+5700      3          45             0              //女神之靴
+5701      3          46             0              //传说之靴
+5702      3          47             0              //红翼之靴
+5703      3          48             0              //亚特兰蒂斯靴子
+5704      3          49             0              //风暴贾哈德靴子
+6664      1          1              0              //冰之指环
+6665      3          9              33             //毒之指环
+6668      2          5              0              //雷之项链
+6669      0          7              0              //火之项链
+6677      2          19             32             //火之指环
+6678      0          21             12             //地之指环
+6679      1          9              0              //风之指环
+6680      2          13             35             //魔之指环
+6681      0          13             34             //冰之项链
+6682      1          15             0              //风之项链
+6683      3          31             0              //水之项链
+6684      *          29             0              //紫晶项链
 end

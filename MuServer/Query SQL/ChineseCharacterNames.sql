@@ -1,5 +1,5 @@
--- Character names use CP936 across the unchanged 10-byte game protocol.
--- Set the database default to Chinese_PRC_CI_AS before running this transaction.
+-- 角色名使用 CP936，沿用游戏协议规定的 10 字节长度。
+-- 执行此事务前，请先将数据库默认排序规则设为 Chinese_PRC_CI_AS。
 SET NOCOUNT ON;
 SET XACT_ABORT ON;
 IF DB_NAME() NOT IN (N'MuOnline', N'MuOnline_ChineseNames_Stage')

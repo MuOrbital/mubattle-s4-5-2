@@ -23,7 +23,7 @@ CAPE_SYSTEM_RENDER_MODEL = {}
 --CAPE_SYSTEM_RENDER_MODEL[GET_ITEM_MODEL(12, 156)] = 
 --{
 --	{ renderType = 1, layer = 0, effectLayer = 2, lightR = 1.0, lightG = 1.0, lightB = 1.0, color3fv = 1, renderCharacter = 1 },
---	-- Inventario
+--	-- 背包
 --	{ renderType = 1, layer = 2, effectLayer = 0, lightR = 1.0, lightG = 1.0, lightB = 1.0, color3fv = 0, renderCharacter = 0 },
 --	{ renderType = 2, layer = 2, effectLayer = 0, lightR = 1.0, lightG = 1.0, lightB = 1.0, color3fv = 0, renderCharacter = 0 },
 --}
@@ -45,47 +45,47 @@ CAPE_SYSTEM_SET_POSITION = {}
 
 --[[
 LoadImage(
-name jpg ou tga,
-imageValue -> recomendo entre 37000 a 38000
+JPG 或 TGA 图像名，
+imageValue 建议使用 37000 到 38000 的编号
 ]]--
 
 --[[
 CapeStack.new(
 stacks
-) -> 3 significa que voc� vai criar uma capa com 3 imagens, a capa e as faixas por exemplo...
+) -> 3 表示使用三张图像创建披风，例如披风主体及飘带。
 
 Cape:Create(
-Position of Stack, 
-Object Struct, 
+图层位置，
+对象结构，
 BoneCharacter, 
 posX, 
 posY, 
 posZ, 
-Unknow, 
-Unknow, 
-Width, 
-Height, 
-Img Front, 
-Img Back, 
-Unknow
-) -> cria a imagem e anima��o
+未知参数，
+未知参数，
+宽度，
+高度，
+正面图像，
+背面图像，
+未知参数
+) -> 创建图像及动画
 
 Cape:Collision(
-Position of Stack, 
+图层位置，
 posX,
 posY,
 posZ,
-Unknow,
+未知参数，
 BoneCharacter
-) -> faz a anima��o movimentar melhor
+) -> 改善动画的移动效果
 
 Cape:SetCapePlayer(
 objectStruct
-) -> necessario colocar no final de tudo
+) -> 放在所有设置之后
 --]]
 
 --[[
-load the tga ou jpg for the cape
+加载披风的 TGA 或 JPG 图像
 --]]
 
 function LoadImageCape()
@@ -111,8 +111,8 @@ function LoadImageCape()
 end
 
 --[[
-Seta a bone onde vai ser tirado a base de calculo para "gola" da capa
-Se a capa n�o tem "gola" retorne 1520
+设置计算披风领口位置所用的骨骼
+如果披风没有领口，请返回 1520
 --]]
 
 function CharacterCapeBone(ItemIndex)
@@ -127,7 +127,7 @@ function CharacterCapeBone(ItemIndex)
 end
 
 --[[
-faz o efeito da movimenta��o
+生成移动效果
 --]]
 
 function CreateCapePlayer(StructPsychs, objectStruct, ItemIndex, Class)
@@ -189,7 +189,7 @@ function CreateCapePlayer(StructPsychs, objectStruct, ItemIndex, Class)
 end
 
 --[[
-cria a gola no personagem, aqui � necess�rio fazer se n�o a capa n�o some alguns "peda�os"
+在角色上创建领口，否则披风可能缺少部分外观
 --]]
 
 function RenderCapeModel(BMDStruct, ObjectStruct, ItemIndex, isCharacter)
@@ -247,7 +247,7 @@ end
 	
 
 --[[
-Seta a posi��o do modelo no personagem
+设置模型在角色上的位置
 
 return
 posX,
@@ -268,7 +268,7 @@ function CapeModelPosition(ItemIndex)
 end
 
 --[[
-Render shine cape
+绘制披风光效
 ]]
 function CapeRenderShine(ImageIndex)
 

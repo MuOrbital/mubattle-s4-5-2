@@ -1,5 +1,5 @@
 0
-//Index   Name                                 DelayTime   Automata   AIClassNormal   AIClassMove   AIClassAttack   AIClassHeal   AIClassAvoid   AIClassHelp   AIClassSpecial   AIClassEvent
+//编号   名称                                 延迟时间   状态机   普通AI   移动AI   攻击AI   治疗AI   回避AI   支援AI   特殊AI   事件AI
 1         "Monster General"                    1700        1          1               8             3               5             4              *             *                * 
 2         "Dark Elf"                           1700        2          1               2             3               7             4              *             6                * 
 3         "Ballesta"                           2000        3          1               *             9               *             *              *             *                * 

@@ -1,29 +1,29 @@
 DropSystem = {}
 
---Configuração sistema de drop
+--掉落系统配置
 CONFIG_DROP_SWITCH = 0
 
 --[[
-	DROP_MOEDA_TABLE = Tabela onde  é inserido a moedaColumn
-	DROP_MOEDA_WHERE = nome da coluna para comparar o Login
-	DROP_MOEDA_CONFIG = Configurações da moeda, começar em 1 e seguir sequencia
-		nomeMoeda = O nome que será apresentado pro player
-		moedaColumn = O nome da coluna da moeda no SQL
+	DROP_MOEDA_TABLE = 存储 moedaColumn 字段的表
+	DROP_MOEDA_WHERE = 用于匹配登录账户的列名
+	DROP_MOEDA_CONFIG = 货币配置，从 1 连续编号
+		nomeMoeda = 向玩家显示的名称
+		moedaColumn = 数据库中对应货币的列名
 ]]--
-DROP_MOEDA_TABLE = "CashShopData" --Não Mexer
-DROP_MOEDA_WHERE = "AccountID" --Não Mexer
+DROP_MOEDA_TABLE = "CashShopData" --请保留此值
+DROP_MOEDA_WHERE = "AccountID" --请保留此值
 DROP_MOEDA_CONFIG = {}
 DROP_MOEDA_CONFIG[1] = {nomeMoeda = "积分", moedaColumn = "WCoinC"}
 DROP_MOEDA_CONFIG[2] = {nomeMoeda = "哥布林点", moedaColumn = "GoblinPoint"}
 
---Index do drop
---Nome da Box (aparece no global)
---Seção da Box no item.txt
---Index da Box no item.txt
---Level da Box (-1 qualquer level)
---ItemInventory (1 para dropar no inventario, 0 para dropar no chao)
---Porcentagem - 1 para usar porcentagem, 0 para ser aleatorio.
---Type (1 Dropa item, 2 Portal)
+--掉落配置编号
+--宝箱名称（用于全服公告）
+--宝箱在 item.txt 中的组号
+--宝箱在 item.txt 中的编号
+--宝箱等级（-1 表示任意等级）
+--ItemInventory：1 直接放入背包，0 掉落在地上
+--概率：1 按指定百分比，0 随机抽取
+--Type：1 掉落物品，2 传送
 
 --14 55, 14 56, 14 213, 14 57, 12 32,
 
@@ -31,27 +31,27 @@ CONFIG_DROP_SYSTEM = {
 {_Index = 1, _NomeBox = "红色圣诞箱", _BoxSection = 12, _BoxIndex = 32, _Level = 0, ItemInventory = 0, _Porcentagem = 1, _type = 1},
 }
 
--- Index (deixe o mesmo do CONFIG_DROP_SYSTEM)
--- Nome do item
--- Seção do item
--- Index do item
--- SetCompleto - 1 dropa o set completo (colocar somente o helm), 0 dropa somente o item configurado.(lembre de deixar o KitAneis e KitSword 0)
--- KitSword - 1 para dropar um shield (configurar somente a sword/mace)(lembre de deixar o SetCompleto e KitAneis 0)
--- Index do shield caso KitSword esteja 1
--- KitAneis - 1 dropa o kit anel completo (colocar somente o pendant)(lembre de deixar o SetCompleto e KitSword 0)
--- Index do Ring caso KitAneis = 1
--- Level do item
--- Durabilidade do item
--- Sorte
--- Skill
--- Options
--- Options excelentes
--- quantidade de itens a dropar (Caso coloque 0 será considerado Drop Troll, e avisara o jogador que ele foi trolado.)
--- Porcentagem do item - Minimo 0.01 máximo 100 (sempre dividir os 100% entre os itens)
--- AnuncioGlobal - 1 Anuncia no global que dropou o item, 0 não anuncia
+-- Index：与 CONFIG_DROP_SYSTEM 中的编号一致
+-- 物品名称
+-- 物品组号
+-- 物品编号
+-- SetCompleto：1 掉落整套装备（只配置头盔），0 仅掉落所配物品。KitAneis 和 KitSword 均须设为 0。
+-- KitSword：1 同时掉落盾牌（只配置剑或权杖）。SetCompleto 和 KitAneis 均须设为 0。
+-- KitSword = 1 时掉落的盾牌编号
+-- KitAneis：1 掉落整套首饰（只配置项链）。SetCompleto 和 KitSword 均须设为 0。
+-- KitAneis = 1 时掉落的戒指编号
+-- 物品等级
+-- 物品耐久度
+-- 幸运属性
+-- 技能
+-- 追加属性
+-- 卓越属性
+-- 掉落的物品数量。设为 0 时不掉落实物，并提示玩家这是一次整蛊掉落。
+-- 物品概率：最小 0.01，最大 100，各物品概率之和须为 100%。
+-- AnuncioGlobal：1 全服公告掉落结果，0 关闭公告
 
 CONFIG_DROP_SYSTEM_ITEM = { 
-----Box Wing Full
+----满属性翅膀箱
 {_Index = 1, _NomeItem = "圣灵之翼",              _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 3, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
 {_Index = 1, _NomeItem = "魔魂之翼",                 _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 4, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
 {_Index = 1, _NomeItem = "飞龙之翼",               _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 5, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 13.33, _AnuncioGlobal = 0},
@@ -67,17 +67,17 @@ CONFIG_DROP_SYSTEM_ITEM = {
 {_Index = 1, _NomeItem = "战争之翼",		 	 _DropMoeda = false,  _MoedaIndex = 0, _MoedaQtd = 0, _Section = 12, 	_IndexItem = 150, 		_SetCompleto = 0,	_KitSword = 0,	_IndexShield = 0,	_KitAneis = 0, _IndexRing = 0, _Level = 13,	_Durabilidade = 255,	_Luck = 1, _Skill = 1, _Opt = 7, _Exc_1 = 1, _Exc_2 = 1, _Exc_3 = 1, _Exc_4 = 1, _Exc_5 = 1, _Exc_6 = 1, _Count = 1, _Porcentagem = 3.0, _AnuncioGlobal = 1},
 }
 
--- Index (deixe o mesmo do CONFIG_DROP_SYSTEM) (Não use 0, apenas 1 move por index)
---Numeor do mapa
---Coordenada X
---Coordenada Y
+-- Index：与 CONFIG_DROP_SYSTEM 一致，不能为 0。每个编号只能配置一处传送。
+--地图编号
+--X 坐标
+--Y 坐标
 CONFIG_DROP_SYSTEM_PORTAL = {
 --{_Index = 3, _Map = 0, _CoordX = 125, _CoordY = 125},
 }
 
 
 
---Não mexer nisso
+--请保留此配置
 local DROP_ITEM_RAND = {}
 
 function DropSystem.InsertItem(item)

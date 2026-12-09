@@ -1,7 +1,7 @@
 OpenFolder("Definitions")
 
 CUSTOM_JEWEL = {
----Adicione também em LoadItens.lua
+---也请添加至 LoadItens.lua
 {Index = 0, ItemIndex = 7412, MinItemLevel = 0, MaxItemLevel = 9, MaxItemOption1 = -1, MaxItemOption2 = -1, MinItemOption3 = -1, MaxItemOption3 = -1, MinItemNewOption = -1, MaxItemNewOption = -1, MaxItemSetOption = -1, MinItemSocketOption = -1, MaxItemSocketOption = -1, EnableSlotWeapon = -1, EnableSlotArmor = -1, EnableSlotWing = -1, EnableSlotRing = 1, EnableSlotPets = -1, SuccessRate0 = 70, SuccessRate1 = 100, SuccessRate2 = 100, SuccessRate3 = 100, SalePrice = 20, ModelName = "Jewel181"},
 {Index = 1, ItemIndex = 7413, MinItemLevel = 0, MaxItemLevel = 9, MaxItemOption1 = -1, MaxItemOption2 = -1, MinItemOption3 = -1, MaxItemOption3 = -1, MinItemNewOption = -1, MaxItemNewOption = -1, MaxItemSetOption = -1, MinItemSocketOption = -1, MaxItemSocketOption = -1, EnableSlotWeapon = -1, EnableSlotArmor = -1, EnableSlotWing = -1, EnableSlotRing = 1, EnableSlotPets = -1, SuccessRate0 = 70, SuccessRate1 = 100, SuccessRate2 = 100, SuccessRate3 = 100, SalePrice = 20, ModelName = "Jewel182"},
 {Index = 2, ItemIndex = 7414, MinItemLevel = 0, MaxItemLevel = 9, MaxItemOption1 = -1, MaxItemOption2 = -1, MinItemOption3 = -1, MaxItemOption3 = -1, MinItemNewOption = -1, MaxItemNewOption = -1, MaxItemSetOption = -1, MinItemSocketOption = -1, MaxItemSocketOption = -1, EnableSlotWeapon = -1, EnableSlotArmor = -1, EnableSlotWing = -1, EnableSlotRing = 1, EnableSlotPets = -1, SuccessRate0 = 70, SuccessRate1 = 100, SuccessRate2 = 100, SuccessRate3 = 100, SalePrice = 20, ModelName = "Jewel183"},

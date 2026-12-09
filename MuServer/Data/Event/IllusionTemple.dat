@@ -1,10 +1,10 @@
 0
-//WarningTime   NotifyTime   EventTime   CloseTime
+//预警时间   通知时间   活动时间   关闭时间
 5               1            15          4         
 end
 
 1
-//Year   Month   Day   DoW   Hour   Minute   Second
+//年   月   日   星期   时   分   秒
 *        *       *     *     01     10       00
 *        *       *     *     04     10       00
 *        *       *     *     07     10       00
@@ -16,7 +16,7 @@ end
 end
 
 2
-//Level   ExperienceTable1   ExperienceTable2
+//等级   经验表1   经验表2
 0         300000             50000
 1         340000             60000
 2         380000             70000

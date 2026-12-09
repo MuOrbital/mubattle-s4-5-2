@@ -1,23 +1,23 @@
 [GameServerInfo]
 ;==================================================
-; Blood Castle Event Settings
+; 血色城堡活动
 ;==================================================
 BloodCastleEvent = 1
 BloodCastleMaxUser = 50
 
 ;==================================================
-; Bonus Manager Settings
+; 奖励管理
 ;==================================================
 BonusManagerSwitch = 0
 
 ;==================================================
-; Castle Deep Event Settings
+; 罗兰峡谷深处活动
 ;==================================================
 CastleDeepEvent = 0
 CastleDeepEventTime = 30
 
 ;==================================================
-; Castle Siege Event Settings
+; 攻城战
 ;==================================================
 CastleSiegeEvent = 1
 CastleSiegeCycleStartYear = 2026
@@ -35,14 +35,14 @@ CastleSiegeLowerAccumulatedTimeValue = 0
 CastleSiegeDecayAccumulatedTimeValue = 0
 
 ;==================================================
-; Chaos Castle Event Settings
+; 赤色要塞活动
 ;==================================================
 ChaosCastleEvent = 1
 ChaosCastleMinUser = 1
 ChaosCastleBlowUserRate = 50
 
 ;==================================================
-; Crywolf Event Settings
+; 狼魂要塞活动
 ;==================================================
 CrywolfEvent = 0
 CrywolfBenefitSwitch = 1
@@ -53,47 +53,47 @@ CrywolfPenaltyJewelDrop = 70
 CrywolfPenaltyExperience = 70
 
 ;==================================================
-; Devil Square Event Settings
+; 恶魔广场活动
 ;==================================================
 DevilSquareEvent = 1
 DevilSquareMaxUser = 50
 
 ;==================================================
-; Illusion Temple Event Settings
+; 幻影寺院活动
 ;==================================================
 IllusionTempleEvent = 1
 IllusionTempleMinUser = 4
 IllusionTempleRewardFenrirRate = 10
 
 ;==================================================
-; Invasion Manager Settings
+; 入侵管理
 ;==================================================
 InvasionManagerSwitch = 1
 
 ;==================================================
-; Kanturu Event Settings
+; 坎特鲁活动
 ;==================================================
 KanturuEvent = 1
 
 ;==================================================
-; Raklion Event Settings
+; 冰霜之城活动
 ;==================================================
 RaklionEvent = 1
 
 ;==================================================
-; Moss Merchant Event Settings
+; 流浪商人摩斯活动
 ;==================================================
 MossMerchantEvent = 0
 MossMerchantEventTime = 120
 
 ;==================================================
-; Imperial Guardian Event Settings
+; 帝国要塞活动
 ;==================================================
 ImperialGuardianEvent = 1
 ImperialGuardianDifficultRate = 3000
 
 ;==================================================
-; Double Goer Event Settings
+; 生魂广场活动
 ;==================================================
 DoubleGoerEvent = 1
 DoubleGoerDifficultRate = 7000

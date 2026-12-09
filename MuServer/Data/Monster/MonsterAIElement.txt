@@ -1,5 +1,5 @@
 0
-//Index   Name                                 Class   Type   SuccessRate   DelayTime   TargetType   X      Y
+//编号   名称                                 职业   类型   成功率   延迟时间   目标类型   X      Y
 1         "General Condition"                  0       1      100           1000        *            *      * 
 2         "Item Move"                          1       12     100           1000        2            121    36
 3         "Test Attack"                        2       21     100           300         2            *      * 

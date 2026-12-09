@@ -1,4 +1,4 @@
-﻿--[[ Sistema CharFull ]]--
+﻿--[[ CharFull 系统 ]]--
 
 CharFull = {}
 

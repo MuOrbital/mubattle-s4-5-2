@@ -228,9 +228,9 @@ function MarketPlace.Credit(aIndex, accountID, coinIndex, amount)
 end
 
 -- ============================================================
--- Retorna a quantidade de itens ATIVOS que uma conta possui
--- anunciados no Marketplace. A verificação usa o AccountID,
--- ou seja, vale para todos os personagens da mesma conta.
+-- 统计账户当前在市场上
+-- 有效的挂牌物品数量。通过 AccountID 查询，
+-- 同一账户下的所有角色共用该数量。
 -- ============================================================
 function MarketPlace.DBGetActiveListingCountByAccount(accountID)
     local sql = string.format(
@@ -634,10 +634,10 @@ function MarketPlace.PostItem(aIndex, serial, price, coinIndex)
     end
 
     -- ============================================================
-    -- Verificação de limite de anúncios ativos por conta.
-    -- Usa o AccountID para cobrir todos os personagens da conta.
-    -- Jogadores que já ultrapassaram o limite antes da config
-    -- não são removidos; apenas novos anúncios são bloqueados.
+    -- 检查每个账户当前有效挂牌物品的上限。
+    -- 通过 AccountID 统计该账户下的全部角色。
+    -- 新配置生效前已超过上限的玩家可保留原有挂牌，
+    -- 只有新增挂牌会被阻止。
     -- ============================================================
     if MarketPlace_MaxListings and MarketPlace_MaxListings > 0 then
         local activeCount = MarketPlace.DBGetActiveListingCountByAccount(accountID)

@@ -39,7 +39,7 @@ function EventVeloz.SpawnNPC()
         return false
     end
 
-    SetPositionMonster(index, map)     -- garante posição aleatória válida
+    SetPositionMonster(index, map)     -- 确保随机位置有效
     SetMonster(index, EventVeloz_Config.MonsterClass)
 
     local mob = User.new(index)
@@ -145,9 +145,9 @@ function EventVeloz.NpcTalk(npc, aIndex)
         return 0
     end
 
-    -- === BLOQUEIO ANTI-SPAM DE CLIQUE ===
+    -- === 防止重复点击 ===
     if EventVeloz.Processing then
-        return 0  -- Já está processando o clique anterior
+        return 0  -- 上一次点击仍在处理中
     end
     EventVeloz.Processing = true
     -- ===================================
@@ -155,19 +155,19 @@ function EventVeloz.NpcTalk(npc, aIndex)
     local player = User.new(aIndex)
     local winnerName = player:getName()
 
-    EV_Global(3, winnerName)      -- Anúncio global do vencedor
-    EV_Private(aIndex, 4)         -- Mensagem privada para o vencedor
+    EV_Global(3, winnerName)      -- 全服公布获胜者
+    EV_Private(aIndex, 4)         -- 向获胜者发送私信
 
-    -- Cancela o lembrete
+    -- 取消提醒
     if EventVeloz.ReminderTimerId then
         Timer.Cancel(EventVeloz.ReminderTimerId)
         EventVeloz.ReminderTimerId = nil
     end
 
-    -- Remove o NPC imediatamente (como você pediu)
+    -- 立即移除 NPC
     EventVeloz.RemoveNPC()
 
-    -- Teleporta o vencedor e finaliza o evento após 2 segundos
+    -- 传送获胜者，并在 2 秒后结束活动
     Timer.TimeOut(2, function()
         if player:getLive() == 1 then
             if EventVeloz_Config.TeleportWinnerToGM and EventVeloz.GMIndex then
@@ -184,7 +184,7 @@ function EventVeloz.NpcTalk(npc, aIndex)
         end
 
         EventVeloz.End()
-        EventVeloz.Processing = false   -- Libera para o próximo evento (se necessário)
+        EventVeloz.Processing = false   -- 如有需要，为下次活动解除锁定
     end)
 
     return 1

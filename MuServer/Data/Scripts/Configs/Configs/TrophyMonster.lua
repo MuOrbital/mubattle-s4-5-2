@@ -1,33 +1,33 @@
 --[[
 ===========================================================================================================
-Obsservação, Nunca repita ID de Monstro ou NPC que já está sendo usado.
-	Caso utilize a mesma ID de Monstro e NPC 2 ou mais veses não irá funcionar corretamente
-	você pode adicionar quantos quiser mas sem repetir ID's
+请使用尚未分配给怪物或 NPC 的编号。
+	同一怪物或 NPC 编号重复使用两次及以上会导致功能异常。
+	可按需添加任意数量的条目，每个条目须使用独立编号。
 ===========================================================================================================
-É Necessario adicionar um NPCCustom com a mesma Skin do monstro no Cliente
-	ou seja, se for monstro custom, deverá adiciona-lo 2x no servidor, 1x como monstro e outra como NPC
-	se for monstro original, procure a skin bmd dele no cliente e readicione como NPC Custom!
+在客户端添加一个与该怪物外观相同的自定义 NPC。
+	自定义怪物须在服务端登记两次，一次作为怪物，另一次作为 NPC。
+	原有怪物请在客户端找到其外观 BMD，再用它添加自定义 NPC。
 ===========================================================================================================
-Execute a query abaixo de criação da Tabela e Colunas na sua Database:
+在数据库中执行以下 SQL，创建所需的表及字段。
 
 CREATE TABLE TrophyMonster (Name VARCHAR(50) NOT NULL, MonsterID INT NOT NULL, Time DATETIME NOT NULL)
 
 ===========================================================================================================
-TROPHY_MONSTER_SWITCH = Ativa ou Desativa o sistema
+TROPHY_MONSTER_SWITCH = 启用或关闭系统
 
 TROPHY_MONSTER_ID:
-	MonsterID = ID do Monstro
-	NpcID = ID do NPC que será sumonado no mapa
-	MapNumber = N° do mapa que o NPC será colocado
-	MapX = Coordenada X que o Npc Aparecerá no Mapa
-	MapY = Coordenada Y que o Npc Aparecerá no Mapa
-	MapDir = Direção que o NPC vai estar virado
+	MonsterID = 怪物编号
+	NpcID = 在地图中召唤的 NPC 编号
+	MapNumber = NPC 所在地图编号
+	MapX = NPC 出现的 X 坐标
+	MapY = NPC 出现的 Y 坐标
+	MapDir = NPC 朝向
 ]]--
 
 TROPHY_MONSTER_SWITCH = 0
 
 TROPHY_MONSTER_ID = {
-    {MonsterID = 707, NpcID = 708, MapNumber = 0, MapX = 130, MapY = 127, MapDir = 3};  --Court Jester  
+    {MonsterID = 707, NpcID = 708, MapNumber = 0, MapX = 130, MapY = 127, MapDir = 3};  --宫廷小丑
 }
 
 TrophyMonster = {}

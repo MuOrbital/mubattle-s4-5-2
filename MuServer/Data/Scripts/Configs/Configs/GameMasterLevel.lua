@@ -1,5 +1,5 @@
 --[[
-Game Master Level
+GM 权限等级
 ]]
 
 GAME_MASTER_LEVEL = {}

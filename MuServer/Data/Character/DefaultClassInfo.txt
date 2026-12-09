@@ -1,4 +1,4 @@
-//Class   Strength   Dexterity   Vitality   Energy   Leadership   MaxLife   MaxMana   LevelLife   LevelMana   VitalityToLife   EnergyToMana
+//职业   力量   敏捷   体力   智力   统率   最大生命值   最大魔法值   每级增加生命   每级增加魔法   体力转生命   智力转魔法
 0         18         18          15         30       0            60        60        1.0         2.0         2.0              2.0
 1         28         20          25         10       0            110       20        2.0         0.5         3.0              1.0
 2         22         25          20         15       0            80        30        1.0         1.5         2.0              1.5

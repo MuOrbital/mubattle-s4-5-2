@@ -1,3 +1,3 @@
 0
-//Index   Monster   Name                                 AIUnit   RuleCondition   WaitTime   ContinuanceTime   Month   Day   Week   Hour   Minute
+//编号   怪物   名称                                 AI单元   规则条件   等待时间   持续时间   月   日   周   时   分
 end

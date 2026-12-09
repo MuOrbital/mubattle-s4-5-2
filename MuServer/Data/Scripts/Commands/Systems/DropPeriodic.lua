@@ -1,6 +1,6 @@
---[[ Drop System ]]--
+--[[ 掉落系统 ]]--
 
--- if you don't know LUA don't move from here down!
+-- 修改下方代码前，请先熟悉 Lua。
 DropPeriodic = {}
 
 function DropPeriodic.Command(aIndex, Arguments)

@@ -1,19 +1,19 @@
 [GameServerInfo]
 ;==================================================
-; Case Sensitive / Case Insensitive
-; 1 = Apenas Minusculos ou como esta no Command.txt
-; 2 = Aceita Maiusculos ou Minusculos
+; 命令大小写规则
+; 1 = 仅接受小写或 Command.txt 中的原始写法
+; 2 = 同时接受大写与小写
 ;==================================================
 CommandCaseSensitive = 2
 
 ;==================================================
-; Post Command Settings
+; 全服喊话命令
 ;==================================================
 CommandPostSwitch = 1
 CommandPostType = 7
 
 ;==================================================
-; Add Point Command Settings
+; 角色加点命令
 ;==================================================
 CommandAddPointAutoEnable_AL0 = 0
 CommandAddPointAutoEnable_AL1 = 1
@@ -21,7 +21,7 @@ CommandAddPointAutoEnable_AL2 = 1
 CommandAddPointAutoEnable_AL3 = 1
 
 ;==================================================
-; Change Command Settings
+; 切换命令
 ;==================================================
 CommandChangeLimit_AL0 = 2
 CommandChangeLimit_AL1 = 2
@@ -29,7 +29,7 @@ CommandChangeLimit_AL2 = 2
 CommandChangeLimit_AL3 = 2
 
 ;==================================================
-; Ware Command Settings
+; 仓库命令
 ;==================================================
 CommandWareNumber_AL0 = 10
 CommandWareNumber_AL1 = 15
@@ -37,7 +37,7 @@ CommandWareNumber_AL2 = 15
 CommandWareNumber_AL3 = 15
 
 ;==================================================
-; Reset Command Settings
+; 转生命令
 ;==================================================
 CommandResetSwitch = 1
 CommandResetType = 0
@@ -109,7 +109,7 @@ CommandResetPointRateDL = 100
 CommandResetPointRateSU = 100
 
 ;==================================================
-; Master Reset Command Settings
+; 大师转生命令
 ;==================================================
 CommandMasterResetSwitch = 1
 CommandMasterResetType = 0

@@ -1,10 +1,10 @@
 0
-//WarningTime   NotifyTime   EventTime   CloseTime
+//预警时间   通知时间   活动时间   关闭时间
 5               1            15          4         
 end
 
 1
-//Year   Month   Day   DoW   Hour   Minute   Second
+//年   月   日   星期   时   分   秒
 *        *       *     *     00     10       00
 *        *       *     *     03     10       00
 *        *       *     *     06     10       00
@@ -16,7 +16,7 @@ end
 end
 
 2
-//Level   ExperienceTable1   ExperienceTable2
+//等级   经验表1   经验表2
 0         20000              5000
 1         50000              10000
 2         80000              15000
@@ -28,7 +28,7 @@ end
 end
 
 3
-//Level   MoneyTable1   MoneyTable2
+//等级   金币表1   金币表2
 0         20000	        10000
 1         50000	        25000
 2         100000	50000
@@ -40,7 +40,7 @@ end
 end
 
 4
-//Level   GateNpcLife   StatueNpcLife  
+//等级   城门NPC生命   雕像NPC生命
 0	  65000	        150000
 1	  105000	205000
 2	  145000	260000

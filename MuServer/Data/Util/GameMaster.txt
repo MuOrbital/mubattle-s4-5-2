@@ -1,3 +1,3 @@
-//Account         Name         Level
+//账户         名称         等级
 "admin"		  "Admin"      2
 end

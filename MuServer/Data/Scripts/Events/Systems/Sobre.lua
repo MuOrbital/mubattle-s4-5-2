@@ -1,5 +1,5 @@
 --[[
-Sistema evento sobreviv�ncia
+生存活动系统
 ]]--
 
 Sobrevivencia = {}

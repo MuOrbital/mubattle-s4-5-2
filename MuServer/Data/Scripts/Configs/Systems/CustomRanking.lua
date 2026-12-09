@@ -1,10 +1,10 @@
 -- =====================================================
--- CUSTOM RANKING - SERVIDOR (Com Desempates Inteligentes + Online)
+-- 服务端自定义排行榜（含同分排序和在线状态）
 -- =====================================================
 CustomRanking = {}
 
 -- =====================================================
--- DBQuery - Com Regras Avançadas de Desempate
+-- DBQuery：含同分时的排序规则
 -- =====================================================
 function CustomRanking.DBQuery(rankingIndex)
     local cfg = CUSTOM_RANKINGS[rankingIndex]
@@ -13,12 +13,12 @@ function CustomRanking.DBQuery(rankingIndex)
     local results = {}
     local pos = 1
 
-    -- ====================== TABELA CHARACTER ======================
+    -- ====================== Character 表 ======================
     if string.lower(cfg.Table) == "character" then
         
         local orderBy = ""
 
-        -- Rankings com desempate inteligente
+        -- 并列时按附加条件排序的榜单
         if cfg.Score == "ResetDay" or cfg.Score == "ResetWeek" or cfg.Score == "ResetMonth" or 
            cfg.Score == "ResetCount" or cfg.Score == "MasterResetCount" then
             
@@ -34,7 +34,7 @@ function CustomRanking.DBQuery(rankingIndex)
             end
 
         else
-            -- Outros rankings da tabela Character (se houver)
+            -- Character 表中的其他榜单（如有）
             orderBy = cfg.Score .. " DESC, cLevel DESC"
         end
 
@@ -71,9 +71,9 @@ function CustomRanking.DBQuery(rankingIndex)
 
         db:clear()
 
-    -- ====================== TABELAS SECUNDÁRIAS (Maratona, etc) ======================
+    -- ====================== 其他数据表（如马拉松） ======================
     else
-        -- Ordenação direta e mais segura
+        -- 直接按字段排序
         local sqlRanking = string.format(
             "SELECT TOP %d %s as CharName, %s as ScorePoint FROM %s ORDER BY %s DESC",
             CUSTOM_RANKING_MAX_RESULT,
@@ -104,7 +104,7 @@ function CustomRanking.DBQuery(rankingIndex)
 
         if #tempList == 0 then return {} end
 
-        -- Busca informações adicionais (Level, Class, Online)
+        -- 查询补充资料（等级、职业、在线状态）
         local nameList = {}
         for _, v in ipairs(tempList) do
             table.insert(nameList, "'" .. v.name .. "'")
@@ -130,7 +130,7 @@ function CustomRanking.DBQuery(rankingIndex)
         end
         db:clear()
 
-        -- Monta resultado final mantendo a ordem original do ranking
+        -- 按原排行顺序组装最终结果
         for _, data in ipairs(tempList) do
             local info = charInfo[data.name] or {level = 0, class = 0}
             local isOnline = (GetIndex(data.name) ~= -1) and 1 or 0
@@ -150,7 +150,7 @@ function CustomRanking.DBQuery(rankingIndex)
 end
 
 -- =====================================================
--- Envia Meta / Dados / Protocolo / Init (sem alterações)
+-- 依次发送 Meta、数据、协议及初始化信息
 -- =====================================================
 function CustomRanking.SendMeta(aIndex)
     local player = User.new(aIndex)

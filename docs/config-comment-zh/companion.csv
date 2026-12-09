@@ -1,0 +1,551 @@
+原文件,基线行号,中文说明,本轮处置,中文位置
+Cliente/Data/Local/Eng/NpcName_eng.txt,1,上限 512,原文件内可读,1
+Cliente/Data/Local/Eng/NpcName_eng.txt,2,血色城堡,原文件内可读,2
+Cliente/Data/Local/Eng/NpcName_eng.txt,3,血色城堡 1,原文件内可读,3
+Cliente/Data/Local/Eng/NpcName_eng.txt,11,血色城堡 2,原文件内可读,11
+Cliente/Data/Local/Eng/NpcName_eng.txt,18,血色城堡 3,原文件内可读,18
+Cliente/Data/Local/Eng/NpcName_eng.txt,25,血色城堡 4,原文件内可读,25
+Cliente/Data/Local/Eng/NpcName_eng.txt,32,血色城堡 5,原文件内可读,32
+Cliente/Data/Local/Eng/NpcName_eng.txt,39,血色城堡 6,原文件内可读,39
+Cliente/Data/Local/Eng/NpcName_eng.txt,51,魔戒战争,原文件内可读,51
+Cliente/Data/Local/Eng/NpcName_eng.txt,56,血色城堡 7,原文件内可读,56
+Cliente/Data/Local/Eng/NpcName_eng.txt,64,卡利玛，2004-08-25 19:05,原文件内可读,64
+Cliente/Data/Local/Eng/NpcName_eng.txt,65,卡利玛 1,原文件内可读,65
+Cliente/Data/Local/Eng/NpcName_eng.txt,74,卡利玛 2,原文件内可读,74
+Cliente/Data/Local/Eng/NpcName_eng.txt,83,卡利玛 3,原文件内可读,83
+Cliente/Data/Local/Eng/NpcName_eng.txt,92,卡利玛 4,原文件内可读,92
+Cliente/Data/Local/Eng/NpcName_eng.txt,102,赤色要塞怪物。,原文件内可读,102
+Cliente/Data/Local/Eng/NpcName_eng.txt,216,停用的 158 号示例：没有名为 Shadow Knight 的怪物。,原文件内可读,216
+Cliente/Data/Local/Eng/NpcName_eng.txt,218,陷阱（100～110）,原文件内可读,218
+Cliente/Data/Local/Eng/NpcName_eng.txt,224,攻城陷阱。,原文件内可读,224
+Cliente/Data/Local/Eng/NpcName_eng.txt,230,狼魂要塞突袭 MVP（2005-09-23，이혁재 添加）。,原文件内可读,230
+Cliente/Data/Local/Eng/NpcName_eng.txt,238,攻城战,原文件内可读,238
+Cliente/Data/Local/Eng/NpcName_eng.txt,282,卡利玛怪物,原文件内可读,282
+Cliente/Data/Local/Eng/NpcName_eng.txt,283,卡利玛 5,原文件内可读,283
+Cliente/Data/Local/Eng/NpcName_eng.txt,292,卡利玛 6,原文件内可读,292
+Cliente/Data/Local/Eng/NpcName_eng.txt,302,攻城战怪物。,原文件内可读,302
+Cliente/Data/Local/Eng/NpcName_eng.txt,311,试炼之地,原文件内可读,311
+Cliente/Data/Local/Eng/NpcName_eng.txt,320,罗兰峡谷活动怪物。,原文件内可读,320
+Cliente/Data/Local/Eng/NpcName_eng.txt,327,追加幽暗森林、狼魂要塞和失落的卡利玛。策划 정동일，2005-07-26 15:18。,原文件内可读,327
+Cliente/Data/Local/Eng/NpcName_eng.txt,329,幽暗森林怪物,原文件内可读,329
+Cliente/Data/Local/Eng/NpcName_eng.txt,337,狼魂要塞,原文件内可读,337
+Cliente/Data/Local/Eng/NpcName_eng.txt,347,新增狼魂要塞 MVP 怪物，2005-11-23（이혁재）。,原文件内可读,347
+Cliente/Data/Local/Eng/NpcName_eng.txt,353,MVP 首领,原文件内可读,353
+Cliente/Data/Local/Eng/NpcName_eng.txt,355,失落的卡利玛,原文件内可读,355
+Cliente/Data/Local/Eng/NpcName_eng.txt,363,第六卡利玛的位置,原文件内可读,363
+Cliente/Data/Local/Eng/NpcName_eng.txt,365,狼魂要塞地图商人。8 月 8 日（오승언）修正驯兽师及 세르비스 的怪物编号。,原文件内可读,365
+Cliente/Data/Local/Eng/NpcName_eng.txt,366,下方两个 NPC 稍后添加。,原文件内可读,366
+Cliente/Data/Local/Eng/NpcName_eng.txt,367,宠物系统上线后登记。,原文件内可读,367
+Cliente/Data/Local/Eng/NpcName_eng.txt,369,与仙踪林的玛雅哥布林相同。修改合成系统后再放置，目前禁止添加。,原文件内可读,369
+Cliente/Data/Local/Eng/NpcName_eng.txt,372,新增活动专用 NPC，2006-01-23（이민정）。,原文件内可读,372
+Cliente/Data/Local/Eng/NpcName_eng.txt,374,2006-04-17 添加（이민정）。,原文件内可读,374
+Cliente/Data/Local/Eng/NpcName_eng.txt,377,新增坎特鲁怪物，2006-05-16（김보경）。,原文件内可读,377
+Cliente/Data/Local/Eng/NpcName_eng.txt,394,坎特鲁 NPC,原文件内可读,394
+Cliente/Data/Local/Eng/NpcName_eng.txt,397,再生宝石相关 NPC,原文件内可读,397
+Cliente/Data/Local/Eng/NpcName_eng.txt,401,新增发放白天使活动物品的 NPC，2006-08-23（이민정）。,原文件内可读,401
+Cliente/Data/Local/Eng/NpcName_eng.txt,404,新增精英骷髅战士变身戒指 NPC，2006-09-05（이민정）。,原文件内可读,404
+Cliente/Data/Local/Eng/NpcName_eng.txt,407,新增万圣节活动 NPC，2006-09-12（이민정）。,原文件内可读,407
+Cliente/Data/Local/Eng/NpcName_eng.txt,410,新增圣诞变身戒指 NPC，2006-11-30（이민정）。,原文件内可读,410
+Cliente/Data/Local/Eng/NpcName_eng.txt,413,负责玛雅卡片,原文件内可读,413
+Cliente/Data/Local/Eng/NpcName_eng.txt,416,攻城战新药水 NPC，2007-01-22（김보경）。,原文件内可读,416
+Cliente/Data/Local/Eng/NpcName_eng.txt,420,春节福袋名称,原文件内可读,420
+Cliente/Data/Local/Eng/NpcName_eng.txt,425,新活动地图,原文件内可读,425
+Cliente/Data/Local/Eng/NpcName_eng.txt,432,新活动地图 1（220～270 级）,原文件内可读,432
+Cliente/Data/Local/Eng/NpcName_eng.txt,436,新活动地图 2（271～320 级）,原文件内可读,436
+Cliente/Data/Local/Eng/NpcName_eng.txt,440,新活动地图 3（321～350 级）,原文件内可读,440
+Cliente/Data/Local/Eng/NpcName_eng.txt,444,新活动地图 4（351～380 级）,原文件内可读,444
+Cliente/Data/Local/Eng/NpcName_eng.txt,448,新活动地图 5（381～399 级）,原文件内可读,448
+Cliente/Data/Local/Eng/NpcName_eng.txt,452,新活动地图 6（400 级）,原文件内可读,452
+Cliente/Data/Local/Eng/NpcName_eng.txt,456,活动地图角色变身用编号,原文件内可读,456
+Cliente/Data/Local/Eng/NpcName_eng.txt,460,第三次转职,原文件内可读,460
+Cliente/Data/Local/Eng/NpcName_eng.txt,469,2007 年中秋活动,原文件内可读,469
+Cliente/Data/Local/Eng/NpcName_eng.txt,472,幻术园 NPC,原文件内可读,472
+Cliente/Data/Local/Eng/NpcName_eng.txt,476,幻术园狩猎场，2007-09-18（김현지）。,原文件内可读,476
+Cliente/Data/Local/Eng/NpcName_eng.txt,485,配合活动地图新增等级而添加怪物，2007-10-16。,原文件内可读,485
+Cliente/Data/Local/Eng/NpcName_eng.txt,486,扩展赤色要塞 7,原文件内可读,486
+Cliente/Data/Local/Eng/NpcName_eng.txt,489,扩展血色城堡 8,原文件内可读,489
+Cliente/Data/Local/Eng/NpcName_eng.txt,496,扩展恶魔广场 7,原文件内可读,496
+Cliente/Data/Local/Eng/NpcName_eng.txt,504,新增安宁池怪物,原文件内可读,504
+Cliente/Data/Local/Eng/NpcName_eng.txt,514,新增樱花活动 NPC,原文件内可读,514
+Cliente/Data/Local/Eng/NpcName_eng.txt,517,镶嵌系统 NPC,原文件内可读,517
+Cliente/Data/Local/Eng/NpcName_eng.txt,520,新增冰霜之城怪物,原文件内可读,520
+Cliente/Data/Local/Eng/NpcName_eng.txt,530,新增火焰袋,原文件内可读,530
+Cliente/Data/Local/Eng/NpcName_eng.txt,532,新增体验服 NPC,原文件内可读,532
+Cliente/Data/Local/Eng/NpcName_eng.txt,534,新增商业运营七周年活动 NPC,原文件内可读,534
+Cliente/Data/Local/Eng/NpcName_eng.txt,536,新增圣诞活动 NPC（也加入韩国本地版本）,原文件内可读,536
+Cliente/Data/Local/Eng/NpcName_eng.txt,550,新增 PK 地图的怪物和 NPC,原文件内可读,550
+Cliente/Data/Local/Eng/NpcName_eng.txt,564,新增博彩 NPC,原文件内可读,564
+Cliente/Data/Local/Eng/NpcName_eng.txt,566,黄金部队活动（日本）,原文件内可读,566
+Cliente/Data/Local/Eng/NpcName_eng.txt,577,五月高级物品（熊猫变身戒指）,原文件内可读,577
+Cliente/Data/Local/Eng/NpcName_eng.txt,579,新增帝国守卫军的怪物和 NPC,原文件内可读,579
+Cliente/Data/Local/Eng/NpcName_eng.txt,580,怪物,原文件内可读,580
+Cliente/Data/Local/Eng/NpcName_eng.txt,582,地图首领,原文件内可读,582
+Cliente/Data/Local/Eng/NpcName_eng.txt,590,区域首领,原文件内可读,590
+Cliente/Data/Local/Eng/NpcName_eng.txt,597,普通怪物,原文件内可读,597
+Cliente/Data/Local/Eng/NpcName_eng.txt,604,物件类 NPC,原文件内可读,604
+Cliente/Data/Local/Eng/NpcName_eng.txt,606,可降下的城门（工作日）,原文件内可读,606
+Cliente/Data/Local/Eng/NpcName_eng.txt,607,可破坏的城门（工作日）,原文件内可读,607
+Cliente/Data/Local/Eng/NpcName_eng.txt,609,可降下的城门（周末）,原文件内可读,609
+Cliente/Data/Local/Eng/NpcName_eng.txt,610,可破坏的城门（周末）,原文件内可读,610
+Cliente/Data/Local/Eng/NpcName_eng.txt,611,新增分身活动的怪物和 NPC,原文件内可读,611
+Cliente/Data/Local/Eng/NpcName_eng.txt,612,怪物,原文件内可读,612
+Cliente/Data/Local/Eng/NpcName_eng.txt,613,首领怪物,原文件内可读,613
+Cliente/Data/Local/Eng/NpcName_eng.txt,616,任务怪物,原文件内可读,616
+Cliente/Data/Local/Eng/NpcName_eng.txt,618,普通怪物,原文件内可读,618
+Cliente/Data/Local/Eng/NpcName_eng.txt,631,家族 NPC,原文件内可读,631
+Cliente/Data/Local/Eng/NpcName_eng.txt,634,新增罗兰市场 NPC，2009-11-24（홍승욱）。,原文件内可读,634
+Cliente/Data/Local/Eng/NpcName_eng.txt,638,新增用于骷髅变身戒指的骷髅形态,原文件内可读,638
+Cliente/Data/Local/Text.txt,1,编号    消息,原文件内可读,1
+MuServer/Data/EventItemBagManager.txt,1,编号   物品编号   物品等级   怪物类别 	 最高伤害人数 特殊数值   备注,原文件内可读,1
+MuServer/Data/EventItemBagManager.txt,2,幸运宝箱,原文件内可读,2
+MuServer/Data/EventItemBagManager.txt,3,骷髅王,原文件内可读,3
+MuServer/Data/EventItemBagManager.txt,4,红龙,原文件内可读,4
+MuServer/Data/EventItemBagManager.txt,5,圣诞之星,原文件内可读,5
+MuServer/Data/EventItemBagManager.txt,6,爱情之心,原文件内可读,6
+MuServer/Data/EventItemBagManager.txt,7,银质勋章,原文件内可读,7
+MuServer/Data/EventItemBagManager.txt,8,金质勋章,原文件内可读,8
+MuServer/Data/EventItemBagManager.txt,9,昆顿宝箱 1,原文件内可读,9
+MuServer/Data/EventItemBagManager.txt,10,昆顿宝箱 2,原文件内可读,10
+MuServer/Data/EventItemBagManager.txt,11,昆顿宝箱 3,原文件内可读,11
+MuServer/Data/EventItemBagManager.txt,12,昆顿宝箱 4,原文件内可读,12
+MuServer/Data/EventItemBagManager.txt,13,昆顿宝箱 5,原文件内可读,13
+MuServer/Data/EventItemBagManager.txt,14,血色城堡 1,原文件内可读,14
+MuServer/Data/EventItemBagManager.txt,15,血色城堡 2,原文件内可读,15
+MuServer/Data/EventItemBagManager.txt,16,血色城堡 3,原文件内可读,16
+MuServer/Data/EventItemBagManager.txt,17,血色城堡 4,原文件内可读,17
+MuServer/Data/EventItemBagManager.txt,18,血色城堡 5,原文件内可读,18
+MuServer/Data/EventItemBagManager.txt,19,血色城堡 6,原文件内可读,19
+MuServer/Data/EventItemBagManager.txt,20,血色城堡 7,原文件内可读,20
+MuServer/Data/EventItemBagManager.txt,21,血色城堡 8,原文件内可读,21
+MuServer/Data/EventItemBagManager.txt,22,赤色要塞 1,原文件内可读,22
+MuServer/Data/EventItemBagManager.txt,23,赤色要塞 2,原文件内可读,23
+MuServer/Data/EventItemBagManager.txt,24,赤色要塞 3,原文件内可读,24
+MuServer/Data/EventItemBagManager.txt,25,赤色要塞 4,原文件内可读,25
+MuServer/Data/EventItemBagManager.txt,26,赤色要塞 5,原文件内可读,26
+MuServer/Data/EventItemBagManager.txt,27,赤色要塞 6,原文件内可读,27
+MuServer/Data/EventItemBagManager.txt,28,赤色要塞 7,原文件内可读,28
+MuServer/Data/EventItemBagManager.txt,29,白色魔法师,原文件内可读,29
+MuServer/Data/EventItemBagManager.txt,30,新手戒指 40,原文件内可读,30
+MuServer/Data/EventItemBagManager.txt,31,新手戒指 80,原文件内可读,31
+MuServer/Data/EventItemBagManager.txt,32,天堂宝箱,原文件内可读,32
+MuServer/Data/EventItemBagManager.txt,33,蓝色爱心,原文件内可读,33
+MuServer/Data/EventItemBagManager.txt,34,魔王昆顿,原文件内可读,34
+MuServer/Data/EventItemBagManager.txt,35,炼狱魔王,原文件内可读,35
+MuServer/Data/EventItemBagManager.txt,36,高级合成,原文件内可读,36
+MuServer/Data/EventItemBagManager.txt,37,红丝带箱,原文件内可读,37
+MuServer/Data/EventItemBagManager.txt,38,绿丝带箱,原文件内可读,38
+MuServer/Data/EventItemBagManager.txt,39,蓝丝带箱,原文件内可读,39
+MuServer/Data/EventItemBagManager.txt,40,粉红色宝箱,原文件内可读,40
+MuServer/Data/EventItemBagManager.txt,41,红色宝箱,原文件内可读,41
+MuServer/Data/EventItemBagManager.txt,42,蓝色宝箱,原文件内可读,42
+MuServer/Data/EventItemBagManager.txt,43,紫色糖果箱,原文件内可读,43
+MuServer/Data/EventItemBagManager.txt,44,红色糖果箱,原文件内可读,44
+MuServer/Data/EventItemBagManager.txt,45,蓝色糖果箱,原文件内可读,45
+MuServer/Data/EventItemBagManager.txt,46,黑暗精灵,原文件内可读,46
+MuServer/Data/EventItemBagManager.txt,47,巴卡斯司令官,原文件内可读,47
+MuServer/Data/EventItemBagManager.txt,48,玛雅左手,原文件内可读,48
+MuServer/Data/EventItemBagManager.txt,49,玛雅右手,原文件内可读,49
+MuServer/Data/EventItemBagManager.txt,50,咒怨魔王,原文件内可读,50
+MuServer/Data/EventItemBagManager.txt,51,万圣节南瓜,原文件内可读,51
+MuServer/Data/EventItemBagManager.txt,52,福袋,原文件内可读,52
+MuServer/Data/EventItemBagManager.txt,53,GM 宝箱,原文件内可读,53
+MuServer/Data/EventItemBagManager.txt,54,绿色神秘箱,原文件内可读,54
+MuServer/Data/EventItemBagManager.txt,55,粉色神秘箱,原文件内可读,55
+MuServer/Data/EventItemBagManager.txt,56,紫色神秘箱,原文件内可读,56
+MuServer/Data/EventItemBagManager.txt,57,雷奥导师,原文件内可读,57
+MuServer/Data/EventItemBagManager.txt,58,幻影寺院 1,原文件内可读,58
+MuServer/Data/EventItemBagManager.txt,59,幻影寺院 2,原文件内可读,59
+MuServer/Data/EventItemBagManager.txt,60,幻影寺院 3,原文件内可读,60
+MuServer/Data/EventItemBagManager.txt,61,幻影寺院 4,原文件内可读,61
+MuServer/Data/EventItemBagManager.txt,62,幻影寺院 5,原文件内可读,62
+MuServer/Data/EventItemBagManager.txt,63,幻影寺院 6,原文件内可读,63
+MuServer/Data/EventItemBagManager.txt,64,月兔,原文件内可读,64
+MuServer/Data/EventItemBagManager.txt,65,樱花宝箱,原文件内可读,65
+MuServer/Data/EventItemBagManager.txt,66,樱花合成 1,原文件内可读,66
+MuServer/Data/EventItemBagManager.txt,67,樱花合成 2,原文件内可读,67
+MuServer/Data/EventItemBagManager.txt,68,樱花合成 3,原文件内可读,68
+MuServer/Data/EventItemBagManager.txt,69,冰霜巨蛛,原文件内可读,69
+MuServer/Data/EventItemBagManager.txt,70,火花幽灵,原文件内可读,70
+MuServer/Data/EventItemBagManager.txt,71,圣诞老人,原文件内可读,71
+MuServer/Data/EventItemBagManager.txt,72,幸运硬币 1,原文件内可读,72
+MuServer/Data/EventItemBagManager.txt,73,幸运硬币 2,原文件内可读,73
+MuServer/Data/EventItemBagManager.txt,74,幸运硬币 3,原文件内可读,74
+MuServer/Data/EventItemBagManager.txt,75,玛雅卡片合成 1,原文件内可读,75
+MuServer/Data/EventItemBagManager.txt,76,玛雅卡片合成 2,原文件内可读,76
+MuServer/Data/EventItemBagManager.txt,77,玛雅卡片合成 3,原文件内可读,77
+MuServer/Data/EventItemBagManager.txt,78,玛雅卡片合成 4,原文件内可读,78
+MuServer/Data/EventItemBagManager.txt,79,玛雅卡片合成 5,原文件内可读,79
+MuServer/Data/EventItemBagManager.txt,80,生魂广场白银宝箱 1,原文件内可读,80
+MuServer/Data/EventItemBagManager.txt,81,生魂广场白银宝箱 2,原文件内可读,81
+MuServer/Data/EventItemBagManager.txt,82,生魂广场白银宝箱 3,原文件内可读,82
+MuServer/Data/EventItemBagManager.txt,83,生魂广场白银宝箱 4,原文件内可读,83
+MuServer/Data/EventItemBagManager.txt,84,生魂广场白银宝箱 5,原文件内可读,84
+MuServer/Data/EventItemBagManager.txt,85,生魂广场黄金宝箱 1,原文件内可读,85
+MuServer/Data/EventItemBagManager.txt,86,生魂广场黄金宝箱 2,原文件内可读,86
+MuServer/Data/EventItemBagManager.txt,87,生魂广场黄金宝箱 3,原文件内可读,87
+MuServer/Data/EventItemBagManager.txt,88,生魂广场黄金宝箱 4,原文件内可读,88
+MuServer/Data/EventItemBagManager.txt,89,生魂广场黄金宝箱 5,原文件内可读,89
+MuServer/Data/EventItemBagManager.txt,90,帝国要塞次要首领 1,原文件内可读,90
+MuServer/Data/EventItemBagManager.txt,91,帝国要塞次要首领 2,原文件内可读,91
+MuServer/Data/EventItemBagManager.txt,92,帝国要塞次要首领 3,原文件内可读,92
+MuServer/Data/EventItemBagManager.txt,93,帝国要塞次要首领 4,原文件内可读,93
+MuServer/Data/EventItemBagManager.txt,94,帝国要塞次要首领 5,原文件内可读,94
+MuServer/Data/EventItemBagManager.txt,95,帝国要塞主首领 1,原文件内可读,95
+MuServer/Data/EventItemBagManager.txt,96,帝国要塞主首领 2,原文件内可读,96
+MuServer/Data/EventItemBagManager.txt,97,帝国要塞主首领 3,原文件内可读,97
+MuServer/Data/EventItemBagManager.txt,98,帝国要塞主首领 4,原文件内可读,98
+MuServer/Data/EventItemBagManager.txt,99,帝国要塞主首领 5,原文件内可读,99
+MuServer/Data/EventItemBagManager.txt,100,蓝色福袋,原文件内可读,100
+MuServer/Data/EventItemBagManager.txt,101,红色福袋,原文件内可读,101
+MuServer/Data/EventItemBagManager.txt,102,金箱子,原文件内可读,102
+MuServer/Data/EventItemBagManager.txt,103,银箱子,原文件内可读,103
+MuServer/Data/EventItemBagManager.txt,104,闪耀的宝石盒,原文件内可读,104
+MuServer/Data/EventItemBagManager.txt,105,精炼的宝石盒,原文件内可读,105
+MuServer/Data/EventItemBagManager.txt,106,铁制宝石盒,原文件内可读,106
+MuServer/Data/EventItemBagManager.txt,107,陈旧的宝石盒,原文件内可读,107
+MuServer/Data/EventItemBagManager.txt,108,美杜莎,原文件内可读,108
+MuServer/Data/EventItemBagManager.txt,109,狼魂要塞,原文件内可读,109
+MuServer/Data/EventItemBagManager.txt,110,黄金幼龙,原文件内可读,110
+MuServer/Data/EventItemBagManager.txt,111,黄金哥布林,原文件内可读,111
+MuServer/Data/EventItemBagManager.txt,112,黄金斗士,原文件内可读,112
+MuServer/Data/EventItemBagManager.txt,113,泰坦,原文件内可读,113
+MuServer/Data/EventItemBagManager.txt,114,黄金龙,原文件内可读,114
+MuServer/Data/EventItemBagManager.txt,115,黄金巫师王,原文件内可读,115
+MuServer/Data/EventItemBagManager.txt,116,黄金美人鱼,原文件内可读,116
+MuServer/Data/EventItemBagManager.txt,117,黄金破坏骑士,原文件内可读,117
+MuServer/Data/EventItemBagManager.txt,118,黄金铁轮,原文件内可读,118
+MuServer/Data/EventItemBagManager.txt,119,黄金兔子,原文件内可读,119
+MuServer/Data/EventItemBagManager.txt,120,黄金暗黑骑士,原文件内可读,120
+MuServer/Data/EventItemBagManager.txt,121,黄金恶魔,原文件内可读,121
+MuServer/Data/EventItemBagManager.txt,122,黄金石巨人,原文件内可读,122
+MuServer/Data/EventItemBagManager.txt,123,黄金恶灵,原文件内可读,123
+MuServer/Data/EventItemBagManager.txt,124,黄金半兽人,原文件内可读,124
+MuServer/Data/EventItemBagManager.txt,125,黄金独步妖,原文件内可读,125
+MuServer/Data/EventItemBagManager.txt,126,黄金冰铁剑魂,原文件内可读,126
+MuServer/Data/EventItemBagManager.txt,127,黄金巨人,原文件内可读,127
+MuServer/Data/EventItemBagManager.txt,128,黄金巨龙,原文件内可读,128
+MuServer/Data/EventItemBagManager.txt,129,钻石箱,原文件内可读,129
+MuServer/Data/EventItemBagManager.txt,130,大师转生,原文件内可读,130
+MuServer/Data/EventItemBagManager.txt,131,合成 Maria,原文件内可读,131
+MuServer/Data/EventItemBagManager.txt,132,合成 Demon,原文件内可读,132
+MuServer/Data/Scripts/Commands/Configs/CharFullConfigs.lua,1,Char Full 命令配置,原文件内可读,1
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,1,[[ 转职系统 ]]--,原文件内可读,1
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,118,删除 CustomAttack 表中的记录,原文件内可读,118
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,129,应用职业变更,原文件内可读,129
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,142,刷新角色,原文件内可读,142
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,150,断开角色连接（与 CharFull 相同）,原文件内可读,150
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,3,MuBattle 第四赛季采矿活动脚本,原文件内可读,3
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,9,模拟器：MuBattle 自有源码，Lua 由 OgocX 提供,原文件内可读,9
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,12,采矿活动在地图中生成矿石。,原文件内可读,12
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,13,玩家采矿达到指定时长后获得奖励。,原文件内可读,13
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,18,true 启用系统，false 关闭系统,原文件内可读,18
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,19,信息包编号，须与客户端一致,原文件内可读,19
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,20,GM 手动开启活动的命令,原文件内可读,20
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,21,使用命令所需的 GM 权限等级，2 对应 Ctlcode 32,原文件内可读,21
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,22,活动持续时间（分钟）,原文件内可读,22
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,23,完成采矿所需的秒数，须与客户端一致,原文件内可读,23
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,24,玩家可离开矿石的最远距离,原文件内可读,24
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,25,每张地图的矿石数量,原文件内可读,25
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,26,矿石的怪物类别 ID,原文件内可读,26
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,27,0 在上述所有地图生成，1 仅在列表中随机选一张地图生成,原文件内可读,27
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,28,0 开始消息中隐藏地图名，1 显示地图名（仅在 MapType = 1 时适用）,原文件内可读,28
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,29,0 隐藏位置，1 仅显示地图，2 显示地图和 X（Y=***），3 显示地图和完整 X、Y 坐标,原文件内可读,29
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,30,0 隐藏剩余矿石数量，1 在采矿成功的消息中显示,原文件内可读,30
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,31,成功开采一块矿石后掉落的物品数量,原文件内可读,31
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,37,活动自动开始时间。DAY_OF_WEEK 表示星期（1 为周一，2 为周二，以此类推），-1 表示每天。,原文件内可读,37
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,38,ANNOUNCE_TIME：提前多少分钟开始发送全服通知,原文件内可读,38
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,45,依此类推,原文件内可读,45
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,48,成功采矿后的掉落列表，按 Rate 抽取,原文件内可读,48
+MuServer/Data/Scripts/Events/Systems/Sobre.lua,2,生存活动系统,原文件内可读,2
+MuServer/Data/Scripts/LuaSystem/Schedule.lua,1,[[ 调度系统，作者 OgocX ]]--,同目录中文说明,MuServer/Data/Scripts/LuaSystem/Schedule.zh-CN.md#3
+MuServer/MHPServer/MHPServer.ini,23,MemoryAddress8 原配置中 //Vazio 表示留空。,原文件内可读,23
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Config/CustomMaps.lua,3,VIP 竞技场,原文件内可读,3
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Config/EventEntryLevel.lua,2,-参加活动所需的转生次数,原文件内可读,2
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Config/EventEntryLevel.lua,32,-进入幻影寺院所需的等级,原文件内可读,32
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Controller/Interface.lua,164,文件夹加载调用须保留在此处,原文件内可读,164
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Controller/LoadImages.lua,2,在此加载图像，建议编号从 40000 起。,原文件内可读,2
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/CharacterEffectItens.lua,11,元组内的效果,原文件内可读,11
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/CharacterSetEffect.lua,8,此配置仅检查靴子，请填写目标套装的靴子以启用效果。,原文件内可读,8
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/CharacterSetEffect.lua,10,EffectType：0 为精灵贴图，1 为粒子，2 为技能效果,原文件内可读,10
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/CharacterSetEffect.lua,12,蓝色,原文件内可读,12
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/DisableExcellent.lua,4,关闭卓越和套装装备的发光效果。,原文件内可读,4
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/DisableExcellent.lua,5,关闭卓越和套装装备的发光效果。,原文件内可读,5
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,4,绘制物品,原文件内可读,4
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,31,剑,原文件内可读,31
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,91,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(0, 192)] = {removeglow = true} -- 剑",原文件内可读,91
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,92,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(2, 188)] = {removeglow = true} -- 权杖",原文件内可读,92
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,93,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(4, 188)] = {removeglow = true} -- 弓",原文件内可读,93
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,94,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(5, 189)] = {removeglow = true} -- 法杖",原文件内可读,94
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,95,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(6, 188)] = {removeglow = true} -- 盾牌",原文件内可读,95
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,97,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(7, 196)] = {removeglow = true} -- 头盔",原文件内可读,97
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,98,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(8, 196)] = {removeglow = true} -- 铠甲",原文件内可读,98
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,99,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(9, 196)] = {removeglow = true} -- 护腿",原文件内可读,99
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,100,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(10, 196)] = {removeglow = true} -- 护手",原文件内可读,100
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,101,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(11, 196)] = {removeglow = true} -- 靴子",原文件内可读,101
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,103,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(7, 197)] = {removeglow = true} -- 头盔",原文件内可读,103
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,104,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(8, 197)] = {removeglow = true} -- 铠甲",原文件内可读,104
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,105,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(9, 197)] = {removeglow = true} -- 护腿",原文件内可读,105
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,106,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(10, 197)] = {removeglow = true} -- 护手",原文件内可读,106
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,107,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(11, 197)] = {removeglow = true} -- 靴子",原文件内可读,107
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,109,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(0, 181)] = {removeglow = true} -- 剑",原文件内可读,109
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,110,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(2, 183)] = {removeglow = true} -- 盾牌",原文件内可读,110
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,111,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(4, 181)] = {removeglow = true} -- 盾牌",原文件内可读,111
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,112,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(5, 181)] = {removeglow = true} -- 盾牌",原文件内可读,112
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,113,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(6, 181)] = {removeglow = true} -- 盾牌",原文件内可读,113
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,114,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(7, 182)] = {removeglow = true} -- 盾牌",原文件内可读,114
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,115,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(8, 182)] = {removeglow = true} -- 盾牌",原文件内可读,115
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,116,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(9, 182)] = {removeglow = true} -- 盾牌",原文件内可读,116
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,117,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(10, 182)] = {removeglow = true} -- 盾牌",原文件内可读,117
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/EffectSystem/RenderModel.lua,118,"ITEM_REMOVEGLOW[GET_ITEM_MODEL(11, 182)] = {removeglow = true} -- 盾牌",原文件内可读,118
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,26,-- 背包,原文件内可读,26
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,48,JPG 或 TGA 图像名，,原文件内可读,48
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,49,imageValue 建议使用 37000 到 38000 的编号,原文件内可读,49
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,55,) -> 3 表示使用三张图像创建披风，例如披风主体及飘带。,原文件内可读,55
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,58,图层位置，,原文件内可读,58
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,59,对象结构，,原文件内可读,59
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,64,未知参数，,原文件内可读,64
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,65,未知参数，,原文件内可读,65
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,66,宽度，,原文件内可读,66
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,67,高度，,原文件内可读,67
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,68,正面图像，,原文件内可读,68
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,69,背面图像，,原文件内可读,69
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,70,未知参数,原文件内可读,70
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,71,) -> 创建图像及动画,原文件内可读,71
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,74,图层位置，,原文件内可读,74
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,78,未知参数，,原文件内可读,78
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,80,) -> 改善动画的移动效果,原文件内可读,80
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,84,) -> 放在所有设置之后,原文件内可读,84
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,88,加载披风的 TGA 或 JPG 图像,原文件内可读,88
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,114,设置计算披风领口位置所用的骨骼,原文件内可读,114
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,115,如果披风没有领口，请返回 1520,原文件内可读,115
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,130,生成移动效果,原文件内可读,130
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,192,在角色上创建领口，否则披风可能缺少部分外观,原文件内可读,192
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,250,设置模型在角色上的位置,原文件内可读,250
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,271,绘制披风光效,原文件内可读,271
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CustomItemSize.lua,5,宝箱：GreenChaos、RedChaos 和 PurpleChaos,原文件内可读,5
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CustomJewel.lua,4,-也请添加至 LoadItens.lua,原文件内可读,4
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CustomWings.lua,4,-三代翅膀属性,原文件内可读,4
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CustomWings.lua,6,二代翅膀属性,原文件内可读,6
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CustomWings.lua,8,[[ 5.2 版参考,原文件内可读,8
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CustomWings.lua,9,生命加成属性：80、81、82、84、86,原文件内可读,9
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CustomWings.lua,10,卓越属性：98、101、102、103、104、106、107、108、144、148、150,原文件内可读,10
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/Descriptions.lua,3,说明,原文件内可读,3
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/Descriptions.lua,32,文字说明与正文的背景,原文件内可读,32
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/Descriptions.lua,84,创建配置时可参考的示例,原文件内可读,84
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/LoadItens.lua,4,自定义宝石还须在此添加,原文件内可读,4
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua,19,消息配置,原文件内可读,19
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua,76,玛雅合成配置，修改前须了解其用途,原文件内可读,76
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua,349,合成物品栏,原文件内可读,349
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua,380,我的物品栏,原文件内可读,380
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua,733,清除客户端堆栈,原文件内可读,733
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/WarTeamConfig.lua,1,已移除,原文件内可读,1
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,6,注册系统函数,原文件内可读,6
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,21,定义变量,原文件内可读,21
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,56,打开窗口,原文件内可读,56
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,88,关闭窗口,原文件内可读,88
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,100,检查窗口的打开状态和屏幕保护区域,原文件内可读,100
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,113,按钮函数,原文件内可读,113
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,158,兑换码滚动条函数,原文件内可读,158
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,181,物品滚动条,原文件内可读,181
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,213,界面后置绘制,原文件内可读,213
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,217,检查其他界面,原文件内可读,217
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,248,首页与兑换码,原文件内可读,248
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,284,物品页,原文件内可读,284
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,337,界面前置绘制,原文件内可读,337
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,341,检查其他界面,原文件内可读,341
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,370,窗口底框,原文件内可读,370
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,388,初始窗口,原文件内可读,388
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,399,左上角,原文件内可读,399
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,400,右上角,原文件内可读,400
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,401,左下角,原文件内可读,401
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,402,右下角,原文件内可读,402
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,405,上边,原文件内可读,405
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,406,上边,原文件内可读,406
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,410,左边,原文件内可读,410
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,411,右边,原文件内可读,411
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,472,我的兑换码窗口,原文件内可读,472
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,493,绘制边框,原文件内可读,493
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,494,左上角,原文件内可读,494
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,495,右上角,原文件内可读,495
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,496,左下角,原文件内可读,496
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,497,右下角,原文件内可读,497
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,498,左上角,原文件内可读,498
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,499,右上角,原文件内可读,499
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,500,左下角,原文件内可读,500
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,501,右下角,原文件内可读,501
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,503,上边,原文件内可读,503
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,504,上边,原文件内可读,504
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,506,上边,原文件内可读,506
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,507,上边,原文件内可读,507
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,510,左边,原文件内可读,510
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,511,右边,原文件内可读,511
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,514,左边,原文件内可读,514
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,515,右边,原文件内可读,515
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,520,顶部,原文件内可读,520
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,522,中部,原文件内可读,522
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,524,底部,原文件内可读,524
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,601,物品窗口,原文件内可读,601
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,625,左上角,原文件内可读,625
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,626,右上角,原文件内可读,626
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,627,左下角,原文件内可读,627
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,628,右下角,原文件内可读,628
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,631,左上角,原文件内可读,631
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,632,右上角,原文件内可读,632
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,633,左下角,原文件内可读,633
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,634,右下角,原文件内可读,634
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,637,上边,原文件内可读,637
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,638,上边,原文件内可读,638
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,640,上边,原文件内可读,640
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,641,上边,原文件内可读,641
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,645,左边,原文件内可读,645
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,646,右边,原文件内可读,646
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,649,左边,原文件内可读,649
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,650,右边,原文件内可读,650
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,653,顶部,原文件内可读,653
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,655,中部,原文件内可读,655
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,657,底部,原文件内可读,657
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,725,检测键盘输入,原文件内可读,725
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,770,检测鼠标左键点击,原文件内可读,770
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,906,检测鼠标滚轮,原文件内可读,906
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,956,接收服务端数据包,原文件内可读,956
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,1056,检查鼠标是否在窗口范围内,原文件内可读,1056
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,1072,检查文本输入区是否获得焦点,原文件内可读,1072
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,1090,请求物品列表,原文件内可读,1090
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,1106,取出一件物品,原文件内可读,1106
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/WarTeam.lua,1,已移除,原文件内可读,1
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/GetHardwareID.lua,1,-请在客户端中使用此脚本的加密版本,原文件内可读,1
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,1,true 启用系统，false 关闭系统,原文件内可读,1
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,4,界面 ID，须与其他自定义系统的编号区分,原文件内可读,4
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,7,系统数据包编号，须与其他系统的编号区分,原文件内可读,7
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,10,ListID 须与服务端相同，从 1 连续编号,原文件内可读,10
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,11,宝石物品编号,原文件内可读,11
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,12,宝石名称,原文件内可读,12
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,13,调整物品在界面上的位置,原文件内可读,13
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,14,X 为水平位置：0 表示原位，负数向左，正数向右,原文件内可读,14
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,15,Y 为垂直位置：0 表示原位，负数向上，正数向下,原文件内可读,15
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,16,W 为鼠标悬停时触发物品旋转区域的宽度,原文件内可读,16
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,17,H 为鼠标悬停时触发物品旋转区域的高度,原文件内可读,17
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,40,系统文本,原文件内可读,40
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,63,代码开始，修改前请确认了解其用途 --,原文件内可读,63
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,310,滚动条,原文件内可读,310
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/MiningStone.lua,4,须与服务端配置相同,原文件内可读,4
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/MiningStone.lua,43,在 Rox Gaming 中使用时改为 GetWideX() * 2,原文件内可读,43
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,29,增加活动时请同步调大此值,原文件内可读,29
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,119,绘制窗口,原文件内可读,119
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,124,关闭,原文件内可读,124
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,142,绘制文字,原文件内可读,142
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,148,左,原文件内可读,148
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,157,右,原文件内可读,157
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,408,左,原文件内可读,408
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,419,右,原文件内可读,419
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Monster/CustomMonster.lua,2,配置,原文件内可读,2
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Monster/CustomMonster.lua,11,系统运行代码，请保留,原文件内可读,11
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,2,控制台应用程序 GetMainInfo 项目概览,原文件内可读,2
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,5,AppWizard 生成了 GetMainInfo 应用程序。,原文件内可读,5
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,7,本文说明组成应用程序的各个文件，,原文件内可读,7
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,8,下文以 GetMainInfo 项目为例。,原文件内可读,8
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,12,这是由应用程序向导生成的 VC++ 主项目文件。,原文件内可读,12
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,13,它记录生成该文件的 Visual C++ 版本，,原文件内可读,13
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,14,以及创建项目时选择的平台、配置与功能。,原文件内可读,14
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,15,这些选项来自应用程序向导。,原文件内可读,15
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,18,这是应用程序向导为 VC++ 项目生成的筛选器文件。,原文件内可读,18
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,19,它记录项目文件与筛选器的关联。,原文件内可读,19
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,20,IDE 根据这些关联将文件分组，,原文件内可读,20
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,21,例如把扩展名为 .cpp 的文件归入,原文件内可读,21
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,22,“Source Files”（源文件）节点。,原文件内可读,22
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,25,这是应用程序的主源文件。,原文件内可读,25
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,28,其他标准文件,原文件内可读,28
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,31,这些文件用于构建预编译头（PCH），,原文件内可读,31
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,32,生成 GetMainInfo.pch 和预编译类型文件 StdAfx.obj。,原文件内可读,32
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,35,其他说明,原文件内可读,35
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,37,AppWizard 使用 TODO: 注释标出,原文件内可读,37
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,38,需要补充或自定义的源代码位置。,原文件内可读,38
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,2,动态链接库 HackClient 项目概览,原文件内可读,2
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,5,AppWizard 生成了 HackClient DLL。,原文件内可读,5
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,7,本文说明组成应用程序的各个文件，,原文件内可读,7
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,8,下文以 HackClient 项目为例。,原文件内可读,8
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,12,这是由应用程序向导生成的 VC++ 主项目文件。,原文件内可读,12
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,13,它记录生成该文件的 Visual C++ 版本，,原文件内可读,13
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,14,以及创建项目时选择的平台、配置与功能。,原文件内可读,14
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,15,这些选项来自应用程序向导。,原文件内可读,15
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,18,这是应用程序向导为 VC++ 项目生成的筛选器文件。,原文件内可读,18
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,19,它记录项目文件与筛选器的关联。,原文件内可读,19
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,20,IDE 根据这些关联将文件分组，,原文件内可读,20
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,21,例如把扩展名为 .cpp 的文件归入,原文件内可读,21
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,22,“Source Files”（源文件）节点。,原文件内可读,22
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,25,这是 DLL 的主源文件。,原文件内可读,25
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,27,向导创建的 DLL 默认不导出任何符号，,原文件内可读,27
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,28,因此构建时不会生成 .lib 文件。如要让其他项目,原文件内可读,28
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,29,将此项目列为依赖，可以,原文件内可读,29
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,30,添加代码从 DLL 导出符号，使构建时,原文件内可读,30
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,31,生成导入库，也可以把 Ignore Input Library 设为 Yes。,原文件内可读,31
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,32,该设置位于项目“属性页”的 Linker（链接器）文件夹下，,原文件内可读,32
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,33,打开 General（常规）页即可找到。,原文件内可读,33
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,36,其他标准文件,原文件内可读,36
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,39,这些文件用于构建预编译头（PCH），,原文件内可读,39
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,40,生成 HackClient.pch 和预编译类型文件 StdAfx.obj。,原文件内可读,40
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,43,其他说明,原文件内可读,43
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,45,AppWizard 使用 TODO: 注释标出,原文件内可读,45
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,46,需要补充或自定义的源代码位置。,原文件内可读,46
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,2,Win32 应用程序 HackServer 项目概览,原文件内可读,2
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,5,AppWizard 生成了 HackServer 应用程序。,原文件内可读,5
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,7,本文说明组成应用程序的各个文件，,原文件内可读,7
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,8,下文以 HackServer 项目为例。,原文件内可读,8
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,12,这是由应用程序向导生成的 VC++ 主项目文件。,原文件内可读,12
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,13,它记录生成该文件的 Visual C++ 版本，,原文件内可读,13
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,14,以及创建项目时选择的平台、配置与功能。,原文件内可读,14
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,15,这些选项来自应用程序向导。,原文件内可读,15
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,18,这是应用程序向导为 VC++ 项目生成的筛选器文件。,原文件内可读,18
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,19,它记录项目文件与筛选器的关联。,原文件内可读,19
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,20,IDE 根据这些关联将文件分组，,原文件内可读,20
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,21,例如把扩展名为 .cpp 的文件归入,原文件内可读,21
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,22,“Source Files”（源文件）节点。,原文件内可读,22
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,25,这是应用程序的主源文件。,原文件内可读,25
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,28,AppWizard 生成了以下资源。,原文件内可读,28
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,31,此文件列出应用程序使用的 Microsoft Windows 资源，,原文件内可读,31
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,32,包括图标、位图和光标。这些资源保存在,原文件内可读,32
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,33,RES 子目录中，可直接在 Microsoft,原文件内可读,33
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,34,Visual C++ 中编辑此资源文件。,原文件内可读,34
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,37,标准头文件，在其中定义新资源的 ID。,原文件内可读,37
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,38,Microsoft Visual C++ 会读取并更新此文件。,原文件内可读,38
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,41,应用程序图标文件，尺寸为 32×32。,原文件内可读,41
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,42,主资源文件 HackServer.rc 引用此图标。,原文件内可读,42
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,45,此文件包含 16×16 的小尺寸图标。,原文件内可读,45
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,46,应用程序的小图标由主资源文件,原文件内可读,46
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,47,HackServer.rc 引用。,原文件内可读,47
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,50,其他标准文件,原文件内可读,50
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,53,这些文件用于构建预编译头（PCH），,原文件内可读,53
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,54,生成 HackServer.pch 和预编译类型文件 StdAfx.obj。,原文件内可读,54
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,57,其他说明,原文件内可读,57
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,59,AppWizard 使用 TODO: 注释标出,原文件内可读,59
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,60,需要补充或自定义的源代码位置。,原文件内可读,60
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,2,动态链接库 HackVerify 项目概览,原文件内可读,2
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,5,AppWizard 生成了 HackVerify DLL。,原文件内可读,5
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,7,本文说明组成应用程序的各个文件，,原文件内可读,7
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,8,下文以 HackVerify 项目为例。,原文件内可读,8
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,12,这是由应用程序向导生成的 VC++ 主项目文件。,原文件内可读,12
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,13,它记录生成该文件的 Visual C++ 版本，,原文件内可读,13
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,14,以及创建项目时选择的平台、配置与功能。,原文件内可读,14
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,15,这些选项来自应用程序向导。,原文件内可读,15
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,18,这是应用程序向导为 VC++ 项目生成的筛选器文件。,原文件内可读,18
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,19,它记录项目文件与筛选器的关联。,原文件内可读,19
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,20,IDE 根据这些关联将文件分组，,原文件内可读,20
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,21,例如把扩展名为 .cpp 的文件归入,原文件内可读,21
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,22,“Source Files”（源文件）节点。,原文件内可读,22
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,25,这是 DLL 的主源文件。,原文件内可读,25
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,27,向导创建的 DLL 默认不导出任何符号，,原文件内可读,27
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,28,因此构建时不会生成 .lib 文件。如要让其他项目,原文件内可读,28
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,29,将此项目列为依赖，可以,原文件内可读,29
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,30,添加代码从 DLL 导出符号，使构建时,原文件内可读,30
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,31,生成导入库，也可以把 Ignore Input Library 设为 Yes。,原文件内可读,31
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,32,该设置位于项目“属性页”的 Linker（链接器）文件夹下，,原文件内可读,32
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,33,打开 General（常规）页即可找到。,原文件内可读,33
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,36,其他标准文件,原文件内可读,36
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,39,这些文件用于构建预编译头（PCH），,原文件内可读,39
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,40,生成 HackVerify.pch 和预编译类型文件 StdAfx.obj。,原文件内可读,40
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,43,其他说明,原文件内可读,43
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,45,AppWizard 使用 TODO: 注释标出,原文件内可读,45
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,46,需要补充或自定义的源代码位置。,原文件内可读,46
+docs/equipment-tooltip-amber/verify.py,11,裁剪区域从顶边框下方开始，终止在第一行紫色文字内。,原文件内可读,11
+docs/reference-alignment/verify.py,41,以下依次为目标记录宽度、表头大小、校验密钥和各本地化字段的宽度。,原文件内可读,41
+docs/reference-alignment/verify.py,66,唯一调用点的最后一个参数可选，传入值为空字符串。,原文件内可读,66

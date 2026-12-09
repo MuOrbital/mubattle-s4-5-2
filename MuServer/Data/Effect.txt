@@ -1,4 +1,4 @@
-//Index   Group   ItemIndex   Name                                 Save   Type   Flag   Count   Value1   Value2   Value3   Value4
+//编号   组号   物品编号   名称                                 保存   类型   标志   数量   数值1   数值2   数值3   数值4
 1         1       *           "战神之力"                     1      0      0      *       *        *        *        * 
 2         2       *           "守护之光"                    1      0      0      *       *        *        *        * 
 3         3       *           "幻影导师效果"                         1      0      0      *       *        *        *        * 

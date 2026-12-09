@@ -1,5 +1,5 @@
 --[[
-here you can upload images, I recommend using from the number 40000
+在此加载图像，建议编号从 40000 起。
 --]]
 
 function LoadImages()

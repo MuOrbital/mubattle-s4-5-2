@@ -1,7 +1,7 @@
 --[[
-reset objects
+重置对象
 
-don't touch in this lua!
+请保留此 Lua 文件的配置
 --]]
 
 function ResetCollect()

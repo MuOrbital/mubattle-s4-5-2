@@ -1,8 +1,8 @@
 0
-//EventName        	 #DropZen    #ItemDropRate #ItemDropCount #SetItemDropRate #ItemDropType #Fireworks
+//活动名称        	 #掉落金币    #物品掉落率 #掉落物品数 #套装掉落率 #物品掉落类型 #烟花
 "Lucky Coin 1" 	 	 1000        100           1              0                0             0         
 end
 
 1
-//Group #Type #MinLevel   #MaxLevel  #Skill      #Luck   #Option #Excellent
+//组号 #类型 #最低等级   #最高等级  #技能      #幸运   #追加属性 #卓越属性
 end

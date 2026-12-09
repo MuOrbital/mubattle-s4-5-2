@@ -1,9 +1,9 @@
-//Section   Type   Level   Dur   Skill     Luck     Option     ExcOp Coment
-14	    1      0       255   0         0         0         0     //Small Healing Potion
-14	    2      0       255   0         0         0         0     //Healing Potion
-14	    3      0       255   0         0         0         0     //Small Mana Potion
-14	    4      0       255   0         0         0         0     //Small Mana Potion
-14	    6      0       255   0         0         0         0     //Small Mana Potion
-14	    5      0       255   0         0         0         0     //Mana Potion
-14	    8      0       255   0         0         0         0     //Antidote
+//组号   类型   等级   耐久度   技能     幸运     追加属性     卓越属性 备注
+14	    1      0       255   0         0         0         0     //小瓶治疗药水
+14	    2      0       255   0         0         0         0     //中瓶治疗药水
+14	    3      0       255   0         0         0         0     //小瓶魔力药水
+14	    4      0       255   0         0         0         0     //小瓶魔力药水
+14	    6      0       255   0         0         0         0     //小瓶魔力药水
+14	    5      0       255   0         0         0         0     //中瓶魔力药水
+14	    8      0       255   0         0         0         0     //解毒剂
 end

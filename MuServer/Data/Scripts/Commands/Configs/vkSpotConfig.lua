@@ -1,7 +1,7 @@
 --[[
-Sistema vkspot - By VKDev - Victor Jardim 2024
+vkspot 系统，作者 VKDev / Victor Jardim，2024
 
-Configurações Comando vkspot
+vkspot 命令配置
 -- /vkspot <monster> <qtn>
 
 ]]--
