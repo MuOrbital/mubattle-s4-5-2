@@ -317,7 +317,7 @@ void SEASON3B::CNewUIPartyListWindow::RenderPartyHPOnHead()
 
 		if ((MouseX >= ScreenX && MouseX < ScreenX + Width && MouseY >= ScreenY - 2 && MouseY < ScreenY + 6))
 		{
-			sprintf(Text, "HP : %d0%%", p->stepHP);
+			sprintf(Text, u8"\u751f\u547d\uff1a%d0%%", p->stepHP);
 			g_pRenderText->SetTextColor(255, 230, 210, 255);
 			g_pRenderText->RenderText(ScreenX, ScreenY - 6, Text);
 		}

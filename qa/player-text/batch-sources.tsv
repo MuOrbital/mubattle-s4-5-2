@@ -180,3 +180,7 @@ Cliente/Data/Local/Eng/QuestWords_eng.bmd	5042	幻影寺院的的参与方法很
 Cliente/Data/Local/Eng/QuestWords_eng.bmd	20118	请求信息无效;地点:无;任务:无;奖励:无;注:回德维亚斯的Mercenary Guard经理Tercia。	任务信息有误。委托地区、内容和奖励均为空。请回冰风谷找佣兵公会管理员特蕾西亚。	MuEx QuestWords #2494 同义，Monster.txt 566 特蕾西亚。双方无静态引用，后备文本。
 MuServer/Data/Message.txt	648	命令:<type> /reload 常见	重载类型无效。例如：/reload common	CommandManager.cpp CommandReload 的未知类型分支，common 为有效命令参数。
 MuServer/Data/Message.txt	661	[OffAttack]你必须激活 /attack 在此之前	无法离线挂机。请先开启 /attack，并离开安全区或活动地图。	CustomAttack.cpp CommandCustomAttackOffline 三个 661 分支；662 单列地图开关。
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	19048	这是Kanturu Ruins的影子幽灵部队要求帮助击退Splinter Wolves 并找到新兵的训练材料。杀死20名Splinter Wolves 并找到1支古老的棍子(Wizardry drip +12),当你给我拿棍子时,我会奖励你。	坎特鲁废墟的幻影导师正在为新兵收集训练材料。请消灭20只裂角狼，收集1把远古之杖，再回来领取奖励。	MuOnline Quest_Reward_Ep19.lua 阶段127–134，351×20，5/17×1，ItemLevel=0，Opt=0。MuEx QuestWords #2346。
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	19824	"前往康图鲁鲁鲁因斯,杀死20只斯普林特狼,并带着1根古老棒(Wizardry crime + 12)返回""沙多幽灵战士"",要求你的奖励."	在坎特鲁废墟消灭20只裂角狼，收集1把远古之杖，交给幻影导师领取奖励。	同组阶段127–134回收5/17，Quest_Ep19.lua 第549–551行。MuEx QuestWords #2370。
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	20806	消灭30个Aegis和20个Rogue Centuries,并回到贝纳领取奖励.	在卡利玛神庙第6层消灭30只阿卡斯和20只武士，回去找贝娜领取奖励。	MuOnline Quest_Reward_Ep20.lua 67–68行，阶段12，271×30、272×20。MuEx #2572、两端名称表及NPC 567。
+Cliente/Data/Local/Eng/QuestWords_eng.bmd	20816	除掉20个血腥的屠夫和10个邪恶的血腥屠夫然后回到你的Gens Steward那里去得到奖赏	在囚禁之岛消灭20名幽灵暗杀者和10名幽灵残酷暗杀者，再找所属家族的管家领取奖励。	MuOnline Quest_Reward_Ep20.lua 140–141行，阶段26，486×20、487×10。MuEx #2582、两端名称表及NPC 543/544。

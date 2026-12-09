@@ -1,6 +1,7 @@
 ///////////////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "MultiLanguage.h"
 #include "CustomWorld.h"
 #include "ZzzOpenglUtil.h"
 #include "ZzzBMD.h"
@@ -5044,7 +5045,7 @@ int OpenObjects(char *FileName)
 	{
 		char Text[256];
     	sprintf(Text,"%s file not found.",FileName);
-		MessageBox(g_hWnd,Text,NULL,MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", FileName);
 		SendMessage(g_hWnd,WM_DESTROY,0,0);
 		return ( -1);
 	}
@@ -5087,7 +5088,7 @@ int OpenObjectsEnc(char *FileName)
 	{
 		char Text[256];
     	sprintf(Text,"%s file not found.",FileName);
-		MessageBox(g_hWnd,Text,NULL,MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", FileName);
 		SendMessage(g_hWnd,WM_DESTROY,0,0);
 		return ( -1);
 	}

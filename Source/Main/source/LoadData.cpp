@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "MultiLanguage.h"
 #include "LoadData.h"
 #include "GlobalBitmap.h"
 #include "ZzzBMD.h"
@@ -36,9 +37,7 @@ void CLoadData::AccessModel(int Type,char *Dir,char *FileName,int i)
 
     if ( Success==false && ( strcmp(FileName,"Monster")==NULL || strcmp(FileName,"Player")==NULL || strcmp(FileName,"PlayerTest")==NULL || strcmp(FileName,"Angel")==NULL ) )
     {
-		char Text[256];
-    	sprintf(Text,"%s file does not exist.",Name );
-		MessageBox(g_hWnd,Text,NULL,MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", Name);
 		SendMessage(g_hWnd,WM_DESTROY,0,0);
     }
 }

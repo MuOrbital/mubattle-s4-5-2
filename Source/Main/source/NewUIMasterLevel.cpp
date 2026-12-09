@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "MultiLanguage.h"
 #include "NewUIMasterLevel.h"
 #include "NewUISystem.h"
 #include "NewUICommonMessageBox.h"
@@ -835,7 +836,7 @@ void SEASON3B::CNewUIMasterLevel::OpenMasterLevel(const char* filename)
 			char Text[256];
 			sprintf(Text, "%s - File corrupted.", filename);
 			g_ErrorReport.Write(Text);
-			MessageBox(g_hWnd, Text, NULL, MB_OK);
+			ShowResourceFileError(g_hWnd, L"\u6587\u4ef6\u5df2\u635f\u574f\uff1a", filename);
 			SendMessage(g_hWnd, WM_DESTROY, 0, 0);
 		}
 		else
@@ -864,7 +865,7 @@ void SEASON3B::CNewUIMasterLevel::OpenMasterLevel(const char* filename)
 		char Text[256];
 		sprintf(Text, "%s - File not exist.", filename);
 		g_ErrorReport.Write(Text);
-		MessageBox(g_hWnd, Text, NULL, MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", filename);
 		SendMessage(g_hWnd, WM_DESTROY, 0, 0);
 	}
 }

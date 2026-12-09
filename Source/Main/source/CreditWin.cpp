@@ -3,6 +3,7 @@
 //*****************************************************************************
 
 #include "stdafx.h"
+#include "MultiLanguage.h"
 #include "CreditWin.h"
 #include "Input.h"
 #include "UIMng.h"
@@ -323,7 +324,7 @@ void CCreditWin::LoadText()
 		char szMessage[256];
 		::sprintf(szMessage, "%s file not found.\r\n", CRW_DATA_FILE);
 		g_ErrorReport.Write(szMessage);
-		::MessageBox(g_hWnd, szMessage, NULL, MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", CRW_DATA_FILE);
 		::PostMessage(g_hWnd, WM_DESTROY, 0, 0);
 		return;
 	}

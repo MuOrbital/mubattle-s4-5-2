@@ -219,13 +219,9 @@ void CLoginWin::RenderControls()
     g_pRenderText->SetBgColor(0);
     g_pRenderText->SetTextColor(CLRDW_WHITE);
     g_pRenderText->RenderText(int((CWin::GetXPos() + 30) / g_fScreenRate_x),
-        int((CWin::GetYPos() + 113) / g_fScreenRate_y), "Login");
+        int((CWin::GetYPos() + 113) / g_fScreenRate_y), GlobalText[450]);
     g_pRenderText->RenderText(int((CWin::GetXPos() + 30) / g_fScreenRate_x),
         int((CWin::GetYPos() + 139) / g_fScreenRate_y), GlobalText[451]);
-
-    unicode::t_char szServerName[MAX_TEXT_LENGTH];
-    const char* apszGlobalText[4] = { GlobalText[461], GlobalText[460], GlobalText[3130], GlobalText[3131] };
-    sprintf(szServerName, szServerName);
 
     g_pRenderText->RenderText(int((CWin::GetXPos() + 111) / g_fScreenRate_x),
         int((CWin::GetYPos() + 80) / g_fScreenRate_y), "MuOnline");

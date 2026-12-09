@@ -18,7 +18,7 @@ def original(path):
 
 def main():
     exe = Path("Cliente/Main.exe").read_bytes()
-    assert hashlib.sha256(exe).hexdigest() == "290a454e49ee0199a4813991921dd4cd564445dcc5d820df5f4adc7eb1bffff4"
+    assert hashlib.sha256(exe).hexdigest() == "fc637f4661ffef892ad5ef4a0498b511bb4a6a7cf5acfcfe1a739c2a15e85033"
     assert not any(marker in exe for marker in (b"GiftGuardianFixtureLimit8306", b"GiftFixtureFrame", b"fixture.lua"))
     frames = rows("frames.tsv")
     assert len(frames) == len({r[0] for r in frames}) == 39

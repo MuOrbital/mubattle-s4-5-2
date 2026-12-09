@@ -1,4 +1,5 @@
 #include "stdafx.h"
+#include "MultiLanguage.h"
 #include "SocketSystem.h"
 #include "./Utilities/Log/ErrorReport.h"
 #include "ZzzInventory.h"
@@ -598,7 +599,7 @@ void CSocketItemMgr::OpenSocketItemScript(const unicode::t_char * szFileName)
 		unicode::t_char Text[256];
     	unicode::_sprintf(Text,"%s - File not exist.",szFileName);
 		g_ErrorReport.Write( Text);
-		MessageBox(g_hWnd,Text,NULL,MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", szFileName);
 		SendMessage(g_hWnd,WM_DESTROY,0,0);
 		return;
 	}
