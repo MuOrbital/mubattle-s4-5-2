@@ -491,7 +491,7 @@ function GuardiaoBrindes.Interface()
 		--#endregion
 
 		
-		RenderImage(31269, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset,228, 7, 3) -- 顶部	
+		RenderImage(31269, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset,228, 7, 3) -- 顶部
 		for i = 230, 350, 15 do
 			RenderImage(31270, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, i, 7, 15) -- 中部
 		end
@@ -572,7 +572,7 @@ function GuardiaoBrindes.Interface()
 	end
 	--#endregion
 	
-	--#region 物品窗口	
+	--#region 物品窗口
 	if GuardiaoBrindes_Config.Page == 2 then
 		SetBlend()
 		glColor4f(0.0, 0.0, 0.0, 0.6)
@@ -624,7 +624,7 @@ function GuardiaoBrindes.Interface()
 			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 223+i, 14, 1) -- 右边
 		end
 
-		RenderImage(31269, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset,242, 7, 3) -- 顶部	
+		RenderImage(31269, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset,242, 7, 3) -- 顶部
 		for i = 245, 365, 15 do
 			RenderImage(31270, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, i, 7, 15) -- 中部
 		end
