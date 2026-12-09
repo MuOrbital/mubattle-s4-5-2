@@ -8,7 +8,7 @@ WHITE = (255, 255, 255)
 GOLD = (255, 204, 25)
 PURPLE = (255, 25, 255)
 
-# The crop starts below the top border and ends within the first purple line.
+# 裁剪区域从顶边框下方开始，终止在第一行紫色文字内。
 SAMPLES = [
     ("800x600", "before", (371, 154, 545, 190), (0, 1)),
     ("800x600", "after", (371, 143, 545, 190), (5, 6)),

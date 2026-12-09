@@ -22,7 +22,7 @@ function TalkNpc.NpcTalk(Npc, aIndex)
 		return 0
 	end
 	
-	if NpcClass == 240 then --Npc Bau
+	if NpcClass == 240 then --仓库 NPC
 
 		ChatTargetSend(Npc, string.format("奇迹 MU 5.2 第四季：www.seusite.com"), aIndex)
 		return 0

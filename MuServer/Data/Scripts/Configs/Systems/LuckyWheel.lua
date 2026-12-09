@@ -237,7 +237,7 @@ function LuckyWheel.SendPendingPacket(aIndex, row)
 end
 
 -- =====================================================
--- NPC — SEMPRE ATIVO
+-- NPC 始终启用
 -- =====================================================
 function LuckyWheel.Init()
     if not LuckyWheel_Enabled then return end
@@ -293,7 +293,7 @@ function LuckyWheel.CriarNpc()
 end
 
 -- =====================================================
--- NPC TALK
+-- NPC 对话
 -- =====================================================
 function LuckyWheel.NpcTalk(Npc, Player)
     local isLuckyWheelNpc = false
@@ -328,7 +328,7 @@ function LuckyWheel.NpcTalk(Npc, Player)
 end
 
 -- =====================================================
--- PROTOCOLO
+-- 通信协议
 -- =====================================================
 function LuckyWheel.Protocol(aIndex, Packet, PacketName)
     if Packet ~= LuckyWheel_Packet then return false end
@@ -336,7 +336,7 @@ function LuckyWheel.Protocol(aIndex, Packet, PacketName)
     local nome      = player:getName()
     local accountID = player:getAccountID()
 
-    -- ── GIRAR: verifica saldo, sorteia, NÃO cobra ─────────────────────────
+    -- ── 转动：检查余额并抽奖，此时不扣款 ──
     if PacketName == "LW_SpinW_" .. nome then
         local wheelIndex = GetBytePacket(PacketName, -1)
         ClearPacket(PacketName)
@@ -356,7 +356,7 @@ function LuckyWheel.Protocol(aIndex, Packet, PacketName)
 
         if wheelIndex < 1 or wheelIndex > 19 then wheelIndex = 1 end
 
-        -- Verifica saldo SEM cobrar
+        -- 检查余额，暂不扣款
         local costs = LuckyWheel_WheelCost[wheelIndex]
         if costs ~= nil and #costs > 0 then
             for _, cost in ipairs(costs) do
@@ -369,7 +369,7 @@ function LuckyWheel.Protocol(aIndex, Packet, PacketName)
             end
         end
 
-        -- Sorteia e guarda em memória temporária (sem cobrar ainda)
+        -- 抽奖结果暂存在内存中，此时不扣款
         local rand = math.random(1, 12)
         local item = LuckyWheel_Wheels[wheelIndex][rand]
         LuckyWheel_Pending[aIndex] = { item = item, wheelNum = wheelIndex, slot = rand }
@@ -381,7 +381,7 @@ function LuckyWheel.Protocol(aIndex, Packet, PacketName)
         return true
     end
 
-    -- ── COLETAR: cobra moeda AQUI e entrega o item ────────────────────────
+    -- ── 领取：在此扣款并发放物品 ──
     if PacketName == "LW_Get_" .. nome then
         ClearPacket(PacketName)
 
@@ -404,7 +404,7 @@ function LuckyWheel.Protocol(aIndex, Packet, PacketName)
         local itemExc, itemAncient, itemOption, itemName, itemWheelNum, prizeID
 
         if fromDB and pending ~= nil then
-            -- Prêmio já no DB: entrega sem cobrar de novo
+            -- 奖励已存入数据库时直接发放，避免重复扣款
             itemCode     = GET_ITEM(pending.ItemSection, pending.ItemIndex)
             itemLevel    = pending.Level
             itemDur      = pending.Dur
@@ -418,10 +418,10 @@ function LuckyWheel.Protocol(aIndex, Packet, PacketName)
             itemWheelNum = pending.WheelNumber
             prizeID      = pending.ID
         else
-            -- Spin recém-feito: cobra moeda AGORA
+            -- 刚完成转盘抽奖，在此扣款
             local charged = LuckyWheel.ChargeWheel(accountID, tempSpin.wheelNum)
             if not charged then
-                -- Sem saldo: cancela e avisa; envia GetOK para resetar o cliente
+                -- 余额不足时取消并提示，发送 GetOK 重置客户端状态
                 LuckyWheel_Pending[aIndex] = nil
                 SendMessage(LuckyWheel_Messages["Por"][7], aIndex, 1)
                 LuckyWheel.SendBalance(aIndex, accountID)
@@ -489,9 +489,9 @@ function LuckyWheel.Protocol(aIndex, Packet, PacketName)
         return true
     end
 
-    -- ── CANCELAR: cliente fechou durante o giro ───────────────────────────
-    -- Limpa o pending temporário e confirma com LW_GetOK para o cliente
-    -- resetar completamente ao reabrir.
+    -- ── 取消：客户端在转盘旋转期间关闭了窗口 ──
+    -- 清除暂存状态，向客户端发送 LW_GetOK 确认，
+    -- 使其再次打开时能完全重置。
     if PacketName == "LW_Cancel_" .. nome then
         ClearPacket(PacketName)
         LuckyWheel_Pending[aIndex] = nil

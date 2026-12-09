@@ -3,6 +3,7 @@
 ///////////////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "MultiLanguage.h"
 #include <gl\gl.h>
 #include <gl\glu.h>
 #include <math.h>
@@ -131,7 +132,7 @@ int OpenTerrainAttribute(char* FileName)
 		sprintf(Text, "%s file not found.", FileName);
 		g_ErrorReport.Write(Text);
 		g_ErrorReport.Write("\r\n");
-		MessageBox(g_hWnd, Text, NULL, MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", FileName);
 		SendMessage(g_hWnd, WM_DESTROY, 0, 0);
 		return (-1);
 	}
@@ -793,7 +794,7 @@ bool OpenTerrainHeight(char* filename)
 		sprintf(Text, "%s file not found.", FileName);
 		g_ErrorReport.Write(Text);
 		g_ErrorReport.Write("\r\n");
-		MessageBox(g_hWnd, Text, NULL, MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", FileName);
 		SendMessage(g_hWnd, WM_DESTROY, 0, 0);
 		return false;
 	}

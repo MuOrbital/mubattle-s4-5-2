@@ -7,6 +7,7 @@
 //#ifdef CONVERT 
 
 #include "stdafx.h"
+#include "MultiLanguage.h"
 #include <ctype.h>
 #include "ZzzBMD.h"
 #include "SMD.h"
@@ -184,7 +185,7 @@ bool OpenSMDFile(char *FileName,int Type,bool Flip)
 		char Text[1024];
 		sprintf(Text,"%s - File not exist..\r\n",FileName);
 		g_ErrorReport.Write( Text);
-		MessageBox(g_hWnd,Text,NULL,MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", FileName);
 #endif
 		return false;
 	}

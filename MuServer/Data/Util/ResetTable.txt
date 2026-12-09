@@ -1,3 +1,3 @@
-//MinReset   MaxReset   Level_AL0   Level_AL1   Level_AL2   Level_AL3   Money_AL0   Money_AL1   Money_AL2   Money_AL3   Point_AL0   Point_AL1   Point_AL2   Point_AL3
+//最少转生次数   最多转生次数   等级_AL0   等级_AL1   等级_AL2   等级_AL3   金币_AL0   金币_AL1   金币_AL2   金币_AL3   点数_AL0   点数_AL1   点数_AL2   点数_AL3
 //0	     *		400	    350		350	    350		10000000    10000000    10000000    10000000    500	    700		700	    700
 end

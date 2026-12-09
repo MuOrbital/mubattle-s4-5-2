@@ -5925,12 +5925,12 @@ void SEASON3B::CLuckyTradeMenuMsgBox::RenderTexts()
 	g_pRenderText->SetBgColor(0, 0, 0, 0);
 	g_pRenderText->SetTextColor(255, 255, 255, 255);
 	g_pRenderText->SetFont(g_hFontBold);
-	sprintf( szText, "럭키아이템 교환NPC" );	// "LuckyItem Trade NPC"
+	strcpy_s(szText, u8"\u5e78\u8fd0\u9053\u5177\u5151\u6362");	// "LuckyItem Trade NPC"
 	g_pRenderText->RenderText(fPos_x, fPos_y, szText, MSGBOX_WIDTH - 20.0f, 0, RT3_SORT_CENTER);
 	
 	fPos_y += 15;
 	g_pRenderText->SetFont(g_hFont);
-	sprintf( szText, "럭키아이템으로 교환하거나 제련할 수 있습니�." );
+	strcpy_s(szText, u8"\u53ef\u4ee5\u5728\u6b64\u5151\u6362\u6216\u7cbe\u70bc\u5e78\u8fd0\u9053\u5177\u3002");
 	g_pRenderText->RenderText(fPos_x, fPos_y+1*18, szText, MSGBOX_WIDTH - 20.0f, 0, RT3_SORT_CENTER);
 }
 

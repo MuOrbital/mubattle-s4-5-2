@@ -1,12 +1,12 @@
 --[[
-Function Recv Chat GameServer
+接收 GameServer 聊天消息的函数
 ]]--
 Commands = {}
 
 local Handles = {}
 local HandlesCalled = {}
 
---[[ Receive data and treat ]]--
+--[[ 接收并处理数据 ]]--
 function Commands.Chat(index, text)
 	if string.len(text) <= 0
 	then
@@ -37,7 +37,7 @@ function Commands.Chat(index, text)
 	return 0
 end
 
---[[ Register Commands ]]--
+--[[ 注册命令 ]]--
 function Commands.Register(name, call, ...)
 	if name == nil or call == nil
 	then
@@ -47,7 +47,7 @@ function Commands.Register(name, call, ...)
 	Handles[name] = {prefix = name, callback = call, args = {...}}
 end
 
---[[ Register Call Command ]]--
+--[[ 注册命令回调 ]]--
 function Commands.CallCommand(call, ...)
 	if call == nil
 	then
@@ -57,7 +57,7 @@ function Commands.CallCommand(call, ...)
 	table.insert(HandlesCalled, {callback = call, args = {...}})
 end
 
---[[ Check Call Command ]]--
+--[[ 检查命令回调 ]]--
 function Commands.CallCheck(index, command, text)
 	if #HandlesCalled <= 0
 	then
@@ -74,7 +74,7 @@ function Commands.CallCheck(index, command, text)
 	return 0
 end
 
---[[ Receive Function GameServer ]]--
+--[[ 接收 GameServer 回调 ]]--
 function ChatProc(index, text)
 	local player = User.new(index)
 

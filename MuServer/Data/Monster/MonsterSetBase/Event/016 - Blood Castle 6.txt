@@ -1,61 +1,61 @@
 0
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
-232            16             00         010            009            01             //Archangel
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
+232            16             00         010            009            01             //大天使
 end
 
 
 1
-//Monster      MapNumber      Range      BeginPosX      BeginPosY      EndPosX      EndPosY      Direction      Quantity      Comment
+//怪物      地图编号      范围      起点X      起点Y      终点X      终点Y      朝向      数量      备注
 end
 
 
 2
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
 end
 
 
 3
-//Monster      MapNumber      Range      BeginPosX      BeginPosY      EndPosX      EndPosY      Direction     Quantity      Value      Comment
+//怪物      地图编号      范围      起点X      起点Y      终点X      终点Y      朝向     数量      数值      备注
 end
 
 
 4
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
-125            16             30         014            034            05             //Chief Skeleton Warrior
-125            16             30         014            038            05             //Chief Skeleton Warrior
-125            16             30         013            035            05             //Chief Skeleton Warrior
-125            16             30         013            028            05             //Chief Skeleton Warrior
-125            16             30         015            031            05             //Chief Skeleton Warrior
-126            16             30         013            045            05             //Chief Skeleton Archer
-126            16             30         013            023            05             //Chief Skeleton Archer
-126            16             30         015            030            05             //Chief Skeleton Archer
-126            16             30         015            033            05             //Chief Skeleton Archer
-126            16             30         014            021            05             //Chief Skeleton Archer
-126            16             30         013            043            05             //Chief Skeleton Archer
-126            16             30         015            026            05             //Chief Skeleton Archer
-127            16             30         015            046            05             //Dark Skull Soldier
-127            16             30         015            063            05             //Dark Skull Soldier
-127            16             30         014            064            05             //Dark Skull Soldier
-127            16             30         014            067            05             //Dark Skull Soldier
-127            16             30         013            053            05             //Dark Skull Soldier
-127            16             30         015            065            05             //Dark Skull Soldier
-127            16             30         015            060            05             //Dark Skull Soldier
-127            16             30         013            057            05             //Dark Skull Soldier
-128            16             30         013            069            05             //Giant Ogre
-128            16             30         014            061            05             //Giant Ogre
-128            16             30         013            055            05             //Giant Ogre
-128            16             30         014            070            05             //Giant Ogre
-128            16             30         013            048            05             //Giant Ogre
-128            16             30         013            063            05             //Giant Ogre
-129            16             30         013            078            05             //Red Skeleton Knight
-129            16             30         014            083            05             //Red Skeleton Knight
-129            16             30         014            054            05             //Red Skeleton Knight
-129            16             30         014            036            05             //Red Skeleton Knight
-129            16             30         015            068            05             //Red Skeleton Knight
-129            16             30         014            047            05             //Red Skeleton Knight
-130            16             30         016            087            05             //Magic Skeleton
-130            16             30         014            080            05             //Magic Skeleton
-130            16             30         018            081            05             //Magic Skeleton
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
+125            16             30         014            034            05             //假面武士
+125            16             30         014            038            05             //假面武士
+125            16             30         013            035            05             //假面武士
+125            16             30         013            028            05             //假面武士
+125            16             30         015            031            05             //假面武士
+126            16             30         013            045            05             //假面弓手
+126            16             30         013            023            05             //假面弓手
+126            16             30         015            030            05             //假面弓手
+126            16             30         015            033            05             //假面弓手
+126            16             30         014            021            05             //假面弓手
+126            16             30         013            043            05             //假面弓手
+126            16             30         015            026            05             //假面弓手
+127            16             30         015            046            05             //骷灵战士
+127            16             30         015            063            05             //骷灵战士
+127            16             30         014            064            05             //骷灵战士
+127            16             30         014            067            05             //骷灵战士
+127            16             30         013            053            05             //骷灵战士
+127            16             30         015            065            05             //骷灵战士
+127            16             30         015            060            05             //骷灵战士
+127            16             30         013            057            05             //骷灵战士
+128            16             30         013            069            05             //骷灵兽
+128            16             30         014            061            05             //骷灵兽
+128            16             30         013            055            05             //骷灵兽
+128            16             30         014            070            05             //骷灵兽
+128            16             30         013            048            05             //骷灵兽
+128            16             30         013            063            05             //骷灵兽
+129            16             30         013            078            05             //骷灵骑士
+129            16             30         014            083            05             //骷灵骑士
+129            16             30         014            054            05             //骷灵骑士
+129            16             30         014            036            05             //骷灵骑士
+129            16             30         015            068            05             //骷灵骑士
+129            16             30         014            047            05             //骷灵骑士
+130            16             30         016            087            05             //骷灵巫师
+130            16             30         014            080            05             //骷灵巫师
+130            16             30         018            081            05             //骷灵巫师
 end
 
 

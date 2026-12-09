@@ -1,5 +1,5 @@
 0
-//Number   Name                                 Priority   CurrentState   NextState   TransitionType   TransitionRate   TransitionValueType   TransitionValue   DelayTime
+//编号   名称                                 优先级   当前状态   下一状态   状态转移类型   状态转移概率   转移参数类型   转移参数值   延迟时间
 1          "General -> Go"                      0          0              1           0                100              *                     *                 1000
 1          "General -> Go"                      1          0              1           2                100              *                     *                 1000
 1          "General -> Attack"                  2          0              2           1                100              *                     *                 1000

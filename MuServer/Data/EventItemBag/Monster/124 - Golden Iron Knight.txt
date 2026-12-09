@@ -1,11 +1,11 @@
 3
-///Index | DropRate
+///编号 | 掉落率
 end
 
 4
-///Index | Section | SectionRate | VIP | VipExtraRate | MoneyAmmount | OptionValue | DW | DK | FE | MG | DL | SU
+///编号 | 组号 | 组概率 | VIP | VIP额外概率 | 金币数量 | 属性值 | DW | DK | FE | MG | DL | SU
 end
 
 5
-///Index | Level | Grade | Option0 | Option1 | Option2 | Option3 | Option4 | Option5 | Option6 | Duration | ShowMessage | Coment
+///编号 | 等级 | 品级 | 追加属性0 | 追加属性1 | 追加属性2 | 追加属性3 | 追加属性4 | 追加属性5 | 追加属性6 | 持续时间 | 显示消息 | 备注
 end

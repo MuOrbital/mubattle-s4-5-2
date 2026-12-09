@@ -219,7 +219,7 @@ void COptionWin::RenderControls()
 	}
 
 	int nTextPosY;
-	const char* apszSldText[OW_SLD_MAX] = { GlobalText[389], "Music Volume", GlobalText[1840] };
+	const char* apszSldText[OW_SLD_MAX] = { GlobalText[389], u8"\u97f3\u4e50\u97f3\u91cf", GlobalText[1840] };
 	int anVal[OW_SLD_MAX] = { g_pOption->GetVolumeLevel(), g_pOption->GetMusicVolumeLevel(), g_pOption->GetRenderLevel() * 2 + 5};
 	
 	char szVal[3];

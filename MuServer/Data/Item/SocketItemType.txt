@@ -1,4 +1,4 @@
-//Section   Type   MaxSocket
+//组号   类型   最多镶嵌孔
 0           26     3
 0           27     3
 0           28     3

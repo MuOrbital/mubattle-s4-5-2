@@ -1,0 +1,236 @@
+原文件,基线行号,保留原因
+Cliente/Data/Local/Eng/NpcName_eng.txt,246,停用的数据行或 NPC 缩写
+Cliente/Data/Local/Eng/NpcName_eng.txt,250,停用的数据行或 NPC 缩写
+Cliente/Data/Local/Eng/NpcName_eng.txt,251,停用的数据行或 NPC 缩写
+Cliente/Data/Local/Eng/NpcName_eng.txt,368,停用的数据行或 NPC 缩写
+Cliente/Data/Local/Eng/NpcName_eng.txt,370,停用的数据行或 NPC 缩写
+Cliente/Data/Local/Eng/NpcName_eng.txt,602,停用的数据行或 NPC 缩写
+Cliente/Data/Local/Eng/NpcName_eng.txt,627,停用的数据行或 NPC 缩写
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua,1,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Commands/Configs/SetPlayerConfig.lua,7,示例命令与占位符
+MuServer/Data/Scripts/Commands/Configs/SetPlayerConfig.lua,8,示例命令与占位符
+MuServer/Data/Scripts/Commands/Configs/SetPlayerConfig.lua,9,示例命令与占位符
+MuServer/Data/Scripts/Commands/Configs/SetPlayerConfig.lua,10,示例命令与占位符
+MuServer/Data/Scripts/Commands/Configs/SetPlayerConfig.lua,11,示例命令与占位符
+MuServer/Data/Scripts/Commands/Configs/SetPlayerConfig.lua,12,示例命令与占位符
+MuServer/Data/Scripts/Commands/Configs/SetPlayerConfig.lua,13,示例命令与占位符
+MuServer/Data/Scripts/Commands/Configs/SetPlayerConfig.lua,14,示例命令与占位符
+MuServer/Data/Scripts/Commands/Configs/SetPlayerConfig.lua,15,示例命令与占位符
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,5,示例命令与占位符
+MuServer/Data/Scripts/Commands/Configs/vkSpotConfig.lua,5,示例命令与占位符
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,56,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,66,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,76,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,86,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,96,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,106,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,151,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Commands/Systems/ChangeClass.lua,152,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Commands/Systems/Evo.lua,14,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Commands/Systems/vkBanKill.lua,4,示例命令与占位符
+MuServer/Data/Scripts/Commands/Systems/vkMove.lua,3,示例命令与占位符
+MuServer/Data/Scripts/Configs/Configs/PotionInfinitaConfig.lua,4,署名、链接或版权
+MuServer/Data/Scripts/Configs/Configs/PotionInfinitaConfig.lua,5,署名、链接或版权
+MuServer/Data/Scripts/Configs/Configs/PvpControl.lua,26,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Configs/PvpControl.lua,27,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Configs/PvpControl.lua,28,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Configs/PvpControl.lua,29,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Configs/TrophyMonster.lua,13,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Configs/TrophyMonster.lua,18,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/BonusCharacter.lua,22,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/BonusCharacter.lua,34,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/BonusCharacter.lua,46,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/BonusCharacter.lua,57,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/BonusCharacter.lua,68,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/BonusCharacter.lua,80,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/CkeckSpeedMoviment.lua,92,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/CustomRanking.lua,32,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/DropSystem.lua,75,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,9,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,13,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,14,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,15,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,16,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,860,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,861,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,862,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,863,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,864,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,865,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,866,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,867,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,868,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,869,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,870,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,871,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/NpcTalk.lua,30,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/NpcTalk.lua,32,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/NpcTalk.lua,33,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/NpcTalk.lua,34,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/VipsMaps.lua,2,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Configs/Systems/VipsMaps.lua,14,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,1,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,5,署名、链接或版权
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,6,署名、链接或版权
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,7,署名、链接或版权
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,10,署名、链接或版权
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua,44,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,5,署名、链接或版权
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,6,署名、链接或版权
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,9,署名、链接或版权
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,12,署名、链接或版权
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,60,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,69,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,77,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,87,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,97,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,107,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,5,署名、链接或版权
+MuServer/Data/Scripts/Events/Systems/RoletaRussa.lua,5,署名、链接或版权
+MuServer/Data/Scripts/LuaSystem/Cron.lua,1,署名、链接或版权
+MuServer/Data/Scripts/Utils/DataBase.lua,40,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,41,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,42,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,44,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,45,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,46,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,48,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,49,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,50,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,52,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,53,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,54,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,56,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/DataBase.lua,58,指令、代码样例、常量、专名或缩写
+MuServer/Data/Scripts/Utils/Utils.lua,1,指令、代码样例、常量、专名或缩写
+MuServer/Data/Shop/010 - Elf Lala.txt,24,待核：缩写 Ag 含义不明
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,4,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,5,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,10,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,11,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,16,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,17,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,23,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,25,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,27,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,28,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,34,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,38,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,40,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,47,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,53,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,54,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,57,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,60,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,61,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,62,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,63,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,73,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,75,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,76,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,77,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,79,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,82,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,83,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,252,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,253,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,254,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,255,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,256,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,257,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CharacterCreateCape.lua,258,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/ItemManager/CustomWings.lua,7,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,19,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,54,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,86,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,98,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,111,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,156,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,179,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,211,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,244,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,281,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,332,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,335,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,368,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,386,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,470,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,517,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,599,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,720,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,723,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,757,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,768,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,904,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,954,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,1054,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,1070,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,1088,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,1104,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua,1117,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua,295,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua,125,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Monster/CustomMonsterEffect.lua,3,指令、代码样例、常量、专名或缩写
+MuServer/Tools/MAIN_INFO/MainInfo.ini,53,更新地址样例
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,11,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,17,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,24,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/GetClientInfo/GetClientInfo/ReadMe.txt,30,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,11,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,17,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,24,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPClient/HackClient/ReadMe.txt,38,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,11,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,17,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,24,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,30,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,36,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,40,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,44,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ReadMe.txt,52,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,11,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,17,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,24,模板引用的文件名与路径
+Source/MHP-Server - VS 2010/MHPVerify/HackVerify/ReadMe.txt,38,模板引用的文件名与路径
+docs/login-notices/实机核验.md,27,历史报告中的命令、散列、路径或对照值
+docs/login-notices/实机核验.md,28,历史报告中的命令、散列、路径或对照值
+docs/login-notices/实机核验.md,36,历史报告中的命令、散列、路径或对照值
+docs/login-notices/实机核验.md,37,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/核验与交付.md,77,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/核验与交付.md,78,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/核验与交付.md,79,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/核验与交付.md,83,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/核验与交付.md,84,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/状态与动态文案增量.md,36,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/状态与动态文案增量.md,37,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/状态与动态文案增量.md,41,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/状态与动态文案增量.md,42,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/状态与动态文案增量.md,43,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/状态与动态文案增量.md,44,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/状态与动态文案增量.md,45,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/状态与动态文案增量.md,46,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/状态与动态文案增量.md,47,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/跨号与动态界面核验.md,61,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/跨号与动态界面核验.md,62,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/跨号与动态界面核验.md,63,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/跨号与动态界面核验.md,64,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/跨号与动态界面核验.md,65,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/跨号与动态界面核验.md,66,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/追加核验.md,13,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/追加核验.md,14,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/追加核验.md,90,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/追加核验.md,91,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/追加核验.md,92,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/追加核验.md,96,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/追加核验.md,97,历史报告中的命令、散列、路径或对照值
+docs/reference-alignment/追加核验.md,98,历史报告中的命令、散列、路径或对照值
+docs/服务端玩家可见文案补齐报告.md,43,历史报告中的命令、散列、路径或对照值
+docs/服务端玩家可见文案补齐报告.md,44,历史报告中的命令、散列、路径或对照值
+docs/服务端玩家可见文案补齐报告.md,45,历史报告中的命令、散列、路径或对照值
+docs/服务端玩家可见文案补齐报告.md,46,历史报告中的命令、散列、路径或对照值
+docs/服务端玩家可见文案补齐报告.md,47,历史报告中的命令、散列、路径或对照值
+docs/服务端玩家可见文案补齐报告.md,48,历史报告中的命令、散列、路径或对照值
+docs/服务端玩家可见文案补齐报告.md,49,历史报告中的命令、散列、路径或对照值
+docs/服务端玩家可见文案补齐报告.md,50,历史报告中的命令、散列、路径或对照值
+docs/服务端玩家可见文案补齐报告.md,51,历史报告中的命令、散列、路径或对照值
+docs/汉化与字号审计.md,1,历史报告中的命令、散列、路径或对照值

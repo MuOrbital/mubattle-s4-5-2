@@ -1,0 +1,1414 @@
+﻿文件	06d11b54行	交付行	出口	来源类别	显示参数	同文件写入或依赖
+MuServer/Data/Scripts/Commands/Systems/AutoPost.lua	72	72	SendMessageGlobal	玩家输入或名称（可含模板）	string.format(AUTO_POST_STRING, player:getName(), post_string)	见调用参数
+MuServer/Data/Scripts/Commands/Systems/AutoPost.lua	85	85	SendMessageGlobal	玩家输入或名称（可含模板）	string.format(AUTO_POST_STRING, autoPost.playerName, autoPost.text)	见调用参数
+MuServer/Data/Scripts/Commands/Systems/ChangeNick.lua	17	17	LogAdd	运维日志	'Error when execute ChangeNick:checkNameExist'	见调用参数
+MuServer/Data/Scripts/Commands/Systems/ChangeNick.lua	24	24	LogAdd	运维日志	'Error when fetch ChangeNick:checkNameExist'	见调用参数
+MuServer/Data/Scripts/Commands/Systems/ChangeNick.lua	40	40	LogAdd	运维日志	'Error when exec ChangeNick:ChangeCharacterNick'	见调用参数
+MuServer/Data/Scripts/Commands/Systems/ChangeNick.lua	55	55	LogAdd	运维日志	'Error when exec ChangeNick:ChangeAccountCharacterNick'	见调用参数
+MuServer/Data/Scripts/Commands/Systems/ChangeNick.lua	70	70	LogAdd	运维日志	'Error when execute ChangeNick:getPositionCharacter'	见调用参数
+MuServer/Data/Scripts/Commands/Systems/ChangeNick.lua	77	77	LogAdd	运维日志	'Error when fetch ChangeNick:getPositionCharacter'	见调用参数
+MuServer/Data/Scripts/Commands/Systems/ChangeNick.lua	116	116	LogAdd	运维日志	'Error when exec ChangeNick:ExecQuery'	见调用参数
+MuServer/Data/Scripts/Commands/Systems/ChangeNick.lua	132	132	LogAdd	运维日志	'Error when execute ChangeNick:hasActiveMarketListings'	见调用参数
+MuServer/Data/Scripts/Configs/Configs/TrophyMonster.lua	163	163	ChatTargetSend	玩家输入或名称（可含模板）	message	"L162 local message = string.format(""被 [%s] 于 [%s] 击败"", playerName, killTime)"
+MuServer/Data/Scripts/Events/Systems/AbrirEvento.lua	24	24	SendMessageGlobal	公告调用方模板	string.format(msg, ...)	见调用参数
+MuServer/Data/Scripts/Events/Systems/EscEsc.lua	14	14	SendMessageGlobal	公告调用方模板	string.format(msg, ...)	见调用参数
+MuServer/Data/Scripts/Events/Systems/EventVeloz.lua	15	15	SendMessageGlobal	公告调用方模板	string.format(msg, ...)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MiningStone.lua	17	17	SendMessageGlobal	公告调用方模板	string.format(msg, ...)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MiningStone.lua	268	268	SendMessageGlobal	玩家输入或名称（可含模板）	fullMsg:format(player:getName())	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	59	59	SendMessageGlobal	玩家输入或名称（可含模板）	string.format(config.MESSAGES.REWARD_MESSAGE, eventData.NAME, player:getName(), itemName)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	139	139	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.COUNTDOWN_ANNOUNCE, eventData.NAME, remainingMinutes)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	235	235	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.OPEN_ANNOUNCE1, eventData.NAME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	236	236	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.OPEN_ANNOUNCE, config.COMMAND_JOIN, config.JOIN_TIME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	243	243	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.OPEN_ANNOUNCE1, eventData.NAME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	244	244	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.OPEN_ANNOUNCE, config.COMMAND_JOIN, remaintime)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	254	254	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.COMMAND_CLOSED, eventData.NAME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	337	337	SendMessageGlobal	玩家输入或名称（可含模板）	string.format(config.MESSAGES.JOIN_PLAYER, eventData.NAME, player:getName())	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	358	358	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.EVENT_CANCELED, eventData.NAME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	392	392	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.OPEN_ANNOUNCE1, eventData.NAME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	393	393	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.OPEN_ANNOUNCE, config.COMMAND_JOIN, config.JOIN_TIME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	399	399	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.OPEN_ANNOUNCE1, eventData.NAME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	400	400	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.OPEN_ANNOUNCE, config.COMMAND_JOIN, remaintime)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	410	410	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.COMMAND_CLOSED, eventData.NAME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	498	498	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.FINAL_WINNER, eventData.NAME, winner.name, eventData.NAME, defeatedOpponents[remainingFighter] or 0)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	538	538	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.NOT_ENOUGH_PLAYERS, eventData.NAME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	545	545	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.START_ANNOUNCE, eventData.NAME)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	598	598	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.FINAL_WINNER, eventData.NAME, winner.name, eventData.NAME, defeatedOpponents[winner.index] or 0)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	630	630	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.MATCH_ANNOUNCE, eventData.NAME, p1.name, p2.name)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	754	754	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.SCORE_MESSAGE, eventData.NAME, fighter1.name, fighter1.roundWins, fighter2.roundWins, fighter2.name)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	761	761	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.MATCH_WINNER, eventData.NAME, matchWinner.name)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	807	807	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.FINAL_WINNER, eventData.NAME, winner.name, eventData.NAME, defeatedOpponents[winner.index] or 0)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	843	843	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.FINAL_WINNER, eventData.NAME, winner.name, eventData.NAME, defeatedOpponents[winner.index] or 0)	见调用参数
+MuServer/Data/Scripts/Events/Systems/MuFC.lua	984	984	SendMessageGlobal	配置或动态表键	string.format(config.MESSAGES.FINAL_WINNER, eventData.NAME, winner.name, eventData.NAME, defeatedOpponents[winner.index] or 0)	见调用参数
+MuServer/Data/Scripts/Events/Systems/PegaPega.lua	181	181	SendMessageGlobal	玩家输入或名称（可含模板）	string.format(CATCH_MESSAGE[Language][12], player:getName(), CATCH_COMMAND_GO)	见调用参数
+MuServer/Data/Scripts/Events/Systems/RoletaRussa.lua	25	25	SendMessageGlobal	公告调用方模板	string.format(msg, ...)	见调用参数
+MuServer/Data/Scripts/Events/Systems/WarDevias.lua	615	615	SendMessageGlobal	中文常量（可含动态值）	winnerMessage	"L606 local winnerMessage = string.format(""战盟 %s 成为了城堡的主人！！"", winnerGuild.Name)"
+MuServer/Data/Scripts/Events/Systems/WarTeam.lua	26	26	SendMessageGlobal	公告调用方模板	string.format(msg, ...)	见调用参数
+MuServer/Data/Scripts/Utils/Utils.lua	11	11	LogAddC	运维日志	2	见调用参数
+MuServer/Data/Scripts/Utils/Utils.lua	18	18	LogAddC	运维日志	2	见调用参数
+MuServer/Data/Scripts/Utils/Utils.lua	35	35	LogAddC	运维日志	2	见调用参数
+MuServer/Data/Scripts/Utils/Utils.lua	42	42	LogAddC	运维日志	2	见调用参数
+MuServer/Data/Scripts/Utils/Utils.lua	175	175	LogAddLua	运维日志	tcb	L174 local tcb = debug.traceback()
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Config/CustomServerName.lua	8	8	SetServerName	配置或动态表键	CUSTOM_SERVER_NAME[i].ServerName	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Interface/AccountLock.lua	165	165	RenderText3	玩家输入或名称（可含模板）	AccountLock.GetMask(AccountLock.InputPwd)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Interface/AccountLock.lua	168	168	RenderText3	玩家输入或名称（可含模板）	AccountLock.GetMask(AccountLock.InputPwd2)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Interface/AccountLock.lua	201	201	RenderText3	玩家输入或名称（可含模板）	AccountLock.GetMask(AccountLock.InputPwd)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	122	122	RenderText3	语言表或实体目录	MixText	L120 local MixText = CHAOS_MACHINE_TEXTS[GetLanguage()][1]
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	154	154	RenderText3	语言表或实体目录	Text	L152 local Text = CHAOS_MACHINE_TEXTS[GetLanguage()][2]
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	235	235	RenderTextPageOne	声明或绘制转发	x	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	250	250	RenderText3	语言表或实体目录	combs.CombinationName	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	270	270	RenderText3	语言表或实体目录	CHAOS_MACHINE_TEXTS[GetLanguage()][3]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	278	278	RenderTextPageOne	声明或绘制转发	m_Pos.x + 20 + frame_cx	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	300	300	RenderText3	语言表或实体目录	strName	L298 local strName = string.format('%s - [%d / %d]', itens.ItemName, itensQuantity, itens.Quantity)
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	316	316	RenderText3	语言表或实体目录	string.format('%s', CHAOS_MACHINE_CONFIG_COMB_SELECTION[ChaosMachineSelectedKey].CombinationName)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	330	330	RenderText3	语言表或实体目录	TextComb	L327 TextComb = CHAOS_MACHINE_TEXTS[GetLanguage()][6]
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	338	338	RenderText3	语言表或实体目录	string.format(CHAOS_MACHINE_TEXTS[GetLanguage()][7], CHAOS_MACHINE_CONFIG_COMB_SELECTION[ChaosMachineSelectedKey].CombinationSuccessRate)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	340	340	RenderText3	语言表或实体目录	CHAOS_MACHINE_TEXTS[GetLanguage()][8]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	373	373	RenderText3	语言表或实体目录	CHAOS_MACHINE_TEXTS[GetLanguage()][9]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	375	375	RenderText3	语言表或实体目录	CHAOS_MACHINE_TEXTS[GetLanguage()][10]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	393	393	RenderText3	语言表或实体目录	CHAOS_MACHINE_TEXTS[GetLanguage()][11]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/ChaosMachine/ChaosMachine.lua	613	613	RenderText3	语言表或实体目录	CHAOS_MACHINE_TEXTS[GetLanguage()][12]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Interface/DailReward.lua	172	172	RenderText2	语言表或实体目录	DailyReward.T(1)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Interface/DailReward.lua	178	178	RenderText2	中文常量（可含动态值）	monthName	"L175 local monthName = langData.MonthNames[DailyReward_State.month] or (tostring(DailyReward_State.month) .. ""月"")"
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Interface/DailReward.lua	229	229	RenderText	数值或时间格式	tostring(d)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Interface/DailReward.lua	242	242	RenderText2	语言表或实体目录	DailyReward.T(7)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Interface/DailReward.lua	247	247	RenderText2	语言表或实体目录	DailyReward.T(8)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Interface/DailReward.lua	272	272	RenderText	语言表或实体目录	DailyReward.T(5)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Interface/DailReward.lua	290	290	RenderText	语言表或实体目录	DailyReward.T(7)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Interface/DailReward.lua	337	337	RenderText	语言表或实体目录	DailyReward.T(3)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	229	229	RenderText3	配置或动态表键	texts[20]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	236	236	RenderText3	配置或动态表键	texts[message]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	242	242	RenderText3	配置或动态表键	texts.Confirm	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	355	355	RenderText3	语言表或实体目录	string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][1])	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	410	410	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][2]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	415	415	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][3]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	416	416	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][4]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	417	417	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][5]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	419	419	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][6]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	420	420	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][7]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	429	429	RenderText3	玩家输入或名称（可含模板）	GuardiaoBrindes_Config.Codigo	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	431	431	RenderText3	玩家输入或名称（可含模板）	GuardiaoBrindes_Config.Codigo..GuardiaoBrindes_Config.TextArea.cursor	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	436	436	RenderText3	玩家输入或名称（可含模板）	GuardiaoBrindes_Config.Codigo	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	439	439	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][8]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	440	440	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][9]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	545	545	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][12]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	549	549	RenderText3	活动记录或配置	GuardiaoBrindes_Config.ShortListaConfig.Codigo.Selected.Nome	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	551	551	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][13]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	552	552	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][14]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	554	554	RenderText3	活动记录或配置	GuardiaoBrindes_Config.ShortListaConfig.Codigo.Selected.Codigo	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	556	556	RenderText3	活动记录或配置	GuardiaoBrindes_Config.ShortListaConfig.Codigo.Selected.Data	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	562	562	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][11]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	679	679	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][15]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Interface/Guardiao de Brindes.lua	682	682	RenderText3	语言表或实体目录	GuardiaoBrindes_Config.Texts[GetLanguage()][16]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/CustomRanking.lua	151	151	RenderText	声明或绘制转发		见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/CustomRanking.lua	169	169	RenderText	声明或绘制转发		见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/CustomRanking.lua	175	175	RenderText3	中文常量（可含动态值）	title	"L174 local title = CR_RankingNames[CR_CurrentIndex] or ""排行榜"""
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/CustomRanking.lua	222	222	RenderText3	玩家输入或名称（可含模板）	row.name	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/CustomRanking.lua	224	224	RenderText3	配置或动态表键	className	"L211 local className = CUSTOM_CLASS_NAMES[row.class] or string.format(""C%d"", row.class)"
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/CustomRanking.lua	227	227	RenderText3	中文常量（可含动态值）	onlineText	"L212 local onlineText = row.online == 1 and ""在线"" or ""离线"""
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua	213	213	RenderText3	语言表或实体目录	string.format(JewelBank_Texts[GetLanguage()][1])	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua	281	281	RenderText3	语言表或实体目录	string.format(JewelBank_Selected.Nome)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua	296	296	RenderText3	语言表或实体目录	string.format(JewelBank_Texts[GetLanguage()][4])	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua	302	302	RenderText3	语言表或实体目录	string.format(JewelBank_Texts[GetLanguage()][3])	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/JewelBank.lua	339	339	RenderText5	语言表或实体目录	string.format(JewelBank_Texts[GetLanguage()][2])	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	143	143	RenderText	声明或绘制转发		见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	171	171	RenderText3	数值或时间格式	stringPages	L170 local stringPages = string.format('%d / %d', TimerEventsCurrentPage + 1, TimerEventsMaxPages + 1)
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	177	177	RenderText	声明或绘制转发		见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	184	184	RenderText3	语言表或实体目录	TIMER_EVENTS_TEXTS[GetLanguage()][1]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	204	204	RenderText3	活动配置的语言字段	string.format('%s', eventInfo.eventNamePor)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	207	207	RenderText3	活动配置的语言字段	string.format('%s', eventInfo.eventNameSpn)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	209	209	RenderText3	活动配置的语言字段	string.format('%s', eventInfo.eventNameEng)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	225	225	RenderText3	语言表或实体目录	string.format(TIMER_EVENTS_TEXTS[GetLanguage()][4])	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	230	230	RenderText3	语言表或实体目录	string.format(TIMER_EVENTS_TEXTS[GetLanguage()][3])	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	234	234	RenderText3	语言表或实体目录	string.format(TIMER_EVENTS_TEXTS[GetLanguage()][2], (timer_check / 3600) / 24)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Interface/LuckyWheel.lua	346	346	RenderText	轮盘配置	label	"L345 local label = string.format(""%s: %d"", LuckyWheel_CoinNames[i], LuckyWheel_Balance[i])；本地预览见 wheel-history.tsv"
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Interface/LuckyWheel.lua	361	361	RenderText	轮盘配置	line	奖池所需材料说明列表 lines，由本地配置分行。
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Interface/LuckyWheel.lua	368	368	RenderText	轮盘配置	items[LuckyWheel_Selected].Nome	；本地预览见 wheel-history.tsv
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Interface/LuckyWheel.lua	384	384	RenderText	轮盘配置	name	"L383 local name = (LuckyWheel_WheelNames and LuckyWheel_WheelNames[i]) or (""R"" .. i)；本地预览见 wheel-history.tsv"
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	131	131	RenderText2	语言表或实体目录	MarketPlace_Texts[GetLanguage()][1]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	184	184	RenderText	配置或动态表键	cat.Name	市场分类与筛选选项。
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	331	331	RenderText	配置或动态表键	opt.label	市场分类与筛选选项。
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	342	342	RenderText	配置或动态表键	selLabel	市场分类与筛选选项。
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	474	474	RenderText	玩家输入或名称（可含模板）	sellerName	"L469 if #sellerName > 10 then sellerName = sellerName:sub(1, 9) .. "".."" end"
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	499	499	RenderText	配置或动态表键	priceText	DrawListings 从 coin.Display、jewel.Display 取单位；DrawPriceInput 从 opt.label 取选择文本，回退为 ?。
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	551	551	RenderText	语言表或实体目录	MarketPlace_Texts[GetLanguage()][5]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	574	574	RenderText	语言表或实体目录	MarketPlace_Texts[GetLanguage()][4]	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	726	726	RenderText	玩家输入或名称（可含模板）	displayVal	"L722 local displayVal = MarketPlace_PriceInput ~= """" and MarketPlace_PriceInput or ""0"""
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	784	784	RenderText	配置或动态表键	displayText	DrawListings 从 coin.Display、jewel.Display 取单位；DrawPriceInput 从 opt.label 取选择文本，回退为 ?。
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Interface/MarketPlace.lua	855	855	RenderText	配置或动态表键	opt.label	市场分类与筛选选项。
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/WarTeam/Interface/WarTeam.lua	223	223	RenderText	配置或动态表键	WarTeam_Config.RegisterButton	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/WarTeam/Interface/WarTeam.lua	236	236	RenderText	配置或动态表键	WarTeam_Config.CloseButton	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/WarTeam/Interface/WarTeam.lua	268	268	RenderText	数值或时间格式	tostring(WarTeam.PointsBlue)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/WarTeam/Interface/WarTeam.lua	273	273	RenderText	数值或时间格式	tostring(WarTeam.PointsRed)	见调用参数
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/WarTeam/Interface/WarTeam.lua	305	305	RenderText3	中文常量（可含动态值）	text	"L290 local text = (attacker == defender) and (attacker .. ""正在夺回据点"") or (attacker .. ""正在占领"" .. defender .. ""据点"")"
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/WarTeam/Interface/WarTeam.lua	330	330	RenderText3	中文常量（可含动态值）	text	"L315 local text = (attacker == defender) and (attacker .. ""正在夺回据点"") or (attacker .. ""正在占领"" .. defender .. ""据点"")"
+Source/ConnectServer/ConnectServer/ServerDisplayer.cpp	326	326	DrawTextW	中文常量（可含动态值）	details	"L299 swprintf_s(details, L""\u7aef\u53e3 %u \u961f\u5217 %lu"", static_cast<unsigned>(m_tcpPort), queue);"
+Source/ConnectServer/ConnectServer/ServerDisplayer.cpp	330	330	LogAddText	运维日志	eLogColor color	见调用参数
+Source/ConnectServer/ConnectServer/ServerDisplayer.h	28	28	LogAddText	运维日志	eLogColor color	见调用参数
+Source/ConnectServer/ConnectServer/Util.cpp	30	30	LogAdd	运维日志	eLogColor color	见调用参数
+Source/ConnectServer/ConnectServer/Util.cpp	59	59	LogAddText	运维日志	color	见调用参数
+Source/ConnectServer/ConnectServer/Util.h	6	6	LogAdd	运维日志	eLogColor color	见调用参数
+Source/DataServer/DataServer/ServerDisplayer.cpp	279	279	LogAddText	运维日志	eLogColor color	见调用参数
+Source/DataServer/DataServer/ServerDisplayer.h	36	36	LogAddText	运维日志	eLogColor color	见调用参数
+Source/DataServer/DataServer/Util.cpp	30	30	LogAdd	运维日志	eLogColor color	见调用参数
+Source/DataServer/DataServer/Util.cpp	59	59	LogAddText	运维日志	color	见调用参数
+Source/DataServer/DataServer/Util.h	7	7	LogAdd	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/ArcaBattle.cpp	991	991	NoticeSendToAll	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/ArcaBattle.cpp	1008	1008	GCNoticeSend	公告调用方模板	buff	L999 vsprintf_s(buff,message,arg);
+Source/GameServer/GameServer/ArcaBattle.h	342	342	NoticeSendToAll	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/BloodCastle.cpp	1996	1996	NoticeSendToAll	声明或绘制转发	int type	见调用参数
+Source/GameServer/GameServer/BloodCastle.cpp	2009	2009	GCNoticeSend	公告调用方模板	buff	L2002 vsprintf_s(buff,message,arg);
+Source/GameServer/GameServer/BloodCastle.h	197	197	NoticeSendToAll	声明或绘制转发	int type	见调用参数
+Source/GameServer/GameServer/BonusManager.cpp	259	259	GCNoticeSendToAll	语言表或实体目录	gMessage.GetMessage(lpInfo->StartMessage)	见调用参数
+Source/GameServer/GameServer/BonusManager.cpp	268	268	GCNoticeSendToAll	语言表或实体目录	gMessage.GetMessage(lpInfo->FinalMessage)	见调用参数
+Source/GameServer/GameServer/CastleSiege.cpp	5668	5668	GCNoticeSendToAll	公告调用方模板	lpszMsg	SendAllUserAnyMsg/SendCsUserAnyMsg 的 lpszMsg。
+Source/GameServer/GameServer/CastleSiege.cpp	5707	5707	GCNoticeSend	公告调用方模板	lpszMsg	SendAllUserAnyMsg/SendCsUserAnyMsg 的 lpszMsg。
+Source/GameServer/GameServer/ChaosCastle.cpp	1447	1447	NoticeSendToAll	声明或绘制转发	int type	见调用参数
+Source/GameServer/GameServer/ChaosCastle.cpp	1460	1460	GCNoticeSend	公告调用方模板	buff	L1453 vsprintf_s(buff,message,arg);
+Source/GameServer/GameServer/ChaosCastle.h	193	193	NoticeSendToAll	声明或绘制转发	int type	见调用参数
+Source/GameServer/GameServer/CrywolfUtil.cpp	70	70	GCNoticeSendToAll	公告调用方模板	buff	L67 vsprintf_s(buff,lpMsg,arg);
+Source/GameServer/GameServer/CrywolfUtil.cpp	102	102	GCNoticeSend	公告调用方模板	buff	L95 vsprintf_s(buff,lpMsg,arg);
+Source/GameServer/GameServer/CustomArena.cpp	315	315	GCNoticeSendToAll	配置或动态表键	this->m_CustomArenaText1	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	321	321	GCNoticeSendToAll	配置或动态表键	this->m_CustomArenaText2	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	322	322	NoticeSendToAll	配置或动态表键	1	m_CustomArenaText3、场次名称与等待分钟数。
+Source/GameServer/GameServer/CustomArena.cpp	339	339	NoticeSendToAll	空值或清空	0	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	362	362	NoticeSendToAll	空值或清空	0	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	453	453	GCNoticeSendToAll	配置或动态表键	this->m_CustomArenaText6	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	455	455	GCNoticeSend	配置或动态表键	this->m_CustomArenaText7	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	461	461	GCNoticeSend	配置或动态表键	this->m_CustomArenaText7	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	576	576	GCNoticeSend	配置或动态表键	this->m_CustomArenaText8	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	582	582	GCNoticeSend	配置或动态表键	this->m_CustomArenaText8	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	588	588	GCNoticeSend	配置或动态表键	this->m_CustomArenaText8	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	594	594	GCNoticeSend	配置或动态表键	this->m_CustomArenaText8	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	600	600	GCNoticeSend	配置或动态表键	this->m_CustomArenaText8	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	606	606	GCNoticeSend	配置或动态表键	this->m_CustomArenaText8	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	621	621	GCNoticeSend	配置或动态表键	this->m_CustomArenaText9	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	627	627	GCNoticeSend	配置或动态表键	this->m_CustomArenaText10	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	633	633	GCNoticeSend	配置或动态表键	this->m_CustomArenaText11	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	639	639	GCNoticeSend	配置或动态表键	this->m_CustomArenaText12	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	645	645	GCNoticeSend	配置或动态表键	this->m_CustomArenaText13	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	651	651	GCNoticeSend	配置或动态表键	this->m_CustomArenaText14	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	657	657	GCNoticeSend	配置或动态表键	this->m_CustomArenaText15	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	663	663	GCNoticeSend	配置或动态表键	this->m_CustomArenaText16	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	669	669	GCNoticeSend	配置或动态表键	this->m_CustomArenaText17	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	675	675	GCNoticeSend	配置或动态表键	this->m_CustomArenaText18	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	681	681	GCNoticeSend	配置或动态表键	this->m_CustomArenaText19	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	994	994	NoticeSendToAll	声明或绘制转发	int type	见调用参数
+Source/GameServer/GameServer/CustomArena.cpp	1007	1007	GCNoticeSend	公告调用方模板	buff	L1000 vsprintf_s(buff,message,arg);
+Source/GameServer/GameServer/CustomArena.h	132	132	NoticeSendToAll	声明或绘制转发	int type	见调用参数
+Source/GameServer/GameServer/CustomEventDrop.cpp	259	259	GCNoticeSendToAll	配置或动态表键	this->m_CustomEventDropText1	见调用参数
+Source/GameServer/GameServer/CustomEventDrop.cpp	265	265	GCNoticeSendToAll	配置或动态表键	this->m_CustomEventDropText2	见调用参数
+Source/GameServer/GameServer/CustomEventDrop.cpp	298	298	GCNoticeSendToAll	配置或动态表键	this->m_CustomEventDropText3	见调用参数
+Source/GameServer/GameServer/CustomMonster.cpp	161	161	GCNoticeSendToAll	语言表或实体目录	gMessage.GetMessage(CustomMonsterInfo.KillMessage)	见调用参数
+Source/GameServer/GameServer/CustomMonster.cpp	166	166	GCNoticeSend	语言表或实体目录	gMessage.GetMessage(CustomMonsterInfo.InfoMessage)	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	195	195	GCNoticeSend	配置或动态表键	this->m_CustomStoreText1	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	201	201	GCNoticeSend	配置或动态表键	this->m_CustomStoreText10	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	207	207	GCNoticeSend	配置或动态表键	this->m_CustomStoreText11	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	253	253	GCNoticeSend	配置或动态表键	this->m_CustomStoreOfflineText1	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	259	259	GCNoticeSend	配置或动态表键	this->m_CustomStoreOfflineText4	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	265	265	GCNoticeSend	配置或动态表键	this->m_CustomStoreOfflineText5	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	271	271	GCNoticeSend	配置或动态表键	this->m_CustomStoreOfflineText2	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	277	277	GCNoticeSend	配置或动态表键	this->m_CustomStoreOfflineText3	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	283	283	GCNoticeSend	配置或动态表键	this->m_CustomStoreOfflineText3	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	294	294	GCNoticeSend	配置或动态表键	this->m_CustomStoreOfflineText3	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	321	321	GCNoticeSend	配置或动态表键	this->m_CustomStoreText2	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	327	327	GCNoticeSend	配置或动态表键	this->m_CustomStoreText2	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	339	339	GCNoticeSend	配置或动态表键	this->m_CustomStoreText2	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	345	345	GCNoticeSend	配置或动态表键	this->m_CustomStoreText3	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	462	462	GCNoticeSend	配置或动态表键	this->m_CustomStoreText4	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	465	465	GCNoticeSend	配置或动态表键	this->m_CustomStoreText5	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	468	468	GCNoticeSend	配置或动态表键	this->m_CustomStoreText6	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	471	471	GCNoticeSend	配置或动态表键	this->m_CustomStoreText7	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	474	474	GCNoticeSend	配置或动态表键	this->m_CustomStoreText8	见调用参数
+Source/GameServer/GameServer/CustomStore.cpp	477	477	GCNoticeSend	配置或动态表键	this->m_CustomStoreText9	见调用参数
+Source/GameServer/GameServer/DSProtocol.cpp	1591	1591	GCNoticeSend	语言表或实体目录	gMessage.GetMessage((248 + lpObj->AccountLevel))	见调用参数
+Source/GameServer/GameServer/DevilSquare.cpp	1237	1237	NoticeSendToAll	声明或绘制转发	int type	见调用参数
+Source/GameServer/GameServer/DevilSquare.cpp	1250	1250	GCNoticeSend	公告调用方模板	buff	L1243 vsprintf_s(buff,message,arg);
+Source/GameServer/GameServer/DevilSquare.h	151	151	NoticeSendToAll	声明或绘制转发	int type	见调用参数
+Source/GameServer/GameServer/DoubleGoer.cpp	1726	1726	NoticeSendToAll	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/DoubleGoer.cpp	1741	1741	GCNoticeSend	公告调用方模板	buff	L1734 vsprintf_s(buff,message,arg);
+Source/GameServer/GameServer/DoubleGoer.h	161	161	NoticeSendToAll	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/GameServer.cpp	56	56	GCNoticeSendToAll	语言表或实体目录	gMessage.GetMessage(notice)	见调用参数
+Source/GameServer/GameServer/GameServer.cpp	90	90	SetWindowTextW	中文常量（可含动态值）	buff	"L87 swprintf_s(buff, L""[\u6e38\u620f\u670d\u52a1] %ls\uff08\u73a9\u5bb6\uff1a%d/%d\uff09\uff08\u602a\u7269\uff1a%d/%d\uff09 \u5947\u8ff9 MU %ls"","
+Source/GameServer/GameServer/Guild.cpp	765	765	GCNoticeSend	公告调用方模板	(char*)szMsg	公会通知调用方的 szMsg。
+Source/GameServer/GameServer/IllusionTemple.cpp	1743	1743	NoticeSendToAll	声明或绘制转发	int type	见调用参数
+Source/GameServer/GameServer/IllusionTemple.cpp	1756	1756	GCNoticeSend	公告调用方模板	buff	L1749 vsprintf_s(buff,message,arg);
+Source/GameServer/GameServer/IllusionTemple.h	249	249	NoticeSendToAll	声明或绘制转发	int type	见调用参数
+Source/GameServer/GameServer/ImperialGuardian.cpp	2501	2501	NoticeSendToAll	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/ImperialGuardian.cpp	2516	2516	GCNoticeSend	公告调用方模板	buff	L2509 vsprintf_s(buff,message,arg);
+Source/GameServer/GameServer/ImperialGuardian.h	162	162	NoticeSendToAll	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/InvasionManager.cpp	342	342	GCNoticeSendToAll	语言表或实体目录	gMessage.GetMessage(lpInfo->RespawnMessage)	见调用参数
+Source/GameServer/GameServer/InvasionManager.cpp	355	355	GCNoticeSendToAll	语言表或实体目录	gMessage.GetMessage(lpInfo->DespawnMessage)	见调用参数
+Source/GameServer/GameServer/InvasionManager.cpp	698	698	GCNoticeSendToAll	语言表或实体目录	gMessage.GetMessage(lpInfo->BossMessage)	见调用参数
+Source/GameServer/GameServer/ItemBagEx.cpp	356	356	GCNoticeSendToAll	玩家输入或名称（可含模板）	buff	L355 wsprintf(buff, gMessage.GetMessage(665), lpObj->Name, ItemInfo.Name, szPercent);
+Source/GameServer/GameServer/JSProtocol.cpp	266	266	GCNoticeSend	语言表或实体目录	gMessage.GetMessage((248+gObj[lpMsg->index].AccountLevel))	见调用参数
+Source/GameServer/GameServer/JSProtocol.cpp	528	528	GCNoticeSendToAll	跨服公告数据	lpMsg->Msg	服务端通知包 lpMsg->Msg。
+Source/GameServer/GameServer/KanturuUtil.cpp	126	126	GCNoticeSend	公告调用方模板	buff	L119 vsprintf_s(buff,message,arg);
+Source/GameServer/GameServer/KanturuUtil.cpp	144	144	GCNoticeSend	公告调用方模板	buff	L137 vsprintf_s(buff,message,arg);
+Source/GameServer/GameServer/LuaFunctions.cpp	25	25	LogAdd	运维日志	LOG_BLACK	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	29	29	LogAddLua	运维日志	LOG_BLACK	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	32	32	LogAddC	运维日志	int type	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	35	35	LogAdd	运维日志	LOG_BLACK	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	38	38	LogAdd	运维日志	LOG_RED	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	41	41	LogAdd	运维日志	LOG_GREEN	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	44	44	LogAdd	运维日志	LOG_BLUE	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	47	47	LogAdd	运维日志	LOG_DARK_GREEN	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	50	50	LogAdd	运维日志	LOG_DARK_RED	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	53	53	LogAdd	运维日志	LOG_MAGENTA	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	56	56	LogAdd	运维日志	LOG_PURPLE	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	59	59	LogAdd	运维日志	LOG_DARK_BLUE	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	62	62	LogAdd	运维日志	LOG_ORANGE	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	65	65	LogAdd	运维日志	LOG_YELLOW	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	68	68	LogAdd	运维日志	LOG_BROWN	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	71	71	LogAdd	运维日志	LOG_CYAN	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	74	74	LogAdd	运维日志	LOG_GRAY	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	77	77	LogAdd	运维日志	LOG_BLACK	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	82	82	LogAddTD	运维日志	std::string str	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	83	83	LogAdd	运维日志	LOG_BLACK	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	88	88	GCNoticeLuaSend	脚本提供的公告	(char*)str.c_str()	Lua 注册接口转交脚本传入的字符串。
+Source/GameServer/GameServer/LuaFunctions.cpp	91	91	SendMessageGlobal	声明或绘制转发	std::string str	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	107	107	GCNoticeLuaSendToAll	脚本提供的公告	(char*)str.c_str()	Lua 注册接口转交脚本传入的字符串。
+Source/GameServer/GameServer/LuaFunctions.cpp	405	405	ChatTargetSend	声明或绘制转发	std::string string	见调用参数
+Source/GameServer/GameServer/LuaFunctions.cpp	721	721	GCNoticeSend	脚本提供的公告	(char*)msg.c_str()	Lua 注册接口转交脚本传入的字符串。
+Source/GameServer/GameServer/LuaGameServer.cpp	1874	1874	LogAddLua	运维日志	LOG_RED	见调用参数
+Source/GameServer/GameServer/LuaGameServer.cpp	1887	1887	LogAddLua	运维日志	LOG_RED	见调用参数
+Source/GameServer/GameServer/Monster.cpp	1734	1734	GCNoticeSendToAll	语言表或实体目录	szMsg	L1732 wsprintf(szMsg, gMessage.GetMessage(msgId), lpPlayer->Name, formattedDmg);
+Source/GameServer/GameServer/Notice.cpp	120	120	GCNoticeSend	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/Notice.cpp	156	156	GCNoticeSendToAll	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/Notice.cpp	197	197	LogAddTextGlobal	运维日志	LOG_BLUE	见调用参数
+Source/GameServer/GameServer/Notice.cpp	200	200	GCNoticeLuaSend	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/Notice.cpp	229	229	GCNoticeLuaSendToAll	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/Notice.h	51	51	GCNoticeSend	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/Notice.h	52	52	GCNoticeSendToAll	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/Notice.h	53	53	GCNoticeLuaSend	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/Notice.h	54	54	GCNoticeLuaSendToAll	声明或绘制转发	char* message	见调用参数
+Source/GameServer/GameServer/Protect.cpp	559	559	MessageBox	服务端运维错误窗	mensagem	服务端授权状态消息。
+Source/GameServer/GameServer/ServerDisplayer.cpp	426	426	SetWindowTextW	中文常量（可含动态值）	title	"L424 swprintf_s(title, L""[\u6e38\u620f\u670d\u52a1] %ls\uff08\u5728\u7ebf\uff1a%d\uff09 \u5947\u8ff9 MU %ls"","
+Source/GameServer/GameServer/ServerDisplayer.cpp	697	697	LogAddText	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/ServerDisplayer.cpp	708	708	LogAddTextConnect	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/ServerDisplayer.cpp	719	719	LogAddTextGlobal	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/ServerDisplayer.h	61	61	LogAddText	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/ServerDisplayer.h	62	62	LogAddTextConnect	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/ServerDisplayer.h	63	63	LogAddTextGlobal	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/User.cpp	3631	3631	GCNoticeSend	玩家输入或名称（可含模板）	szTemp	L3617 wsprintf(szTemp,gMessage.GetMessage(485),lpObj->Name,gObj[aTargetIndex].Name);
+Source/GameServer/GameServer/User.cpp	3637	3637	GCNoticeSend	玩家输入或名称（可含模板）	szTemp	L3617 wsprintf(szTemp,gMessage.GetMessage(485),lpObj->Name,gObj[aTargetIndex].Name);
+Source/GameServer/GameServer/User.cpp	3640	3640	GCNoticeSend	玩家输入或名称（可含模板）	szTemp	L3617 wsprintf(szTemp,gMessage.GetMessage(485),lpObj->Name,gObj[aTargetIndex].Name);
+Source/GameServer/GameServer/User.cpp	3656	3656	GCNoticeSend	玩家输入或名称（可含模板）	szTemp	L3655 wsprintf(szTemp, gMessage.GetMessage(486), lpObj->Name);
+Source/GameServer/GameServer/User.cpp	3657	3657	GCNoticeSend	玩家输入或名称（可含模板）	szTemp	L3655 wsprintf(szTemp, gMessage.GetMessage(486), lpObj->Name);
+Source/GameServer/GameServer/User.cpp	3826	3826	LogAdd	运维日志	LOG_BLACK	见调用参数
+Source/GameServer/GameServer/User.cpp	4441	4441	GCNoticeSendToAll	玩家输入或名称（可含模板）	buff	L4437 wsprintf(buff,gServerInfo.m_AnnounceChaosMixText,lpObj->Name,ItemInfo.Name);
+Source/GameServer/GameServer/Util.cpp	132	132	LogAdd	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/Util.cpp	161	161	LogAddText	运维日志	color	见调用参数
+Source/GameServer/GameServer/Util.cpp	180	180	LogAddConnect	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/Util.cpp	209	209	LogAddTextConnect	运维日志	color	见调用参数
+Source/GameServer/GameServer/Util.cpp	518	518	LogAddLua	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/Util.h	13	13	LogAdd	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/Util.h	14	14	LogAddConnect	运维日志	eLogColor color	见调用参数
+Source/GameServer/GameServer/Util.h	28	28	LogAddLua	运维日志	eLogColor color	见调用参数
+Source/GameServer/User.cpp	3567	3567	GCNoticeSend	玩家输入或名称（可含模板）	szTemp	L3553 wsprintf(szTemp,gMessage.GetMessage(485),lpObj->Name,gObj[aTargetIndex].Name);
+Source/GameServer/User.cpp	3573	3573	GCNoticeSend	玩家输入或名称（可含模板）	szTemp	L3553 wsprintf(szTemp,gMessage.GetMessage(485),lpObj->Name,gObj[aTargetIndex].Name);
+Source/GameServer/User.cpp	3576	3576	GCNoticeSend	玩家输入或名称（可含模板）	szTemp	L3553 wsprintf(szTemp,gMessage.GetMessage(485),lpObj->Name,gObj[aTargetIndex].Name);
+Source/GameServer/User.cpp	3592	3592	GCNoticeSend	玩家输入或名称（可含模板）	szTemp	L3591 wsprintf(szTemp, gMessage.GetMessage(486), lpObj->Name);
+Source/GameServer/User.cpp	3593	3593	GCNoticeSend	玩家输入或名称（可含模板）	szTemp	L3591 wsprintf(szTemp, gMessage.GetMessage(486), lpObj->Name);
+Source/GameServer/User.cpp	3762	3762	LogAdd	运维日志	LOG_BLACK	见调用参数
+Source/GameServer/User.cpp	4377	4377	GCNoticeSendToAll	玩家输入或名称（可含模板）	buff	L4373 wsprintf(buff,gServerInfo.m_AnnounceChaosMixText,lpObj->Name,ItemInfo.Name);
+Source/JoinServer/JoinServer/ServerDisplayer.cpp	252	252	LogAddText	运维日志	eLogColor color	见调用参数
+Source/JoinServer/JoinServer/ServerDisplayer.h	36	36	LogAddText	运维日志	eLogColor color	见调用参数
+Source/JoinServer/JoinServer/Util.cpp	32	32	LogAdd	运维日志	eLogColor color	见调用参数
+Source/JoinServer/JoinServer/Util.cpp	61	61	LogAddText	运维日志	color	见调用参数
+Source/JoinServer/JoinServer/Util.h	14	14	LogAdd	运维日志	eLogColor color	见调用参数
+Source/MHP-Server - VS 2010/MHPClient/HackClient/SplashScreen.cpp	97	97	TextOutW	工具或服务窗口	wideText	见调用参数
+Source/MHP-Server - VS 2010/MHPClient/HackClient/SplashScreen.cpp	101	101	TextOutA	工具或服务窗口	m_TextToDisplay	见调用参数
+Source/MHP-Server - VS 2010/MHPClient/HackClient/SplashScreen2.cpp	88	88	TextOutA	工具或服务窗口	m_TextToDisplay	见调用参数
+Source/MHP-Server - VS 2010/MHPClient/HackClient/Util.cpp	357	357	MessageBoxW	中文常量（可含动态值）	"L""\u6B64\u7535\u8111\u5DF2\u88AB\u5C01\u7981"""	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/HackServer.cpp	315	315	SetWindowText	工具或服务窗口	WindowName	"L314 sprintf(WindowName, ""%d Users Prohibidos"", UsersCount);"
+Source/MHP-Server - VS 2010/MHPServer/HackServer/HelperPlayers.cpp	83	83	SetWindowText	工具或服务窗口	ip_text	L69 char* ip_text = get_listbox_data<char*>(ip_lb_control,i);
+Source/MHP-Server - VS 2010/MHPServer/HackServer/HelperPlayers.cpp	201	201	SetWindowText	工具或服务窗口	ip_text	L194 char* ip_text = get_listbox_data<char*>(ip_lb_control);
+Source/MHP-Server - VS 2010/MHPServer/HackServer/HelperPlayers.cpp	245	245	SetWindowText	工具或服务窗口	hwid_text	L240 char* hwid_text = get_listbox_data<char*>(hwid_lb_control);
+Source/MHP-Server - VS 2010/MHPServer/HackServer/HelperPlayers.cpp	251	251	SetWindowText	工具或服务窗口	GetHwidByIndex(index)	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/HelperPlayers.cpp	297	297	SetWindowText	工具或服务窗口	window_name	"L296 sprintf(window_name, ""Informaci�n de los jugadores (Connected %d Users)"", GetUserCount());"
+Source/MHP-Server - VS 2010/MHPServer/HackServer/HelperPlayers.cpp	396	396	SetWindowText	工具或服务窗口	gClientManager[index].account	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/HelperPlayers.cpp	397	397	SetWindowText	工具或服务窗口	gClientManager[index].name	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ProcessListInfo.cpp	76	76	SetWindowText	工具或服务窗口	Text	"L74 sprintf(Text,""Total process: %d"",this->totalProcess);"
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ProcessListInfo.cpp	180	180	SetDlgItemText	工具或服务窗口	var->name	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ProcessListInfo.cpp	181	181	SetDlgItemText	工具或服务窗口	var->path	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ProcessListInfo.cpp	184	184	SetDlgItemText	数值或时间格式	pid	"L183 sprintf(pid, ""%d"", var->PID);"
+Source/MHP-Server - VS 2010/MHPServer/HackServer/Protection.cpp	23	23	SetWindowText	工具或服务窗口	gProtection.m_ComputerHardwareId	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/Protection.cpp	24	24	SetWindowText	工具或服务窗口	gProtection.ipAddr	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ServerDisplayer.cpp	211	211	LogAddText	运维日志	eLogColor color	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/ServerDisplayer.h	38	38	LogAddText	运维日志	eLogColor color	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/SocketManager.cpp	751	751	LogAdd	运维日志	LOG_RED	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/Util.cpp	199	199	LogAdd	运维日志	eLogColor color	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/Util.cpp	228	228	LogAddText	运维日志	color	见调用参数
+Source/MHP-Server - VS 2010/MHPServer/HackServer/Util.h	58	58	LogAdd	运维日志	eLogColor color	见调用参数
+Source/Main/source/Button.cpp	209	209	RenderText	按钮调用方传入	m_szText	CButton 绘制 SetText 写入的 m_szText。
+Source/Main/source/Button.cpp	218	218	SetText	声明或绘制转发	const char* pszText	见调用参数
+Source/Main/source/Button.h	56	56	SetText	声明或绘制转发	const char* pszText	见调用参数
+Source/Main/source/CBTMessageBox.cpp	27	27	MessageBox	窗口调用方传入	lpText	OpenMessageBox 的 lpText 由创建窗口的调用者传入。
+Source/Main/source/CComGem.cpp	81	81	AddText	数值或时间格式	p.first	拆解背包坐标及宝石等级列表。
+Source/Main/source/CSEventMatch.cpp	112	112	RenderText	语言表或实体目录	lpszStr	L110 wsprintf ( lpszStr, GlobalText[640+m_iMatchCountDownType-TYPE_MATCH_DEVIL_ENTER_START], 30-iTime );
+Source/Main/source/CSEventMatch.cpp	142	142	RenderText	数值或时间格式	lpszStr	"L123 wsprintf ( lpszStr, "" %.2d :"", iMinute );"
+Source/Main/source/CSEventMatch.cpp	195	195	RenderText	中文表项（可含动态值）	lpszStr	L194 wsprintf( lpszStr, GlobalText[648], Hero->ID); #648
+Source/Main/source/CSEventMatch.cpp	225	225	RenderText	数值或时间格式	lpszStr	"L223 wsprintf( lpszStr, ""%2d"", i+1);"
+Source/Main/source/CSEventMatch.cpp	229	229	RenderText	数值或时间格式	lpszStr	"L223 wsprintf( lpszStr, ""%2d"", i+1);"
+Source/Main/source/CSEventMatch.cpp	232	232	RenderText	数值或时间格式	lpszStr	"L231 wsprintf( lpszStr, ""%10d"", pResult->m_iScore);"
+Source/Main/source/CSEventMatch.cpp	235	235	RenderText	数值或时间格式	lpszStr	"L234 wsprintf( lpszStr, ""%6d"", pResult->m_dwExp);"
+Source/Main/source/CSEventMatch.cpp	238	238	RenderText	数值或时间格式	lpszStr	"L237 wsprintf( lpszStr, ""%6d"", pResult->m_iZen);"
+Source/Main/source/CSItemOption.cpp	68	69	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", filename);"
+Source/Main/source/CSItemOption.cpp	89	90	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", filename);"
+Source/Main/source/CSItemOption.cpp	114	115	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", filename);"
+Source/Main/source/CSItemOption.cpp	135	136	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", filename);"
+Source/Main/source/CSItemOption.cpp	1035	1036	RenderText	中文表项（可含动态值）	Text	"L1035 sprintf(Text, ""[%s]"", GlobalText[989]); #989"
+Source/Main/source/CSItemOption.cpp	1042	1043	RenderText	中文表项（可含动态值）	Text	"L1035 sprintf(Text, ""[%s]"", GlobalText[989]); #989"
+Source/Main/source/CSQuest.cpp	651	651	RenderText	中文表项（可含动态值）	Text	L650 sprintf ( Text, GlobalText[869], BLOODCASTLE_QUEST_NUM, GlobalText[1146], GlobalText[1140]); #869,#1146,#1140
+Source/Main/source/CSQuest.cpp	658	658	RenderText	中文表项（可含动态值）	Text	L657 sprintf ( Text, GlobalText[868], m_byEventCount[m_byQuestType] ); #868
+Source/Main/source/CUIListBox.cpp	35	35	AddText	声明或绘制转发	const unicode::t_char* text	见调用参数
+Source/Main/source/CUIListBox.cpp	144	144	RenderText	列表调用方传入	m_Items[i].c_str()	AddText 存入 m_Items。
+Source/Main/source/CUIListBox.h	25	25	AddText	声明或绘制转发	const unicode::t_char* text	见调用参数
+Source/Main/source/Camera3D.cpp	72	72	AddText	玩家输入或名称（可含模板）	"(this->m_Enable != 0) ? ""Camera 3D [ON] - Character Rotation [OFF]"" : ""Camera 3D [OFF] - Character Rotation [ON]"""	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/ChaosGenesis.cpp	432	432	RenderText	语言表或实体目录	buffer	"L428 sprintf_s(buffer, sizeof(buffer), ""%s +%d"", itemAttr->Name, (itemTarget.pItemObj->Level >> 3) & 0xF);"
+Source/Main/source/CharInfoBalloon.cpp	56	56	RenderText	玩家输入或名称（可含模板）	m_szName	角色信息气泡的角色名。
+Source/Main/source/CharInfoBalloon.cpp	58	58	RenderText	玩家输入或名称（可含模板）	m_szGuild	见调用参数
+Source/Main/source/CharInfoBalloon.cpp	60	60	RenderText	语言表或实体目录	m_szClass	见调用参数
+Source/Main/source/CharInfoBalloon.cpp	78	78	RenderText	语言表或实体目录	GlobalText[1241 + i]	见调用参数
+Source/Main/source/CharMakeWin.cpp	70	70	SetText	语言表或实体目录	GlobalText[nText]	见调用参数
+Source/Main/source/CharMakeWin.cpp	177	177	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/CharMakeWin.cpp	357	357	RenderText	语言表或实体目录	apszStat[m_nSelJob][i]	创建角色属性数组或职业说明。
+Source/Main/source/CharMakeWin.cpp	360	360	RenderText	语言表或实体目录	GlobalText[1701 + i]	见调用参数
+Source/Main/source/CharMakeWin.cpp	374	374	RenderText	语言表或实体目录	m_aszJobDesc[i]	创建角色属性数组或职业说明。
+Source/Main/source/CreditWin.cpp	187	188	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_DEPARTMENT]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	190	191	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_TEAM]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	197	198	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_NAME0]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	201	202	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_NAME0]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	202	203	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_NAME1]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	206	207	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_NAME0]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	207	208	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_NAME1]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	208	209	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_NAME2]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	212	213	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_NAME0]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	213	214	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_NAME1]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	214	215	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_NAME2]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	215	216	RenderText	制作人员署名	m_aCredit[m_anTextIndex[CRW_INDEX_NAME3]].szName	CreditWin::LoadData；Data/Local/Credit.bmd
+Source/Main/source/CreditWin.cpp	326	327	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", CRW_DATA_FILE);"
+Source/Main/source/GMCrywolf1st.cpp	260	260	RenderText	语言表或实体目录	szText	L259 wsprintf(szText, GlobalText[nText]);
+Source/Main/source/GMCrywolf1st.cpp	263	263	RenderText	语言表或实体目录	GlobalText[nText]	见调用参数
+Source/Main/source/GMCrywolf1st.cpp	2341	2341	RenderText	语言表或实体目录	Box_String[0]	Box_String 取自 GlobalText[1950+Str]。
+Source/Main/source/GMCrywolf1st.cpp	2344	2344	RenderText	语言表或实体目录	Box_String[1]	Box_String 取自 GlobalText[1950+Str]。
+Source/Main/source/GMCrywolf1st.cpp	2374	2374	RenderText	语言表或实体目录	Box_String[0]	Box_String 取自 GlobalText[1950+Str]。
+Source/Main/source/GMCrywolf1st.cpp	2377	2377	RenderText	语言表或实体目录	Box_String[1]	Box_String 取自 GlobalText[1950+Str]。
+Source/Main/source/GMCrywolf1st.cpp	2432	2432	RenderText	中文表项（可含动态值）	Text	"L2431 wsprintf ( Text, ""%s"", GlobalText[680]); #680"
+Source/Main/source/GMCrywolf1st.cpp	2434	2434	RenderText	中文表项（可含动态值）	Text	"L2433 wsprintf ( Text, ""%s"", GlobalText[681]); #681"
+Source/Main/source/GMCrywolf1st.cpp	2436	2436	RenderText	中文表项（可含动态值）	Text	"L2435 wsprintf ( Text, ""%s"", GlobalText[1973]); #1973"
+Source/Main/source/GMCrywolf1st.cpp	2438	2438	RenderText	中文表项（可含动态值）	Text	"L2437 wsprintf ( Text, ""%s"", GlobalText[1977]); #1977"
+Source/Main/source/GMCrywolf1st.cpp	2450	2450	RenderText	数值或时间格式	Text	"L2449 wsprintf ( Text, ""%d"", i+1);"
+Source/Main/source/GMCrywolf1st.cpp	2452	2452	RenderText	玩家输入或名称（可含模板）	Text	"L2451 wsprintf ( Text, ""%s"", HeroName[i]);"
+Source/Main/source/GMCrywolf1st.cpp	2456	2456	RenderText	语言表或实体目录	Text	"L2454 wsprintf(Text, ""%s"", gCharacterManager.GetCharacterClassText(HeroClass[i]));"
+Source/Main/source/GMCrywolf1st.cpp	2458	2458	RenderText	数值或时间格式	Text	"L2457 wsprintf ( Text, ""%d"", HeroScore[i]);"
+Source/Main/source/GMCrywolf1st.cpp	2639	2639	RenderText	中文表项（可含动态值）	Text	L2638 wsprintf ( Text, GlobalText[1948], Dark_elf_Num ); #1948
+Source/Main/source/GMCrywolf1st.cpp	2650	2650	RenderText	中文表项（可含动态值）	Text	L2649 wsprintf ( Text, GlobalText[1949]); #1949
+Source/Main/source/GMHellas.cpp	305	305	RenderText	游戏世界实体字段	QD.m_strName	QD.m_strName，来自场景命名对象。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.h	83	83	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	105	105	AddText	商城目录或模板	m_szDescription[i]	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	136	136	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	168	168	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	178	178	RenderText	商城目录或模板	m_szPackageName	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	184	184	RenderText	商城目录或模板	m_szPrice	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.h	85	85	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	122	122	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	134	134	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	141	141	RenderText	商城目录或模板	m_szPackageName	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	147	147	RenderText	商城目录或模板	m_szDescription[i]	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	150	150	RenderText	商城目录或模板	m_szPrice	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	369	369	AddText	商城目录或模板	Item	产品价格列表的 Item。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.h	84	84	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSCommon.cpp	79	79	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSCommon.cpp	141	141	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSCommon.cpp	148	148	RenderText	窗口调用方传入	m_szTitle	商城通用对话框 Initialize 的标题。
+Source/Main/source/GameShop/MsgBoxIGSCommon.cpp	161	161	RenderText	窗口调用方传入	m_szText[j]	Initialize 的 pszText 经 DivideStringByPixel 逐行写入 m_szText。
+Source/Main/source/GameShop/MsgBoxIGSCommon.h	80	80	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSDeleteItemConfirm.cpp	95	95	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSDeleteItemConfirm.cpp	197	197	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSDeleteItemConfirm.cpp	211	211	RenderText	商城目录或模板	m_szDescription[i]	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSDeleteItemConfirm.h	73	73	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	106	106	SetText	输入控件的上游值	pszMessage	见调用参数
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	141	141	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	248	248	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	259	259	RenderText	商城目录或模板	m_szName	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	263	263	RenderText	窗口模板或赠礼方资料	m_szIDInfo	见调用参数
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	269	269	RenderText	商城目录或模板	m_szNum	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	270	270	RenderText	商城目录或模板	m_szPeriod	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.h	76	76	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	132	132	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	223	223	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	240	240	RenderText	商城目录或模板	m_szName	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	241	241	RenderText	商城目录或模板	m_szPrice	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	242	242	RenderText	商城目录或模板	m_szPeriod	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	247	247	RenderText	窗口模板或赠礼方资料	m_szNotice[i]	见调用参数
+Source/Main/source/GameShop/MsgBoxIGSSendGift.h	91	91	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	90	90	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	175	175	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	188	188	RenderText	商城目录或模板	m_szItemName	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	189	189	RenderText	商城目录或模板	m_szItemPrice	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	190	190	RenderText	商城目录或模板	m_szItemPeriod	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	195	195	RenderText	窗口模板或赠礼方资料	m_szNotice[i]	见调用参数
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.h	81	81	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	88	88	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	171	171	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	180	180	RenderText	商城目录或模板	m_szName	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	185	185	RenderText	商城目录或模板	m_szNum	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	186	186	RenderText	商城目录或模板	m_szPeriod	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.h	82	82	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	80	80	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	166	166	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	179	179	RenderText	商城目录或模板	m_szDescription[i]	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.h	75	75	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	104	104	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	230	230	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	244	244	RenderText	商城目录或模板	m_szDescription[i]	；Initialize/GetPackageInfo/GetProductInfo
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.h	83	83	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/NewUIInGameShop.cpp	88	88	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/NewUIInGameShop.cpp	127	127	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/GameShop/NewUIInGameShop.cpp	136	136	RenderText	玩家输入或名称（可含模板）	szText	L135 sprintf(szText, Hero->ID);
+Source/Main/source/GameShop/NewUIInGameShop.cpp	150	150	RenderText	商城目录或模板	szText	"L148 sprintf(szText, ""%s %s"", szValue, pPackage->PricUnitName);"
+Source/Main/source/GameShop/NewUIInGameShop.cpp	157	157	RenderText	中文表项（可含动态值）	szText	"L156 sprintf(szText, GlobalText[2883], """"); #2883"
+Source/Main/source/GameShop/NewUIInGameShop.cpp	158	158	RenderText	数值或时间格式	szValue	RenderTexts → ConvertGold
+Source/Main/source/GameShop/NewUIInGameShop.cpp	163	163	RenderText	中文表项（可含动态值）	szText	"L162 sprintf(szText, GlobalText[3145], """"); #3145"
+Source/Main/source/GameShop/NewUIInGameShop.cpp	164	164	RenderText	数值或时间格式	szValue	RenderTexts → ConvertGold
+Source/Main/source/GameShop/NewUIInGameShop.cpp	168	168	RenderText	中文表项（可含动态值）	szText	"L167 sprintf(szText, GlobalText[2884], """"); #2884"
+Source/Main/source/GameShop/NewUIInGameShop.cpp	169	169	RenderText	数值或时间格式	szValue	RenderTexts → ConvertGold
+Source/Main/source/GameShop/NewUIInGameShop.cpp	183	183	RenderText	数值或时间格式	szText	"L182 sprintf(szText, ""%d"", g_InGameShopSystem->GetSelectPage());"
+Source/Main/source/GameShop/NewUIInGameShop.cpp	186	186	RenderText	数值或时间格式	szText	"L185 sprintf(szText, ""%d"", g_InGameShopSystem->GetTotalPages());"
+Source/Main/source/GameShop/NewUIInGameShop.cpp	191	191	RenderText	数值或时间格式	szText	"L190 sprintf(szText, ""%d"", m_iStorageCurrentPage);"
+Source/Main/source/GameShop/NewUIInGameShop.cpp	193	193	RenderText	数值或时间格式	szText	"L192 sprintf(szText, ""%d"", m_iStorageTotalPage);"
+Source/Main/source/GameShop/NewUIInGameShop.cpp	882	882	AddText	商城目录或模板	Item	商品列表的 Item。
+Source/Main/source/GameShop/NewUIInGameShop.h	228	228	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/InvasionInfo.cpp	425	425	RenderText	玩家输入或名称（可含模板）	lpInfo->Name	见调用参数
+Source/Main/source/InvasionInfo.cpp	448	448	RenderText	中文表项（可含动态值）	text	"L445 sprintf_s(text, u8""%s\uFF1A%02u:%02u:%02u"", GlobalText[865], hours, minutes, seconds); #865"
+Source/Main/source/InvasionInfo.cpp	465	465	RenderText	语言表或实体目录	monsterName	按怪物索引读名，找不到则绘制随入侵资料取得的名称。
+Source/Main/source/InvasionInfo.cpp	469	469	RenderText	数值或时间格式	text	"L467 sprintf(text, ""%d/%d"", it->second.Monster_Kill, it->second.MonsterCount);"
+Source/Main/source/ItemAddOptioninfo.cpp	32	33	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", ITEMADDOPTION_DATA_FILE);"
+Source/Main/source/LoadData.cpp	41	40	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", Name);"
+Source/Main/source/LoginWin.cpp	76	76	SetText	输入控件的上游值	Acc	见调用参数
+Source/Main/source/LoginWin.cpp	94	94	SetText	输入控件的上游值	Pass	见调用参数
+Source/Main/source/LoginWin.cpp	194	194	SetText	输入控件的上游值	m_szAutoId	见调用参数
+Source/Main/source/LoginWin.cpp	195	195	SetText	输入控件的上游值	m_szAutoPass	见调用参数
+Source/Main/source/LoginWin.cpp	221	221	RenderText	中文表项（可含动态值）	GlobalText[450]	#450
+Source/Main/source/LoginWin.cpp	223	223	RenderText	中文表项（可含动态值）	GlobalText[451]	#451
+Source/Main/source/LoginWin.cpp	230	226	RenderText	品牌	"""MuOnline"""	见调用参数
+Source/Main/source/LuaInterface.cpp	88	88	RenderText	脚本调用方传入	text	LuaRenderText 或 LuaDrawTooltip 将 Lua 调用参数交给绘制层。
+Source/Main/source/LuaInterface.cpp	93	93	RenderText	脚本调用方传入	lua_tostring(Lua, 3)	Lua 渲染接口接收的第3个参数。
+Source/Main/source/LuaInterface.cpp	382	382	RenderTipText	脚本调用方传入	text	LuaRenderText 或 LuaDrawTooltip 将 Lua 调用参数交给绘制层。
+Source/Main/source/LuaInterface.cpp	432	432	RenderText	脚本调用方传入	lua_tostring(Lua, 3)	Lua 渲染接口接收的第3个参数。
+Source/Main/source/MapManager.cpp	1356	1357	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", FileName);"
+Source/Main/source/MapManager.cpp	1424	1425	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", FileName);"
+Source/Main/source/MapManager.cpp	1439	1440	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", FileName);"
+Source/Main/source/MixMgr.cpp	1120	1121	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", szFileName);"
+Source/Main/source/MixMgr.cpp	1138	1139	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u7248\u672c\u4e0d\u5339\u914d\uff1a"", szFileName);"
+Source/Main/source/MsgWin.cpp	235	235	RenderText	窗口调用方传入	m_aszMsg[0]	消息窗中已拆行的 m_aszMsg。
+Source/Main/source/MsgWin.cpp	245	245	RenderText	窗口调用方传入	m_aszMsg[0]	消息窗中已拆行的 m_aszMsg。
+Source/Main/source/MsgWin.cpp	251	251	RenderText	窗口调用方传入	m_aszMsg[1]	消息窗中已拆行的 m_aszMsg。
+Source/Main/source/MsgWin.cpp	547	547	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/MuHelperControls.cpp	64	64	RenderText	文本缓冲或调用方传入	m_Text.c_str()	见调用参数
+Source/Main/source/MuHelperControls.cpp	100	100	RenderText	窗口调用方传入	m_Name.c_str()	辅助设置中 Register 接收的控件标签。
+Source/Main/source/MultiLanguage.cpp	232	238	TextOutW	声明或绘制转发	lpString	TextOutW 绘制调用方字符串。
+Source/Main/source/MultiLanguage.cpp	240	246	TextOutW	声明或绘制转发	wstrText.c_str()	_TextOut 将 lpString 转为宽字符后传递至 GDI。
+Source/Main/source/NewBloodCastleSystem.cpp	162	162	RenderText	中文表项（可含动态值）	lpszStr	L161 unicode::_sprintf( lpszStr, GlobalText[861], pResult->m_dwExp); #861
+Source/Main/source/NewBloodCastleSystem.cpp	169	169	RenderText	中文表项（可含动态值）	lpszStr	L168 unicode::_sprintf( lpszStr, GlobalText[862], pResult->m_iZen); #862
+Source/Main/source/NewBloodCastleSystem.cpp	175	175	RenderText	中文表项（可含动态值）	lpszStr	L174 unicode::_sprintf( lpszStr, GlobalText[863], pResult->m_iScore ); #863
+Source/Main/source/NewChaosCastleSystem.cpp	197	197	RenderText	中文表项（可含动态值）	lpszStr	"L196 unicode::_sprintf(lpszStr, ""%s %s"", GlobalText[1152], GlobalText[858]); #1152,#858"
+Source/Main/source/NewChaosCastleSystem.cpp	202	202	RenderText	中文表项（可含动态值）	lpszStr	"L201 unicode::_sprintf(lpszStr, ""%s %s"", GlobalText[1152], GlobalText[860]); #1152,#860"
+Source/Main/source/NewChaosCastleSystem.cpp	214	214	RenderText	中文表项（可含动态值）	lpszStr	L213 unicode::_sprintf( lpszStr, GlobalText[861], pResult->m_dwExp); #861
+Source/Main/source/NewChaosCastleSystem.cpp	217	217	RenderText	中文表项（可含动态值）	lpszStr	L216 unicode::_sprintf( lpszStr, GlobalText[1162], pResult->m_iScore ); #1162
+Source/Main/source/NewChaosCastleSystem.cpp	220	220	RenderText	中文表项（可含动态值）	lpszStr	L219 unicode::_sprintf( lpszStr, GlobalText[1163], pResult->m_iZen ); #1163
+Source/Main/source/NewUIBattleSoccerScore.cpp	113	113	RenderText	数值或时间格式	szTemp	"L112 unicode::_sprintf(szTemp, ""%d"", GuildWarScore[0]);"
+Source/Main/source/NewUIBattleSoccerScore.cpp	116	116	RenderText	玩家输入或名称（可含模板）	GuildMark[Hero->GuildMarkIndex].GuildName	见调用参数
+Source/Main/source/NewUIBattleSoccerScore.cpp	124	124	RenderText	数值或时间格式	szTemp	"L123 unicode::_sprintf(szTemp, ""%d"", GuildWarScore[1]);"
+Source/Main/source/NewUIBattleSoccerScore.cpp	127	127	RenderText	玩家输入或名称（可含模板）	GuildWarName	见调用参数
+Source/Main/source/NewUIBattleSoccerScore.cpp	133	133	RenderText	数值或时间格式	szTemp	"L132 unicode::_sprintf(szTemp, ""%d"", GuildWarScore[0]);"
+Source/Main/source/NewUIBattleSoccerScore.cpp	136	136	RenderText	玩家输入或名称（可含模板）	SoccerTeamName[0]	见调用参数
+Source/Main/source/NewUIBattleSoccerScore.cpp	140	140	RenderText	数值或时间格式	szTemp	"L139 unicode::_sprintf(szTemp,""%d"",GuildWarScore[1]);"
+Source/Main/source/NewUIBattleSoccerScore.cpp	143	143	RenderText	玩家输入或名称（可含模板）	SoccerTeamName[1]	见调用参数
+Source/Main/source/NewUIBloodCastleEnter.cpp	219	219	RenderText	语言表或实体目录	txtline[j]	int tl = SeparateTextIntoLines(GlobalText[832], txtline[0], NUM_LINE_CMB, MAX_LENGTH_CMB);
+Source/Main/source/NewUIBloodCastleTime.cpp	123	123	RenderText	中文表项（可含动态值）	szText	L121 unicode::_sprintf( szText, GlobalText[864], m_iKilledMonster, m_iMaxKillMonster ); #864
+Source/Main/source/NewUIBloodCastleTime.cpp	132	132	RenderText	数值或时间格式	m_szTime	见调用参数
+Source/Main/source/NewUIButton.cpp	24	24	RenderText	声明或绘制转发	const char* text	见调用参数
+Source/Main/source/NewUIButton.cpp	33	33	RenderText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUIButton.cpp	435	435	RenderText	按钮调用方传入	m_Name.c_str()	见调用参数
+Source/Main/source/NewUIButton.cpp	439	439	RenderText	按钮调用方传入	m_Name.c_str()	见调用参数
+Source/Main/source/NewUIButton.cpp	442	442	RenderText	按钮调用方传入	m_Name.c_str()	见调用参数
+Source/Main/source/NewUIButton.cpp	465	465	RenderText	文本缓冲或调用方传入	m_TooltipText.c_str()	见调用参数
+Source/Main/source/NewUIButton.cpp	762	762	RenderText	按钮调用方传入	m_Name.c_str()	见调用参数
+Source/Main/source/NewUIButton.cpp	766	766	RenderText	按钮调用方传入	m_Name.c_str()	见调用参数
+Source/Main/source/NewUIButton.cpp	769	769	RenderText	按钮调用方传入	m_Name.c_str()	见调用参数
+Source/Main/source/NewUICastleWindow.cpp	288	288	RenderText	中文表项（可含动态值）	szText	"L287 unicode::_sprintf(szText, ""%s"", GlobalText[1588]); #1588"
+Source/Main/source/NewUICastleWindow.cpp	621	621	RenderText	中文表项（可含动态值）	szTemp	L618 unicode::_sprintf( szTemp, GlobalText[1560], pNPCInfo->iNpcHp, pNPCInfo->iNpcMaxHp ); #1560
+Source/Main/source/NewUICastleWindow.cpp	624	624	RenderText	中文表项（可含动态值）	szTemp	L623 unicode::_sprintf( szTemp, GlobalText[1561], g_SenatusInfo.GetDefense(pNPCInfo->iNpcNumber,pNPCInfo->iNpcDfLevel) ); #1561
+Source/Main/source/NewUICastleWindow.cpp	638	638	RenderText	中文表项（可含动态值）	szTemp	L636 unicode::_sprintf( szTemp, GlobalText[1563], g_SenatusInfo.GetNextAddHP( pNPCInfo ) ); #1563
+Source/Main/source/NewUICastleWindow.cpp	642	642	RenderText	中文表项（可含动态值）	szTemp	L640 unicode::_sprintf( szTemp, GlobalText[1564], g_SenatusInfo.GetNextAddDefense( pNPCInfo ) ); #1564
+Source/Main/source/NewUICastleWindow.cpp	735	735	RenderText	中文表项（可含动态值）	szTemp	L732 unicode::_sprintf( szTemp, GlobalText[1560], pNPCInfo->iNpcHp, pNPCInfo->iNpcMaxHp ); #1560
+Source/Main/source/NewUICastleWindow.cpp	738	738	RenderText	中文表项（可含动态值）	szTemp	L737 unicode::_sprintf( szTemp, GlobalText[1561], g_SenatusInfo.GetDefense(pNPCInfo->iNpcNumber,pNPCInfo->iNpcDfLevel) ); #1561
+Source/Main/source/NewUICastleWindow.cpp	741	741	RenderText	中文表项（可含动态值）	szTemp	L740 unicode::_sprintf( szTemp, GlobalText[1562], g_SenatusInfo.GetRecover(pNPCInfo->iNpcNumber,pNPCInfo->iNpcRgLevel) ); #1562
+Source/Main/source/NewUICastleWindow.cpp	753	753	RenderText	中文表项（可含动态值）	szTemp	L751 unicode::_sprintf( szTemp, GlobalText[1563], g_SenatusInfo.GetNextAddHP( pNPCInfo ) ); #1563
+Source/Main/source/NewUICastleWindow.cpp	757	757	RenderText	中文表项（可含动态值）	szTemp	L755 unicode::_sprintf( szTemp, GlobalText[1564], g_SenatusInfo.GetNextAddDefense( pNPCInfo ) ); #1564
+Source/Main/source/NewUICastleWindow.cpp	761	761	RenderText	中文表项（可含动态值）	szTemp	L759 unicode::_sprintf( szTemp, GlobalText[1565], g_SenatusInfo.GetNextAddRecover( pNPCInfo ) ); #1565
+Source/Main/source/NewUICastleWindow.cpp	797	797	RenderText	中文表项（可含动态值）	szTemp	L796 unicode::_sprintf( szTemp, GlobalText[1573], g_SenatusInfo.GetRealTaxRateChaos(), g_SenatusInfo.GetChaosTaxRate() ); #1573
+Source/Main/source/NewUICastleWindow.cpp	801	801	RenderText	本版表项	szTemp	L800 unicode::_sprintf( szTemp, GlobalText[1574], g_SenatusInfo.GetRealTaxRateStore(), g_SenatusInfo.GetNormalTaxRate() ); #1574
+Source/Main/source/NewUICastleWindow.cpp	817	817	RenderText	中文表项（可含动态值）	szTemp	L816 unicode::_sprintf(szTemp, GlobalText[1578]); #1578
+Source/Main/source/NewUICastleWindow.cpp	821	821	RenderText	中文表项（可含动态值）	szTemp	L820 unicode::_sprintf(szTemp, GlobalText[1579]); #1579
+Source/Main/source/NewUICastleWindow.cpp	842	842	RenderText	中文表项（可含动态值）	szTemp	L841 unicode::_sprintf( szTemp, GlobalText[1246] ); #1246
+Source/Main/source/NewUICastleWindow.cpp	849	849	RenderText	数值或时间格式	szTemp	"L847 unicode::_sprintf( szTemp, ""%I64d"", g_SenatusInfo.GetCastleMoney() );"
+Source/Main/source/NewUICatapultWindow.cpp	270	270	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICatapultWindow.cpp	285	285	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICatapultWindow.h	111	111	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIChaosCastleTime.cpp	108	108	RenderText	中文表项（可含动态值）	szText	L107 unicode::_sprintf ( szText, GlobalText[1161], m_iKilledMonster, m_iMaxKillMonster ); #1161
+Source/Main/source/NewUIChaosCastleTime.cpp	117	117	RenderText	数值或时间格式	m_szTime	见调用参数
+Source/Main/source/NewUICharacterInfoWindow.cpp	307	307	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICharacterInfoWindow.cpp	313	313	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICharacterInfoWindow.cpp	329	329	RenderText	玩家输入或名称（可含模板）	name.c_str()	L322 const std::string name = CharacterNameToUtf8(CharacterAttribute->Name);
+Source/Main/source/NewUICharacterInfoWindow.cpp	340	340	RenderText	语言表或实体目录	strClassName	"L324 unicode::_sprintf(strClassName, ""(%s)"", gCharacterManager.GetCharacterClassText(CharacterAttribute->Class));"
+Source/Main/source/NewUICharacterInfoWindow.cpp	342	342	RenderText	语言表或实体目录	strServerName	L335 sprintf(strServerName, apszGlobalText[g_ServerListManager->GetNonPVPInfo()],
+Source/Main/source/NewUICharacterInfoWindow.cpp	387	387	RenderText	中文表项（可含动态值）	strLevel	L358 unicode::_sprintf(strLevel, GlobalText[200], CharacterAttribute->Level, CharacterAttribute->ViewResets); #200
+Source/Main/source/NewUICharacterInfoWindow.cpp	402	402	RenderText	数值或时间格式	strLevelUpPoint	角色等级点、属性点及各分支空值。
+Source/Main/source/NewUICharacterInfoWindow.cpp	408	408	RenderText	中文表项（可含动态值）	strExp	L359 unicode::_sprintf(strExp, GlobalText[201], CharacterAttribute->Experience, CharacterAttribute->NextExperince); #201
+Source/Main/source/NewUICharacterInfoWindow.cpp	477	477	RenderText	中文表项（可含动态值）	strPointProbability	L473 unicode::_sprintf(strPointProbability, GlobalText[1907], iAddPoint, iMinusPoint); #1907
+Source/Main/source/NewUICharacterInfoWindow.cpp	481	481	RenderText	数值或时间格式	strPoint	角色等级点、属性点及各分支空值。
+Source/Main/source/NewUICharacterInfoWindow.cpp	511	511	RenderText	数值或时间格式	strStrength	"L507 unicode::_sprintf(strStrength, ""%d"", wStrength);"
+Source/Main/source/NewUICharacterInfoWindow.cpp	873	873	RenderText	中文表项（可含动态值）	strAttakMamage	L841 unicode::_sprintf(strAttakMamage, GlobalText[204], iAttackDamageMin + iMinIndex, iAttackDamageMax + iMaxIndex); #204
+Source/Main/source/NewUICharacterInfoWindow.cpp	887	887	RenderText	中文表项（可含动态值）	strAttakMamage	L883 unicode::_sprintf(strAttakMamage, GlobalText[2044], iAttackRatingPK); #2044
+Source/Main/source/NewUICharacterInfoWindow.cpp	911	911	RenderText	数值或时间格式	strDexterity	"L909 unicode::_sprintf(strDexterity, ""%d"", wDexterity);"
+Source/Main/source/NewUICharacterInfoWindow.cpp	1142	1142	RenderText	中文表项（可含动态值）	strBlocking	L1117 unicode::_sprintf(strBlocking, GlobalText[209], #209
+Source/Main/source/NewUICharacterInfoWindow.cpp	1176	1176	RenderText	中文表项（可含动态值）	strBlocking	L1147 unicode::_sprintf(strBlocking, GlobalText[64], wAttackSpeed); #64
+Source/Main/source/NewUICharacterInfoWindow.cpp	1191	1191	RenderText	中文表项（可含动态值）	strBlocking	L1184 unicode::_sprintf(strBlocking, GlobalText[2045], CharacterAttribute->SuccessfulBlockingPK + Add_Dfe); #2045
+Source/Main/source/NewUICharacterInfoWindow.cpp	1234	1234	RenderText	数值或时间格式	strVitality	"L1231 unicode::_sprintf(strVitality, ""%d"", wVitality);"
+Source/Main/source/NewUICharacterInfoWindow.cpp	1275	1275	RenderText	中文表项（可含动态值）	strVitality	L1244 unicode::_sprintf(strVitality, GlobalText[211],CharacterAttribute->Life,CharacterAttribute->LifeMax); #211
+Source/Main/source/NewUICharacterInfoWindow.cpp	1283	1283	RenderText	本版表项	strVitality	L1282 unicode::_sprintf(strVitality, GlobalText[3155], 50+(wVitality/10)); #3155
+Source/Main/source/NewUICharacterInfoWindow.cpp	1310	1310	RenderText	数值或时间格式	strEnergy	"L1306 unicode::_sprintf(strEnergy, ""%d"", wEnergy);"
+Source/Main/source/NewUICharacterInfoWindow.cpp	1341	1341	RenderText	中文表项（可含动态值）	strEnergy	L1319 unicode::_sprintf(strEnergy, GlobalText[213], CharacterAttribute->Mana,CharacterAttribute->ManaMax); #213
+Source/Main/source/NewUICharacterInfoWindow.cpp	1501	1501	RenderText	中文表项（可含动态值）	strEnergy	L1480 unicode::_sprintf(strEnergy, GlobalText[216],iMagicDamageMin + maxMg,iMagicDamageMax + maxMg); #216
+Source/Main/source/NewUICharacterInfoWindow.cpp	1590	1590	RenderText	中文表项（可含动态值）	strEnergy	L1585 unicode::_sprintf(strEnergy, GlobalText[1694], #1694
+Source/Main/source/NewUICharacterInfoWindow.cpp	1597	1597	RenderText	中文表项（可含动态值）	strEnergy	L1596 unicode::_sprintf(strEnergy, GlobalText[582], 200+(wEnergy/10)); #582
+Source/Main/source/NewUICharacterInfoWindow.cpp	1602	1602	RenderText	中文表项（可含动态值）	strEnergy	L1601 unicode::_sprintf(strEnergy,GlobalText[582], 200); #582
+Source/Main/source/NewUICharacterInfoWindow.cpp	1607	1607	RenderText	中文表项（可含动态值）	strEnergy	L1606 unicode::_sprintf( strEnergy, GlobalText[582], 200+(wEnergy/20) ); #582
+Source/Main/source/NewUICharacterInfoWindow.cpp	1614	1614	RenderText	本版表项	strEnergy	L1613 unicode::_sprintf(strEnergy, GlobalText[3156], 50+(wEnergy/10)); #3156
+Source/Main/source/NewUICharacterInfoWindow.cpp	1618	1618	RenderText	本版表项	strEnergy	L1617 unicode::_sprintf(strEnergy, GlobalText[3157], 100+(wDexterity/8+wEnergy/10)); #3157
+Source/Main/source/NewUICharacterInfoWindow.cpp	1649	1649	RenderText	数值或时间格式	strCharisma	"L1647 unicode::_sprintf( strCharisma, ""%d"", wCharisma );"
+Source/Main/source/NewUICharacterInfoWindow.h	101	101	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIChatInputBox.cpp	530	530	AddText	玩家输入或名称（可含模板）	szChatText	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/NewUIChatInputBox.cpp	575	575	SetText	玩家输入或名称（可含模板）	m_vecChatHistory[m_iCurChatHistory].c_str()	见调用参数
+Source/Main/source/NewUIChatInputBox.cpp	586	586	SetText	玩家输入或名称（可含模板）	m_vecChatHistory[m_iCurChatHistory].c_str()	见调用参数
+Source/Main/source/NewUIChatInputBox.cpp	600	600	SetText	玩家输入或名称（可含模板）	m_vecWhsprIDHistory[m_iCurWhisperIDHistory].c_str()	见调用参数
+Source/Main/source/NewUIChatInputBox.cpp	611	611	SetText	玩家输入或名称（可含模板）	m_vecWhsprIDHistory[m_iCurWhisperIDHistory].c_str()	见调用参数
+Source/Main/source/NewUIChatInputBox.cpp	684	684	RenderText	玩家输入或名称（可含模板）	szWhisperID	见调用参数
+Source/Main/source/NewUIChatInputBox.cpp	768	768	RenderText	语言表或实体目录	strTooltip	"L749 unicode::_sprintf(strTooltip, ""%s"", GlobalText[iTextIndex[m_iTooltipType]]);"
+Source/Main/source/NewUIChatInputBox.cpp	822	822	SetText	输入控件的上游值	strWhsprID	见调用参数
+Source/Main/source/NewUIChatLogWindow.cpp	146	146	RenderText	玩家输入或名称（可含模板）	strLine.c_str()	"L144 type_string strLine = strIDUTF8 + "" : "" + pMsgText->GetText();"
+Source/Main/source/NewUIChatLogWindow.cpp	150	150	RenderText	玩家输入或名称（可含模板）	pMsgText->GetText().c_str()	见调用参数
+Source/Main/source/NewUIChatLogWindow.cpp	260	260	RenderText	玩家输入或名称（可含模板）	strLine.c_str()	"L259 type_string strLine = strIDUTF8 + "" : "" + pMsgText->GetText();"
+Source/Main/source/NewUIChatLogWindow.cpp	264	264	RenderText	玩家输入或名称（可含模板）	pMsgText->GetText().c_str()	见调用参数
+Source/Main/source/NewUIChatLogWindow.cpp	353	353	AddText	声明或绘制转发	const type_string& strID	见调用参数
+Source/Main/source/NewUIChatLogWindow.h	169	169	AddText	声明或绘制转发	const type_string& strID	见调用参数
+Source/Main/source/NewUICommandWindow.cpp	262	262	RenderText	玩家输入或名称（可含模板）	CharacterNameToUtf8(c->ID).c_str()	见调用参数
+Source/Main/source/NewUICommonMessageBox.cpp	127	127	SetText	声明或绘制转发	const unicode::t_char* strText	见调用参数
+Source/Main/source/NewUICommonMessageBox.cpp	277	277	RenderText	文本缓冲或调用方传入	m_strText.c_str()	见调用参数
+Source/Main/source/NewUICommonMessageBox.cpp	281	281	RenderText	文本缓冲或调用方传入	m_strText.c_str()	见调用参数
+Source/Main/source/NewUICommonMessageBox.cpp	297	297	RenderText	文本缓冲或调用方传入	m_strText.c_str()	见调用参数
+Source/Main/source/NewUICommonMessageBox.cpp	535	535	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICommonMessageBox.cpp	566	566	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICommonMessageBox.cpp	594	594	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	消息列表在 AddMsg 后逐条绘制。
+Source/Main/source/NewUICommonMessageBox.cpp	990	990	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICommonMessageBox.cpp	1040	1040	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICommonMessageBox.cpp	1068	1068	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	消息列表在 AddMsg 后逐条绘制。
+Source/Main/source/NewUICommonMessageBox.h	105	105	SetText	声明或绘制转发	const unicode::t_char* strText	见调用参数
+Source/Main/source/NewUICommonMessageBox.h	181	181	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICommonMessageBox.h	237	237	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICryWolf.cpp	304	305	RenderText	中文表项（可含动态值）	Text	L304 wsprintf ( Text, GlobalText[1948], Dark_elf_Num ); #1948
+Source/Main/source/NewUICryWolf.cpp	317	318	RenderText	中文表项（可含动态值）	Text	L317 wsprintf ( Text, GlobalText[1949]); #1949
+Source/Main/source/NewUICryWolf.cpp	436	437	RenderText	语言表或实体目录	Box_String[0]	Box_String 由狼魂要塞活动的分行提示生成。
+Source/Main/source/NewUICryWolf.cpp	440	441	RenderText	语言表或实体目录	Box_String[1]	Box_String 由狼魂要塞活动的分行提示生成。
+Source/Main/source/NewUICryWolf.cpp	472	473	RenderText	语言表或实体目录	Box_String[0]	Box_String 由狼魂要塞活动的分行提示生成。
+Source/Main/source/NewUICryWolf.cpp	477	478	RenderText	语言表或实体目录	Box_String[1]	Box_String 由狼魂要塞活动的分行提示生成。
+Source/Main/source/NewUICursedTempleEnter.cpp	35	35	DrawText	声明或绘制转发	char* text	见调用参数
+Source/Main/source/NewUICursedTempleEnter.cpp	51	51	RenderText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUICursedTempleEnter.cpp	242	242	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUICursedTempleEnter.cpp	249	249	DrawText	中文表项（可含动态值）	Text	L248 sprintf( Text, GlobalText[2358]); #2358
+Source/Main/source/NewUICursedTempleEnter.cpp	258	258	DrawText	中文表项（可含动态值）	Text	L257 sprintf(Text, GlobalText[2370], enterlevel); #2370
+Source/Main/source/NewUICursedTempleEnter.cpp	277	277	DrawText	中文表项（可含动态值）	Text	"L276 sprintf( Text, ""%s %s"", Text, GlobalText[2412] ); #2412"
+Source/Main/source/NewUICursedTempleEnter.cpp	283	283	DrawText	中文表项（可含动态值）	Text	"L282 sprintf( Text, ""%s %s"", Text, GlobalText[2413] ); #2413"
+Source/Main/source/NewUICursedTempleEnter.cpp	289	289	DrawText	中文表项（可含动态值）	Text	L288 sprintf( Text, GlobalText[2373], m_EnterCount); #2373
+Source/Main/source/NewUICursedTempleEnter.cpp	295	295	DrawText	中文表项（可含动态值）	Text	L294 sprintf( Text, GlobalText[2366]); #2366
+Source/Main/source/NewUICursedTempleEnter.cpp	329	329	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUICursedTempleEnter.h	56	56	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUICursedTempleResult.cpp	26	27	DrawText	声明或绘制转发	char* text	见调用参数
+Source/Main/source/NewUICursedTempleResult.cpp	42	43	RenderText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUICursedTempleResult.cpp	239	231	RenderTextLine	声明或绘制转发	const CursedTempleGameResult& resultinfo	见调用参数
+Source/Main/source/NewUICursedTempleResult.cpp	252	244	DrawText	中文表项（可含动态值）	Text	L242 unicode::_sprintf( Text, GlobalText[2388] ); #2388
+Source/Main/source/NewUICursedTempleResult.cpp	256	248	DrawText	玩家输入或名称（可含模板）	Text	L247 unicode::_sprintf( Text, resultinfo.s_characterId);
+Source/Main/source/NewUICursedTempleResult.cpp	260	252	DrawText	语言表或实体目录	Text	L251 sprintf( Text, gCharacterManager.GetCharacterClassText(resultinfo.s_class));
+Source/Main/source/NewUICursedTempleResult.cpp	264	256	DrawText	数值或时间格式	Text	"L255 unicode::_sprintf( Text, ""%d"", resultinfo.s_addexp);"
+Source/Main/source/NewUICursedTempleResult.cpp	268	260	DrawText	数值或时间格式	Text	"L259 unicode::_sprintf( Text, ""%d"", resultinfo.s_point);"
+Source/Main/source/NewUICursedTempleResult.cpp	271	263	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUICursedTempleResult.cpp	277	269	DrawText	中文表项（可含动态值）	Text	L268 unicode::_sprintf( Text, GlobalText[2414]); #2414
+Source/Main/source/NewUICursedTempleResult.cpp	281	273	DrawText	中文表项（可含动态值）	Text	"L272 unicode::_sprintf( Text, "" %s %s %s %s %s"", GlobalText[2415], GlobalText[681], GlobalText[1973], GlobalText[683], GlobalText[682]); #2415,#681,#1973,#683,#682"
+Source/Main/source/NewUICursedTempleResult.cpp	295	287	RenderTextLine	玩家输入或名称（可含模板）	info	RenderTextLine 读取单条比赛结果的名称、职业、经验、分数。
+Source/Main/source/NewUICursedTempleResult.cpp	311	303	RenderTextLine	玩家输入或名称（可含模板）	info	RenderTextLine 读取单条比赛结果的名称、职业、经验、分数。
+Source/Main/source/NewUICursedTempleResult.cpp	317	309	DrawText	中文表项（可含动态值）	Text	L308 sprintf( Text, GlobalText[2416]); #2416
+Source/Main/source/NewUICursedTempleResult.cpp	327	319	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUICursedTempleResult.h	82	82	RenderTextLine	声明或绘制转发	const CursedTempleGameResult& resultinfo	见调用参数
+Source/Main/source/NewUICursedTempleResult.h	83	83	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUICursedTempleSystem.cpp	215	216	DrawText	声明或绘制转发	char* text	见调用参数
+Source/Main/source/NewUICursedTempleSystem.cpp	231	232	RenderText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUICursedTempleSystem.cpp	1088	1090	DrawText	中文表项（可含动态值）	TextList[j]	TextList 在 L1049–1083 由 #2400–2411 及空行组成。
+Source/Main/source/NewUICustomMessageBox.cpp	343	343	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	356	356	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	386	386	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	AddMsg 后的消息列表。
+Source/Main/source/NewUICustomMessageBox.cpp	763	763	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	814	814	RenderText	玩家输入或名称（可含模板）	strInput.c_str()	输入框 GetText → strInput。
+Source/Main/source/NewUICustomMessageBox.cpp	817	817	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	847	847	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	AddMsg 后的消息列表。
+Source/Main/source/NewUICustomMessageBox.cpp	983	983	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	1121	1121	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	1152	1152	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	AddMsg 后的消息列表。
+Source/Main/source/NewUICustomMessageBox.cpp	1225	1225	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	1364	1364	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	1395	1395	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	AddMsg 后的消息列表。
+Source/Main/source/NewUICustomMessageBox.cpp	1430	1430	SetText	声明或绘制转发		初始化时调用 SetText()。
+Source/Main/source/NewUICustomMessageBox.cpp	1436	1436	SetText	声明或绘制转发	void	见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	1489	1489	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	1556	1556	SetText	语言表或实体目录	GlobalText[nBtnIndex[i]]	见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	1565	1565	SetText	中文表项（可含动态值）	szTemp	L1564 unicode::_sprintf(szTemp, GlobalText[1808], 10*(k+1), 500000*(k+1)); #1808
+Source/Main/source/NewUICustomMessageBox.cpp	1601	1601	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	1632	1632	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	AddMsg 后的消息列表。
+Source/Main/source/NewUICustomMessageBox.cpp	1933	1933	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	2156	2156	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	2187	2187	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	AddMsg 后的消息列表。
+Source/Main/source/NewUICustomMessageBox.cpp	2869	2869	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	3007	3007	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	3017	3017	RenderText	中文表项（可含动态值）	szText	L3016 sprintf( szText, GlobalText[734] ); #734
+Source/Main/source/NewUICustomMessageBox.cpp	3024	3024	RenderText	中文表项（可含动态值）	szText	L3023 sprintf( szText, GlobalText[872] ); #872
+Source/Main/source/NewUICustomMessageBox.cpp	3026	3026	RenderText	中文表项（可含动态值）	szText	L3025 sprintf( szText, GlobalText[873], Hero->ID ); #873
+Source/Main/source/NewUICustomMessageBox.cpp	3028	3028	RenderText	中文表项（可含动态值）	szText	L3027 sprintf( szText, GlobalText[1680], Hero->ID ); #1680
+Source/Main/source/NewUICustomMessageBox.cpp	3032	3032	RenderText	中文表项（可含动态值）	szText	L3031 sprintf( szText, GlobalText[870], Hero->ID ); #870
+Source/Main/source/NewUICustomMessageBox.cpp	3034	3034	RenderText	中文表项（可含动态值）	szText	L3033 sprintf( szText, GlobalText[871], Hero->ID ); #871
+Source/Main/source/NewUICustomMessageBox.cpp	3038	3038	RenderText	中文表项（可含动态值）	szText	L3037 sprintf( szText, GlobalText[2194], Hero->ID ); #2194
+Source/Main/source/NewUICustomMessageBox.cpp	3143	3143	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	3277	3277	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	3307	3307	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	AddMsg 后的消息列表。
+Source/Main/source/NewUICustomMessageBox.cpp	3488	3488	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	3521	3521	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	3551	3551	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	AddMsg 后的消息列表。
+Source/Main/source/NewUICustomMessageBox.cpp	3777	3777	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	3808	3808	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	3838	3838	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	AddMsg 后的消息列表。
+Source/Main/source/NewUICustomMessageBox.cpp	3969	3969	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	4002	4002	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	4009	4009	RenderText	玩家输入或名称（可含模板）	strDuelID	"L4008 sprintf(strDuelID, ""[%s]"", g_DuelMgr.GetDuelPlayerID(DUEL_ENEMY));"
+Source/Main/source/NewUICustomMessageBox.cpp	4128	4128	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	4161	4161	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	4173	4173	RenderText	中文表项（可含动态值）	strDuelID	L4172 sprintf(strDuelID, GlobalText[2695], m_szWinnerID); #2695
+Source/Main/source/NewUICustomMessageBox.cpp	4175	4175	RenderText	中文表项（可含动态值）	strDuelID	L4174 sprintf(strDuelID, GlobalText[2696], m_szLoserID); #2696
+Source/Main/source/NewUICustomMessageBox.cpp	4265	4265	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	4404	4404	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	4413	4413	RenderText	语言表或实体目录	title	MonsterScript[450].Name，樱花活动兑换NPC。
+Source/Main/source/NewUICustomMessageBox.cpp	4420	4420	RenderText	中文表项（可含动态值）	titleinfo	"L4419 sprintf(titleinfo, ""%s"", GlobalText[2544]); #2544"
+Source/Main/source/NewUICustomMessageBox.cpp	5799	5799	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	5919	5919	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	5929	5929	RenderText	中文常量（可含动态值）	szText	"L5928 strcpy_s(szText, u8""\u5e78\u8fd0\u9053\u5177\u5151\u6362"");"
+Source/Main/source/NewUICustomMessageBox.cpp	5934	5934	RenderText	中文常量（可含动态值）	szText	"L5933 strcpy_s(szText, u8""\u53ef\u4ee5\u5728\u6b64\u5151\u6362\u6216\u7cbe\u70bc\u5e78\u8fd0\u9053\u5177\u3002"");"
+Source/Main/source/NewUICustomMessageBox.cpp	5992	5992	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	6110	6110	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	6120	6120	RenderText	中文表项（可含动态值）	szText	L6119 sprintf( szText, GlobalText[1227] ); #1227
+Source/Main/source/NewUICustomMessageBox.cpp	6125	6125	RenderText	中文表项（可含动态值）	szText	L6124 sprintf( szText, GlobalText[1202] ); #1202
+Source/Main/source/NewUICustomMessageBox.cpp	6127	6127	RenderText	中文表项（可含动态值）	szText	L6126 sprintf( szText, GlobalText[1203], Hero->ID ); #1203
+Source/Main/source/NewUICustomMessageBox.cpp	6182	6182	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	6303	6303	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	6313	6313	RenderText	中文表项（可含动态值）	szText	L6312 sprintf( szText, GlobalText[1227] ); #1227
+Source/Main/source/NewUICustomMessageBox.cpp	6318	6318	RenderText	中文表项（可含动态值）	szText	L6317 sprintf( szText, GlobalText[1228] ); #1228
+Source/Main/source/NewUICustomMessageBox.cpp	6322	6322	RenderText	中文表项（可含动态值）	szText	L6317 sprintf( szText, GlobalText[1228] ); #1228
+Source/Main/source/NewUICustomMessageBox.cpp	6324	6324	RenderText	中文表项（可含动态值）	szText	L6317 sprintf( szText, GlobalText[1228] ); #1228
+Source/Main/source/NewUICustomMessageBox.cpp	6381	6381	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	6528	6528	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	6538	6538	RenderText	中文表项（可含动态值）	szText	L6537 sprintf( szText, GlobalText[2206] ); #2206
+Source/Main/source/NewUICustomMessageBox.cpp	6547	6547	RenderText	中文表项（可含动态值）	szText	L6546 sprintf( szText, GlobalText[2074] ); #2074
+Source/Main/source/NewUICustomMessageBox.cpp	6556	6556	RenderText	中文表项（可含动态值）	Textlist[i]	CutText3(#2198) 的输出行。
+Source/Main/source/NewUICustomMessageBox.cpp	6567	6567	RenderText	中文表项（可含动态值）	Textlist[i]	CutText3(#2199) 的输出行。
+Source/Main/source/NewUICustomMessageBox.cpp	6627	6627	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	6746	6746	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	6756	6756	RenderText	中文表项（可含动态值）	szText	L6755 sprintf( szText, GlobalText[2666] ); #2666
+Source/Main/source/NewUICustomMessageBox.cpp	6761	6761	RenderText	中文表项（可含动态值）	szText	L6760 sprintf( szText, GlobalText[2667] ); #2667
+Source/Main/source/NewUICustomMessageBox.cpp	6763	6763	RenderText	中文表项（可含动态值）	szText	L6762 sprintf( szText, GlobalText[2668] ); #2668
+Source/Main/source/NewUICustomMessageBox.cpp	6818	6818	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	6937	6937	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	6947	6947	RenderText	中文表项（可含动态值）	szText	L6946 sprintf( szText, GlobalText[2671] ); #2671
+Source/Main/source/NewUICustomMessageBox.cpp	6952	6952	RenderText	中文表项（可含动态值）	szText	L6951 sprintf( szText, GlobalText[2672] ); #2672
+Source/Main/source/NewUICustomMessageBox.cpp	6954	6954	RenderText	中文表项（可含动态值）	szText	L6953 sprintf( szText, GlobalText[2673] ); #2673
+Source/Main/source/NewUICustomMessageBox.cpp	7059	7059	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	7086	7086	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	7096	7096	RenderText	中文表项（可含动态值）	szText	L7095 sprintf( szText, GlobalText[1885] ); #1885
+Source/Main/source/NewUICustomMessageBox.cpp	7101	7101	RenderText	中文表项（可含动态值）	szText	L7100 sprintf( szText, GlobalText[1886] ); #1886
+Source/Main/source/NewUICustomMessageBox.cpp	7273	7273	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	7359	7359	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	7391	7391	RenderText	窗口调用方传入	(*vi)->strMsg.c_str()	AddMsg 后的消息列表。
+Source/Main/source/NewUICustomMessageBox.cpp	7571	7571	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	7687	7687	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.cpp	7697	7697	RenderText	中文表项（可含动态值）	szText	L7696 sprintf( szText, GlobalText[1890] ); #1890
+Source/Main/source/NewUICustomMessageBox.cpp	7702	7702	RenderText	中文表项（可含动态值）	szText	L7701 sprintf( szText, GlobalText[1932] ); #1932
+Source/Main/source/NewUICustomMessageBox.cpp	7704	7704	RenderText	中文表项（可含动态值）	szText	L7703 sprintf( szText, GlobalText[1933] ); #1933
+Source/Main/source/NewUICustomMessageBox.cpp	7706	7706	RenderText	中文表项（可含动态值）	szText	L7705 sprintf( szText, GlobalText[1934] ); #1934
+Source/Main/source/NewUICustomMessageBox.h	85	85	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	180	180	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	233	233	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	275	275	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	321	321	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	328	328	SetText	声明或绘制转发	void	见调用参数
+Source/Main/source/NewUICustomMessageBox.h	368	368	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	516	516	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	549	549	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	582	582	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	619	619	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	657	657	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	688	688	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	724	724	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	760	760	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	790	790	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	841	841	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	876	876	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	911	911	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	945	945	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	978	978	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	1011	1011	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUICustomMessageBox.h	1042	1042	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIDoppelGangerFrame.cpp	110	110	RenderText	中文表项（可含动态值）	szText	L109 sprintf(szText, GlobalText[2772], m_iEnteredMonsters, m_iMaxMonsters); #2772
+Source/Main/source/NewUIDoppelGangerFrame.cpp	123	123	RenderText	数值或时间格式	szText	"L121 sprintf(szText, ""%.2d:%.2d:%.2d"", iMinute, m_iTime%60, iSecond);"
+Source/Main/source/NewUIDoppelGangerWindow.cpp	143	143	RenderText	中文表项（可含动态值）	szTextOut[0]	CutStr(#2757) 的第 1、2 行。
+Source/Main/source/NewUIDoppelGangerWindow.cpp	144	144	RenderText	中文表项（可含动态值）	szTextOut[1]	CutStr(#2757) 的第 1、2 行。
+Source/Main/source/NewUIDoppelGangerWindow.cpp	146	146	RenderText	中文表项（可含动态值）	szTextOut[0]	CutStr(#2758) 的第 1、2 行。
+Source/Main/source/NewUIDoppelGangerWindow.cpp	147	147	RenderText	中文表项（可含动态值）	szTextOut[1]	CutStr(#2758) 的第 1、2 行。
+Source/Main/source/NewUIDoppelGangerWindow.cpp	183	183	RenderText	中文表项（可含动态值）	szText	L181 sprintf(szText, GlobalText[2762], m_iRemainTime); #2762
+Source/Main/source/NewUIDoppelGangerWindow.cpp	259	259	RenderText	中文表项（可含动态值）	szText	"L258 unicode::_sprintf(szText, ""%s"", GlobalText[2756]); #2756"
+Source/Main/source/NewUIDuelWatchMainFrameWindow.cpp	109	109	RenderText	玩家输入或名称（可含模板）	g_DuelMgr.GetDuelPlayerID(DUEL_HERO)	见调用参数
+Source/Main/source/NewUIDuelWatchMainFrameWindow.cpp	110	110	RenderText	玩家输入或名称（可含模板）	g_DuelMgr.GetDuelPlayerID(DUEL_ENEMY)	见调用参数
+Source/Main/source/NewUIDuelWatchUserListWindow.cpp	102	102	RenderText	玩家输入或名称（可含模板）	g_DuelMgr.GetDuelWatchUser(i)	见调用参数
+Source/Main/source/NewUIDuelWatchWindow.cpp	159	159	RenderText	中文表项（可含动态值）	szText	L158 unicode::_sprintf(szText, GlobalText[2700], i + 1); #2700
+Source/Main/source/NewUIDuelWatchWindow.cpp	173	173	RenderText	玩家输入或名称（可含模板）	g_DuelMgr.GetDuelChannelUserID1(i)	见调用参数
+Source/Main/source/NewUIDuelWatchWindow.cpp	174	174	RenderText	玩家输入或名称（可含模板）	g_DuelMgr.GetDuelChannelUserID2(i)	见调用参数
+Source/Main/source/NewUIDuelWatchWindow.cpp	247	247	RenderText	中文表项（可含动态值）	szText	"L246 unicode::_sprintf(szText, ""%s"", GlobalText[2698]); #2698"
+Source/Main/source/NewUIDuelWindow.cpp	104	104	RenderText	玩家输入或名称（可含模板）	g_DuelMgr.GetDuelPlayerID(DUEL_HERO)	见调用参数
+Source/Main/source/NewUIDuelWindow.cpp	105	105	RenderText	数值或时间格式	strMyScore	"L97 unicode::_sprintf(strMyScore, ""%d"", g_DuelMgr.GetScore(DUEL_HERO));"
+Source/Main/source/NewUIDuelWindow.cpp	107	107	RenderText	玩家输入或名称（可含模板）	g_DuelMgr.GetDuelPlayerID(DUEL_ENEMY)	见调用参数
+Source/Main/source/NewUIDuelWindow.cpp	108	108	RenderText	数值或时间格式	strDuelScore	"L98 unicode::_sprintf(strDuelScore, ""%d"", g_DuelMgr.GetScore(DUEL_ENEMY));"
+Source/Main/source/NewUIEmpireGuardianNPC.cpp	128	128	RenderText	中文表项（可含动态值）	szTextOut[0]	CutStr(#2796) 的第 1、2 行。
+Source/Main/source/NewUIEmpireGuardianNPC.cpp	129	129	RenderText	中文表项（可含动态值）	szTextOut[1]	CutStr(#2796) 的第 1、2 行。
+Source/Main/source/NewUIEmpireGuardianNPC.cpp	150	150	RenderText	中文表项（可含动态值）	szTextOut[0]	CutStr(#2838) 的第 1、2 行。
+Source/Main/source/NewUIEmpireGuardianNPC.cpp	151	151	RenderText	中文表项（可含动态值）	szTextOut[1]	CutStr(#2838) 的第 1、2 行。
+Source/Main/source/NewUIEmpireGuardianTimer.cpp	92	92	RenderText	中文表项（可含动态值）	szText	L91 sprintf(szText, GlobalText[2805], m_iDay, m_iZone); #2805
+Source/Main/source/NewUIEmpireGuardianTimer.cpp	104	104	RenderText	中文表项（可含动态值）	szText	"L103 sprintf(szText,""%s (%s)"", GlobalText[865], GlobalText[2845]); #865,#2845"
+Source/Main/source/NewUIEmpireGuardianTimer.cpp	125	125	RenderText	数值或时间格式	szText	"L123 sprintf(szText, ""%.2d:%.2d(%d)"", iMinute, iSecond%60, m_iMonsterCount);"
+Source/Main/source/NewUIEnterDevilSquare.cpp	200	200	RenderText	语言表或实体目录	txtline[j]	int tl = SeparateTextIntoLines(GlobalText[832], txtline[0], NUM_LINE_CMB, MAX_LENGTH_CMB);
+Source/Main/source/NewUIExchangeLuckyCoin.cpp	138	138	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIExchangeLuckyCoin.cpp	155	155	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIExchangeLuckyCoin.h	81	81	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIGateSwitchWindow.cpp	218	218	RenderText	中文表项（可含动态值）	szText	"L217 unicode::_sprintf(szText, ""%s"", GlobalText[1475]); #1475"
+Source/Main/source/NewUIGatemanWindow.cpp	218	218	RenderText	中文表项（可含动态值）	szText	"L217 unicode::_sprintf(szText, ""%s"", GlobalText[1596]); #1596"
+Source/Main/source/NewUIGatemanWindow.cpp	312	312	RenderText	中文表项（可含动态值）	szText	L311 unicode::_sprintf( szText, GlobalText[1602], szGold ); #1602
+Source/Main/source/NewUIGatemanWindow.cpp	328	328	RenderText	中文表项（可含动态值）	szText	"L327 unicode::_sprintf( szText, ""%s %s"", szGold, GlobalText[224] ); #224"
+Source/Main/source/NewUIGatemanWindow.cpp	344	344	RenderText	中文表项（可含动态值）	szText	L343 unicode::_sprintf ( szText, GlobalText[1600], szGold ); #1600
+Source/Main/source/NewUIGatemanWindow.cpp	352	352	RenderText	中文表项（可含动态值）	szText	L351 unicode::_sprintf ( szText, GlobalText[1618], szGold ); #1618
+Source/Main/source/NewUIGatemanWindow.cpp	388	388	RenderText	中文表项（可含动态值）	szText	L377 unicode::_sprintf ( szText, GlobalText[1632], szGold ); #1632
+Source/Main/source/NewUIGensRanking.cpp	103	103	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIGensRanking.cpp	153	153	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIGensRanking.cpp	163	163	RenderText	中文表项（可含动态值）	szText	L162 sprintf(szText, GlobalText[3090]); #3090
+Source/Main/source/NewUIGensRanking.cpp	168	168	RenderText	中文表项（可含动态值）	szText	L166 sprintf(szText, GlobalText[3091]); #3091
+Source/Main/source/NewUIGensRanking.cpp	175	175	RenderText	语言表或实体目录	szText	"L173 sprintf(szText, ""%s"", GetGensTeamName());"
+Source/Main/source/NewUIGensRanking.cpp	179	179	RenderText	中文表项（可含动态值）	szText	L177 sprintf(szText, GlobalText[3095]); #3095
+Source/Main/source/NewUIGensRanking.cpp	182	182	RenderText	语言表或实体目录	szText+1	GetTitleName(Hero->m_byRankIndex)，从家族称号取值。
+Source/Main/source/NewUIGensRanking.cpp	188	188	RenderText	中文表项（可含动态值）	szText	L186 sprintf(szText, GlobalText[3098]); #3098
+Source/Main/source/NewUIGensRanking.cpp	193	193	RenderText	中文表项（可含动态值）	szText	L192 sprintf(szText, GlobalText[3099], GetRanking()); #3099
+Source/Main/source/NewUIGensRanking.cpp	199	199	RenderText	中文表项（可含动态值）	szText	L197 sprintf(szText, GlobalText[3096]); #3096
+Source/Main/source/NewUIGensRanking.cpp	204	204	RenderText	数值或时间格式	szText	"L203 sprintf(szText, ""%d"", GetContribution());"
+Source/Main/source/NewUIGensRanking.cpp	217	217	RenderText	中文表项（可含动态值）	_szText[j]	#3097 带 GetNextContribution 数值，再逐行绘制。
+Source/Main/source/NewUIGensRanking.cpp	225	225	RenderText	中文表项（可含动态值）	szText	L222 sprintf(szText, GlobalText[3100]); #3100
+Source/Main/source/NewUIGensRanking.h	116	116	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIGoldBowmanLena.cpp	12	12	RenderText	声明或绘制转发	char* text	见调用参数
+Source/Main/source/NewUIGoldBowmanLena.cpp	21	21	RenderText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUIGoldBowmanLena.cpp	190	190	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIGoldBowmanLena.cpp	211	211	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIGoldBowmanLena.cpp	217	217	RenderText	语言表或实体目录	Text	getMonsterName(236)。
+Source/Main/source/NewUIGoldBowmanLena.cpp	222	222	RenderText	语言表或实体目录	Text	L221 sprintf( Text, GlobalText[700+i] );
+Source/Main/source/NewUIGoldBowmanLena.cpp	229	229	RenderText	中文表项（可含动态值）	Text	"L228 sprintf( Text, ""%s"", GlobalText[245]); #245"
+Source/Main/source/NewUIGoldBowmanLena.cpp	233	233	RenderText	数值或时间格式	Text	乘数标记 X 后接 registerItem 或 g_shEventChipCount 的十进制计数。
+Source/Main/source/NewUIGoldBowmanLena.cpp	237	237	RenderText	中文表项（可含动态值）	Text	"L236 sprintf( Text, ""%s"", GlobalText[246] ); #246"
+Source/Main/source/NewUIGoldBowmanLena.cpp	241	241	RenderText	数值或时间格式	Text	乘数标记 X 后接 registerItem 或 g_shEventChipCount 的十进制计数。
+Source/Main/source/NewUIGoldBowmanLena.cpp	246	246	RenderText	语言表或实体目录	Text	L245 sprintf( Text, GlobalText[703+j] );
+Source/Main/source/NewUIGoldBowmanLena.h	67	67	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIGoldBowmanWindow.cpp	13	13	RenderText	声明或绘制转发	char* text	见调用参数
+Source/Main/source/NewUIGoldBowmanWindow.cpp	22	22	RenderText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUIGoldBowmanWindow.cpp	113	113	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/NewUIGoldBowmanWindow.cpp	239	239	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIGoldBowmanWindow.cpp	245	245	RenderText	语言表或实体目录	Text	getMonsterName(236)。
+Source/Main/source/NewUIGoldBowmanWindow.cpp	249	249	RenderText	中文表项（可含动态值）	Text	L248 sprintf( Text, GlobalText[891]); #891
+Source/Main/source/NewUIGoldBowmanWindow.cpp	253	253	RenderText	中文表项（可含动态值）	Text	L252 sprintf( Text, GlobalText[892]); #892
+Source/Main/source/NewUIGoldBowmanWindow.cpp	257	257	RenderText	中文表项（可含动态值）	Text	L256 sprintf( Text, GlobalText[897]); #897
+Source/Main/source/NewUIGoldBowmanWindow.cpp	261	261	RenderText	中文表项（可含动态值）	Text	L260 sprintf( Text, GlobalText[898]); #898
+Source/Main/source/NewUIGoldBowmanWindow.cpp	268	268	RenderText	中文表项（可含动态值）	Text	L267 sprintf( Text, GlobalText[893]); #893
+Source/Main/source/NewUIGoldBowmanWindow.cpp	272	272	RenderText	中文表项（可含动态值）	Text	L271 sprintf( Text, GlobalText[894]); #894
+Source/Main/source/NewUIGoldBowmanWindow.cpp	276	276	RenderText	中文表项（可含动态值）	Text	L275 sprintf( Text, GlobalText[916]); #916
+Source/Main/source/NewUIGoldBowmanWindow.cpp	280	280	RenderText	中文表项（可含动态值）	Text	L279 sprintf( Text, GlobalText[917]); #917
+Source/Main/source/NewUIGoldBowmanWindow.cpp	284	284	RenderText	服务端赠品名	g_strGiftName	WSclient.cpp:9583 从回复的 m_strGiftName 复制。
+Source/Main/source/NewUIGoldBowmanWindow.cpp	304	304	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIGoldBowmanWindow.h	68	68	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIGuardWindow.cpp	286	286	RenderText	中文表项（可含动态值）	szText	"L285 unicode::_sprintf(szText, ""%s"", GlobalText[1445]); #1445"
+Source/Main/source/NewUIGuardWindow.cpp	299	299	RenderText	中文表项（可含动态值）	szText	L297 unicode::_sprintf( szText, GlobalText[1446], GlobalText[1361] ); #1446,#1361
+Source/Main/source/NewUIGuardWindow.cpp	311	311	RenderText	中文表项（可含动态值）	szText	L308 unicode::_sprintf( szText, GlobalText[1447], GlobalText[1361] ); #1447,#1361
+Source/Main/source/NewUIGuardWindow.cpp	405	405	RenderText	中文表项（可含动态值）	szTemp	L404 sprintf( szTemp, GlobalText[1533], m_wStartYear, m_byStartMonth, m_byStartDay, m_byStartHour, m_byStartMinute ); #1533
+Source/Main/source/NewUIGuardWindow.cpp	409	409	RenderText	中文表项（可含动态值）	szTemp	L408 sprintf( szTemp, GlobalText[1534], m_wEndYear, m_byEndMonth, m_byEndDay, m_byEndHour, m_byEndMinute ); #1534
+Source/Main/source/NewUIGuardWindow.cpp	454	454	RenderText	本版表项	szTemp	L453 sprintf( szTemp, GlobalText[1546], m_wSiegeStartYear, m_bySiegeStartMonth, m_bySiegeStartDay, m_bySiegeStartHour, m_bySiegeStartMinute ); #1546
+Source/Main/source/NewUIGuardWindow.cpp	458	458	RenderText	中文表项（可含动态值）	szTemp	L457 sprintf( szTemp, GlobalText[1421], m_dwStateLeftSec/3600, (m_dwStateLeftSec%3600)/60, (m_dwStateLeftSec%3600)%60 ); #1421
+Source/Main/source/NewUIGuardWindow.cpp	516	516	RenderText	中文表项（可含动态值）	szBuffer	L515 unicode::_sprintf( szBuffer, GlobalText[1437], nMarkCount ); #1437
+Source/Main/source/NewUIGuardWindow.cpp	520	520	RenderText	中文表项（可含动态值）	szBuffer	L519 unicode::_sprintf( szBuffer, GlobalText[1438], g_GuardsMan.GetRegMarkCount() ); #1438
+Source/Main/source/NewUIGuardWindow.cpp	603	603	RenderText	中文表项（可含动态值）	szBuffer	L602 unicode::_sprintf( szBuffer, GlobalText[1443], 1, 1 ); #1443
+Source/Main/source/NewUIGuardWindow.cpp	652	652	AddText	玩家输入或名称（可含模板）	szGuildName	见调用参数
+Source/Main/source/NewUIGuardWindow.cpp	667	667	AddText	玩家输入或名称（可含模板）	szGuildName	见调用参数
+Source/Main/source/NewUIGuildInfoWindow.cpp	30	30	RenderText	声明或绘制转发	char* text	见调用参数
+Source/Main/source/NewUIGuildInfoWindow.cpp	39	39	RenderText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUIGuildInfoWindow.cpp	517	517	RenderText	中文表项（可含动态值）	Text	L513 sprintf(Text, GlobalText[180]); #180
+Source/Main/source/NewUIGuildInfoWindow.cpp	541	541	RenderText	中文表项（可含动态值）	Text	L540 sprintf( Text, GlobalText[180]); #180
+Source/Main/source/NewUIGuildInfoWindow.cpp	547	547	RenderText	玩家输入或名称（可含模板）	Text	"L546 sprintf( Text, ""%s ( Score:%d )"", GuildMark[Hero->GuildMarkIndex].GuildName, GuildTotalScore );"
+Source/Main/source/NewUIGuildInfoWindow.cpp	556	556	RenderText	中文表项（可含动态值）	Text	L555 sprintf( Text, GlobalText[180]); #180
+Source/Main/source/NewUIGuildInfoWindow.cpp	564	564	RenderText	中文表项（可含动态值）	Text	L563 sprintf( Text, GlobalText[1330]); #1330
+Source/Main/source/NewUIGuildInfoWindow.cpp	573	573	RenderText	中文表项（可含动态值）	Text	L572 sprintf( Text, GlobalText[1352]); #1352
+Source/Main/source/NewUIGuildInfoWindow.cpp	590	590	RenderText	中文表项（可含动态值）	Text	L588 sprintf(Text, GlobalText[1323]); #1323
+Source/Main/source/NewUIGuildInfoWindow.cpp	598	598	RenderText	中文表项（可含动态值）	Text	"L597 sprintf( Text,""%s :"", GlobalText[1332]); #1332"
+Source/Main/source/NewUIGuildInfoWindow.cpp	602	602	RenderText	中文表项（可含动态值）	Text	L601 sprintf( Text, GlobalText[1256],GuildTotalScore); #1256
+Source/Main/source/NewUIGuildInfoWindow.cpp	625	625	RenderText	中文表项（可含动态值）	Text	L623 sprintf( Text, GlobalText[1310], g_nGuildMemberCount ); #1310
+Source/Main/source/NewUIGuildInfoWindow.cpp	629	629	RenderText	中文表项（可含动态值）	Text	"L628 sprintf( Text, ""%s : %s"", GlobalText[1321], m_RivalGuildName[0] ? m_RivalGuildName : GlobalText[1361] ); #1321,#1361"
+Source/Main/source/NewUIGuildInfoWindow.cpp	978	978	AddText	玩家输入或名称（可含模板）	szTemp[i]	公会公告或联盟公会名与成员数。
+Source/Main/source/NewUIGuildInfoWindow.cpp	987	987	AddText	玩家输入或名称（可含模板）	pInfo->Name	见调用参数
+Source/Main/source/NewUIGuildInfoWindow.cpp	1014	1014	AddText	玩家输入或名称（可含模板）	pGuildMark	公会公告或联盟公会名与成员数。
+Source/Main/source/NewUIGuildMakeWindow.cpp	129	129	RenderText	声明或绘制转发	char* text	见调用参数
+Source/Main/source/NewUIGuildMakeWindow.cpp	138	138	RenderText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUIGuildMakeWindow.cpp	277	277	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/NewUIGuildMakeWindow.cpp	394	394	RenderText	中文表项（可含动态值）	Text	L393 sprintf( Text, GlobalText[181]); #181
+Source/Main/source/NewUIGuildMakeWindow.cpp	407	407	RenderText	中文表项（可含动态值）	Text	L406 sprintf( Text, GlobalText[182]); #182
+Source/Main/source/NewUIGuildMakeWindow.cpp	429	429	RenderText	玩家输入或名称（可含模板）	Text	"L428 sprintf( Text, ""%s : %s"", GlobalText[182], GuildMark[MARK_EDIT].GuildName );"
+Source/Main/source/NewUIGuildMakeWindow.cpp	446	446	RenderText	中文表项（可含动态值）	Text	L445 sprintf( Text, GlobalText[180]); #180
+Source/Main/source/NewUIHeroPositionInfo.cpp	237	237	SetWindowTextW	配置和中文模板	windowName.c_str()	MainInfo.WindowName 传入 DecodeDisplayText。
+Source/Main/source/NewUIHeroPositionInfo.cpp	277	277	RenderText	帧率及坐标	szText	"L271 unicode::_sprintf(szText, ""%d - %d | FPS: %.f"","
+Source/Main/source/NewUIHeroPositionInfo.cpp	386	386	RenderText	语言表或实体目录	text	地图名由 GetMapName(WorldActive) 提供，后接角色坐标。
+Source/Main/source/NewUIItemEnduranceInfo.cpp	271	271	RenderText	中文表项（可含动态值）	szText	L266 unicode::_sprintf(szText, GlobalText[2319], CPcPoints::Instance().GetNowPoint(), CPcPoints::Instance().GetMaxPoint()); #2319
+Source/Main/source/NewUIItemEnduranceInfo.cpp	400	400	RenderText	语言表或实体目录	pszName	RenderHPUI 传入的宠物或坐骑名。
+Source/Main/source/NewUIItemEnduranceInfo.cpp	429	429	RenderText	语言表或实体目录	szText	"L414 unicode::_sprintf(szText, ""%s (%d/%d)"", pItemAtt->Name, pItem->Durability, iMaxDurability);"
+Source/Main/source/NewUIItemEnduranceInfo.cpp	588	588	RenderText	中文表项（可含动态值）	szText	L583 unicode::_sprintf(szText, GlobalText[352], iNumEquipedArrowDurability, iNumArrowSetInInven); #352
+Source/Main/source/NewUIKanturuEvent.cpp	133	133	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIKanturuEvent.cpp	570	570	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIKanturuEvent.cpp	583	583	RenderText	语言表或实体目录	strTemp[i]	m_strSubject / m_strStateText 按行拆分。
+Source/Main/source/NewUIKanturuEvent.cpp	597	597	RenderText	语言表或实体目录	strTemp[j]	m_strSubject / m_strStateText 按行拆分。
+Source/Main/source/NewUIKanturuEvent.cpp	707	707	RenderText	中文表项（可含动态值）	strText	L704 unicode::_sprintf(strText, GlobalText[2180], UserCount); #2180
+Source/Main/source/NewUIKanturuEvent.cpp	718	718	RenderText	中文表项（可含动态值）	strText	L717 unicode::_sprintf(strText, GlobalText[2183], MonsterCount); #2183
+Source/Main/source/NewUIKanturuEvent.h	86	86	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUILuckyItemWnd.cpp	82	82	RenderText	语言表或实体目录	m_szSubject	按兑换或精炼状态取 GlobalText[3288]/[3289]。
+Source/Main/source/NewUILuckyItemWnd.cpp	101	101	RenderText	语言表或实体目录	GlobalText[m_sText[i].s_nTextIndex]	见调用参数
+Source/Main/source/NewUILuckyItemWnd.cpp	323	323	AddText	本版表项	3291	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	324	324	AddText	空值或清空	0	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	325	325	AddText	本版表项	2223	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	326	326	AddText	空值或清空	0	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	327	327	AddText	本版表项	3295	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	332	332	AddText	本版表项	2346	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	333	333	AddText	本版表项	3300	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	334	334	AddText	空值或清空	0	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	335	335	AddText	本版表项	3302	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	353	353	AddText	空值或清空	0	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	354	354	AddText	本版表项	1888	AddText 按 GlobalText 下标取得文本或插入空行
+Source/Main/source/NewUILuckyItemWnd.cpp	360	360	AddText	声明或绘制转发	int _nGlobalTextIndex	见调用参数
+Source/Main/source/NewUILuckyItemWnd.h	79	79	AddText	声明或绘制转发	int _nGlobalTextIndex	见调用参数
+Source/Main/source/NewUIMacroGaugeBar.cpp	110	110	RenderTipText	窗口调用方传入	m_tooltip.c_str()	控件提示文本。
+Source/Main/source/NewUIMacroMain.cpp	415	415	AddText	玩家输入或名称（可含模板）	pszText	GetInputBoxText(3) 返回玩家为拾取列表输入的文字。
+Source/Main/source/NewUIMacroMain.cpp	1803	1803	SetText	数值或时间格式	pszText	SetInputBoxNumber 经 itoa(iVal, ..., 10) 写入。
+Source/Main/source/NewUIMacroMain.cpp	1815	1815	SetText	文本缓冲或调用方传入	pszText	见调用参数
+Source/Main/source/NewUIMacroMain.cpp	1844	1844	SetText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUIMacroMain.cpp	2303	2303	AddText	玩家输入或名称（可含模板）	gmAIController->Picker_work.Name[i]	拾取器内保存的名称筛选。
+Source/Main/source/NewUIMacroSub.cpp	128	128	RenderText	窗口调用方传入	m_Name.c_str()	挂机设置控件名称。
+Source/Main/source/NewUIMacroSub.cpp	452	452	SetText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUIMacroSub.cpp	612	612	SetText	数值或时间格式	pszText	itoa(value, ..., 10) 后设置计时输入框。
+Source/Main/source/NewUIMacroSub.cpp	614	614	SetText	数值或时间格式	pszText	itoa(value, ..., 10) 后设置计时输入框。
+Source/Main/source/NewUIMainFrameWindow.cpp	378	378	RenderTipText	中文表项（可含动态值）	strTipText	L377 sprintf(strTipText, GlobalText[358], wLifeDisplay, HP_BAR_CAP); #358
+Source/Main/source/NewUIMainFrameWindow.cpp	393	393	RenderTipText	中文表项（可含动态值）	strTipText	L392 sprintf(strTipText, GlobalText[359], wMana, wManaMax); #359
+Source/Main/source/NewUIMainFrameWindow.cpp	466	466	RenderTipText	中文表项（可含动态值）	strTipText	L465 sprintf(strTipText, GlobalText[358], wLife, wLifeMax); #358
+Source/Main/source/NewUIMainFrameWindow.cpp	485	485	RenderTipText	中文表项（可含动态值）	strTipText	L484 sprintf(strTipText, GlobalText[359], wMana, wManaMax); #359
+Source/Main/source/NewUIMainFrameWindow.cpp	530	530	RenderTipText	中文表项（可含动态值）	strTipText	L529 sprintf(strTipText, GlobalText[214], dwSkillMana, dwMaxSkillMana); #214
+Source/Main/source/NewUIMainFrameWindow.cpp	577	577	RenderTipText	中文表项（可含动态值）	strTipText	L576 sprintf(strTipText, GlobalText[2037], wShield, wMaxShield); #2037
+Source/Main/source/NewUIMainFrameWindow.cpp	651	651	RenderTipText	中文表项（可含动态值）	strTipText	L650 sprintf(strTipText, GlobalText[1748], dwExperience, dwNexExperience); #1748
+Source/Main/source/NewUIMainFrameWindow.cpp	710	710	RenderTipText	中文表项（可含动态值）	strTipText	L709 sprintf(strTipText, GlobalText[1748], dwExperience, dwNexExperience); #1748
+Source/Main/source/NewUIMainFrameWindow.cpp	1121	1121	AddText	玩家输入或名称（可含模板）	"bAutoKeyMode ? ""System [2X ?] AutoPotion [ON]"" : ""System [2X ?] AutoPotion [OFF]"""	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/NewUIMasterLevel.cpp	302	303	RenderText	数值或时间格式	lpszStr	"L302 unicode::_sprintf(lpszStr, ""%d"", Get_Magic);"
+Source/Main/source/NewUIMasterLevel.cpp	766	767	RenderText	中文表项（可含动态值）	lpszStr	L766 unicode::_sprintf(lpszStr, GlobalText[1746], Master_Level_Data.nMLevel); #1746
+Source/Main/source/NewUIMasterLevel.cpp	769	770	RenderText	中文表项（可含动态值）	lpszStr	L769 unicode::_sprintf(lpszStr, GlobalText[1747], Master_Level_Data.nMLevelUpMPoint); #1747
+Source/Main/source/NewUIMasterLevel.cpp	772	773	RenderText	中文表项（可含动态值）	lpszStr	L772 unicode::_sprintf(lpszStr, GlobalText[1748], Master_Level_Data.lMasterLevel_Experince, Master_Level_Data.lNext_MasterLevel_Experince); #1748
+Source/Main/source/NewUIMasterLevel.cpp	810	811	RenderText	语言表或实体目录	lpszStr	L810 unicode::_sprintf(lpszStr, GlobalText[Job], JobPoint[0]);
+Source/Main/source/NewUIMasterLevel.cpp	812	813	RenderText	语言表或实体目录	lpszStr	L812 unicode::_sprintf(lpszStr, GlobalText[Job + 1], JobPoint[1]);
+Source/Main/source/NewUIMasterLevel.cpp	814	815	RenderText	语言表或实体目录	lpszStr	L814 unicode::_sprintf(lpszStr, GlobalText[Job + 2], JobPoint[2]);
+Source/Main/source/NewUIMasterLevel.cpp	816	817	RenderText	语言表或实体目录	lpszStr	L816 unicode::_sprintf(lpszStr, GlobalText[Job + 3], JobPoint[3]);
+Source/Main/source/NewUIMasterLevel.cpp	838	839	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", filename);"
+Source/Main/source/NewUIMasterLevel.cpp	867	868	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", filename);"
+Source/Main/source/NewUIMiniMap.cpp	264	265	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", Fname);"
+Source/Main/source/NewUIMiniMap.cpp	349	350	RenderText	语言表或实体目录	m_TooltipText.c_str()	L333 m_TooltipText = (unicode::t_string)m_Mini_Map_Data[i].Name;
+Source/Main/source/NewUIMixInventory.cpp	273	273	AddText	语言表或实体目录	i	szText 由孔位与 CreateSocketOptionText 拼接。
+Source/Main/source/NewUIMixInventory.cpp	431	431	RenderText	中文表项（可含动态值）	szText	"L428 unicode::_sprintf(szText, ""%s"", GlobalText[583]); #583"
+Source/Main/source/NewUIMixInventory.cpp	441	441	RenderText	中文表项（可含动态值）	szText	L440 unicode::_sprintf(szText, GlobalText[1623], g_nChaosTaxRate ); #1623
+Source/Main/source/NewUIMixInventory.cpp	461	461	RenderText	中文表项（可含动态值）	szText	L440 unicode::_sprintf(szText, GlobalText[1623], g_nChaosTaxRate ); #1623
+Source/Main/source/NewUIMixInventory.cpp	464	464	RenderText	中文表项（可含动态值）	szText	L440 unicode::_sprintf(szText, GlobalText[1623], g_nChaosTaxRate ); #1623
+Source/Main/source/NewUIMixInventory.cpp	484	484	RenderText	中文表项（可含动态值）	szText	#584 与 #591 生成成功率，再追加 GetPlusChaosRate 的百分比。
+Source/Main/source/NewUIMixInventory.cpp	510	510	RenderText	中文表项（可含动态值）	szText	L507 unicode::_sprintf(szText,GlobalText[584],GlobalText[2063],g_MixRecipeMgr.GetSuccessRate()); #584,#2063
+Source/Main/source/NewUIMixInventory.cpp	543	543	RenderText	中文表项（可含动态值）	szText	L540 unicode::_sprintf(szText,GlobalText[1622],szGoldText2,szGoldText); #1622
+Source/Main/source/NewUIMixInventory.cpp	568	568	RenderText	中文表项（可含动态值）	szTempText[i]	#2334 代入 GetMostSimilarRecipeName 后经 CutStr 分行。
+Source/Main/source/NewUIMixInventory.cpp	588	588	RenderText	语言表或实体目录	szTempText[i]	GetSourceName(iLine) 取得配方材料后经 CutStr 分行。
+Source/Main/source/NewUIMixInventory.cpp	599	599	RenderText	中文表项（可含动态值）	szText	L598 unicode::_sprintf(szText, GlobalText[2346]); #2346
+Source/Main/source/NewUIMixInventory.cpp	609	609	RenderText	中文表项（可含动态值）	szText	"L608 unicode::_sprintf(szText, GlobalText[2334],"" ""); #2334"
+Source/Main/source/NewUIMixInventory.cpp	612	612	RenderText	中文表项（可含动态值）	szText	L611 unicode::_sprintf(szText, GlobalText[601]); #601
+Source/Main/source/NewUIMixInventory.cpp	622	622	RenderText	中文表项（可含动态值）	szText	L611 unicode::_sprintf(szText, GlobalText[601]); #601
+Source/Main/source/NewUIMixInventory.cpp	624	624	RenderText	中文表项（可含动态值）	szText	L611 unicode::_sprintf(szText, GlobalText[601]); #601
+Source/Main/source/NewUIMixInventory.cpp	626	626	RenderText	中文表项（可含动态值）	szText	L611 unicode::_sprintf(szText, GlobalText[601]); #601
+Source/Main/source/NewUIMixInventory.cpp	632	632	RenderText	中文表项（可含动态值）	szText	L611 unicode::_sprintf(szText, GlobalText[601]); #601
+Source/Main/source/NewUIMixInventory.cpp	634	634	RenderText	中文表项（可含动态值）	szText	L611 unicode::_sprintf(szText, GlobalText[601]); #601
+Source/Main/source/NewUIMixInventory.cpp	636	636	RenderText	中文表项（可含动态值）	szText	L611 unicode::_sprintf(szText, GlobalText[601]); #601
+Source/Main/source/NewUIMixInventory.cpp	722	722	RenderText	中文表项（可含动态值）	szText	L721 unicode::_sprintf( szText, GlobalText[2220] ); #2220
+Source/Main/source/NewUIMixInventory.cpp	724	724	RenderText	中文表项（可含动态值）	szText	L723 unicode::_sprintf( szText, GlobalText[2221] ); #2221
+Source/Main/source/NewUIMixInventory.cpp	726	726	RenderText	中文表项（可含动态值）	szText	L725 unicode::_sprintf( szText, GlobalText[2084], GlobalText[2061], GlobalText[2082] ); #2084,#2061,#2082
+Source/Main/source/NewUIMixInventory.cpp	728	728	RenderText	中文表项（可含动态值）	szText	L727 unicode::_sprintf( szText, GlobalText[2098] ); #2098
+Source/Main/source/NewUIMixInventory.cpp	731	731	RenderText	中文表项（可含动态值）	szText	L730 unicode::_sprintf( szText, GlobalText[2222] ); #2222
+Source/Main/source/NewUIMixInventory.cpp	739	739	RenderText	中文表项（可含动态值）	szText	L738 unicode::_sprintf( szText, GlobalText[2102] ); #2102
+Source/Main/source/NewUIMixInventory.cpp	741	741	RenderText	中文表项（可含动态值）	szText	L740 unicode::_sprintf( szText, GlobalText[2103] ); #2103
+Source/Main/source/NewUIMixInventory.cpp	743	743	RenderText	中文表项（可含动态值）	szText	L742 unicode::_sprintf( szText, GlobalText[2104] ); #2104
+Source/Main/source/NewUIMixInventory.cpp	745	745	RenderText	中文表项（可含动态值）	szText	L744 unicode::_sprintf( szText, GlobalText[2088] ); #2088
+Source/Main/source/NewUIMixInventory.cpp	747	747	RenderText	中文表项（可含动态值）	szText	L746 unicode::_sprintf( szText, GlobalText[2100] ); #2100
+Source/Main/source/NewUIMixInventory.cpp	749	749	RenderText	中文表项（可含动态值）	szText	L748 unicode::_sprintf( szText, GlobalText[2101] ); #2101
+Source/Main/source/NewUIMixInventory.cpp	756	756	RenderText	中文表项（可含动态值）	szText	L755 unicode::_sprintf( szText, GlobalText[2071] ); #2071
+Source/Main/source/NewUIMixInventory.cpp	758	758	RenderText	中文表项（可含动态值）	szText	L757 unicode::_sprintf( szText, GlobalText[2095] ); #2095
+Source/Main/source/NewUIMixInventory.cpp	760	760	RenderText	中文表项（可含动态值）	szText	L759 unicode::_sprintf( szText, GlobalText[2096] ); #2096
+Source/Main/source/NewUIMixInventory.cpp	768	768	RenderText	中文表项（可含动态值）	szText	L767 unicode::_sprintf( szText, GlobalText[2223] ); #2223
+Source/Main/source/NewUIMixInventory.cpp	772	772	RenderText	中文表项（可含动态值）	szText	L771 unicode::_sprintf( szText, GlobalText[2262] ); #2262
+Source/Main/source/NewUIMixInventory.cpp	776	776	RenderText	中文表项（可含动态值）	szText	L775 unicode::_sprintf( szText, GlobalText[2306] ); #2306
+Source/Main/source/NewUIMixInventory.cpp	780	780	RenderText	中文表项（可含动态值）	szText	L779 unicode::_sprintf( szText, GlobalText[2261] ); #2261
+Source/Main/source/NewUIMixInventory.cpp	789	789	RenderText	中文表项（可含动态值）	szText	L788 unicode::_sprintf( szText, GlobalText[2223] ); #2223
+Source/Main/source/NewUIMixInventory.cpp	793	793	RenderText	中文表项（可含动态值）	szText	L792 unicode::_sprintf( szText, GlobalText[2565] ); #2565
+Source/Main/source/NewUIMixInventory.cpp	797	797	RenderText	中文表项（可含动态值）	szText	L796 unicode::_sprintf( szText, GlobalText[2540] ); #2540
+Source/Main/source/NewUIMixInventory.cpp	801	801	RenderText	中文表项（可含动态值）	szText	L800 unicode::_sprintf( szText, GlobalText[2306] ); #2306
+Source/Main/source/NewUIMixInventory.cpp	808	808	RenderText	中文表项（可含动态值）	szText	L807 unicode::_sprintf( szText, GlobalText[2674] ); #2674
+Source/Main/source/NewUIMixInventory.cpp	815	815	RenderText	中文表项（可含动态值）	szText	L814 unicode::_sprintf( szText, GlobalText[2675] ); #2675
+Source/Main/source/NewUIMoveCommandWindow.cpp	856	856	RenderText	语言表或实体目录	(*li)->_ReqInfo.szMainMapName	移动要求中的目标地图名。
+Source/Main/source/NewUIMoveCommandWindow.cpp	858	858	RenderText	数值或时间格式	szText	函数内 itoa 分别格式化所需等级 iReqLevel 和移动费 iReqZen。
+Source/Main/source/NewUIMoveCommandWindow.cpp	860	860	RenderText	数值或时间格式	szText	函数内 itoa 分别格式化所需等级 iReqLevel 和移动费 iReqZen。
+Source/Main/source/NewUIMoveCommandWindow.cpp	878	878	RenderText	语言表或实体目录	(*li)->_ReqInfo.szMainMapName	移动要求中的目标地图名。
+Source/Main/source/NewUIMoveCommandWindow.cpp	890	890	RenderText	数值或时间格式	szText	函数内 itoa 分别格式化所需等级 iReqLevel 和移动费 iReqZen。
+Source/Main/source/NewUIMoveCommandWindow.cpp	901	901	RenderText	数值或时间格式	szText	函数内 itoa 分别格式化所需等级 iReqLevel 和移动费 iReqZen。
+Source/Main/source/NewUIMyInventory.cpp	839	839	RenderText	中文表项（可含动态值）	strText	"L838 unicode::_sprintf(strText, ""[%s]"", GlobalText[989]); #989"
+Source/Main/source/NewUIMyInventory.cpp	864	864	RenderText	中文表项（可含动态值）	strText	"L863 unicode::_sprintf(strText, ""[%s]"", GlobalText[2651]); #2651"
+Source/Main/source/NewUIMyInventory.cpp	1520	1520	RenderText	数值或时间格式	Text	"L1519 unicode::_sprintf(Text, ""%d"", rPCRoomPtSys.GetNowPoint());"
+Source/Main/source/NewUIMyInventory.cpp	1530	1530	RenderText	数值或时间格式	Text	"L1519 unicode::_sprintf(Text, ""%d"", rPCRoomPtSys.GetNowPoint());"
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	348	348	RenderText	任务或NPC文本	g_csQuest.getQuestTitleWindow()	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	364	364	RenderText	任务或NPC文本	m_aszMsg[i]	SetMessage、GetSubject、GetSummary。
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	381	381	RenderText	任务或NPC文本	g_csQuest.getQuestTitleWindow()	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	390	390	RenderText	任务或NPC文本	g_lpszMessageBoxCustom[i]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	404	404	RenderText	任务或NPC文本	g_lpszMessageBoxCustom[i]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	427	427	RenderText	任务或NPC文本	m_aszMsg[i]	SetMessage、GetSubject、GetSummary。
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	476	476	RenderText	中文表项（可含动态值）	strText	L473 unicode::_sprintf(strText, GlobalText[868], g_csQuest.GetEventCount(2)); #868
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	478	478	RenderText	中文表项（可含动态值）	strText	L473 unicode::_sprintf(strText, GlobalText[868], g_csQuest.GetEventCount(2)); #868
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	483	483	RenderText	中文表项（可含动态值）	strText	L481 unicode::_sprintf(strText, GlobalText[829], 6); #829
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	485	485	RenderText	中文表项（可含动态值）	strText	L481 unicode::_sprintf(strText, GlobalText[829], 6); #829
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	513	513	RenderText	中文表项（可含动态值）	strText	L510 unicode::_sprintf(strText, GlobalText[868], g_csQuest.GetEventCount(3)); #868
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	515	515	RenderText	中文表项（可含动态值）	strText	L510 unicode::_sprintf(strText, GlobalText[868], g_csQuest.GetEventCount(3)); #868
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	521	521	RenderText	中文表项（可含动态值）	strText	L518 unicode::_sprintf(strText, GlobalText[829], 6); #829
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	523	523	RenderText	中文表项（可含动态值）	strText	L518 unicode::_sprintf(strText, GlobalText[829], 6); #829
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	666	666	AddText	任务或NPC文本	*iter	SetMessage、GetSubject、GetSummary。
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	686	686	AddText	任务或NPC文本	g_hFontBold	SetMessage、GetSubject、GetSummary。
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	695	695	AddText	任务或NPC文本	g_hFont	SetMessage、GetSubject、GetSummary。
+Source/Main/source/NewUIMyQuestInfoWindow.cpp	738	738	AddText	任务或NPC文本	&aRequestRewardText[i]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIMyShopInventory.cpp	15	15	RenderText	声明或绘制转发	const char* text	见调用参数
+Source/Main/source/NewUIMyShopInventory.cpp	24	24	RenderText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUIMyShopInventory.cpp	246	246	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/NewUIMyShopInventory.cpp	487	487	RenderText	中文表项（可含动态值）	Text	L486 sprintf(Text, GlobalText[1102]); #1102
+Source/Main/source/NewUIMyShopInventory.cpp	490	490	RenderTextInfo	声明或绘制转发		见调用参数
+Source/Main/source/NewUIMyShopInventory.cpp	539	539	RenderTextInfo	声明或绘制转发		见调用参数
+Source/Main/source/NewUIMyShopInventory.cpp	584	584	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/NewUIMyShopInventory.h	108	108	RenderTextInfo	声明或绘制转发		见调用参数
+Source/Main/source/NewUIMyShopInventory.h	128	128	SetText	玩家输入或名称（可含模板）	titletext.c_str()	个人商店 ChangeTitle 的标题写入输入框。
+Source/Main/source/NewUINPCDialogue.cpp	234	234	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUINPCDialogue.cpp	289	289	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUINPCDialogue.cpp	295	295	RenderText	任务或NPC文本	g_QuestMng.GetNPCName()	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUINPCDialogue.cpp	301	301	RenderText	任务或NPC文本	m_aszNPCWords[i + ND_NPC_MAX_LINE_PER_PAGE * m_nSelNPCPage]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUINPCDialogue.cpp	314	314	RenderText	任务或NPC文本	m_aszSelTexts[nStartSelTextLine+i]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUINPCDialogue.cpp	329	329	RenderText	中文表项（可含动态值）	szContribute	L327 ::sprintf(szContribute, GlobalText[2986], m_dwContributePoint); #2986
+Source/Main/source/NewUINPCDialogue.h	119	119	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUINPCQuest.cpp	216	216	RenderText	任务或NPC文本	szTemp	任务费用 ConvertGold 或怪物名和击杀进度。
+Source/Main/source/NewUINPCQuest.cpp	219	219	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUINPCQuest.cpp	244	244	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUINPCQuest.cpp	259	259	RenderText	任务或NPC文本	g_csQuest.GetNPCName(2)	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUINPCQuest.cpp	262	262	RenderText	任务或NPC文本	g_csQuest.GetNPCName(byCurQuestIndex)	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUINPCQuest.cpp	273	273	RenderText	任务或NPC文本	g_csQuest.getQuestTitle()	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUINPCQuest.cpp	282	282	RenderText	任务或NPC文本	g_lpszMessageBoxCustom[j]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUINPCQuest.cpp	303	303	RenderText	任务或NPC文本	g_lpszDialogAnswer[j][k]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUINPCQuest.cpp	348	348	RenderText	语言表或实体目录	szTemp	"L347 unicode::_sprintf(szTemp, ""%s x %d"", szItemName, nItemNum);"
+Source/Main/source/NewUINPCQuest.cpp	372	372	RenderText	任务或NPC文本	szTemp	任务费用 ConvertGold 或怪物名和击杀进度。
+Source/Main/source/NewUINPCQuest.h	79	79	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUINPCShop.cpp	251	251	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUINPCShop.cpp	273	273	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUINPCShop.cpp	299	299	RenderText	中文表项（可含动态值）	aszNotice[j]	2327、2328、2329 通过 SeparateTextIntoLines。
+Source/Main/source/NewUINPCShop.cpp	316	316	RenderText	中文表项（可含动态值）	strText	L315 unicode::_sprintf(strText, GlobalText[1623], m_iTaxRate); #1623
+Source/Main/source/NewUINPCShop.cpp	340	340	RenderText	数值或时间格式	strText	ConvertGold(AllRepairGold) 输出修理费用。
+Source/Main/source/NewUINPCShop.h	114	114	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIOptionWindow.cpp	75	75	RenderText	中文表项（可含动态值）	szText	RenderOptionSliderText 的三个调用者传音乐音量、#389、#1840，后接百分比。
+Source/Main/source/NewUIOptionWindow.cpp	821	821	RenderText	配置和中文模板	nameWindow	WindowName 加设置标题。
+Source/Main/source/NewUIPartyInfoWindow.cpp	260	260	RenderText	玩家输入或名称（可含模板）	CharacterNameToUtf8(pMember->Name).c_str()	见调用参数
+Source/Main/source/NewUIPartyInfoWindow.cpp	267	267	RenderText	玩家输入或名称（可含模板）	CharacterNameToUtf8(pMember->Name).c_str()	见调用参数
+Source/Main/source/NewUIPartyInfoWindow.cpp	273	273	RenderText	语言表或实体目录	gMapManager.GetMapName(pMember->Map)	见调用参数
+Source/Main/source/NewUIPartyInfoWindow.cpp	276	276	RenderText	数值或时间格式	szText	"L275 unicode::_sprintf(szText, ""(%d,%d)"", pMember->x, pMember->y);"
+Source/Main/source/NewUIPartyInfoWindow.cpp	283	283	RenderText	本版表项	szText	"L282 unicode::_sprintf(szText, ""%d %s %d"", pMember->currHP, GlobalText[2374], pMember->maxHP); #2374"
+Source/Main/source/NewUIPartyListWindow.cpp	261	261	RenderText	玩家输入或名称（可含模板）	CharacterNameToUtf8(Party[i].Name).c_str()	见调用参数
+Source/Main/source/NewUIPartyListWindow.cpp	273	273	RenderText	玩家输入或名称（可含模板）	CharacterNameToUtf8(Party[i].Name).c_str()	见调用参数
+Source/Main/source/NewUIPartyListWindow.cpp	322	322	RenderText	中文常量（可含动态值）	Text	"L320 sprintf(Text, u8""\u751f\u547d\uff1a%d0%%"", p->stepHP);"
+Source/Main/source/NewUIPetInfoWindow.cpp	151	151	RenderText	中文表项（可含动态值）	szText	L150 unicode::_sprintf( szText, GlobalText[1233], GlobalText[1187]); #1233,#1187
+Source/Main/source/NewUIPetInfoWindow.cpp	202	202	RenderText	中文表项（可含动态值）	szText	L201 unicode::_sprintf(szText, GlobalText[200], pPetInfo->m_wLevel); #200
+Source/Main/source/NewUIPetInfoWindow.cpp	208	208	RenderText	中文表项（可含动态值）	szText	L207 unicode::_sprintf(szText, GlobalText[358], pPetInfo->m_wLife, 255); #358
+Source/Main/source/NewUIPetInfoWindow.cpp	213	213	RenderText	中文表项（可含动态值）	szText	L212 unicode::_sprintf(szText, GlobalText[357], pPetInfo->m_dwExp1, pPetInfo->m_dwExp2); #357
+Source/Main/source/NewUIPetInfoWindow.cpp	215	215	RenderText	中文表项（可含动态值）	szText	L214 unicode::_sprintf(szText, GlobalText[203], m_aiDamage[0], m_aiDamage[1], pPetInfo->m_wAttackSuccess); #203
+Source/Main/source/NewUIPetInfoWindow.cpp	217	217	RenderText	中文表项（可含动态值）	szText	L216 unicode::_sprintf(szText, GlobalText[64], pPetInfo->m_wAttackSpeed); #64
+Source/Main/source/NewUIPetInfoWindow.cpp	241	241	RenderText	中文表项（可含动态值）	szText	L240 unicode::_sprintf(szText, GlobalText[200], pPetInfo->m_wLevel); #200
+Source/Main/source/NewUIPetInfoWindow.cpp	248	248	RenderText	中文表项（可含动态值）	szText	L247 unicode::_sprintf(szText, GlobalText[358], pPetInfo->m_wLife, 255); #358
+Source/Main/source/NewUIPetInfoWindow.cpp	253	253	RenderText	中文表项（可含动态值）	szText	L252 unicode::_sprintf(szText, GlobalText[357], pPetInfo->m_dwExp1, pPetInfo->m_dwExp2); #357
+Source/Main/source/NewUIPetInfoWindow.cpp	256	256	RenderText	中文表项（可含动态值）	szText	L254 unicode::_sprintf(szText, GlobalText[203], m_aiDamage[0], m_aiDamage[1], #203
+Source/Main/source/NewUIPetInfoWindow.cpp	258	258	RenderText	中文表项（可含动态值）	szText	L257 unicode::_sprintf(szText, GlobalText[64], pPetInfo->m_wAttackSpeed); #64
+Source/Main/source/NewUIPetInfoWindow.cpp	260	260	RenderText	中文表项（可含动态值）	szText	L259 unicode::_sprintf(szText, GlobalText[698], (185+(pPetInfo->m_wLevel*15))); #698
+Source/Main/source/NewUIPurchaseShopInventory.cpp	15	15	RenderText	声明或绘制转发	const char* text	见调用参数
+Source/Main/source/NewUIPurchaseShopInventory.cpp	24	24	RenderText	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/NewUIPurchaseShopInventory.cpp	259	259	RenderTextInfo	声明或绘制转发		见调用参数
+Source/Main/source/NewUIPurchaseShopInventory.cpp	262	262	RenderText	玩家输入或名称（可含模板）	m_TitleText.c_str()	购买者看到的个人商店招牌 m_TitleText。
+Source/Main/source/NewUIPurchaseShopInventory.cpp	305	305	RenderTextInfo	声明或绘制转发		见调用参数
+Source/Main/source/NewUIPurchaseShopInventory.h	81	81	RenderTextInfo	声明或绘制转发		见调用参数
+Source/Main/source/NewUIQuestProgress.cpp	235	235	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIQuestProgress.cpp	284	284	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIQuestProgress.cpp	291	291	RenderText	任务或NPC文本	g_QuestMng.GetSubject(m_dwCurQuestIndex)	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIQuestProgress.cpp	294	294	RenderText	任务或NPC文本	g_QuestMng.GetNPCName()	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIQuestProgress.cpp	300	300	RenderText	玩家输入或名称（可含模板）	CharacterNameToUtf8(CharacterAttribute->Name).c_str()	见调用参数
+Source/Main/source/NewUIQuestProgress.cpp	308	308	RenderText	任务或NPC文本	m_aszNPCWords[i + QP_NPC_MAX_LINE_PER_PAGE * m_nSelNPCPage]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIQuestProgress.cpp	316	316	RenderText	任务或NPC文本	m_aszPlayerWords[i]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIQuestProgress.cpp	319	319	RenderText	任务或NPC文本	m_aszPlayerWords[i]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIQuestProgress.cpp	497	497	AddText	任务或NPC文本	&aRequestRewardText[i]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIQuestProgress.h	101	101	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIQuestProgressByEtc.cpp	219	219	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIQuestProgressByEtc.cpp	269	269	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIQuestProgressByEtc.cpp	277	277	RenderText	任务或NPC文本	g_QuestMng.GetSubject(m_dwCurQuestIndex)	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIQuestProgressByEtc.cpp	283	283	RenderText	任务或NPC文本	m_aszNPCWords[i + QPE_NPC_MAX_LINE_PER_PAGE * m_nSelNPCPage]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIQuestProgressByEtc.cpp	289	289	RenderText	任务或NPC文本	m_aszPlayerWords[i]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIQuestProgressByEtc.cpp	467	467	AddText	任务或NPC文本	&aRequestRewardText[i]	；QuestMng/旧 Quest 对话、目标或奖励表
+Source/Main/source/NewUIQuestProgressByEtc.h	95	95	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIQuickCommandWindow.cpp	255	255	RenderText	玩家输入或名称（可含模板）	m_strID	见调用参数
+Source/Main/source/NewUIQuickCommandWindow.cpp	272	272	RenderText	语言表或实体目录	GlobalText[iGlobalText[i]]	见调用参数
+Source/Main/source/NewUIRankingTop.cpp	243	243	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIRankingTop.cpp	327	327	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIRankingTop.cpp	347	347	RenderText	中文常量（可含动态值）	pszText	"L346 sprintf_s(pszText, u8""排行榜 \xb7 %s"", this->RankingName.c_str());"
+Source/Main/source/NewUIRankingTop.cpp	360	360	RenderText	服务端排行字段	this->ScoreName.c_str()	排行榜的 ScoreName 字段。
+Source/Main/source/NewUIRankingTop.cpp	390	390	RenderText	数值或时间格式	pszText	"L389 sprintf_s(pszText, ""%02d"", i + 1);"
+Source/Main/source/NewUIRankingTop.cpp	396	396	RenderText	玩家输入或名称（可含模板）	this->rankingList[i].GetName()	见调用参数
+Source/Main/source/NewUIRankingTop.cpp	404	404	RenderText	语言表或实体目录	this->rankingList[i].GetClass()	见调用参数
+Source/Main/source/NewUIRankingTop.cpp	408	408	RenderText	数值或时间格式	pszText	"L407 sprintf_s(pszText, ""%02d"", this->rankingList[i].GetScore());"
+Source/Main/source/NewUIRankingTop.h	85	85	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIRegistrationLuckyCoin.cpp	52	52	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIRegistrationLuckyCoin.cpp	68	68	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIRegistrationLuckyCoin.cpp	78	78	RenderText	中文表项（可含动态值）	szText	L77 sprintf( szText, GlobalText[1891] ); #1891
+Source/Main/source/NewUIRegistrationLuckyCoin.cpp	82	82	RenderText	中文表项（可含动态值）	szText	L81 sprintf( szText, GlobalText[2855] ); #2855
+Source/Main/source/NewUIRegistrationLuckyCoin.cpp	84	84	RenderText	中文表项（可含动态值）	szText	L83 sprintf( szText, GlobalText[2856] ); #2856
+Source/Main/source/NewUIRegistrationLuckyCoin.cpp	86	86	RenderText	中文表项（可含动态值）	szText	L85 sprintf( szText, GlobalText[2857] ); #2857
+Source/Main/source/NewUIRegistrationLuckyCoin.cpp	88	88	RenderText	中文表项（可含动态值）	szText	L87 sprintf( szText, GlobalText[2858] ); #2858
+Source/Main/source/NewUIRegistrationLuckyCoin.cpp	93	93	RenderText	中文表项（可含动态值）	szText	L92 sprintf(szText, GlobalText[1889]); #1889
+Source/Main/source/NewUIRegistrationLuckyCoin.cpp	96	96	RenderText	中文表项（可含动态值）	szText	L95 sprintf(szText, GlobalText[1893], GetRegistCount()); #1893
+Source/Main/source/NewUIRegistrationLuckyCoin.h	76	76	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUISiegeWarBase.cpp	145	145	RenderText	数值或时间格式	szText	"L142 unicode::_sprintf( szText, ""%d %d"", m_iHour, m_iMinute );"
+Source/Main/source/NewUISiegeWarBase.cpp	438	438	RenderText	数值或时间格式	szText	"L437 unicode::_sprintf( szText, ""%d"", m_CmdBuffer[i].byTeam+1 );"
+Source/Main/source/NewUISiegeWarBase.cpp	473	473	RenderText	数值或时间格式	szText	"L472 unicode::_sprintf( szText, ""%d"", iUseSkillDestKill );"
+Source/Main/source/NewUISiegeWarBase.cpp	475	475	RenderText	数值或时间格式	szText	"L474 unicode::_sprintf( szText, ""%d"", iCurKillCount );"
+Source/Main/source/NewUISiegeWarCommander.cpp	270	270	RenderText	数值或时间格式	szText	"L269 unicode::_sprintf( szText, ""%d"", m_iCurSelectBtnGroup+1 );"
+Source/Main/source/NewUIStorageInventory.cpp	149	149	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIStorageInventory.cpp	179	179	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIStorageInventory.cpp	193	193	RenderText	数值或时间格式	szTemp	仓库、持有金币及费用按 ConvertGold 格式化。
+Source/Main/source/NewUIStorageInventory.cpp	199	199	RenderText	数值或时间格式	szTemp	仓库、持有金币及费用按 ConvertGold 格式化。
+Source/Main/source/NewUIStorageInventory.cpp	218	218	RenderText	数值或时间格式	szTemp	仓库、持有金币及费用按 ConvertGold 格式化。
+Source/Main/source/NewUIStorageInventory.h	114	114	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUITextBox.cpp	103	103	RenderText	文本缓冲或调用方传入	GetLineText( iLineIndex ).c_str()	见调用参数
+Source/Main/source/NewUITextBox.cpp	111	111	AddText	声明或绘制转发	unicode::t_char* strText	见调用参数
+Source/Main/source/NewUITextBox.cpp	124	124	AddText	声明或绘制转发	const unicode::t_char* strText	见调用参数
+Source/Main/source/NewUITextBox.cpp	129	129	AddText	文本缓冲或调用方传入	strTempText	L127 sprintf( strTempText, strText );
+Source/Main/source/NewUITextBox.h	43	43	AddText	声明或绘制转发	unicode::t_char* strText	见调用参数
+Source/Main/source/NewUITextBox.h	44	44	AddText	声明或绘制转发	const unicode::t_char* strText	见调用参数
+Source/Main/source/NewUITrade.cpp	191	191	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUITrade.cpp	246	246	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUITrade.cpp	254	254	RenderText	中文表项（可含动态值）	GlobalText[226]	#226
+Source/Main/source/NewUITrade.cpp	263	263	RenderText	玩家输入或名称（可含模板）	GuildMark[i].GuildName	见调用参数
+Source/Main/source/NewUITrade.cpp	271	271	RenderText	玩家输入或名称（可含模板）	CharacterNameToUtf8(m_szYourID).c_str()	见调用参数
+Source/Main/source/NewUITrade.cpp	288	288	RenderText	中文表项（可含动态值）	szTemp	L284 unicode::_sprintf(szTemp, GlobalText[369], nLevel); #369
+Source/Main/source/NewUITrade.cpp	292	292	RenderText	中文表项（可含动态值）	szTemp	L284 unicode::_sprintf(szTemp, GlobalText[369], nLevel); #369
+Source/Main/source/NewUITrade.cpp	297	297	RenderText	中文表项（可含动态值）	szTemp	L284 unicode::_sprintf(szTemp, GlobalText[369], nLevel); #369
+Source/Main/source/NewUITrade.cpp	301	301	RenderText	玩家输入或名称（可含模板）	CharacterNameToUtf8(Hero->ID).c_str()	见调用参数
+Source/Main/source/NewUITrade.h	139	139	RenderText	声明或绘制转发		见调用参数
+Source/Main/source/NewUIUnitedMarketPlaceWindow.cpp	275	275	RenderText	中文表项（可含动态值）	szText	"L274 unicode::_sprintf(szText, ""%s"", GlobalText[3000]); #3000"
+Source/Main/source/NewUIWindowMenu.cpp	181	181	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIWindowMenu.cpp	224	224	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/NewUIWindowMenu.cpp	242	242	RenderText	语言表或实体目录	GlobalText[iTextNumber[i]]	见调用参数
+Source/Main/source/NewUIWindowMenu.h	62	62	RenderTexts	声明或绘制转发		见调用参数
+Source/Main/source/OptionWin.cpp	209	209	RenderText	中文表项（可含动态值）	GlobalText[385]	#385
+Source/Main/source/OptionWin.cpp	217	217	RenderText	中文表项（可含动态值）	apszBtnText[i]	RenderControls 的按钮数组来自 #386、#387、#919。
+Source/Main/source/OptionWin.cpp	230	230	RenderText	中文常量（可含动态值）	apszSldText[i]	滑杆依次取 #389、音乐音量、#1840，第二项沿用 NewUIOptionWindow 的同一音量设置译名。
+Source/Main/source/OptionWin.cpp	233	233	RenderText	数值或时间格式	szVal	滑杆数值 anVal 转为十进制。
+Source/Main/source/PersonalShopTitleImp.cpp	542	542	RenderText	玩家输入或名称（可含模板）	m_fullname.c_str()	见调用参数
+Source/Main/source/PersonalShopTitleImp.cpp	553	553	RenderText	玩家输入或名称（可含模板）	m_topTitle.c_str()	见调用参数
+Source/Main/source/PersonalShopTitleImp.cpp	555	555	RenderText	玩家输入或名称（可含模板）	m_bottomTitle.c_str()	见调用参数
+Source/Main/source/PersonalShopTitleImp.cpp	561	561	RenderText	玩家输入或名称（可含模板）	m_topTitle.c_str()	见调用参数
+Source/Main/source/QuestMng.cpp	45	46	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", QM_NPCDIALOGUE_FILE);"
+Source/Main/source/QuestMng.cpp	76	77	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", QM_QUESTPROGRESS_FILE);"
+Source/Main/source/QuestMng.cpp	107	108	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", QM_QUESTWORDS_FILE);"
+Source/Main/source/SMD.cpp	187	188	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ServerListManager.cpp	57	58	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", ""Data\\Local\\ServerList.bmd file not found.\r\n"");"
+Source/Main/source/ServerMsgWin.cpp	77	77	RenderText	窗口调用方传入	m_aszMsg[i]	服务器消息窗中的 m_aszMsg。
+Source/Main/source/ServerName.cpp	31	31	SetServerName	声明或绘制转发	char* ServerName	见调用参数
+Source/Main/source/ServerSelWin.cpp	225	225	SetText	选服列表	pServerGroup->m_szName	ServerListManager 组和线路名称
+Source/Main/source/ServerSelWin.cpp	234	234	SetText	选服列表	pServerGroup->m_szName	ServerListManager 组和线路名称
+Source/Main/source/ServerSelWin.cpp	244	244	SetText	选服列表	pServerGroup->m_szName	ServerListManager 组和线路名称
+Source/Main/source/ServerSelWin.cpp	276	276	SetText	选服列表	pServerInfo->m_bName	ServerListManager 组和线路名称
+Source/Main/source/SocketSystem.cpp	601	602	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", szFileName);"
+Source/Main/source/SysMenuWin.cpp	58	58	SetText	中文表项（可含动态值）	apszBtnText[i]	Create 的按钮数组依次为 #381、#382、#385、#388。
+Source/Main/source/UIControls.cpp	460	461	RenderText	窗口调用方传入	m_pszCaption	控件设置的标题。
+Source/Main/source/UIControls.cpp	494	495	RenderText	窗口调用方传入	m_pszCaption	控件设置的标题。
+Source/Main/source/UIControls.cpp	498	499	RenderText	窗口调用方传入	m_pszCaption	控件设置的标题。
+Source/Main/source/UIControls.cpp	1140	1141	AddText	声明或绘制转发	const char * pszID	见调用参数
+Source/Main/source/UIControls.cpp	1225	1226	RenderText	玩家输入或名称（可含模板）	Text	"L1225 sprintf(Text,""%s"",m_TextListIter->m_szID);"
+Source/Main/source/UIControls.cpp	1232	1233	RenderText	数值或时间格式	Text	"L1232 sprintf(Text,""(%d)"", m_TextListIter->m_Server + 1);"
+Source/Main/source/UIControls.cpp	1326	1327	AddText	声明或绘制转发	const char * pszID	见调用参数
+Source/Main/source/UIControls.cpp	1532	1533	RenderText	玩家输入或名称（可含模板）	Text	"L1532 sprintf(Text,""%s: "",m_TextListIter->m_szID);"
+Source/Main/source/UIControls.cpp	1566	1567	RenderText	玩家输入或名称（可含模板）	Text	对应聊天栏、信件、战盟公告及战盟列表记录。绘制取消息正文、收发人或战盟名。
+Source/Main/source/UIControls.cpp	1603	1604	AddText	声明或绘制转发	const char * pszID	见调用参数
+Source/Main/source/UIControls.cpp	1766	1767	RenderText	玩家输入或名称（可含模板）	Text	"L1766 sprintf(Text,""%s"",m_TextListIter->m_szID);"
+Source/Main/source/UIControls.cpp	1794	1795	RenderText	中文表项（可含动态值）	Text	L1793 sprintf(Text, GlobalText[1042], m_TextListIter->m_Server + 1); #1042
+Source/Main/source/UIControls.cpp	1840	1841	AddText	声明或绘制转发	DWORD dwUIID	见调用参数
+Source/Main/source/UIControls.cpp	1943	1944	RenderText	文本缓冲或调用方传入	Text	"L1943 sprintf(Text,""%s"",m_TextListIter->m_szTitle);"
+Source/Main/source/UIControls.cpp	2037	2038	AddText	声明或绘制转发	const char * pszID	见调用参数
+Source/Main/source/UIControls.cpp	2165	2166	RenderText	玩家输入或名称（可含模板）	Text	对应聊天栏、信件、战盟公告及战盟列表记录。绘制取消息正文、收发人或战盟名。
+Source/Main/source/UIControls.cpp	2167	2168	RenderText	数值或时间格式	Text	信件记录 m_szDate + 2。
+Source/Main/source/UIControls.cpp	2169	2170	RenderText	玩家输入或名称（可含模板）	m_TextListIter->m_szText	对应聊天栏、信件、战盟公告及战盟列表记录。绘制取消息正文、收发人或战盟名。
+Source/Main/source/UIControls.cpp	2220	2221	AddText	声明或绘制转发	const char * pszText	见调用参数
+Source/Main/source/UIControls.cpp	2380	2381	RenderText	玩家输入或名称（可含模板）	Text	对应聊天栏、信件、战盟公告及战盟列表记录。绘制取消息正文、收发人或战盟名。
+Source/Main/source/UIControls.cpp	2412	2413	AddText	声明或绘制转发	int iSocketIndex	见调用参数
+Source/Main/source/UIControls.cpp	2492	2493	RenderText	文本缓冲或调用方传入	Text	"L2492 sprintf(Text,""%s"",m_TextListIter->m_szText);"
+Source/Main/source/UIControls.cpp	2623	2624	RenderText	声明或绘制转发	const char* pszText	见调用参数
+Source/Main/source/UIControls.cpp	2627	2628	RenderText	声明或绘制转发	pszText	CUIRenderText::RenderText 将调用者字串传给当前绘制实现。
+Source/Main/source/UIControls.cpp	2773	2774	RenderText	声明或绘制转发	const unicode::t_char* pszText	见调用参数
+Source/Main/source/UIControls.cpp	3239	3240	SetText	声明或绘制转发	const char * pszText	见调用参数
+Source/Main/source/UIControls.cpp	3251	3252	SetWindowTextW	文本缓冲或调用方传入	wstrText.c_str()	见调用参数
+Source/Main/source/UIControls.cpp	3838	3839	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/UIControls.cpp	3839	3840	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/UIControls.cpp	3858	3859	SetText	声明或绘制转发	BOOL bSetText	见调用参数
+Source/Main/source/UIControls.cpp	3860	3861	SetText	玩家输入或名称（可含模板）	pText	CUIChatInputBox 写入聊天内容与密语收件人。
+Source/Main/source/UIControls.cpp	3861	3862	SetText	玩家输入或名称（可含模板）	pBuddyText	CUIChatInputBox 写入聊天内容与密语收件人。
+Source/Main/source/UIControls.cpp	3917	3918	SetText	窗口调用方传入	见 SetText 第二参数	首参数是状态标志。
+Source/Main/source/UIControls.cpp	3943	3944	SetText	窗口调用方传入	见 SetText 第二参数	首参数是状态标志。
+Source/Main/source/UIControls.cpp	4142	4143	RenderText	文本缓冲或调用方传入	m_pszSlideText	见调用参数
+Source/Main/source/UIControls.cpp	4407	4408	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", szFileName);"
+Source/Main/source/UIControls.cpp	4528	4529	AddText	声明或绘制转发	const char* szContent	见调用参数
+Source/Main/source/UIControls.cpp	4632	4633	RenderText	玩家输入或名称（可含模板）	m_TextListIter->m_szContent	对应聊天栏、信件、战盟公告及战盟列表记录。绘制取消息正文、收发人或战盟名。
+Source/Main/source/UIControls.cpp	4681	4682	AddText	声明或绘制转发	const char * pszID	见调用参数
+Source/Main/source/UIControls.cpp	4834	4835	RenderText	玩家输入或名称（可含模板）	Text	"L4834 sprintf(Text,""%s"",m_TextListIter->m_szID);"
+Source/Main/source/UIControls.cpp	4846	4847	RenderText	数值或时间格式	Text	"L4846 sprintf(Text,""%d"", m_TextListIter->m_Server + 1);"
+Source/Main/source/UIControls.cpp	4898	4899	AddText	声明或绘制转发	BYTE* pGuildMark	见调用参数
+Source/Main/source/UIControls.cpp	5035	5036	RenderText	玩家输入或名称（可含模板）	Text	对应聊天栏、信件、战盟公告及战盟列表记录。绘制取消息正文、收发人或战盟名。
+Source/Main/source/UIControls.cpp	5038	5039	RenderText	数值或时间格式	Text	"L5038 sprintf(Text,""%d"", m_TextListIter->nMemberCount);"
+Source/Main/source/UIControls.cpp	5108	5109	AddText	声明或绘制转发	int iIndex	见调用参数
+Source/Main/source/UIControls.cpp	5208	5209	RenderText	语言表或实体目录	oText	"L5206 sprintf(oText, ""%s, %d"", GlobalText[COMGEM::GetJewelIndex(nIdx, COMGEM::eGEM_NAME)], (m_TextListIter->m_cLevel + 1) * 10);"
+Source/Main/source/UIControls.cpp	5272	5273	AddText	声明或绘制转发	const char* szGuildName	见调用参数
+Source/Main/source/UIControls.cpp	5379	5380	RenderText	玩家输入或名称（可含模板）	Text	对应聊天栏、信件、战盟公告及战盟列表记录。绘制取消息正文、收发人或战盟名。
+Source/Main/source/UIControls.cpp	5382	5383	RenderText	数值或时间格式	Text	"L5382 sprintf(Text,""%d"", m_TextListIter->nCount);"
+Source/Main/source/UIControls.cpp	5388	5389	RenderText	中文表项（可含动态值）	Text	"L5388 sprintf(Text,""%s"", GlobalText[1532] ); #1532"
+Source/Main/source/UIControls.cpp	5391	5392	RenderText	数值或时间格式	Text	"L5391 sprintf(Text,""%u"", m_TextListIter->bySeqNum);"
+Source/Main/source/UIControls.cpp	5442	5443	AddText	声明或绘制转发	const char* szGuildName	见调用参数
+Source/Main/source/UIControls.cpp	5552	5553	RenderText	玩家输入或名称（可含模板）	Text	对应聊天栏、信件、战盟公告及战盟列表记录。绘制取消息正文、收发人或战盟名。
+Source/Main/source/UIControls.cpp	5558	5559	RenderText	中文表项（可含动态值）	Text	"L5558 sprintf(Text,""%s"", GlobalText[1605] ); #1605"
+Source/Main/source/UIControls.cpp	5565	5566	RenderText	中文表项（可含动态值）	Text	"L5564 sprintf(Text,""%s"", GlobalText[1608] ); #1608"
+Source/Main/source/UIControls.cpp	5574	5575	RenderText	玩家输入或名称（可含模板）	Dummy	攻城公会名与 iGuildScore，未参与一方显示 --。
+Source/Main/source/UIControls.cpp	5652	5653	AddText	声明或绘制转发	int iIndex	见调用参数
+Source/Main/source/UIControls.cpp	5734	5735	AddText	声明或绘制转发	DWORD dwQuestIndex	见调用参数
+Source/Main/source/UIControls.cpp	5799	5800	RenderText	任务或NPC文本	Text	CUICurQuestListBox、CUIQuestContentsListBox 显示任务记录。
+Source/Main/source/UIControls.cpp	5891	5892	AddText	声明或绘制转发	HFONT hFont	见调用参数
+Source/Main/source/UIControls.cpp	5908	5909	AddText	声明或绘制转发	SRequestRewardText* pRequestRewardText	见调用参数
+Source/Main/source/UIControls.cpp	5959	5960	RenderText	任务或NPC文本	Text	CUICurQuestListBox、CUIQuestContentsListBox 显示任务记录。
+Source/Main/source/UIControls.cpp	6023	6024	AddText	声明或绘制转发	IGS_StorageItem& _StorageItem	见调用参数
+Source/Main/source/UIControls.cpp	6112	6113	RenderText	语言表或实体目录	szItemName	"L6112 sprintf(szItemName, ""%s(%d)"", m_TextListIter->m_szName, m_TextListIter->m_iNum);"
+Source/Main/source/UIControls.cpp	6116	6117	RenderText	商城目录或模板	m_TextListIter->m_szName	InGameShop、Buying、PackCheckBuying 列表记录提供商品名、期限、说明或属性。
+Source/Main/source/UIControls.cpp	6119	6120	RenderText	商城目录或模板	m_TextListIter->m_szPeriod	InGameShop、Buying、PackCheckBuying 列表记录提供商品名、期限、说明或属性。
+Source/Main/source/UIControls.cpp	6176	6177	AddText	声明或绘制转发	const char* pszExplanationText	见调用参数
+Source/Main/source/UIControls.cpp	6259	6260	RenderText	商城目录或模板	Text	InGameShop、Buying、PackCheckBuying 列表记录提供商品名、期限、说明或属性。
+Source/Main/source/UIControls.cpp	6320	6321	AddText	声明或绘制转发	IGS_SelectBuyItem& _Item	见调用参数
+Source/Main/source/UIControls.cpp	6415	6416	RenderText	语言表或实体目录	Text	"L6415 sprintf(Text,""%s"",m_TextListIter->m_szItemName);"
+Source/Main/source/UIControls.cpp	6419	6420	RenderText	商城目录或模板	Text	InGameShop、Buying、PackCheckBuying 列表记录提供商品名、期限、说明或属性。
+Source/Main/source/UIControls.h	263	263	AddText	声明或绘制转发		见调用参数
+Source/Main/source/UIControls.h	339	339	AddText	声明或绘制转发	const char* pszID	见调用参数
+Source/Main/source/UIControls.h	356	356	AddText	声明或绘制转发	const char* pszID	见调用参数
+Source/Main/source/UIControls.h	372	372	AddText	声明或绘制转发	const char* pszText	见调用参数
+Source/Main/source/UIControls.h	388	388	AddText	声明或绘制转发	const char* pszID	见调用参数
+Source/Main/source/UIControls.h	427	427	AddText	声明或绘制转发	DWORD dwUIID	见调用参数
+Source/Main/source/UIControls.h	444	444	AddText	声明或绘制转发	const char* pszID	见调用参数
+Source/Main/source/UIControls.h	478	478	AddText	声明或绘制转发	int iSocketIndex	见调用参数
+Source/Main/source/UIControls.h	495	495	AddText	声明或绘制转发	const char* szContent	见调用参数
+Source/Main/source/UIControls.h	512	512	AddText	声明或绘制转发	const char* pszID	见调用参数
+Source/Main/source/UIControls.h	532	532	AddText	声明或绘制转发	BYTE* pGuildMark	见调用参数
+Source/Main/source/UIControls.h	551	551	AddText	声明或绘制转发	int iIndex	见调用参数
+Source/Main/source/UIControls.h	573	573	AddText	声明或绘制转发	const char* szGuildName	见调用参数
+Source/Main/source/UIControls.h	594	594	AddText	声明或绘制转发	const char* szGuildName	见调用参数
+Source/Main/source/UIControls.h	611	611	AddText	声明或绘制转发	int iIndex	见调用参数
+Source/Main/source/UIControls.h	637	637	AddText	声明或绘制转发	DWORD dwQuestIndex	见调用参数
+Source/Main/source/UIControls.h	673	673	AddText	声明或绘制转发	HFONT hFont	见调用参数
+Source/Main/source/UIControls.h	674	674	AddText	声明或绘制转发	SRequestRewardText* pRequestRewardText	见调用参数
+Source/Main/source/UIControls.h	731	731	RenderText	声明或绘制转发	const char* pszText	见调用参数
+Source/Main/source/UIControls.h	763	763	RenderText	声明或绘制转发	const unicode::t_char* pszText	见调用参数
+Source/Main/source/UIControls.h	800	800	RenderText	声明或绘制转发	const char* pszText	见调用参数
+Source/Main/source/UIControls.h	831	831	SetText	声明或绘制转发	const char* pszText	见调用参数
+Source/Main/source/UIControls.h	918	918	SetText	声明或绘制转发	BOOL bSetText	见调用参数
+Source/Main/source/UIControls.h	1115	1115	AddText	声明或绘制转发	IGS_StorageItem& _StorageItem	见调用参数
+Source/Main/source/UIControls.h	1150	1150	AddText	声明或绘制转发	const char* pszExplanationText	见调用参数
+Source/Main/source/UIControls.h	1242	1242	AddText	声明或绘制转发	IGS_SelectBuyItem& Item	见调用参数
+Source/Main/source/UIGuildInfo.cpp	123	123	RenderText	中文表项（可含动态值）	Text	L121 sprintf( Text, GlobalText[1314], s_szTargetID, ( s_eAppointType == APPOINT_SUBGUILDMASTER ? GlobalText[1301] : GlobalText[1302] ) ); #1314,#1301,#1302
+Source/Main/source/UIGuildInfo.cpp	302	302	RenderText	中文表项（可含动态值）	szTemp	"L301 sprintf( szTemp, ""%s :"", GlobalText[1332] ); #1332"
+Source/Main/source/UIGuildInfo.cpp	305	305	RenderText	中文表项（可含动态值）	szTemp	L304 sprintf( szTemp, GlobalText[1256], GuildTotalScore ); #1256
+Source/Main/source/UIGuildInfo.cpp	324	324	RenderText	中文表项（可含动态值）	szTemp	L322 sprintf( szTemp, GlobalText[1310], g_nGuildMemberCount ); #1310
+Source/Main/source/UIGuildInfo.cpp	328	328	RenderText	中文表项（可含动态值）	szTemp	"L327 sprintf( szTemp, ""%s : %s"", GlobalText[1321], m_szRivalGuildName[0] ? m_szRivalGuildName : GlobalText[1361] ); #1321,#1361"
+Source/Main/source/UIGuildInfo.cpp	558	558	AddText	玩家输入或名称（可含模板）	szTemp[i]	公会公告或联盟公会名与成员数。
+Source/Main/source/UIGuildInfo.cpp	570	570	AddText	玩家输入或名称（可含模板）	pInfo->Name	见调用参数
+Source/Main/source/UIGuildInfo.cpp	580	580	AddText	玩家输入或名称（可含模板）	pGuildMark	公会公告或联盟公会名与成员数。
+Source/Main/source/UIGuildInfo.cpp	670	670	RenderText	中文表项（可含动态值）	szTemp	L665 strcpy( szTemp, GlobalText[180] ); #180
+Source/Main/source/UIGuildInfo.cpp	678	678	RenderText	玩家输入或名称（可含模板）	szTemp	"L677 sprintf( szTemp, ""%s ( Score:%d )"", GuildMark[Hero->GuildMarkIndex].GuildName, GuildTotalScore );"
+Source/Main/source/UIGuildMaster.cpp	275	275	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/UIGuildMaster.cpp	296	296	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/UIGuildMaster.cpp	307	307	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/UIGuildMaster.cpp	400	400	RenderText	玩家输入或名称（可含模板）	szTemp	"L398 sprintf( szTemp, ""%s : %s"", GlobalText[182], GuildMark[MARK_EDIT].GuildName );"
+Source/Main/source/UIGuildMaster.cpp	445	445	RenderText	玩家输入或名称（可含模板）	Text	"L444 sprintf( Text, ""%s ( Score:%d )"", GuildMark[Hero->GuildMarkIndex].GuildName, GuildTotalScore );"
+Source/Main/source/UIGuildMaster.cpp	501	501	RenderText	玩家输入或名称（可含模板）	Text	"L500 sprintf( Text, ""%s ( Score:%d )"", GuildMark[Hero->GuildMarkIndex].GuildName, GuildTotalScore );"
+Source/Main/source/UIGuildMaster.cpp	683	683	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/UIJewelHarmony.cpp	78	79	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", ""JewelOfHarmonyOption.bmd && JewelOfHarmonySmelt.bmd"");"
+Source/Main/source/UIPopup.cpp	158	158	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/UIPopup.cpp	494	494	RenderText	文本缓冲或调用方传入	m_szPopupText[i]	见调用参数
+Source/Main/source/UIWindows.cpp	1042	1042	RenderText	窗口调用方传入	szTempTitle	子窗口标题。
+Source/Main/source/UIWindows.cpp	1432	1432	AddText	玩家输入或名称（可含模板）	pszID	好友ID或逐行拆分的信件正文。
+Source/Main/source/UIWindows.cpp	1609	1609	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/UIWindows.cpp	2621	2621	SetText	玩家输入或名称（可含模板）	pszText	CUILetterWriteWindow 将收件人、标题和正文放入各输入框。
+Source/Main/source/UIWindows.cpp	2628	2628	SetText	玩家输入或名称（可含模板）	pszText	CUILetterWriteWindow 将收件人、标题和正文放入各输入框。
+Source/Main/source/UIWindows.cpp	2635	2635	SetText	玩家输入或名称（可含模板）	pszText	CUILetterWriteWindow 将收件人、标题和正文放入各输入框。
+Source/Main/source/UIWindows.cpp	2982	2982	AddText	玩家输入或名称（可含模板）	按源行查看	好友ID或逐行拆分的信件正文。
+Source/Main/source/UIWindows.cpp	3035	3035	RenderText	玩家输入或名称（可含模板）	szMailFrom	L3034 sprintf(szMailFrom, GlobalText[1014], m_LetterHead.m_szID, m_LetterHead.m_szDate, m_LetterHead.m_szTime);
+Source/Main/source/UIWindows.cpp	3774	3774	AddText	窗口调用方传入	pszTitle	AddWindow 的聊天窗口标题。
+Source/Main/source/UIWindows.cpp	4573	4573	RenderText	窗口调用方传入	m_FriendListWnd.GetTitle()	子窗口标题。
+Source/Main/source/UIWindows.cpp	4589	4589	RenderText	窗口调用方传入	m_LetterBoxWnd.GetTitle()	子窗口标题。
+Source/Main/source/UIWindows.cpp	4604	4604	RenderText	窗口调用方传入	m_ChatRoomListWnd.GetTitle()	子窗口标题。
+Source/Main/source/UIWindows.cpp	4827	4827	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/UIWindows.cpp	4940	4940	RenderText	窗口调用方传入	m_szCaption[0]	见调用参数
+Source/Main/source/UIWindows.cpp	4942	4942	RenderText	窗口调用方传入	m_szCaption[1]	见调用参数
+Source/Main/source/UIWindows.cpp	5350	5350	RenderText	中文表项（可含动态值）	szText	L5348 strcpy(szText, GlobalText[995]); #995
+Source/Main/source/UIWindows.h	501	501	SetText	声明或绘制转发	const char* pszText	见调用参数
+Source/Main/source/Update/InGameUpdater.cpp	749	749	DrawTextW	声明或绘制转发	displayText.c_str()	BuildTextTexture 的 text 参数经 DecodeDisplayText 转换，再交给 DrawTextW。
+Source/Main/source/Update/InGameUpdater.cpp	794	794	DrawTexture	纹理绘制	GLuint tex	见调用参数
+Source/Main/source/Update/InGameUpdater.cpp	1118	1118	DrawTexture	纹理绘制	g_texMainTitle	L1110 g_texMainTitle = BuildTextTexture(hDC,
+Source/Main/source/Update/InGameUpdater.cpp	1192	1192	DrawTexture	纹理绘制	g_texSubTitle	L1184 g_texSubTitle = BuildTextTexture(hDC,
+Source/Main/source/Update/InGameUpdater.cpp	1271	1271	DrawTexture	纹理绘制	g_texTitle	L1264 g_texTitle = BuildTextTexture(hDC, titleStr,
+Source/Main/source/Update/InGameUpdater.cpp	1286	1286	DrawTexture	纹理绘制	g_texMain	L1280 g_texMain = BuildTextTexture(hDC, st.statusText,
+Source/Main/source/Update/InGameUpdater.cpp	1309	1309	DrawTexture	纹理绘制	g_texSub	L1303 g_texSub = BuildTextTexture(hDC, subLine,
+Source/Main/source/Update/InGameUpdater.cpp	1334	1334	DrawTexture	纹理绘制	texFile	L1327 texFile = BuildTextTexture(hDC, fileInfo,
+Source/Main/source/Update/InGameUpdater.cpp	1369	1369	DrawTexture	纹理绘制	g_texTip	L1361 g_texTip = BuildTextTexture(hDC, tip,
+Source/Main/source/Update/InGameUpdater.cpp	1413	1413	DrawTexture	纹理绘制	texVer	L1408 texVer = BuildTextTexture(hDC, verStr, tw, th, 11,
+Source/Main/source/WSclient.cpp	1443	1443	AddText	玩家输入或名称（可含模板）	Text	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/WSclient.cpp	1449	1449	AddText	玩家输入或名称（可含模板）	Text	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/WSclient.cpp	1455	1455	AddText	玩家输入或名称（可含模板）	Text	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/WSclient.cpp	1461	1461	AddText	玩家输入或名称（可含模板）	Text	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/WSclient.cpp	1486	1486	AddText	玩家输入或名称（可含模板）	Text	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/WSclient.cpp	1513	1513	AddText	玩家输入或名称（可含模板）	Text	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/WSclient.cpp	1518	1518	AddText	玩家输入或名称（可含模板）	Text	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/WSclient.cpp	1548	1548	AddText	玩家输入或名称（可含模板）	Text	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/WSclient.cpp	6316	6316	AddText	中文表项（可含动态值）	szTemp	"L6314 sprintf(szTemp, ""%s %d%s"", GlobalText[490], 1, GlobalText[491]); #490,#491"
+Source/Main/source/WSclient.cpp	6325	6325	AddText	中文表项（可含动态值）	szTemp	"L6323 sprintf(szTemp, ""%s %d%s"", GlobalText[490], 2, GlobalText[491]); #490,#491"
+Source/Main/source/WSclient.cpp	6641	6641	AddText	中文表项（可含动态值）	Text	"L6639 sprintf ( Text, ""%s %s"", itemName, GlobalText[918] ); #918"
+Source/Main/source/Winmain.cpp	2058	2058	DrawTextW	文本缓冲或调用方传入	text	见调用参数
+Source/Main/source/Winmain.cpp	2087	2087	SetDlgItemTextA	帧率及坐标	buf	"L2086 char buf[32]; sprintf_s(buf, ""FPS: %d"", fps);"
+Source/Main/source/Winmain.cpp	3023	3023	MessageBoxW	中文常量（可含动态值）	"L""\u6b64\u6e38\u620f\u9700\u8981\u7ba1\u7406\u5458\u6743\u9650\u3002\n\n"" L""\u662f\u5426\u4ee5\u7ba1\u7406\u5458\u8eab\u4efd\u91cd\u65b0\u542f\u52a8\uff1f"""	见调用参数
+Source/Main/source/Winmain.cpp	3115	3115	MessageBoxW	中文常量（可含动态值）	"L""\u6b64\u7535\u8111\u5df2\u88ab\u7ba1\u7406\u5458\u5c01\u7981\u3002\n\n"" L""\u65e0\u6cd5\u4f7f\u7528\u6b64\u7535\u8111\u8fde\u63a5\u670d\u52a1\u5668\u3002\n"""	见调用参数
+Source/Main/source/ZzzInfomation.cpp	80	81	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzInfomation.cpp	119	120	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzInfomation.cpp	136	137	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", FileName);"
+Source/Main/source/ZzzInfomation.cpp	182	183	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzInfomation.cpp	219	220	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzInfomation.cpp	231	232	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzInfomation.cpp	271	272	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", FileName);"
+Source/Main/source/ZzzInfomation.cpp	293	294	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzInfomation.cpp	360	361	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzInfomation.cpp	404	405	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", FileName);"
+Source/Main/source/ZzzInfomation.cpp	424	425	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzInterface.cpp	255	255	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/ZzzInterface.cpp	256	256	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/ZzzInterface.cpp	364	364	RenderText	输入法调试状态	Text	"L359 sprintf(Text, ""ENGLISH"");"
+Source/Main/source/ZzzInterface.cpp	375	375	RenderText	输入法调试状态	Text	"L374 sprintf(Text, ""Sentence Mode = %d"", dwSent);"
+Source/Main/source/ZzzInterface.cpp	378	378	RenderText	输入法调试状态	Text	"L377 sprintf(Text, ""Old Sentence Mode = %d"", g_dwOldSent);"
+Source/Main/source/ZzzInterface.cpp	381	381	RenderText	输入法调试状态	Text	"L380 sprintf(Text, ""LockInputStatus=%d"", LockInputStatus);"
+Source/Main/source/ZzzInterface.cpp	428	428	RenderText	玩家输入或名称（可含模板）	Text	L425 strcpy(Text, InputText[Index]);
+Source/Main/source/ZzzInterface.cpp	442	442	RenderText	配置或动态表键	InputTextIME[Index]	见调用参数
+Source/Main/source/ZzzInterface.cpp	452	452	RenderTipText	声明或绘制转发	const char* Text	见调用参数
+Source/Main/source/ZzzInterface.cpp	472	472	RenderText	声明或绘制转发	Text	RenderTipText 的 Text 参数来自调用者。
+Source/Main/source/ZzzInterface.cpp	599	599	RenderText	公告调用方模板	n->Text	RenderNotices 渲染公告队列 n->Text，最终内容随消息而变。
+Source/Main/source/ZzzInterface.cpp	720	720	RenderText	配置或动态表键	WhisperRegistID[i]	见调用参数
+Source/Main/source/ZzzInterface.cpp	878	878	RenderText	玩家输入或名称（可含模板）	c->szShopTitle	见调用参数
+Source/Main/source/ZzzInterface.cpp	944	944	RenderText	玩家输入或名称（可含模板）	c->Union	见调用参数
+Source/Main/source/ZzzInterface.cpp	949	949	RenderText	玩家输入或名称（可含模板）	c->Guild	见调用参数
+Source/Main/source/ZzzInterface.cpp	1002	1002	RenderText	玩家输入或名称（可含模板）	playerName.c_str()	L973 const std::string playerName = isPlayer ? CharacterNameToUtf8(c->ID) : c->ID;
+Source/Main/source/ZzzInterface.cpp	1013	1013	RenderText	玩家输入或名称（可含模板）	playerName.c_str()	L973 const std::string playerName = isPlayer ? CharacterNameToUtf8(c->ID) : c->ID;
+Source/Main/source/ZzzInterface.cpp	1050	1050	RenderText	玩家输入或名称（可含模板）	c->Text[1]	RenderBoolean 显示 CHAT 记录的气泡文字。
+Source/Main/source/ZzzInterface.cpp	1054	1054	RenderText	玩家输入或名称（可含模板）	c->Text[0]	RenderBoolean 显示 CHAT 记录的气泡文字。
+Source/Main/source/ZzzInterface.cpp	1059	1059	RenderText	玩家输入或名称（可含模板）	c->Text[0]	RenderBoolean 显示 CHAT 记录的气泡文字。
+Source/Main/source/ZzzInterface.cpp	1091	1091	AddText	玩家输入或名称（可含模板）	Text	聊天收包的发送者和正文，消息类型仍由调用方决定。
+Source/Main/source/ZzzInterface.cpp	1374	1374	RenderText	数值或时间格式	Text	"L1373 sprintf(Text, ""%0.2x"", DebugText[i][j]);"
+Source/Main/source/ZzzInterface.cpp	1379	1379	RenderText	调试字符缓冲	Text	RenderDebugText 逐字输出 DebugText[i][j]。
+Source/Main/source/ZzzInterface.cpp	7294	7294	SetText	玩家输入或名称（可含模板）	CharactersClient[SelectedCharacter].ID	角色ID或锦标赛队名。
+Source/Main/source/ZzzInterface.cpp	8369	8369	RenderText	中文表项（可含动态值）	Buff	"L8365 sprintf(Buff, ""%s%d / %s / %s"", GlobalText[1981], i + 1, Switch_Info[i].m_szGuildName, Switch_Info[i].m_szUserName); #1981"
+Source/Main/source/ZzzInterface.cpp	8553	8553	RenderText	中文表项（可含动态值）	t_Str	L8549 sprintf(t_Str, GlobalText[1391], t_valueMin, t_valueSec); #1391
+Source/Main/source/ZzzInterface.cpp	8556	8556	RenderText	中文表项（可含动态值）	t_Str	L8549 sprintf(t_Str, GlobalText[1391], t_valueMin, t_valueSec); #1391
+Source/Main/source/ZzzInterface.cpp	8586	8586	RenderText	中文表项（可含动态值）	t_Str	L8585 sprintf(t_Str, GlobalText[1393]); #1393
+Source/Main/source/ZzzInterface.cpp	8591	8591	RenderText	本版表项	t_Str	L8589 sprintf(t_Str, GlobalText[1394]); #1394
+Source/Main/source/ZzzInterface.cpp	8597	8597	RenderText	玩家输入或名称（可含模板）	t_Str	角色ID或锦标赛队名。
+Source/Main/source/ZzzInterface.cpp	8600	8600	RenderText	玩家输入或名称（可含模板）	t_Str	角色ID或锦标赛队名。
+Source/Main/source/ZzzInterface.cpp	8603	8603	RenderText	数值或时间格式	t_Str	"L8602 sprintf(t_Str, ""(%d)"", g_wtMatchResult.m_Score1);"
+Source/Main/source/ZzzInterface.cpp	8605	8605	RenderText	数值或时间格式	t_Str	"L8604 sprintf(t_Str, ""(%d)"", g_wtMatchResult.m_Score2);"
+Source/Main/source/ZzzInterface.cpp	8612	8612	RenderText	中文表项（可含动态值）	t_Str	L8611 sprintf(t_Str, GlobalText[1395]); #1395
+Source/Main/source/ZzzInterface.cpp	8621	8621	RenderText	中文表项（可含动态值）	t_Str	L8620 sprintf(t_Str, GlobalText[1396]); #1396
+Source/Main/source/ZzzInterface.cpp	8624	8624	RenderText	中文表项（可含动态值）	t_Str	L8623 sprintf(t_Str, GlobalText[1397]); #1397
+Source/Main/source/ZzzInterface.cpp	8632	8632	RenderText	中文表项（可含动态值）	t_Str	L8631 sprintf(t_Str, GlobalText[1397]); #1397
+Source/Main/source/ZzzInterface.cpp	8635	8635	RenderText	中文表项（可含动态值）	t_Str	L8634 sprintf(t_Str, GlobalText[1396]); #1396
+Source/Main/source/ZzzInterface.cpp	8681	8676	RenderText	中文常量（可含动态值）	Text	"L8674 sprintf(Text, u8""\u751f\u547d\uff1a%d0%%"", p->stepHP);"
+Source/Main/source/ZzzInterface.cpp	9256	9251	RenderText	中文常量（可含动态值）	Text	"L9250 sprintf(Text, u8""\u7b14\u5237\u5927\u5c0f\uff1a%d"", BrushSize * 2 + 1);"
+Source/Main/source/ZzzInterface.cpp	9262	9257	RenderText	地图编辑器字段	Models[SelectModel].Name	见调用参数
+Source/Main/source/ZzzInterface.cpp	9273	9268	RenderText	地图编辑器字段	Text	编辑器 MonsterScript 类型号、名称，受 ENABLE_EDIT 条件控制。
+Source/Main/source/ZzzInterface.cpp	9285	9280	RenderText	地图编辑器字段	ColorTable[i]	见调用参数
+Source/Main/source/ZzzInterface.h	95	95	RenderTipText	声明或绘制转发	const char* Text	见调用参数
+Source/Main/source/ZzzInventory.cpp	195	195	RenderTextList	声明或绘制转发	int sx	见调用参数
+Source/Main/source/ZzzInventory.cpp	288	288	RenderText	文本缓冲或调用方传入	TextList[i]	见调用参数
+Source/Main/source/ZzzInventory.cpp	772	772	RenderText	语言表或实体目录	part	装备说明拆行或物品名称加等级。
+Source/Main/source/ZzzInventory.cpp	779	779	RenderText	文本缓冲或调用方传入	TextList[i]	见调用参数
+Source/Main/source/ZzzInventory.cpp	8058	8058	RenderText	语言表或实体目录	Name	装备说明拆行或物品名称加等级。
+Source/Main/source/ZzzInventory.cpp	8062	8062	RenderText	语言表或实体目录	Name	装备说明拆行或物品名称加等级。
+Source/Main/source/ZzzInventory.cpp	12674	12674	RenderText	玩家输入或名称（可含模板）	Text	"L12672 sprintf(Text, ""%s (Score:%d)"", GuildMark[Hero->GuildMarkIndex].GuildName, GuildTotalScore);"
+Source/Main/source/ZzzInventory.cpp	12688	12688	RenderText	玩家输入或名称（可含模板）	g_GuildNotice[0]	见调用参数
+Source/Main/source/ZzzInventory.cpp	12689	12689	RenderText	玩家输入或名称（可含模板）	g_GuildNotice[1]	见调用参数
+Source/Main/source/ZzzInventory.cpp	12723	12723	RenderText	语言表或实体目录	GlobalText[i]	见调用参数
+Source/Main/source/ZzzLodTerrain.cpp	134	135	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzLodTerrain.cpp	796	797	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzObject.cpp	5047	5048	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzObject.cpp	5090	5091	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/ZzzScene.cpp	479	479	SetText	空值或清空	NULL	见调用参数
+Source/Main/source/ZzzScene.cpp	1680	1680	RenderText	中文表项（可含动态值）	Text	"L1677 sprintf(Text, ""%s"", GlobalText[454]); #454"
+Source/Main/source/ZzzScene.cpp	1685	1685	RenderText	中文表项（可含动态值）	Text	L1683 strcpy(Text, GlobalText[455]); #455
+Source/Main/source/ZzzScene.cpp	1689	1689	RenderText	中文表项（可含动态值）	Text	L1687 sprintf(Text, GlobalText[456], m_ExeVersion); #456
+Source/Main/source/ZzzTexture.cpp	147	148	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/_types.h	35	35	TextOutA	声明或绘制转发	lpString	TextOutA 转发传入字符串。
+Source/Main/source/w_BuffScriptLoader.cpp	129	130	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", pchFileName.c_str());"
+Source/Main/source/w_BuffScriptLoader.cpp	166	167	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", pchFileName.c_str());"
+Source/Main/source/w_PetProcess.cpp	198	199	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u627e\u4e0d\u5230\u6587\u4ef6\uff1a"", FileName);"
+Source/Main/source/w_PetProcess.cpp	230	231	MessageBox	已汉化的文件错误窗	文件路径	"ShowResourceFileError(g_hWnd, L""\u6587\u4ef6\u5df2\u635f\u574f\uff1a"", FileName);"
+Source/Util/ServerDisplayText.h	40	40	DrawTextW	工具或服务窗口	text	见调用参数
+Source/Util/ServerDisplayText.h	126	126	TextOutW	工具或服务窗口	wideText.c_str()	L125 const auto wideText = DecodeServerDisplayText(text, byteCount);

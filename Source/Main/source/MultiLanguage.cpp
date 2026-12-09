@@ -28,6 +28,12 @@ std::wstring DecodeDisplayText(const char* text)
     return result;
 }
 
+void ShowResourceFileError(HWND owner, const wchar_t* reason, const char* filename)
+{
+    const std::wstring message = reason + DecodeDisplayText(filename);
+    MessageBoxW(owner, message.c_str(), nullptr, MB_OK);
+}
+
 CMultiLanguage* CMultiLanguage::ms_Singleton = NULL;
 
 CMultiLanguage::CMultiLanguage(std::string strSelectedML)

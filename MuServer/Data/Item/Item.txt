@@ -1,5 +1,5 @@
 0
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   DamageMin   DamageMax   AttackSpeed   Durability   MagicDurability   MagicDamageRate   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   最小伤害   最大伤害   攻击速度   耐久度   魔法耐久度   魔法伤害倍率   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        0      0       1       2        1            1            1          "波刃剑"                               6       6           11          50            20           0                 0                 0          40            40             0           0             0               0      1       1       1       1       1       1 
 1        0      0       1       3        1            1            1          "短剑"                        3       3           7           20            22           0                 0                 0          60            0              0           0             0               0      1       1       1       1       1       1 
 2        0      0       1       3        1            1            1          "西洋剑"                             9       9           15          40            23           0                 0                 0          50            40             0           0             0               0      0       1       1       1       1       1 
@@ -33,7 +33,7 @@
 end
 
 1
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   DamageMin   DamageMax   AttackSpeed   Durability   MagicDurability   MagicDamageRate   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   最小伤害   最大伤害   攻击速度   耐久度   魔法耐久度   魔法伤害倍率   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        0      0       1       3        1            1            1          "短斧"                          1       1           6           20            18           0                 0                 0          50            0              0           0             0               0      1       1       1       1       1       1 
 1        0      0       1       3        1            1            1          "手斧"                           4       4           9           30            20           0                 0                 0          70            0              0           0             0               0      1       1       1       1       1       1 
 2        0      19      1       3        1            1            1          "双刃斧"                         14      14          24          20            26           0                 0                 0          90            0              0           0             0               0      0       1       0       1       1       0 
@@ -46,7 +46,7 @@ end
 end
 
 2
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   DamageMin   DamageMax   AttackSpeed   Durability   MagicDurability   MagicDamageRate   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   最小伤害   最大伤害   攻击速度   耐久度   魔法耐久度   魔法伤害倍率   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        0      0       1       3        1            1            1          "石槌"                               7       7           13          15            21           0                 0                 0          100           0              0           0             0               0      0       1       0       1       1       0 
 1        0      19      1       3        1            1            1          "流星槌"                       13      13          22          15            25           0                 0                 0          100           0              0           0             0               0      0       1       0       1       1       0 
 2        0      0       1       3        1            1            1          "破坏之槌"                              22      22          32          15            32           0                 0                 0          80            50             0           0             0               0      0       1       0       1       1       0 
@@ -69,7 +69,7 @@ end
 end
 
 3
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   DamageMin   DamageMax   AttackSpeed   Durability   MagicDurability   MagicDamageRate   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   最小伤害   最大伤害   攻击速度   耐久度   魔法耐久度   魔法伤害倍率   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        0      22      2       4        1            1            1          "黑武士"                        42      50          63          25            56           0                 0                 0          60            70             0           0             0               0      0       1       1       1       0       0 
 1        0      0       2       4        1            1            1          "鹤嘴矛"                              23      30          41          30            42           0                 0                 0          70            50             0           0             0               0      0       1       1       1       0       0 
 2        0      0       2       4        1            1            1          "战矛"                       15      21          33          30            34           0                 0                 0          70            50             0           0             0               0      0       1       1       1       0       0 
@@ -85,7 +85,7 @@ end
 end
 
 4
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   DamageMin   DamageMax   AttackSpeed   Durability   MagicDurability   MagicDamageRate   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   最小伤害   最大伤害   攻击速度   耐久度   魔法耐久度   魔法伤害倍率   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        1      24      2       3        1            1            1          "短弓"                          2       3           5           30            20           0                 0                 0          20            80             0           0             0               0      0       0       1       0       0       0 
 1        1      24      2       3        1            1            1          "长弓"                                8       9           13          30            24           0                 0                 0          30            90             0           0             0               0      0       0       1       0       0       0 
 2        1      24      2       3        1            1            1          "精灵之弓"                          16      17          24          30            28           0                 0                 0          30            90             0           0             0               0      0       0       1       0       0       0 
@@ -114,7 +114,7 @@ end
 end
 
 5
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   DamageMin   DamageMax   AttackSpeed   Durability   MagicDurability   MagicDamageRate   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   最小伤害   最大伤害   攻击速度   耐久度   魔法耐久度   魔法伤害倍率   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        0      0       1       3        1            1            1          "骷髅杖"                        6       3           4           20            0            20                6                 0          40            0              0           0             0               0      1       0       0       1       0       1 
 1        0      0       2       3        1            1            1          "天使杖"                      18      10          12          25            0            38                20                0          50            0              0           0             0               0      1       0       0       1       0       0 
 2        0      0       2       3        1            1            1          "毒蛇杖"                      30      17          18          25            0            50                34                0          50            0              0           0             0               0      1       0       0       1       0       0 
@@ -148,7 +148,7 @@ end
 end
 
 6
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   Defense   DefenseSuccessRate   Durability   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   防御   防御成功率   耐久度   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        1      0       2       2        1            1            1          "圆盾"                       3       1         3                    22           0          70            0              0           0             0               0      1       1       1       1       1       0 
 1        1      0       2       2        1            1            1          "战士之盾"                        9       3         9                    28           0          100           0              0           0             0               0      0       1       0       1       1       0 
 2        1      0       2       2        1            1            1          "风之盾"                        12      4         12                   32           0          110           0              0           0             0               0      0       1       0       1       1       0 
@@ -174,7 +174,7 @@ end
 end
 
 7
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   Defense   MagicDefense   Durability   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   防御   魔法防御   耐久度   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        2      0       2       2        1            1            1          "青铜盔"                        16      9         0              34           0          80            20             0           0             0               0      0       1       0       0       1       0 
 1        2      0       2       2        1            1            1          "龙王之盔"                        57      24        0              68           0          120           30             0           0             0               0      0       1       0       0       0       0 
 2        2      0       2       2        1            1            1          "革盔"                           5       4         0              28           0          20            0              0           0             0               0      1       0       0       0       0       0 
@@ -225,7 +225,7 @@ end
 end
 
 8
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   Defense   MagicDefense   Durability   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   防御   魔法防御   耐久度   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        3      0       2       2        1            1            1          "青铜铠"                       18      14        0              34           0          80            20             0           0             0               0      0       1       0       1       1       0 
 1        3      0       2       3        1            1            1          "龙王之铠"                       59      37        0              68           0          120           30             0           0             0               0      0       1       0       1       0       0 
 2        3      0       2       2        1            1            1          "革铠"                          10      7         0              28           0          30            0              0           0             0               0      1       0       0       1       0       0 
@@ -283,7 +283,7 @@ end
 end
 
 9
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   Defense   MagicDefense   Durability   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   防御   魔法防御   耐久度   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        4      0       2       2        1            1            1          "青铜护腿"                       15      10        0              34           0          80            20             0           0             0               0      0       1       0       1       1       0 
 1        4      0       2       2        1            1            1          "龙王护腿"                       55      26        0              68           0          120           30             0           0             0               0      0       1       0       1       0       0 
 2        4      0       2       2        1            1            1          "革护腿"                          8       5         0              28           0          30            0              0           0             0               0      1       0       0       1       0       0 
@@ -341,7 +341,7 @@ end
 end 
 
 10
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   Defense   AttackSpeed   Durability   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   防御   攻击速度   耐久度   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        5      0       2       2        1            1            1          "青铜护手"                      13      4         4             34           0          80            20             0           0             0               0      0       1       0       1       1       0 
 1        5      0       2       2        1            1            1          "龙王护手"                      52      14        6             68           0          120           30             0           0             0               0      0       1       0       1       0       0 
 2        5      0       2       2        1            1            1          "革护手"                         3       2         0             28           0          20            0              0           0             0               0      1       0       0       1       0       0 
@@ -399,7 +399,7 @@ end
 end
 
 11
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   Defense   WalkSpeed   Durability   ReqLevel   ReqStrength   ReqDexterity   ReqEnergy   ReqVitality   ReqLeadership   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   防御   行走速度   耐久度   所需等级   所需力量   所需敏捷   所需智力   所需体力   所需统率   保留   DW      DK      FE      MG      DL      SU
 0        6      0       2       2        1            1            1          "青铜靴"                       12      4         10          34           0          80            20             0           0             0               0      0       1       0       1       1       0 
 1        6      0       2       2        1            1            1          "龙王之靴"                       54      15        2           68           0          120           30             0           0             0               0      0       1       0       1       0       0 
 2        6      0       2       2        1            1            1          "革靴"                          4       3         10          28           0          20            0              0           0             0               0      1       0       0       1       0       0 
@@ -457,7 +457,7 @@ end
 end
 
 12
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   Defense   Durability   ReqLevel   ReqEnergy   ReqStrength   ReqDexterity   ReqLeadership   BuyMoney   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   防御   耐久度   所需等级   所需智力   所需力量   所需敏捷   所需统率   购买金额   DW      DK      FE      MG      DL      SU
 0        7      0       3       2        1            0            0          "精灵之翼"                       100     10        200          180        0           0             0              0               0          0       0       1       0       0       0 
 1        7      0       5       3        1            0            0          "天使之翼"                    100     10        200          180        0           0             0              0               0          1       0       0       1       0       0 
 2        7      0       5       2        1            1            0          "恶魔之翼"                     100     20        200          180        0           0             0              0               0          0       1       0       1       0       0 
@@ -561,7 +561,7 @@ end
 end
 
 13
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   Durability   Resistance1   Resistance2   Resistance3   Resistance4   Resistance5   Resistance6   Resistance7   None   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   耐久度   抗性1   抗性2   抗性3   抗性4   抗性5   抗性6   抗性7   保留   DW      DK      FE      MG      DL      SU
 0        8      0       1       1        1            0            1          "守护天使"                     23      255          0             0             0             0             0             0             0             0      1       1       1       1       1       1 
 1        8      0       1       1        1            0            1          "小恶魔"                                28      255          0             0             0             0             0             0             0             0      1       1       1       1       1       1 
 2        8      0       1       1        1            0            1          "兽角"                     25      255          0             0             0             0             0             0             0             0      1       1       1       1       1       1 
@@ -682,7 +682,7 @@ end
 end
 
 14
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Value   Level
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 数值   等级
 0        *      0       1       1        1            0            1          "苹果"                              5       1
 1        *      0       1       1        1            0            1          "小瓶治疗药水"               10      10
 2        *      0       1       1        1            0            1          "中瓶治疗药水"                     20      25
@@ -832,7 +832,7 @@ end
 149      *      0       1       1        1            0            0          "宝物封印11"                0       0
 150      *      0       1       1        1            0            0          "宝物封印12"                0       0
 //=====================================
-// Custom Jewel
+// 自定义宝石
 //=====================================
 244	*	0	1	1	1		0	   0	      "等级宝石"			   0	   0
 245	*	0	1	1	1		0	   0	      "技能宝石"		           0	   0
@@ -846,7 +846,7 @@ end
 end
 
 15
-//Type   Slot   Skill   Width   Height   HaveSerial   HaveOption   DropItem   Name                                 Level   ReqLevel   ReqEnergy   BuyMoney   DW      DK      FE      MG      DL      SU
+//类型   栏位   技能   宽度   高度   有序列号   有追加属性   可掉落   名称                                 等级   所需等级   所需智力   购买金额   DW      DK      FE      MG      DL      SU
 0        *      0       1       2        1            0            1          "毒咒术"                   30      0          100         17000      1       0       0       1       0       0 
 1        *      0       1       2        1            0            1          "陨石术"                21      0          100         11000      1       0       0       1       0       1 
 2        *      0       1       2        1            0            1          "掌心雷术"                 13      0          100         3000       1       0       0       1       0       0 

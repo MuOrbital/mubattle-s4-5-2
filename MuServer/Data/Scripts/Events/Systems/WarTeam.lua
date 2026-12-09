@@ -1,4 +1,4 @@
--- ================== ESTE EVENTO AINDA NÃO ESTÁ EM FUNCIONAMENTO ==================
+-- ================== 此活动尚未投入运行 ==================
 
 WarTeam = {}
 WarTeam.Players = {}
@@ -16,6 +16,7 @@ WarTeam.BaseOwnerB = "Red"
 WarTeam.BaseClickers = { Blue = {}, Red = {} }
 WarTeam.BaseCaptureStart = { Blue = 0, Red = 0 }
 WarTeam.HoldTimerRunning = false
+local TeamText = { Blue = "蓝队", Red = "红队" }
 local function GetLang(aIndex)
     return "Por"
 end
@@ -50,7 +51,7 @@ function WarTeam.SetBaseOwner(baseLetter, owner)
     WarTeam.SendBaseState()
 end
 
--- ==================== NOVA FUNÇÃO: TROCA DE NPC DA BASE ====================
+-- ==================== 更换基地 NPC ====================
 function WarTeam.ChangeBaseNPC(baseLetter, newOwner)
     local baseNpc = (baseLetter == "Blue") and WarTeam.BaseA or WarTeam.BaseB
     if baseNpc == -1 then return end
@@ -59,10 +60,10 @@ function WarTeam.ChangeBaseNPC(baseLetter, newOwner)
     local newNpcClass = (newOwner == "Blue") and WarTeam_Config.BaseNpcA or WarTeam_Config.BaseNpcB
     local dir = (baseLetter == "Blue") and WarTeam_Config.BaseDirA or WarTeam_Config.BaseDirB
 
-    -- Remove NPC antigo
+    -- 移除原 NPC
     gObjDel(baseNpc)
 
-    -- Cria novo NPC com a classe do dono atual
+    -- 按当前归属方的类别创建新 NPC
     local idx = AddMonster(map)
     if idx == -1 then return end
 
@@ -72,7 +73,7 @@ function WarTeam.ChangeBaseNPC(baseLetter, newOwner)
     SetMonster(idx, newNpcClass)
     npc:setType(3)
 
-    -- Atualiza a variável da base
+    -- 更新基地变量
     if baseLetter == "Blue" then
         WarTeam.BaseA = idx
     else
@@ -139,7 +140,7 @@ function WarTeam.SendCaptureBar(capturingBase, targetBase, startMode)
 end
 function WarTeam.CancelCapturePacket(team)
     CreatePacket("AC_CAPTURE_BAR_CANCEL", WarTeam_Config.PacketCaptureBar)
-    SetBytePacket("AC_CAPTURE_BAR_CANCEL", 0) -- inactive
+    SetBytePacket("AC_CAPTURE_BAR_CANCEL", 0) -- 未启用
     if team == "Blue" then
         SetBytePacket("AC_CAPTURE_BAR_CANCEL", 1)
     elseif team == "Red" then
@@ -425,12 +426,12 @@ function WarTeam.StartHoldPointsTimer()
         local added = false
         if WarTeam.BaseOwnerB == "Blue" then
             WarTeam.PointsBlue = WarTeam.PointsBlue + WarTeam_Config.HoldPoints
-            if WarTeam_Config.ShowHoldPointsMessage then MsgGlobal(19, WarTeam_Config.HoldPoints, "Blue") end
+            if WarTeam_Config.ShowHoldPointsMessage then MsgGlobal(19, WarTeam_Config.HoldPoints, TeamText["Blue"]) end
             added = true
         end
         if WarTeam.BaseOwnerA == "Red" then
             WarTeam.PointsRed = WarTeam.PointsRed + WarTeam_Config.HoldPoints
-            if WarTeam_Config.ShowHoldPointsMessage then MsgGlobal(19, WarTeam_Config.HoldPoints, "Red") end
+            if WarTeam_Config.ShowHoldPointsMessage then MsgGlobal(19, WarTeam_Config.HoldPoints, TeamText["Red"]) end
             added = true
         end
         if added then WarTeam.SendScoreUpdate() end
@@ -449,8 +450,8 @@ function WarTeam.EndEvent()
         winner = "Red"
         pts = WarTeam.PointsRed
     end
-    MsgGlobal(5, winner, pts)
-    MsgGlobal(7, winner)
+    MsgGlobal(5, TeamText[winner], pts)
+    MsgGlobal(7, TeamText[winner])
     CreatePacket("AC_END", WarTeam_Config.PacketEventEnd)
     SetCharPacket("AC_END", winner)
     SetDwordPacket("AC_END", pts)
@@ -512,9 +513,9 @@ function WarTeam.BaseNpcTalk(npc, aIndex)
     if WarTeam.BaseCaptureStart[baseLetter] == 0 then
         WarTeam.BaseCaptureStart[baseLetter] = os.time()
         if playerTeam == baseLetter then
-            MsgGlobal(29, playerTeam)
+            MsgGlobal(29, TeamText[playerTeam])
         else
-            MsgGlobal(20, playerTeam, baseLetter)
+            MsgGlobal(20, TeamText[playerTeam], TeamText[baseLetter])
         end
         WarTeam.SendCaptureBar(playerTeam, baseLetter, true)
     end
@@ -555,23 +556,23 @@ function WarTeam.FinishCapture(baseLetter)
     WarTeam.CancelCaptureForTeam(baseLetter)
     WarTeam.CancelOtherCapture(baseLetter)
 
-    -- ====================== MODIFICAÇÃO SOLICITADA ======================
-    -- Troca o NPC da base imediatamente quando o dono muda
+    -- ====================== 调整说明 ======================
+    -- 基地易主时立即更换 NPC
     WarTeam.SetBaseOwner(baseLetter, attacker)
     WarTeam.ChangeBaseNPC(baseLetter, attacker)
     -- ====================================================================
 
     if isRecovery then
-        MsgGlobal(27, baseLetter, attacker)
+        MsgGlobal(27, TeamText[baseLetter], TeamText[attacker])
         WarTeam.TeleportTeamToBase(attacker, attacker)
         local enemyTeam = attacker == "Blue" and "Red" or "Blue"
         WarTeam.TeleportTeamToBase(enemyTeam, enemyTeam)
     else
-        MsgGlobal(22, attacker, baseLetter)
+        MsgGlobal(22, TeamText[attacker], TeamText[baseLetter])
         local defeatedTeam = baseLetter
         local list = defeatedTeam == "Blue" and WarTeam.TeamBlue or WarTeam.TeamRed
         for _, idx in ipairs(list) do
-            if WarTeam.Players[idx] then Msg(idx, 23, attacker) end
+            if WarTeam.Players[idx] then Msg(idx, 23, TeamText[attacker]) end
         end
         WarTeam.TeleportDefeatedTeam(defeatedTeam)
         WarTeam.TeleportTeamToBase(attacker, baseLetter)
@@ -597,7 +598,7 @@ function WarTeam.CheckCaptureProgress()
                 local speed = math.max(1, numClickers)
                 local requiredTime = math.floor(WarTeam_Config.CaptureTime / speed)
 
-                -- Verificação extra: garante que pelo menos 1 jogador ainda está dentro do range circular
+                -- 额外检查：圆形范围内至少还有一名玩家
                 local hasPlayerInRange = false
                 for clickerIndex, _ in pairs(clickers) do
                     local p = User.new(clickerIndex)
@@ -623,14 +624,14 @@ function WarTeam.CheckCaptureProgress()
                 end
             end
         else
-            -- Se não tem mais ninguém clicando, cancela
+            -- 无人继续点击时取消操作
             if WarTeam.BaseCaptureStart[baseLetter] > 0 then
                 WarTeam.CancelCaptureForTeam(baseLetter)
             end
         end
     end
 
-    -- Repete a cada 1 segundo
+    -- 每秒重复一次
     Timer.TimeOut(1, WarTeam.CheckCaptureProgress)
 end
 
@@ -668,18 +669,18 @@ function WarTeam.OnPlayerMove(aIndex)
             local player = User.new(aIndex)
             local base   = User.new(baseNpc)
 
-            -- Verifica se está no mesmo mapa
+            -- 检查是否位于同一地图
             if player:getMapNumber() ~= base:getMapNumber() then
                 clickers[aIndex] = nil
                 goto continue
             end
 
-            -- CÁLCULO DE DISTÂNCIA CIRCULAR (EUCLIDIANA)
+            -- 计算圆形范围内的欧氏距离
             local dx = player:getX() - base:getX()
             local dy = player:getY() - base:getY()
             local distance = math.sqrt(dx * dx + dy * dy)
 
-            -- Se saiu do range circular, remove do clique
+            -- 离开圆形范围后移出点击列表
             if distance > WarTeam_Config.CaptureRange then
                 clickers[aIndex] = nil
             end
@@ -704,7 +705,7 @@ function WarTeam.OnPlayerDie(aIndex, TargetIndex)
         else
             WarTeam.PointsRed = WarTeam.PointsRed + WarTeam_Config.PointsPerKill
         end
-        MsgGlobal(3, User.new(aIndex):getName(), WarTeam_Config.PointsPerKill, killerTeam)
+        MsgGlobal(3, User.new(aIndex):getName(), WarTeam_Config.PointsPerKill, TeamText[killerTeam])
         WarTeam.SendScoreUpdate()
     end
     if deadTeam == "Blue" then

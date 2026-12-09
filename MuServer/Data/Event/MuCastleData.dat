@@ -1,10 +1,10 @@
 0
-//Cycle
+//周期
 7
 end
 
 1
-//State   StartDay   StartHour   StartMinute
+//状态   起始日   起始时   起始分
 1	  0	     0	         0
 2	  1	     23	         59
 3	  2	     0	         0
@@ -17,7 +17,7 @@ end
 end
 
 2
-//Monster   Index   Side   DBSave   DFLevel   RGLevel   MaxLife   X      Y      TX      TY      Dir
+//怪物   编号   阵营   保存到数据库   DFLevel   RGLevel   最大生命值   X      Y      TX      TY      朝向
 283	    1	    1	   1	    0	      0	        400000	  94     227	-1	-1      1
 283	    2	    1	   1	    0	      0	        400000	  94     182	-1	-1      1
 283	    3	    1	   1	    0	      0	        400000	  82     130	-1	-1      1

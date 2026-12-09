@@ -222,11 +222,13 @@ function GuardiaoBrindes.SendItemList(p, codigo, tipo)
 		db:clear()
 		db:exec(string.format("DELETE FROM NPCPremio WHERE Codigo = '%s'", codigo))
 		db:clear()
-		local packetname = string.format("8-%s-%d", p:getName(), p:getIndex())
-		CreatePacket(packetname, GuardiaoBrindes_Config.Packet)
-		SendPacket(packetname, p:getIndex())
-		ClearPacket(packetname)
-		return
+		if tipo == 0 then
+			local packetname = string.format("8-%s-%d", p:getName(), p:getIndex())
+			CreatePacket(packetname, GuardiaoBrindes_Config.Packet)
+			SendPacket(packetname, p:getIndex())
+			ClearPacket(packetname)
+			return
+		end
 	end
 
 	local packetname = string.format("6-%s-%d", p:getName(), p:getIndex())

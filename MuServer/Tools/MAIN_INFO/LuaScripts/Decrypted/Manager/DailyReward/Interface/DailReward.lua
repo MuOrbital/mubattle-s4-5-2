@@ -172,7 +172,7 @@ function DailyReward.Draw()
     RenderText2(wx + 120, wy + 8, DailyReward.T(1), 140, 3)
  
     local langData  = DailyReward_Text[GetLanguage and GetLanguage() or "Por"] or DailyReward_Text["Por"]
-    local monthName = langData.MonthNames[DailyReward_State.month] or ("Mes " .. tostring(DailyReward_State.month))
+    local monthName = langData.MonthNames[DailyReward_State.month] or (tostring(DailyReward_State.month) .. "月")
     SetFontType(1)
     SetTextColor(col.SubTitle[1], col.SubTitle[2], col.SubTitle[3], col.SubTitle[4])
     RenderText2(wx + ww / 2 - 110, wy + 16, monthName, 160, 3)

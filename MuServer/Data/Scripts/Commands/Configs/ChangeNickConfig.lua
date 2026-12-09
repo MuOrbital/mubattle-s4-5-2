@@ -1,5 +1,5 @@
 --[[
-Command Configs
+命令配置
 ]]--
 CHANGE_NICK_COMMAND = '/mudarnome'
 CHANGE_NICK_SWITCH = 1
@@ -10,7 +10,7 @@ CHANGE_NICK_RESETS = 0
 CHANGE_NICK_MRESETS = 0
 CHANGE_NICK_MIN_LEN = 4
 --[[
-Command Message
+命令提示消息
 ]]--
 CHANGE_NICK_MESSAGE = {}
 CHANGE_NICK_MESSAGE["Por"] = {

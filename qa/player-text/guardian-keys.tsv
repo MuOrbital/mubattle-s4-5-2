@@ -1,0 +1,25 @@
+﻿Eng键	基线	交付	行为来源	参考	800及1600截图帧
+Confirm	纹理按钮 OK	确定	关闭提示，返回原页	MuEx Text.bmd ID 1106	1,5,6,7,8,9,10,11
+1	Guardião dos Brindes	礼品守护者	界面标题	同功能参考窗口缺失，按本版实际行为	0,1,2,3,4,5,6,7,8,9,10,11
+2	Olá, eu sou o Guardião de Brindes!	欢迎来领取礼品！	首页问候	同功能参考窗口缺失，按本版实际行为	0,1,8,9,11
+3	Sempre que você receber um brinde	收到的礼包和奖励，	首页正文第一行	同功能参考窗口缺失，按本版实际行为	0,1,8,9,11
+4	ou prêmio via código, eu os guardarei	都可以凭兑换码	首页正文第二行	同功能参考窗口缺失，按本版实际行为	0,1,8,9,11
+5	até que você possa retirá-los comigo.	在这里查看和领取。	首页正文第三行	同功能参考窗口缺失，按本版实际行为	0,1,8,9,11
+6	Para retirar, basta que você me	请输入16位兑换码，	兑换码输入说明	同功能参考窗口缺失，按本版实际行为	0,1,8,9,11
+7	informe seu Código de Acesso:	或查看我的礼包。	账号礼包入口说明	同功能参考窗口缺失，按本版实际行为	0,1,8,9,11
+8	Acessar Código	查询兑换码	查询兑换码→请求5	同功能参考窗口缺失，按本版实际行为	0,1,8,9,11
+9	Meus Brindes	我的礼包	查询账号礼包→请求3	同功能参考窗口缺失，按本版实际行为	0,1,8,9,11
+11	Selecione um brinde na lista abaixo	请选择一个礼包	账号礼包列表选择提示	同功能参考窗口缺失，按本版实际行为	2,3
+12	Acessar	查看物品	选择礼包后读取其物品→请求5	同功能参考窗口缺失，按本版实际行为	2,3
+13	Código de Acesso	兑换码	选中礼包的兑换码	同功能参考窗口缺失，按本版实际行为	3
+14	Validade do Código	有效期至	选中礼包的到期时间	同功能参考窗口缺失，按本版实际行为	3
+15	Retirar	领取物品	领取所选物品→请求7	同功能参考窗口缺失，按本版实际行为	4,5,6,7,10
+16	Selecione um item na lista abaixo	请选择要领取的物品	物品列表选择提示	同功能参考窗口缺失，按本版实际行为	4,5,6,7,10
+17	Seu item foi retirado com sucesso!	物品领取成功。	回复6，领取结果1	同功能参考窗口缺失，按本版实际行为	7
+18	Esse item não está mais disponível	这件物品已无法领取。	回复6，领取结果2	同功能参考窗口缺失，按本版实际行为	6
+19	Código de Acesso inválido	请输入16位兑换码。	客户端校验长度，鼠标和回车路径	同功能参考窗口缺失，按本版实际行为	1,11
+20	Nenhum item disponível para	此兑换码下	回复8，首页空结果首行	同功能参考窗口缺失，按本版实际行为	9
+21	o código de acesso informado	没有可领取的物品。	回复8，首页空结果次行	同功能参考窗口缺失，按本版实际行为	9
+22	Não há mais itens a serem retirados	已无可领取的物品。	回复8，物品页空结果	同功能参考窗口缺失，按本版实际行为	10
+23	Você não possuí brindes a serem retirados	你目前没有可领取的礼包。	回复9，账号无礼包	同功能参考窗口缺失，按本版实际行为	8
+24	Não há espaço para o item no iventário	物品栏空间不足。	回复10，空间不足	同功能参考窗口缺失，按本版实际行为	5

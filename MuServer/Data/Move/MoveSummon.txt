@@ -1,4 +1,4 @@
-//Map   X      Y      TX      TY      MinLevel   MaxLevel   MinReset   MaxReset   AccountLevel
+//地图   X      Y      TX      TY      最低等级   最高等级   最少转生次数   最多转生次数   账户等级
 0       1      1      255     255     1          400        *          *          0
 1       1      1      255     255     1          400        *          *          0
 2       1      1      255     255     1          400        *          *          0

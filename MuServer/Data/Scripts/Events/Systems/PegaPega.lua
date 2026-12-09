@@ -1,5 +1,5 @@
 --[[
-System Catch
+追逐活动系统
 ]]--
 
 PegaPega = {}

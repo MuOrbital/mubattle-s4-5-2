@@ -1,4 +1,4 @@
---[[Scheduler System By OgocX]]--
+--[[Scheduler System By OgocX; zh-CN: Schedule.zh-CN.md]]--
 
 Schedule = {}
 

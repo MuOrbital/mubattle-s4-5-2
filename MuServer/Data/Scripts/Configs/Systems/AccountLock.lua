@@ -141,7 +141,7 @@ function AccountLock.OpenInterface(aIndex)
 end
 function AccountLock.Protocol(aIndex, Packet, PacketName)
 
-    -- 🔥 IGNORA PACOTES QUE NÃO SÃO DO ACCOUNT LOCK
+    -- 🔥 忽略账户锁以外的数据包
     if Packet ~= AccountLock_Config.PacketOpen
     and Packet ~= AccountLock_Config.PacketRegister
     and Packet ~= AccountLock_Config.PacketLogin

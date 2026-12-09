@@ -1,2 +1,2 @@
-//Section   Type   Level   Dur   Skill   Luck   Option   ExcOp
+//组号   类型   等级   耐久度   技能   幸运   追加属性   卓越属性
 end

@@ -1,28 +1,28 @@
 0
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
-546            79             00         131            109            03             //Jeweler Raul
-545            79             00         113            116            03             //Christine the General Goods Mer
-547            79             00         123            140            03             //Market Union Member Julia
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
+546            79             00         131            109            03             //宝石商人罗尔
+545            79             00         113            116            03             //杂货商人克里斯丁
+547            79             00         123            140            03             //市场传送师朱丽亚
 end
 
 
 1
-//Monster      MapNumber      Range      BeginPosX      BeginPosY      EndPosX      EndPosY      Direction      Quantity      Comment
+//怪物      地图编号      范围      起点X      起点Y      终点X      终点Y      朝向      数量      备注
 end
 
 
 2
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
 end
 
 
 3
-//Monster      MapNumber      Range      BeginPosX      BeginPosY      EndPosX      EndPosY      Direction     Quantity      Value      Comment
+//怪物      地图编号      范围      起点X      起点Y      终点X      终点Y      朝向     数量      数值      备注
 end
 
 
 4
-//Monster      MapNumber      Range      PositionX      PositionY      Direction      Comment
+//怪物      地图编号      范围      X坐标      Y坐标      朝向      备注
 end
 
 

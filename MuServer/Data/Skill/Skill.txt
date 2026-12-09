@@ -1,4 +1,4 @@
-//Index   Name                                 Damage   MP      BP      Range   Radio   Delay   Type   Effect   ReqLevel   ReqEnergy   ReqLeadership   ReqKillCount   ReqGuildStatus   DW      DK      FE      MG      DL      SU
+//编号   名称                                 伤害   MP      BP      范围   Radio   延迟   类型   效果   所需等级   所需智力   所需统率   所需击杀数   所需战盟职务   DW      DK      FE      MG      DL      SU
 1         "毒咒"                             12       42      0       6       0       0       1      55       0          0           0               0              0                1       0       0       1       0       0
 2         "陨石"                          21       12      0       6       0       0       4      0        0          0           0               0              0                1       0       0       1       0       1
 3         "掌心雷"                          17       15      0       6       0       0       2      0        0          0           0               0              0                1       0       0       1       0       0

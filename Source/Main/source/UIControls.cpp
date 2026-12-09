@@ -2,6 +2,7 @@
 ///////////////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "MultiLanguage.h"
 #include "CComGem.h"
 #include "UIControls.h"
 #include "UIWindows.h"
@@ -4404,7 +4405,7 @@ void CSlideHelpMgr::OpenSlideTextFile(const char * szFileName)
 		char Text[256];
     	sprintf(Text,"%s - File not exist.",szFileName);
 		g_ErrorReport.Write( Text);
-		MessageBox(g_hWnd,Text,NULL,MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", szFileName);
 		SendMessage(g_hWnd,WM_DESTROY,0,0);
 		return;
 	}

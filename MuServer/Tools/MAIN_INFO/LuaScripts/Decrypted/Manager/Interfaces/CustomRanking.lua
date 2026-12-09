@@ -171,7 +171,7 @@ function CustomRanking.RenderText(x, y)
     SetTextBg(0, 0, 0, 0)
 
     SetTextColor(255, 189, 25, 255)
-    local title = CR_RankingNames[CR_CurrentIndex] or "Ranking"
+    local title = CR_RankingNames[CR_CurrentIndex] or "排行榜"
     RenderText3(x, y + 6, title, 230, 3)
     
     SetFontType(1)

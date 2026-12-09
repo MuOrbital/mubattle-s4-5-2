@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "MultiLanguage.h"
 
 #include "NewUIMiniMap.h"
 #include "NewUISystem.h"
@@ -261,7 +262,7 @@ void SEASON3B::CNewUIMiniMap::LoadImages(const char* Filename)
 			char Text[256];
 			sprintf(Text, "%s - File corrupted.", Fname);
 			g_ErrorReport.Write(Text);
-			MessageBox(g_hWnd, Text, NULL, MB_OK);
+			ShowResourceFileError(g_hWnd, L"\u6587\u4ef6\u5df2\u635f\u574f\uff1a", Fname);
 			SendMessage(g_hWnd, WM_DESTROY, 0, 0);
 		}
 		else

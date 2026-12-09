@@ -1,5 +1,5 @@
 --[[
-Commands Config
+命令配置
 ]]--
 SOBRE_COMMAND_OPEN = "/abrirgaiola"
 OPEN_SOBRE_GAME_MASTER_LEVEL = 2
@@ -14,7 +14,7 @@ SOBRE_RESETS = 0
 SOBRE_MRESETS = 0
 
 --[[
-Message Config
+消息配置
 ]]--
 SOBRE_MESSAGES = { }
 

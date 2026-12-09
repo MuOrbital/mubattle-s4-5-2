@@ -1,5 +1,5 @@
 -- =====================================================
--- LUCKY WHEEL CONFIG - MU BATTLE SEASON 4
+-- MU BATTLE 第四赛季幸运转盘配置
 -- =====================================================
 LuckyWheel_Enabled = true
 LuckyWheel_Packet  = 0x55
@@ -21,7 +21,7 @@ LuckyWheel_Coins = {
 }
 
 -- ==================
--- Max 18 Roletas
+-- 最多 18 个转盘
 -- ==================
 LuckyWheel_WheelNames = {
     [1] =  "转盘 1",

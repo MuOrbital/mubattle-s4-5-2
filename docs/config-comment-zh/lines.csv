@@ -1,0 +1,369 @@
+文件,基线行号,行数,修改边界
+MuServer/ConnectServer/Data/ServerList.dat,1,1,配置注释
+MuServer/Data/CashShop/CashShopPackage.txt,1,1,配置注释
+MuServer/Data/CashShop/CashShopProduct.txt,1,1,配置注释
+MuServer/Data/Character/DefaultClassInfo.txt,1,1,配置注释
+MuServer/Data/CommandManager.txt,2-3,2,配置注释
+MuServer/Data/Custom/BotSystem/BotBuffer.txt,"2,4,6,8,10-13,15-16,18,58-59,63-64,66,287-288,290-291",20,配置注释
+MuServer/Data/Custom/CustomArena.txt,"2,7",2,配置注释
+MuServer/Data/Custom/CustomEventDrop.txt,"2,7,12-31",22,配置注释
+MuServer/Data/Custom/CustomEventLevel.txt,"3,5-11,16,18-23,28,30-35,40,42-46",28,配置注释
+MuServer/Data/Custom/CustomJewel.txt,"2-11,15,28",12,配置注释
+MuServer/Data/Custom/CustomMix.txt,"2-4,8,16",5,配置注释
+MuServer/Data/Custom/CustomMonster.txt,1,1,配置注释
+MuServer/Data/Custom/CustomPick.txt,1-2,2,配置注释
+MuServer/Data/Custom/CustomWing.txt,1-2,2,配置注释
+MuServer/Data/Effect.txt,1,1,配置注释
+MuServer/Data/Event/BloodCastle.dat,"2,7,19,31,43",5,配置注释
+MuServer/Data/Event/BonusManager.dat,"2,7,12",3,配置注释
+MuServer/Data/Event/CastleDeepEvent.dat,"2,9,15,25",4,配置注释
+MuServer/Data/Event/ChaosCastle.dat,"2,7,19",3,配置注释
+MuServer/Data/Event/Crywolf.dat,"2,8,18,34,39,44,49,54",8,配置注释
+MuServer/Data/Event/DevilSquare.dat,"2,7,19,30",4,配置注释
+MuServer/Data/Event/DoubleGoer.dat,"2,7,12",3,配置注释
+MuServer/Data/Event/IllusionTemple.dat,"2,7,19",3,配置注释
+MuServer/Data/Event/ImperialGuardian.dat,"2,7,12",3,配置注释
+MuServer/Data/Event/InvasionManager.dat,"2,4,15,26,37,48,59,70,81,94,106,150",12,配置注释
+MuServer/Data/Event/Kanturu.dat,"2,12,20,27,50,58,65,70,80,85,95",11,配置注释
+MuServer/Data/Event/MossMerchant.dat,"2,10-75",67,配置注释
+MuServer/Data/Event/MuCastleData.dat,"2,7,20",3,配置注释
+MuServer/Data/Event/Raklion.dat,"2,7,12,17",4,配置注释
+MuServer/Data/EventItemBag/ChaosMix/034 - Senior Mix.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/055 - Leo the Helper.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/063 - Cherry Blossom Box.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/064 - Cherry Blossom Mix 1.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/065 - Cherry Blossom Mix 2.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/066 - Cherry Blossom Mix 3.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/070 - Lucky Coin 1.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/071 - Lucky Coin 2.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/072 - Lucky Coin 3.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/073 - Chaos Card Mix 1 .txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/074 - Chaos Card Mix 2.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/075 - Chaos Card Mix 3.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/076 - Chaos Card Mix 4.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/077 - Chaos Card Mix 5.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/300 - Criacao de Maria.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/ChaosMix/301 - Criacao de Demon.txt,"2,7",2,配置注释
+MuServer/Data/EventItemBag/Events/012 - Blood Castle 1.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/013 - Blood Castle 2.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/014 - Blood Castle 3.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/015 - Blood Castle 4.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/016 - Blood Castle 5.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/017 - Blood Castle 6.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/018 - Blood Castle 7.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/019 - Blood Castle 8.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/020 - Chaos Castle 1.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/021 - Chaos Castle 2.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/022 - Chaos Castle 3.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/023 - Chaos Castle 4.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/024 - Chaos Castle 5.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/025 - Chaos Castle 6.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/026 - Chaos Castle 7.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/056 - Illusion Temple 1.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/057 - Illusion Temple 2.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/058 - Illusion Temple 3.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/059 - Illusion Temple 4.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/060 - Illusion Temple 5.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/061 - Illusion Temple 6.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/078 - Double Goer Silver Chest 1.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/079 - Double Goer Silver Chest 2.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/080 - Double Goer Silver Chest 3.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/081 - Double Goer Silver Chest 4.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/082 - Double Goer Silver Chest 5.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/083 - Double Goer Golden Chest 1.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/084 - Double Goer Golden Chest 2.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/085 - Double Goer Golden Chest 3.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/086 - Double Goer Golden Chest 4.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/087 - Double Goer Golden Chest 5.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/088 - Imperial Guardian Side Boss 1.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/089 - Imperial Guardian Side Boss 2.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/090 - Imperial Guardian Side Boss 3.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/091 - Imperial Guardian Side Boss 4.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/092 - Imperial Guardian Side Boss 5.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/093 - Imperial Guardian Main Boss 1.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/094 - Imperial Guardian Main Boss 2.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/095 - Imperial Guardian Main Boss 3.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/096 - Imperial Guardian Main Boss 4.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/097 - Imperial Guardian Main Boss 5.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Events/107 - Crywolf.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/000 - Box of Luck.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/003 - Star of Christmas.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/004 - Heart of Love.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/005 - Silver Medal.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/006 - Gold Medal.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/007 - Box of Kundun 1.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/008 - Box of Kundun 2.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/009 - Box of Kundun 3.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/010 - Box of Kundun 4.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/011 - Box of Kundun 5.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/028 - Starter Ring 40.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/029 - Starter Ring 80.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/030 - Box of Heaven.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/031 - Blue Heart.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/035 - Red Ribbon Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/036 - Green Ribbon Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/037 - Blue Ribbon Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/038 - Pink Chocolate Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/039 - Red Chocolate Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/040 - Blue Chocolate Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/041 - Purple Candy Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/042 - Red Candy Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/043 - Blue Candy Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/049 - Halloween Pumpkin.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/051 - Game Master Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/052 - Green Mistery Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/053 - Pink Mistery Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/054 - Purple Mistery Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/098 - Blue Luck Pouch.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/099 - Red Luck Pouch.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/100 - Golden Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/101 - Silver Box.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/102 - Shining Jewelry Case.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/103 - Elegant Jewelry Case.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/104 - Steel Jewelry Case.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/105 - Old Jewelry Case.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Item/127 - Box of Diamond.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/001 - Skeleton King.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/002 - Red Dragon.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/027 - White Wizard.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/032 - Kundun.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/033 - Erohim.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/044 - Dark Elf.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/045 - Balgass.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/046 - Maya Hand Left.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/047 - Maya Hand Right.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/048 - Nightmare.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/050 - Fortune Pouch.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/062 - Lunar Rabbit.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/067 - Selupan.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/068 - Fire Flame Ghost.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/069 - Santa Claus.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/106 - Medusa.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/108 - Golden Budge Dragon.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/109 - Golden Goblin.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/110 - Golden Soldier.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/111 - Golden Titan.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/112 - Golden Dragon.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/113 - Golden Lizard King.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/114 - Golden Vepar.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/115 - Golden Tantalos.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/116 - Golden Iron Wheel.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/117 - Golden Rabbit.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/118 - Golden Dark Knight.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/119 - Golden Devil.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/120 - Golden Stone Golem.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/121 - Golden Crust.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/122 - Golden Satyros.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/123 - Golden Twin Tail.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/124 - Golden Iron Knight.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/125 - Golden Napin.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Monster/126 - Golden Great Dragon.txt,"2,6,10",3,配置注释
+MuServer/Data/EventItemBag/Special/128 - Master Reset.txt,"2,6,10",3,配置注释
+MuServer/Data/Hack/HackPacketCheck.txt,1,1,配置注释
+MuServer/Data/Hack/HackSkillCheck.txt,1-2,2,配置注释
+MuServer/Data/Item/380ItemOption.txt,1,1,配置注释
+MuServer/Data/Item/380ItemType.txt,"1,42",2,配置注释
+MuServer/Data/Item/Item.txt,"2,36,49,72,88,117,151,177,228,286,344,402,460,564,685,835,849",17,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Item/ItemDrop.txt,1-88,88,配置注释
+MuServer/Data/Item/ItemMove.txt,1-112,112,配置注释
+MuServer/Data/Item/ItemOption.txt,1-386,386,配置注释
+MuServer/Data/Item/ItemOptionRate.txt,"2-51,55-64,68-82,86-117,121-149,153-166,170-193",174,配置注释
+MuServer/Data/Item/ItemStack.txt,1-45,45,配置注释
+MuServer/Data/Item/ItemValue.txt,1-228,228,配置注释
+MuServer/Data/Item/JewelOfHarmonyOption.txt,"2,16,28",3,配置注释
+MuServer/Data/Item/JewelOfHarmonyType.txt,1,1,配置注释
+MuServer/Data/Item/PetItemOption.txt,1-3,3,配置注释
+MuServer/Data/Item/SetItemOption.txt,1,1,配置注释
+MuServer/Data/Item/SetItemType.txt,1-169,169,配置注释
+MuServer/Data/Item/SocketItemOption.txt,"2,36,46",3,配置注释
+MuServer/Data/Item/SocketItemType.txt,1,1,配置注释
+MuServer/Data/MapManager.txt,1-55,55,配置注释
+MuServer/Data/MapServerInfo.dat,"2,8",2,配置注释
+MuServer/Data/Message.txt,1,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Monster/KanturuMonsterSetBase.txt,2,1,配置注释
+MuServer/Data/Monster/Monster.txt,1,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Monster/MonsterAIAutomata.txt,2,1,配置注释
+MuServer/Data/Monster/MonsterAIElement.txt,2,1,配置注释
+MuServer/Data/Monster/MonsterAIGroup.txt,2,1,配置注释
+MuServer/Data/Monster/MonsterAIRule.txt,2,1,配置注释
+MuServer/Data/Monster/MonsterAIUnit.txt,2,1,配置注释
+MuServer/Data/Monster/MonsterSetBase/000 - Lorencia.txt,"2,5-20,25,28-51,55,58",44,配置注释
+MuServer/Data/Monster/MonsterSetBase/001 - Dungeon.txt,"2,5-63,67,70-325",317,配置注释
+MuServer/Data/Monster/MonsterSetBase/002 - Devias.txt,"2,5-25,30,33-43,47,50-97",83,配置注释
+MuServer/Data/Monster/MonsterSetBase/003 - Noria.txt,"2,5-16,21,25-45",35,配置注释
+MuServer/Data/Monster/MonsterSetBase/004 - Lost Tower.txt,"2,5-153,157,160-602",594,配置注释
+MuServer/Data/Monster/MonsterSetBase/006 - Stadium.txt,2,1,配置注释
+MuServer/Data/Monster/MonsterSetBase/007 - Atlans.txt,"2,5-285",282,配置注释
+MuServer/Data/Monster/MonsterSetBase/008 - Tarkan.txt,"2,5-222",219,配置注释
+MuServer/Data/Monster/MonsterSetBase/010 - Icarus.txt,"2,5-85",82,配置注释
+MuServer/Data/Monster/MonsterSetBase/030 - Castle Siege.txt,"2,5-14,18",12,配置注释
+MuServer/Data/Monster/MonsterSetBase/031 - Land of Trials.txt,"2,5-208",205,配置注释
+MuServer/Data/Monster/MonsterSetBase/033 - Aida.txt,"2,5-7,11,14-167",159,配置注释
+MuServer/Data/Monster/MonsterSetBase/034 - Crywolf.txt,"2-16,21,24-198",191,配置注释
+MuServer/Data/Monster/MonsterSetBase/036 - Kalima 7.txt,"2,5-6,10,13-80",72,配置注释
+MuServer/Data/Monster/MonsterSetBase/037 - Kanturu 1.txt,"2,5-156",153,配置注释
+MuServer/Data/Monster/MonsterSetBase/038 - Kanturu 2.txt,"2,5-6,10,13-40,44,47-110",97,配置注释
+MuServer/Data/Monster/MonsterSetBase/039 - Kanturu 3.txt,"2,5-6,10,13-51,55",44,配置注释
+MuServer/Data/Monster/MonsterSetBase/041 - Barracks.txt,"2,5-6,10,13-41",33,配置注释
+MuServer/Data/Monster/MonsterSetBase/042 - Refuge.txt,"2,5-14",11,配置注释
+MuServer/Data/Monster/MonsterSetBase/051 - Elbeland.txt,"2,5-19,23,26-33,37,40-193",180,配置注释
+MuServer/Data/Monster/MonsterSetBase/056 - Swamp of Calmness.txt,"2,5-161",158,配置注释
+MuServer/Data/Monster/MonsterSetBase/057 - Raklion 1.txt,"2,5-64",61,配置注释
+MuServer/Data/Monster/MonsterSetBase/058 - Raklion 2.txt,"2,5-21",18,配置注释
+MuServer/Data/Monster/MonsterSetBase/062 - Santa Town.txt,"2,5-14,18",12,配置注释
+MuServer/Data/Monster/MonsterSetBase/079 - Loren Market.txt,"2-5,10,15,20,25",8,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/009 - Devil Square 1.txt,"2,7,12,17,22-422",405,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/011 - Blood Castle 1.txt,"2-3,8,13,18,23-61",44,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/012 - Blood Castle 2.txt,"2-3,8,13,18,23-60",43,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/013 - Blood Castle 3.txt,"2-3,8,13,18,23-65",48,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/014 - Blood Castle 4.txt,"2-3,8,13,18,23-61",44,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/015 - Blood Castle 5.txt,"2-3,8,13,18,23-59",42,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/016 - Blood Castle 6.txt,"2-3,8,13,18,23-58",41,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/017 - Blood Castle 7.txt,"2-3,8,13,18,23-58",41,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/018 - Chaos Castle 1.txt,"2,7,12,17,22-121",104,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/019 - Chaos Castle 2.txt,"2,7,12,17,22-121",104,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/020 - Chaos Castle 3.txt,"2,7,12,17,22-121",104,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/021 - Chaos Castle 4.txt,"2,7,12,17,22-121",104,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/022 - Chaos Castle 5.txt,"2,7,12,17,22-121",104,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/023 - Chaos Castle 6.txt,"2,7,12,17,22-121",104,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/024 - Kalima 1.txt,"2-3,8,13-74",65,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/025 - Kalima 2.txt,"2-3,8,13-74",65,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/026 - Kalima 3.txt,"2-3,8,13-74",65,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/027 - Kalima 4.txt,"2-3,8,13-74",65,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/028 - Kalima 5.txt,"2-3,8,13-74",65,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/029 - Kalima 6.txt,"2-4,9,14-81",72,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/032 - Devil Square 2.txt,"2,7,12,17,22-325",308,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/045 - Illusion Temple 1.txt,"2-6,11,16,21,26-58",41,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/046 - Illusion Temple 2.txt,"2-6,11,16,21,26-58",41,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/047 - Illusion Temple 3.txt,"2-6,11,16,21,26-58",41,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/048 - Illusion Temple 4.txt,"2-6,11,16,21,26-58",41,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/049 - Illusion Temple 5.txt,"2-6,11,16,21,26-58",41,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/050 - Illusion Temple 6.txt,"2-6,11,16,21,26-58",41,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/052 - Blood Castle 8.txt,"2-3,8,13,18,23-118",101,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/053 - Chaos Castle 7.txt,"2,7,12,17,22-121",104,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/058 - Raklion 2.txt,"2,7,12,17,22-38",21,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/069 - Imperial Guardian 1.txt,"2,7,12,17,22-64",47,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/070 - Imperial Guardian 2.txt,"2,7,12,17,22-60",43,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/071 - Imperial Guardian 3.txt,"2,7,12,17,22-62",45,配置注释
+MuServer/Data/Monster/MonsterSetBase/Event/072 - Imperial Guardian 4.txt,"2,7,12,17,22-55",38,配置注释
+MuServer/Data/Monster/MonsterSetBase/Invasion/InvasionSetBase.txt,"2,5-9,13-16,20-32,36-45,49-55,59-65,69-75,79-85",61,配置注释
+MuServer/Data/Monster/MonsterSkill.txt,2,1,配置注释
+MuServer/Data/Monster/MonsterSkillElement.txt,2,1,配置注释
+MuServer/Data/Monster/MonsterSkillUnit.txt,2,1,配置注释
+MuServer/Data/Monster/MovePath/MovePath_35.dat,2,1,配置注释
+MuServer/Data/Move/Gate.txt,1,1,配置注释
+MuServer/Data/Move/Move.txt,1,1,配置注释
+MuServer/Data/Move/MoveSummon.txt,1,1,配置注释
+MuServer/Data/PcPoint.txt,1,1,配置注释
+MuServer/Data/Quest/Quest.txt,1,1,配置注释
+MuServer/Data/Quest/QuestObjective.txt,1,1,配置注释
+MuServer/Data/Quest/QuestReward.txt,1,1,配置注释
+MuServer/Data/QuestWorld/QuestWorld.txt,"1,97,378,380,382,391,400,409,418,427,429,431,440,449,458,467,476",17,配置注释
+MuServer/Data/QuestWorld/QuestWorldObjective.txt,"1,13,62,64,66,69,72,75,78,81,83,85,88,91,94,97,100",17,配置注释
+MuServer/Data/QuestWorld/QuestWorldReward.txt,"1,22,72-75,77,79,100,121-122,128",12,配置注释
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua,"2,4,17",3,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua,"2,18",2,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua,"2,13",2,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua,"3-6,10",5,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/DropPeriodicConfig.lua,"2,5,10,12",4,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua,"2,11,14",3,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/RewardPlayerConfig.lua,"2,4-5,18,20,38",6,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/SetPlayerConfig.lua,"2,18",2,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua,"2,12-13,15-56",45,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua,"2,4-8,10,12-13,15-18,20-23,25-28,30-33,36,38-43",32,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua,"2,4,7-13,15",10,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Configs/vkSpotConfig.lua,"2,4",2,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Systems/CharFull.lua,1,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Systems/DropPeriodic.lua,"1,3",2,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Systems/Evo.lua,1,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Systems/TranferCoin.lua,47,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Systems/vkSetStats.lua,1,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Commands/Systems/vkSpot.lua,1,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Configs/GameMasterLevel.lua,2,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua,"2,24",2,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Configs/MarketPlace_Config.lua,5-8,4,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Configs/PotionInfinitaConfig.lua,"2-3,8,11,13-16,18-23",14,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Configs/TimerEventsConfig.lua,"6,54,65,76,87,98,109,120,131,143",10,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Configs/TrophyMonster.lua,"3-5,7-9,11,16,19-24,30",15,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/AccountLock.lua,144,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/BonusCharacter.lua,"2,13-18",7,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/CkeckSpeedMoviment.lua,"1-6,8",7,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/CustomRanking.lua,"2,7,16,21,37,74,76,107,133,153",10,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/DeathMessage.lua,"1,4-6,8",5,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/DropSystem.lua,"3,7-11,13-14,19-26,34-51,54,70-73,80",40,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua,"1,4,7,10,13-17,31,34,54",12,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/LuckyWheel.lua,"240,296,331,339,359,372,384,407,421,424,492-494",13,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/MarketPlace.lua,"231-233,637-640",7,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/NpcTalk.lua,25,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/Potion Infinita.lua,"47,50",2,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Configs/Systems/VipsMaps.lua,"1,8,10,12",4,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua,"2,8-9",3,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua,33,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Configs/MuFCConfig.lua,"3,8,11,14-15,20-33,35-47,58,116,163",35,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua,"2,24",2,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua,"3,6,17-23",9,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua,"2,17",2,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Configs/WarDeviasConfig.lua,"2-8,16,22-25,27-30,32-36,38-39,41-44,46-47,49-51,53-57,59-60",39,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua,"2,4-5,7-9,11-18,20-21,23-25,27-32,34-38,40-45,47-50,52-53,55-57,59-62,64-67,69-71,75",57,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Systems/EscEsc.lua,"68,87,89,91,94,110",6,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Systems/EventVeloz.lua,"42,148,150,158-159,161,167,170,187",9,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Systems/MuFC.lua,450,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Systems/PegaPega.lua,2,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Systems/RoletaRussa.lua,3,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Events/Systems/WarTeam.lua,"1,53,62,65,75,142,558-559,600,626,633,671,677,682",14,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/GameServer.lua,"2,8,12,16,20",5,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/LuaSystem/GameServerFunctions.lua,"3-4,18,29,43,54-55,69,80,94,108-109,123-124,138-139,153,164,175,186,197,211,222-223,237,251,268-269,283-284,314,326-327,341-342,356,368-369,383-384,398-399,413-414,428-429,443-444,458,475,486-487,501,512,523,534,545,559,573,587,589,603,617,631,645,660,671,682,693,704,718",71,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Utils/ChatSystem.lua,"2,9,40,50,60,77",6,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Utils/ClassSystem.lua,"2,4",2,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Utils/DataBase.lua,"2,6,12,30,38",5,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Utils/Defines.lua,2,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Scripts/Utils/Functions.lua,1,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Shop/000 - Hanzo the Blacksmith.txt,"1-22,24-32",31,配置注释
+MuServer/Data/Shop/001 - Liaman the Barmaid.txt,1,1,配置注释
+MuServer/Data/Shop/002 - Pasi the Wizard.txt,1-33,33,配置注释
+MuServer/Data/Shop/003 - Harold the Wandering Merchant.txt,1-28,28,配置注释
+MuServer/Data/Shop/004 - Martin the Wandering Merchant.txt,1-8,8,配置注释
+MuServer/Data/Shop/005 - Amy the Potion Girl.txt,1-7,7,配置注释
+MuServer/Data/Shop/006 - Lumen the Barmaid.txt,1-7,7,配置注释
+MuServer/Data/Shop/007 - Isabel the Wizard.txt,1-7,7,配置注释
+MuServer/Data/Shop/008 - Zienna the Weapon Merchant.txt,1-7,7,配置注释
+MuServer/Data/Shop/009 - Eo the Craftsman.txt,1-33,33,配置注释
+MuServer/Data/Shop/010 - Elf Lala.txt,"1-23,25-41",40,配置注释
+MuServer/Data/Shop/011 - Alex the Wandering Merchant.txt,1,1,配置注释
+MuServer/Data/Shop/012 - Thompson Kenel.txt,1,1,配置注释
+MuServer/Data/Shop/013 - Drink Seller Hillary.txt,1-4,4,配置注释
+MuServer/Data/Shop/014 - Drink Seller Lindsay.txt,1-4,4,配置注释
+MuServer/Data/Shop/015 - Fireworks Girl.txt,1-9,9,配置注释
+MuServer/Data/Shop/016 - Sivia.txt,1,1,配置注释
+MuServer/Data/Shop/017 - Leah.txt,1,1,配置注释
+MuServer/Data/Shop/018 - Marseille.txt,1-33,33,配置注释
+MuServer/Data/Shop/021 - Stadium Guard.txt,1-11,11,配置注释
+MuServer/Data/Shop/022 - Priestess Reira.txt,1-11,11,配置注释
+MuServer/Data/ShopManager.txt,1-22,22,配置注释
+MuServer/Data/Skill/MasterSkillTree.txt,1,1,配置注释
+MuServer/Data/Skill/Skill.txt,1,1,玩家文案代理：表值与运行字符串；本提交仅含所列注释行
+MuServer/Data/Skill/SkillDamage.txt,1,1,配置注释
+MuServer/Data/Util/ExperienceTable.txt,1,1,配置注释
+MuServer/Data/Util/Filter.txt,1,1,配置注释
+MuServer/Data/Util/GameMaster.txt,1,1,配置注释
+MuServer/Data/Util/Notice.txt,1,1,配置注释
+MuServer/Data/Util/ResetTable.txt,1,1,配置注释
+MuServer/DataServer/Data/BadSyntax.txt,1,1,配置注释
+MuServer/GameServer/DATA/GameServerInfo - ChaosMix.dat,"3,8,16,48,76,84,92,100,136,144,152,160,168,176,184,200,208,220,228,240,268,276,284,292,300",25,配置注释
+MuServer/GameServer/DATA/GameServerInfo - Character.dat,"3,19,35,75,85,93,113,122,133,139,145,152,158,164,171,181,191,201,211,240,276,305,333,349,359,381",26,配置注释
+MuServer/GameServer/DATA/GameServerInfo - Command.dat,"3-5,10,16,24,32,40,112",9,配置注释
+MuServer/GameServer/DATA/GameServerInfo - Common.dat,"3,8,20,30,41,53,62,74,79,85,93,98,103,108,120,136,156,165,174-176,184,195,204,221,241,250,257,274,285,301,316,339,349,381,397-398,404",38,配置注释
+MuServer/GameServer/DATA/GameServerInfo - Custom.dat,"3,9,35,43,85,105,127,136",8,配置注释
+MuServer/GameServer/DATA/GameServerInfo - Event.dat,"3,9,14,20,38,45,56,62,69,74,79,84,90,96",14,配置注释
+MuServer/GameServer/DATA/GameServerInfo - Skill.dat,"3,19,25,31,44,57,68,84,92,100,105,111,116,121,126,131,136,142,157,166,175,186,197,202,207,213,219,228,236,244",30,配置注释
+MuServer/GameServerCS/DATA/GameServerInfo - ChaosMix.dat,"3,8,16,48,76,84,92,100,136,144,152,160,168,176,184,200,208,220,228,240,268,276,284,292,300",25,配置注释
+MuServer/GameServerCS/DATA/GameServerInfo - Character.dat,"3,19,35,75,85,93,113,122,133,139,145,152,158,164,171,181,191,201,211,240,276,305,333,349,359,381",26,配置注释
+MuServer/GameServerCS/DATA/GameServerInfo - Command.dat,"3-5,10,16,24,32,40,112",9,配置注释
+MuServer/GameServerCS/DATA/GameServerInfo - Common.dat,"3,8,20,30,41,53,62,74,79,85,93,98,103,108,120,136,156,165,174-176,184,195,204,221,241,250,257,274,285,301,316,339,349,381,397-398,404",38,配置注释
+MuServer/GameServerCS/DATA/GameServerInfo - Custom.dat,"3,9,35,43,85,105,127,136",8,配置注释
+MuServer/GameServerCS/DATA/GameServerInfo - Event.dat,"3,9,14,20,38,45,56,62,69,74,79,84,90,96",14,配置注释
+MuServer/GameServerCS/DATA/GameServerInfo - Skill.dat,"3,19,25,31,44,57,68,84,92,100,105,111,116,121,126,131,136,142,157,166,175,186,197,202,207,213,219,228,236,244",30,配置注释
+MuServer/Query SQL/ChineseCharacterNames.sql,1-2,2,配置注释
+MuServer/Query SQL/CustomRanking_F8.sql,"28,48,68,88,107",5,配置注释
+MuServer/Tools/MAIN_INFO/MainInfo.ini,"3-20,46-50,61-62,73-75,83-87,97-103,113-123,139-142",55,配置注释
+MuServer/Tools/MAIN_INFO/UpdateColors.txt,"1,3-13,15-41,45-49,51",45,玩家文案代理：表值与运行字符串；本提交仅含所列注释行

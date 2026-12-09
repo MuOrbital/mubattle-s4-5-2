@@ -1,7 +1,7 @@
 --[[
-Command Configs
+命令配置
 --]]
--- Configurações comando /autopost
+-- /autopost 命令配置
 AUTO_POST_COMMAND = "/autopost"
 AUTO_POST_STRING = "[自动喊话] %s:%s"
 AUTO_POST_SWITCH = 1
@@ -14,7 +14,7 @@ AUTO_POST_COLOR = 3
 AUTO_POST_TIMER = 1200
 
 --[[
-Messager Configs
+消息配置
 ]]--
 AUTO_POST_MESSAGES = {  }
 

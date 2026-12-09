@@ -1,7 +1,7 @@
 OpenFolder("Definitions")
 
 --[[
-Render your itens
+绘制物品
 --]]
 
 local anyWingGhost = 0
@@ -28,7 +28,7 @@ function RenderModelBody(BMDStruct, ObjectStruct, ItemIndex)
                 return 1
         end
 
-	if (ItemIndex == GET_ITEM_MODEL(0, 511))--Sword
+	if (ItemIndex == GET_ITEM_MODEL(0, 511))--剑
 	then
 		local Bmd = BMD.new(BMDStruct)
 		local Obj = Object.new(ObjectStruct)
@@ -88,34 +88,34 @@ end
 
 local ITEM_REMOVEGLOW = {}
 
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(0, 192)] = {removeglow = true} -- Sword 
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(2, 188)] = {removeglow = true} -- Scepter 
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(4, 188)] = {removeglow = true} -- Bow
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(5, 189)] = {removeglow = true} -- Staff
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(6, 188)] = {removeglow = true} -- Shield
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(0, 192)] = {removeglow = true} -- 剑
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(2, 188)] = {removeglow = true} -- 权杖
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(4, 188)] = {removeglow = true} -- 弓
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(5, 189)] = {removeglow = true} -- 法杖
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(6, 188)] = {removeglow = true} -- 盾牌
 	--
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(7, 196)] = {removeglow = true} -- Helm 
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(8, 196)] = {removeglow = true} -- Armor
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(9, 196)] = {removeglow = true} -- Pants
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(10, 196)] = {removeglow = true} -- Gloves
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(11, 196)] = {removeglow = true} -- Boots
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(7, 196)] = {removeglow = true} -- 头盔
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(8, 196)] = {removeglow = true} -- 铠甲
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(9, 196)] = {removeglow = true} -- 护腿
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(10, 196)] = {removeglow = true} -- 护手
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(11, 196)] = {removeglow = true} -- 靴子
 	--
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(7, 197)] = {removeglow = true} -- Helm 
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(8, 197)] = {removeglow = true} -- Armor
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(9, 197)] = {removeglow = true} -- Pants
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(10, 197)] = {removeglow = true} -- Gloves
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(11, 197)] = {removeglow = true} -- Boots
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(7, 197)] = {removeglow = true} -- 头盔
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(8, 197)] = {removeglow = true} -- 铠甲
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(9, 197)] = {removeglow = true} -- 护腿
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(10, 197)] = {removeglow = true} -- 护手
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(11, 197)] = {removeglow = true} -- 靴子
 	--
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(0, 181)] = {removeglow = true} -- Sword
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(2, 183)] = {removeglow = true} -- Shield
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(4, 181)] = {removeglow = true} -- Shield
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(5, 181)] = {removeglow = true} -- Shield
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(6, 181)] = {removeglow = true} -- Shield
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(7, 182)] = {removeglow = true} -- Shield
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(8, 182)] = {removeglow = true} -- Shield
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(9, 182)] = {removeglow = true} -- Shield
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(10, 182)] = {removeglow = true} -- Shield
-	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(11, 182)] = {removeglow = true} -- Shield
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(0, 181)] = {removeglow = true} -- 剑
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(2, 183)] = {removeglow = true} -- 盾牌
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(4, 181)] = {removeglow = true} -- 盾牌
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(5, 181)] = {removeglow = true} -- 盾牌
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(6, 181)] = {removeglow = true} -- 盾牌
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(7, 182)] = {removeglow = true} -- 盾牌
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(8, 182)] = {removeglow = true} -- 盾牌
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(9, 182)] = {removeglow = true} -- 盾牌
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(10, 182)] = {removeglow = true} -- 盾牌
+	--ITEM_REMOVEGLOW[GET_ITEM_MODEL(11, 182)] = {removeglow = true} -- 盾牌
 
 
 function RenderModelBodyColor(BMDStruct, ObjectStruct, ItemIndex)

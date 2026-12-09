@@ -3,7 +3,7 @@ GuardiaoBrindes = {}
 local GuardiaoBrindesImage1 = -1
 local GuardiaoBrindesImage2 = -1 
 
---#region REGISTRA FUN��ES DO SISTEMA
+--#region 注册系统函数
 function GuardiaoBrindes.Init()
 	InterfaceController.BeforeMainProc(GuardiaoBrindes.Interface)
 	InterfaceController.MainProc(GuardiaoBrindes.AfterInterface)
@@ -18,7 +18,7 @@ function GuardiaoBrindes.Init()
 end
 --#endregion
 
---#region DEFINE VARIAVEIS
+--#region 定义变量
 function GuardiaoBrindes.Define()
 	GuardiaoBrindes_Config.WorkArea = {X1 = 260, X2 = 450, Y1 = 0, Y2 = 429}
 	GuardiaoBrindes_Config.WindowOffset = 0
@@ -53,7 +53,7 @@ function GuardiaoBrindes.Define()
 end
 --#endregion
 
---#region ABRE A JANELA
+--#region 打开窗口
 function GuardiaoBrindes.Open()
 	if	CheckWindowOpen(UIFriendList)		== 1	then	return							end
 	if	CheckWindowOpen(UIMoveList)			== 1	then	return							end
@@ -85,7 +85,7 @@ function GuardiaoBrindes.Open()
 end
 --#endregion
 
---#region FECHA A JANELA
+--#region 关闭窗口
 function GuardiaoBrindes.Close()
 	CloseWindow(UIInventory)
 	UICustomInterface = 0
@@ -97,7 +97,7 @@ function GuardiaoBrindes.Close()
 end
 --#endregion
 
---#region VERIFICA JANELA ABERTA E AREA PROTEGIDA DA TELA
+--#region 检查窗口的打开状态和屏幕保护区域
 function GuardiaoBrindes.CheckOpen()
 	if UICustomInterface == GuardiaoBrindes_Config.WindowID then return true else return false end
 end
@@ -110,7 +110,7 @@ function GuardiaoBrindes.CheckArea(x)
 end
 --#endregion
 
---#region FUN��ES DE BOT�O
+--#region 按钮函数
 function GuardiaoBrindes.CreateButton(ButtonID, x, y, w, h)
 	if GuardiaoBrindes_Config.Button[ButtonID] == nil then
 		table.insert(GuardiaoBrindes_Config.Button, ButtonID)
@@ -155,7 +155,7 @@ function GuardiaoBrindes.ButtonMouseOver(ButtonID, x, y)
 end
 --#endregion
 
---#region FUN��ES BARRA DE ROLAGEM CODIGOS
+--#region 兑换码滚动条函数
 function GuardiaoBrindes.GerarScrollBarCodigos()
 	GuardiaoBrindes_Config.ShortListaConfig.Codigo.Steps = #GuardiaoBrindes_Config.Lista.Codigo-#GuardiaoBrindes_Config.ShortLista.Codigo
 end
@@ -178,7 +178,7 @@ function GuardiaoBrindes.GerarListaCodigos()
 end
 --#endregion
 
---#region BARRA DE ROLAGEM ITENS
+--#region 物品滚动条
 function GuardiaoBrindes.GerarScrollBarItem(tipo)
 	if tipo > 0 then
 		GuardiaoBrindes_Config.ShortListaConfig.Item.CurrentStep = 0
@@ -210,11 +210,45 @@ function GuardiaoBrindes.GerarListaItem(tipo)
 end
 --#endregion
 
---#region INTERFACE AFTER
+--#region 界面后置绘制
+local itemAlertText = {[0] = 22, [1] = 17, [2] = 18, [3] = 24}
+
+local function drawAlert()
+	local config = GuardiaoBrindes_Config
+	local alert = config.AlertWindow
+	local texts = config.Texts[GetLanguage()]
+	local center = 302 + 2 * GetWideX()
+	RenderImage2(31136, center - 92, 70, 220, 90, 0, 0, 0.83, 1, 1, 1, 1)
+	SetFontType(0)
+	SetTextBg(0, 0, 0, 0)
+	SetTextColor(255, 255, 255, 255)
+	local message
+	if config.Page == 2 then
+		message = itemAlertText[alert.Type]
+	elseif alert.Type == 0 then
+		RenderText3(center, 86, texts[20], 165, 8)
+		message = 21
+	elseif alert.Type == 1 then
+		message = 23
+	else
+		message = 19
+	end
+	RenderText3(center, 101, texts[message], 165, 8)
+	local ok = config.ButtonID.ok
+	GuardiaoBrindes.CreateButton(ok, center - 24, 120, 48, 20)
+	local hover = GuardiaoBrindes.ButtonMouseOver(ok, MousePosX(), MousePosY())
+	if texts.Confirm then
+		RenderImage2(31323, center - 24, 120, 58, 20, 0, hover and 0.2264566 or 0, 1, 0.2245212, 1, 1, 1)
+		RenderText3(center, 124, texts.Confirm, 46, 8)
+	else
+		RenderImage2(hover and 31497 or 31496, center - 24, 120, 50, 20, 0, 0, 1, 1, 1, 1, 1)
+	end
+end
+
 function GuardiaoBrindes.AfterInterface()
 	if not GuardiaoBrindes.CheckOpen() then return end
 	
-	--#region Check outras interfaces
+	--#region 检查其他界面
 	if	CheckWindowOpen(UIInventory) 		== 0	then	GuardiaoBrindes.Close()	end
 	if	CheckWindowOpen(UIFriendList) 		== 1	then	GuardiaoBrindes.Close()	end
 	if	CheckWindowOpen(UIMoveList)			== 1	then	GuardiaoBrindes.Close()	end
@@ -245,43 +279,7 @@ function GuardiaoBrindes.AfterInterface()
 
 	EnableAlphaTest()
 
-	--#region PAGINA INICIAL E CODIGOS
-	if GuardiaoBrindes_Config.Page == 0 or GuardiaoBrindes_Config.Page == 1 then
-		if GuardiaoBrindes_Config.AlertWindow.Show then
-			if GuardiaoBrindes_Config.AlertWindow.Type == 0 then
-				RenderImage2(31136, 210  + 2*GetWideX(), 70, 220, 90, 0, 0, 0.83, 1, 1, 1, 1.0)
-				GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.ok, 278 + GetWideX()*2, 120, 40, 20)			
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, MousePosX(), MousePosY()) then
-					RenderImage2(31497, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				else
-					RenderImage2(31496, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				end
-				SetFontType(0)			
-				SetTextBg(0, 0, 0, 0)				
-				SetTextColor(255, 255, 255, 255)
-				RenderText3(302 + 2*GetWideX(), 90, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][20]), 200, 8)
-				RenderText3(302 + 2*GetWideX(), 100, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][21]), 200, 8)
-			end
-
-			if GuardiaoBrindes_Config.AlertWindow.Type == 1 then
-				RenderImage2(31136, 210 + (2*GetWideX()), 70, 220, 90, 0, 0, 0.83, 1, 1, 1, 1.0)
-				GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.ok, 278 + GetWideX()*2, 120, 40, 20)			
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, MousePosX(), MousePosY()) then
-					RenderImage2(31497, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				else
-					RenderImage2(31496, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				end
-				SetFontType(0)			
-				SetTextBg(0, 0, 0, 0)				
-				SetTextColor(255, 255, 255, 255)
-				RenderText3(302 + 2*GetWideX(), 100, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][23]), 200, 8)
-			end
-		end
-	end
-	--#endregion
-	DisableAlphaBlend()
-
-	--#region PAGINA ITENS
+	--#region 物品页
 	if GuardiaoBrindes_Config.Page == 2 then
 		DisableAlphaBlend()
 
@@ -298,47 +296,23 @@ function GuardiaoBrindes.AfterInterface()
 				end
 			end
 		end
-		EnableAlphaTest()
-
-
-		if GuardiaoBrindes_Config.AlertWindow.Show then
-			if GuardiaoBrindes_Config.AlertWindow.Type >= 0 then
-				RenderImage2(31136, 210 + 2*GetWideX(), 70, 220, 90, 0, 0, 0.83, 1, 1, 1, 1.0)
-				GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.ok, 278 + GetWideX()*2, 120, 40, 20)			
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, MousePosX(), MousePosY()) then
-					RenderImage2(31497, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				else
-					RenderImage2(31496, 278 + 2*GetWideX(), 120, 50, 20,0,0, 1.0, 1.0,1,1, 1.0)
-				end
-				SetFontType(0)			
-				SetTextBg(0, 0, 0, 0)				
-				SetTextColor(255, 255, 255, 255)
-				
-				if 	GuardiaoBrindes_Config.AlertWindow.Type < 2 then
-					RenderText3(302 + 2*GetWideX(), 100, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][17]), 200, 8)
-				end
-
-				if GuardiaoBrindes_Config.AlertWindow.Type == 2 then
-					RenderText3(302 + 2*GetWideX(), 100, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][18]), 200, 8)
-				end
-
-				if GuardiaoBrindes_Config.AlertWindow.Type == 3 then
-					RenderText3(302 + 2*GetWideX(), 100, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][24]), 200, 8)
-				end
-			end
-		end
-		DisableAlphaBlend()
 	end
 	--#endregion
+
+	if GuardiaoBrindes_Config.AlertWindow.Show then
+		EnableAlphaTest()
+		drawAlert()
+	end
+	DisableAlphaBlend()
 
 end
 --#endregion
 
---#region INTERFACE BEFORE
+--#region 界面前置绘制
 function GuardiaoBrindes.Interface()						
 	if not GuardiaoBrindes.CheckOpen() then return end
 	
-	--#region Check outras interfaces
+	--#region 检查其他界面
 	if	CheckWindowOpen(UIInventory) 		== 0	then	GuardiaoBrindes.Close()	end
 	if	CheckWindowOpen(UIFriendList) 		== 1	then	GuardiaoBrindes.Close()	end
 	if	CheckWindowOpen(UIMoveList)			== 1	then	GuardiaoBrindes.Close()	end
@@ -367,7 +341,7 @@ function GuardiaoBrindes.Interface()
 	if	CheckWindowOpen(UINPC_Julia)		== 1	then	GuardiaoBrindes.Close()	end
 	--#endregion
 
-	--#region BASE JANELA
+	--#region 窗口底框
 	EnableAlphaTest()
 	RenderImage(31319, 260 + (2*GetWideX())-GuardiaoBrindes_Config.WindowOffset, 0, 190, 428)
 	RenderImage(31347, 260 + (2*GetWideX())-GuardiaoBrindes_Config.WindowOffset, 0, 190, 64)
@@ -380,12 +354,12 @@ function GuardiaoBrindes.Interface()
 	SetTextColor(255, 255, 255, 240)
 	RenderText3(355 + (2*GetWideX())-GuardiaoBrindes_Config.WindowOffset, 12, string.format(GuardiaoBrindes_Config.Texts[GetLanguage()][1]), 80, 8)
 	
-	GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.fechar,470 + GetWideX()*3, 395, 24, 24)
+	GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.fechar,426 + GetWideX()*2, 3, 20, 20)
 
 	DisableAlphaBlend()
 	--#endregion
 
-	--#region JANELA INICIAL
+	--#region 初始窗口
 	if GuardiaoBrindes_Config.Page == 0 then		
 		SetBlend()
 		glColor4f(0.0, 0.0, 0.0, 0.6)
@@ -396,19 +370,19 @@ function GuardiaoBrindes.Interface()
 				
 		RenderImage2(40000, 273 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 60, 154, 135, 0, 0, 0.92982659, 0.8181264, 1,1, 1.0)
 	
-		RenderImage(31337, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- topo esquerdo
-		RenderImage(31338, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- topo direito
-		RenderImage(31339, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- base esquerdo
-		RenderImage(31340, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- base direito
+		RenderImage(31337, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- 左上角
+		RenderImage(31338, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- 右上角
+		RenderImage(31339, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- 左下角
+		RenderImage(31340, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- 右下角
 
 		for i = 1, 137 do
-			RenderImage(31341, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 50, 1, 14) -- horizontal superior
-			RenderImage(31342, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 400, 1, 14) -- horizontal superior
+			RenderImage(31341, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 50, 1, 14) -- 上边
+			RenderImage(31342, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 400, 1, 14) -- 上边
 		end
 
 		for i = 1, 340 do
-			RenderImage(31343, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- vertical esquerda
-			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- vertical direita
+			RenderImage(31343, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- 左边
+			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- 右边
 		end	
 		
 		GuardiaoBrindes.CreateButton(GuardiaoBrindes_Config.ButtonID.acessar, 310 + GetWideX()*2-GuardiaoBrindes_Config.WindowOffset, 330, 90, 25)
@@ -438,14 +412,14 @@ function GuardiaoBrindes.Interface()
 		SetFontType(1)			
 		SetTextBg(0, 0, 0, 0)			
 		SetTextColor(255, 255, 255, 255)
-		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 220, GuardiaoBrindes_Config.Texts[GetLanguage()][3], 150, 8)
-		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 230, GuardiaoBrindes_Config.Texts[GetLanguage()][4], 150, 8)
-		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 240, GuardiaoBrindes_Config.Texts[GetLanguage()][5], 150, 8)
+		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 214, GuardiaoBrindes_Config.Texts[GetLanguage()][3], 150, 8)
+		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 229, GuardiaoBrindes_Config.Texts[GetLanguage()][4], 150, 8)
+		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 244, GuardiaoBrindes_Config.Texts[GetLanguage()][5], 150, 8)
 		
-		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 260, GuardiaoBrindes_Config.Texts[GetLanguage()][6], 150, 8)
-		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 270, GuardiaoBrindes_Config.Texts[GetLanguage()][7], 150, 8)
+		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 263, GuardiaoBrindes_Config.Texts[GetLanguage()][6], 150, 8)
+		RenderText3(355 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 278, GuardiaoBrindes_Config.Texts[GetLanguage()][7], 150, 8)
 		
-		RenderText3(315-GuardiaoBrindes_Config.WindowOffset, 296, "                   ", 80, 1)
+		RenderText3(315+2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 296, "                   ", 80, 1)
 		SetTextColor(255, 255, 255, 255)
 		if GuardiaoBrindes_Config.TextArea.onFocus then
 			if GuardiaoBrindes_Config.TextArea.timer >= 8 then
@@ -469,7 +443,7 @@ function GuardiaoBrindes.Interface()
 	end
 	--#endregion
 
-	--#region JANELA MEUS CODIGOS
+	--#region 我的兑换码窗口
 	if GuardiaoBrindes_Config.Page == 1 then
 		SetBlend()
 		glColor4f(0.0, 0.0, 0.0, 0.6)
@@ -490,38 +464,38 @@ function GuardiaoBrindes.Interface()
 		EndDrawBar()
 		
 		EnableAlphaTest(1)
-		--#region CRIA BORDAS
-		RenderImage(31337, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- topo esquerdo
-		RenderImage(31338, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- topo direito
-		RenderImage(31339, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- base esquerdo
-		RenderImage(31340, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- base direito
-		RenderImage(31337, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 179, 14, 14) -- topo esquerdo
-		RenderImage(31338, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 179, 14, 14) -- topo direito
-		RenderImage(31339, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 124, 14, 14) -- base esquerdo
-		RenderImage(31340, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 124, 14, 14) -- base direito
+		--#region 绘制边框
+		RenderImage(31337, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- 左上角
+		RenderImage(31338, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- 右上角
+		RenderImage(31339, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- 左下角
+		RenderImage(31340, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- 右下角
+		RenderImage(31337, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 179, 14, 14) -- 左上角
+		RenderImage(31338, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 179, 14, 14) -- 右上角
+		RenderImage(31339, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 124, 14, 14) -- 左下角
+		RenderImage(31340, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 124, 14, 14) -- 右下角
 		for i = 1, 137 do
-			RenderImage(31341, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 50, 1, 14) -- horizontal superior
-			RenderImage(31341, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 179, 1, 14) -- horizontal superior
+			RenderImage(31341, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 50, 1, 14) -- 上边
+			RenderImage(31341, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 179, 1, 14) -- 上边
 			
-			RenderImage(31342, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 124, 1, 14) -- horizontal superior
-			RenderImage(31342, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 400, 1, 14) -- horizontal superior
+			RenderImage(31342, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 124, 1, 14) -- 上边
+			RenderImage(31342, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 400, 1, 14) -- 上边
 		end
 		for i = 1, 60 do
-			RenderImage(31343, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- vertical esquerda
-			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- vertical direita
+			RenderImage(31343, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- 左边
+			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- 右边
 		end	
 		for i = 1, 207 do
-			RenderImage(31343, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 192+i, 14, 1) -- vertical esquerda
-			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 192+i, 14, 1) -- vertical direita
+			RenderImage(31343, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 192+i, 14, 1) -- 左边
+			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 192+i, 14, 1) -- 右边
 		end
 		--#endregion
 
 		
-		RenderImage(31269, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset,228, 7, 3) -- topo	
+		RenderImage(31269, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset,228, 7, 3) -- 顶部
 		for i = 230, 350, 15 do
-			RenderImage(31270, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, i, 7, 15) -- meio
+			RenderImage(31270, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, i, 7, 15) -- 中部
 		end
-		RenderImage(31271, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 365, 7, 3) -- baixo
+		RenderImage(31271, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 365, 7, 3) -- 底部
 		
 		local cursorPos = 215 + (GuardiaoBrindes_Config.ShortListaConfig.Codigo.CurrentStep*(138/(#GuardiaoBrindes_Config.Lista.Codigo-8)))
 		if tostring(cursorPos) == "nan" or tostring(cursorPos) == "-nan" then cursorPos = 215 end
@@ -598,7 +572,7 @@ function GuardiaoBrindes.Interface()
 	end
 	--#endregion
 	
-	--#region JANELA ITENS	
+	--#region 物品窗口
 	if GuardiaoBrindes_Config.Page == 2 then
 		SetBlend()
 		glColor4f(0.0, 0.0, 0.0, 0.6)
@@ -622,39 +596,39 @@ function GuardiaoBrindes.Interface()
 
 		EnableAlphaTest(1)
 
-		RenderImage(31337, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- topo esquerdo
-		RenderImage(31338, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- topo direito
-		RenderImage(31339, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 154, 14, 14) -- base esquerdo
-		RenderImage(31340, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 154, 14, 14) -- base direito
+		RenderImage(31337, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- 左上角
+		RenderImage(31338, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 50, 14, 14) -- 右上角
+		RenderImage(31339, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 154, 14, 14) -- 左下角
+		RenderImage(31340, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 154, 14, 14) -- 右下角
 		
 		
-		RenderImage(31337, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 210, 14, 14) -- topo esquerdo
-		RenderImage(31338, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 210, 14, 14) -- topo direito
-		RenderImage(31339, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- base esquerdo
-		RenderImage(31340, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- base direito
+		RenderImage(31337, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 210, 14, 14) -- 左上角
+		RenderImage(31338, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 210, 14, 14) -- 右上角
+		RenderImage(31339, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- 左下角
+		RenderImage(31340, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 400, 14, 14) -- 右下角
 
 		for i = 1, 137 do
-			RenderImage(31341, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 50, 1, 14) -- horizontal superior
-			RenderImage(31341, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 210, 1, 14) -- horizontal superior
+			RenderImage(31341, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 50, 1, 14) -- 上边
+			RenderImage(31341, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 210, 1, 14) -- 上边
 			
-			RenderImage(31342, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 154, 1, 14) -- horizontal superior
-			RenderImage(31342, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 400, 1, 14) -- horizontal superior
+			RenderImage(31342, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 154, 1, 14) -- 上边
+			RenderImage(31342, 287 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset+i, 400, 1, 14) -- 上边
 		end
 
 		for i = 1, 90 do
-			RenderImage(31343, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- vertical esquerda
-			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- vertical direita
+			RenderImage(31343, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- 左边
+			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 63+i, 14, 1) -- 右边
 		end	
 		for i = 1, 180 do
-			RenderImage(31343, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 223+i, 14, 1) -- vertical esquerda
-			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 223+i, 14, 1) -- vertical direita
+			RenderImage(31343, 274 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 223+i, 14, 1) -- 左边
+			RenderImage(31344, 425 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 223+i, 14, 1) -- 右边
 		end
 
-		RenderImage(31269, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset,242, 7, 3) -- topo	
+		RenderImage(31269, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset,242, 7, 3) -- 顶部
 		for i = 245, 365, 15 do
-			RenderImage(31270, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, i, 7, 15) -- meio
+			RenderImage(31270, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, i, 7, 15) -- 中部
 		end
-		RenderImage(31271, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 380, 7, 3) -- baixo
+		RenderImage(31271, 413 + 2*GetWideX()-GuardiaoBrindes_Config.WindowOffset, 380, 7, 3) -- 底部
 		
 		local cursorPos = 230 + (GuardiaoBrindes_Config.ShortListaConfig.Item.CurrentStep*(138/(#GuardiaoBrindes_Config.Lista.Item-7)))
 		if tostring(cursorPos) == "nan" or tostring(cursorPos) == "-nan" then cursorPos = 230 end
@@ -722,7 +696,7 @@ function GuardiaoBrindes.Interface()
 end
 --#endregion
 
---#region DETECTA TECLADO
+--#region 检测键盘输入
 function GuardiaoBrindes.KeyListener(key)
 	if CheckWindowOpen(UIChatWindow) == 1 then return false end
 
@@ -741,7 +715,7 @@ function GuardiaoBrindes.KeyListener(key)
 	end
 
 	if GuardiaoBrindes_Config.Page == 0 then
-		if GuardiaoBrindes_Config.TextArea.onFocus then
+		if GuardiaoBrindes_Config.TextArea.onFocus and not GuardiaoBrindes_Config.AlertWindow.Show then
 			if CheckWindowOpen(UIChatWindow) ~= 1 then
 				if GuardiaoBrindes_Config.Alfabeto[key] ~= nil then
 					if string.len(GuardiaoBrindes_Config.Codigo) < 16 then
@@ -756,7 +730,7 @@ function GuardiaoBrindes.KeyListener(key)
 				if string.len(GuardiaoBrindes_Config.Codigo) ~= 16 then
 					--GuardiaoBrindes_Config.TextArea.onFocus = false
 					GuardiaoBrindes_Config.Codigo = ""
-					SendMessageClient(GuardiaoBrindes_Config.Texts[GetLanguage()][19])
+					GuardiaoBrindes_Config.AlertWindow = {Show = true, Type = 2}
 					return true
 				end
 				GuardiaoBrindes.RequestItens()
@@ -767,7 +741,7 @@ function GuardiaoBrindes.KeyListener(key)
 end
 --#endregion
 
---#region DETECA CLIQUE ESQUERDO MOUSE
+--#region 检测鼠标左键点击
 function GuardiaoBrindes.ClickEvent()
 	if not GuardiaoBrindes.CheckOpen() then return false end
 	local x = MousePosX()
@@ -778,19 +752,19 @@ function GuardiaoBrindes.ClickEvent()
 		return true
 	end
 
-	if GuardiaoBrindes_Config.Page == 0 then
-		if GuardiaoBrindes_Config.AlertWindow.Show then
-			if GuardiaoBrindes_Config.AlertWindow.Type <= 1 then
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, x, y) then
-					GuardiaoBrindes_Config.Codigo = ""
-					GuardiaoBrindes_Config.AlertWindow.Show = false
-					GuardiaoBrindes_Config.AlertWindow.Type = 0			
-					return true
-				end
+	if GuardiaoBrindes_Config.AlertWindow.Show then
+		if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, x, y) then
+			if GuardiaoBrindes_Config.Page == 2 and (GuardiaoBrindes_Config.AlertWindow.Type == 0 or #GuardiaoBrindes_Config.Lista.Item == 0) then
+				GuardiaoBrindes.Define()
+			else
+				if GuardiaoBrindes_Config.Page ~= 2 then GuardiaoBrindes_Config.Codigo = "" end
+				GuardiaoBrindes_Config.AlertWindow = {Show = false, Type = 0}
 			end
-			
-			return true
 		end
+		return true
+	end
+
+	if GuardiaoBrindes_Config.Page == 0 then
 
 		if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.acessar, x, y) then
 			if GuardiaoBrindes_Config.TextArea.onFocus then
@@ -799,7 +773,7 @@ function GuardiaoBrindes.ClickEvent()
 			GuardiaoBrindes_Config.Button[GuardiaoBrindes_Config.ButtonID.acessar].clicked = true
 			if string.len(GuardiaoBrindes_Config.Codigo) ~= 16 then
 				GuardiaoBrindes_Config.Codigo = ""
-				LogDebug(GuardiaoBrindes_Config.Texts[GetLanguage()][19])
+				GuardiaoBrindes_Config.AlertWindow = {Show = true, Type = 2}
 				return true
 			end
 			GuardiaoBrindes.RequestItens()
@@ -828,16 +802,6 @@ function GuardiaoBrindes.ClickEvent()
 	end
 
 	if GuardiaoBrindes_Config.Page == 1 then
-		if GuardiaoBrindes_Config.AlertWindow.Show then
-			if GuardiaoBrindes_Config.AlertWindow.Type == 0 then
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, x, y) then
-					GuardiaoBrindes_Config.Codigo = ""
-					GuardiaoBrindes_Config.AlertWindow.Show = false
-					GuardiaoBrindes_Config.AlertWindow.Type = 0
-				end
-			end
-			return true
-		end
 
 		if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.acessar, x, y) then
 			if GuardiaoBrindes_Config.ShortListaConfig.Codigo.Selected.ListID ~= nil then
@@ -861,23 +825,6 @@ function GuardiaoBrindes.ClickEvent()
 	end
 
 	if GuardiaoBrindes_Config.Page == 2 then
-		if GuardiaoBrindes_Config.AlertWindow.Show then
-			if GuardiaoBrindes_Config.AlertWindow.Type > 0 then
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, x, y) then
-					GuardiaoBrindes_Config.AlertWindow.Show = false
-					GuardiaoBrindes_Config.AlertWindow.Type = 0
-					return true
-				end
-			end
-
-			if GuardiaoBrindes_Config.AlertWindow.Type == 0 then
-				if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.ok, x, y) then
-					GuardiaoBrindes.Define()
-					return true
-				end
-			end
-			return true
-		end
 
 		if GuardiaoBrindes.ButtonMouseOver(GuardiaoBrindes_Config.ButtonID.acessar, x, y) then
 			if GuardiaoBrindes_Config.ShortListaConfig.Item.Selected.ListID ~= nil then
@@ -903,7 +850,7 @@ function GuardiaoBrindes.ClickEvent()
 end
 --#endregion
 
---#region DETECTA SCROLL DO MOUSE
+--#region 检测鼠标滚轮
 function GuardiaoBrindes.ScrollMouse(Direction)
 	local x = MousePosX()
 	local y = MousePosY()
@@ -953,7 +900,7 @@ function GuardiaoBrindes.ScrollMouse(Direction)
 end
 --#endregion
 
---#region RECEBE PACKETS DO SERVIDOR
+--#region 接收服务端数据包
 function GuardiaoBrindes.Protocol(Packet, PacketName)
 	if Packet == GuardiaoBrindes_Config.Packet then
 		if PacketName == string.format("1-%s-%d", UserGetName(), UserGetIndex()) then
@@ -971,7 +918,7 @@ function GuardiaoBrindes.Protocol(Packet, PacketName)
 				local lenNome = GetBytePacket(PacketName, -1)
 				local nomecodigo = GetCharPacketLength(PacketName, -1, lenNome)
 				local temvalidade = GetBytePacket(PacketName, -1)
-				local data = os.date("%d/%m/%Y %X", GetDwordPacket(PacketName, -1))
+				local data = os.date(GetLanguage() == "Eng" and "%Y-%m-%d %H:%M" or "%d/%m/%Y %X", GetDwordPacket(PacketName, -1))
 				table.insert(GuardiaoBrindes_Config.Lista.Codigo, {ListID = l, Codigo = codigo, Nome = nomecodigo, TemValidade = temvalidade, Data = data})
 			end
 			ClearPacket(PacketName)
@@ -1053,7 +1000,7 @@ function GuardiaoBrindes.Protocol(Packet, PacketName)
 end
 --#endregion
 
---#region verifica se o mouse est� sobre a area da janela
+--#region 检查鼠标是否在窗口范围内
 function GuardiaoBrindes.UpdateMouse()
 	if GuardiaoBrindes_Config.TextArea.onFocus then
 		DisableClickClient()
@@ -1069,7 +1016,7 @@ function GuardiaoBrindes.UpdateMouse()
 end
 --#endregion
 
---#region VERIFICA SE A TEXTAREA ESTA EM FOCO
+--#region 检查文本输入区是否获得焦点
 function GuardiaoBrindes.UpdateKey()
 	if GuardiaoBrindes_Config.TextArea.onFocus then
 		DisableClickClient()
@@ -1087,7 +1034,7 @@ function GuardiaoBrindes.UpdateKey()
 end
 --#endregion
 
---#region SOLICITA LISTA DE ITENS
+--#region 请求物品列表
 function GuardiaoBrindes.RequestItens()
 	if GuardiaoBrindes_Config.Page == 1 then
 		GuardiaoBrindes_Config.Codigo = GuardiaoBrindes_Config.ShortListaConfig.Codigo.Selected.Codigo
@@ -1103,7 +1050,7 @@ function GuardiaoBrindes.RequestItens()
 end
 --#endregion
 
---#region RETIRA UM ITEM
+--#region 取出一件物品
 function GuardiaoBrindes.RetirarItem()
 	local pname = string.format("7-%s-%d", UserGetName(), UserGetIndex())
 	CreatePacket(pname, GuardiaoBrindes_Config.Packet)

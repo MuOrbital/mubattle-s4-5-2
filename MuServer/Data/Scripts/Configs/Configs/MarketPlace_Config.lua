@@ -2,10 +2,10 @@ MarketPlace_Enabled = true
 MarketPlace_Packet  = 0x56
 
 -- ============================================================
--- Limite máximo de itens que uma conta pode ter anunciados
--- simultaneamente no Marketplace.
--- A verificação é feita pelo login da conta (AccountID).
--- 0 = sem limite
+-- 每个账户可在市场上同时出售的
+-- 物品数量上限。
+-- 按登录账户（AccountID）统计。
+-- 0 表示不限数量
 -- ============================================================
 MarketPlace_MaxListings = 10
 

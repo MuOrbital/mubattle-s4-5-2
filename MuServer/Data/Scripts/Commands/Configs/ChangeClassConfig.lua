@@ -1,5 +1,5 @@
 --[[
-Commands Config
+命令配置
 ]]--
 COMMAND_CHANGE_CLASS_SM = "/dw"
 COMMAND_CHANGE_CLASS_BK = "/dk"
@@ -15,7 +15,7 @@ COMMAND_CHANGE_CLASS_VIP = 0
 COMMAND_CHANGE_CLASS_MONEY = 100000000
 
 --[[
-Messager Config
+消息配置
 ]]--
 CHANGE_CLASS_MESSAGES = {  }
 

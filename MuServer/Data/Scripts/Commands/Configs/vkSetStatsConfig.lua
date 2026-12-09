@@ -1,18 +1,18 @@
 --[[
-SetStats System - By: Victor Jardim
+属性设置系统，作者 Victor Jardim
 
-Configurações Comando SetStatus
+SetStatus 命令配置
 -- /setstats <name> <type> <value>
 
--- Types:
-	1: força
-	2: agi
-	3: vit
-	4: ene
-	5: cmd
-	6: all
+-- 可选类型
+	1：力量
+	2：敏捷
+	3：体力
+	4：智力
+	5：统率
+	6：全部属性
 	
-	/setstats Admin 1 65000 -- Add 65k Status in Strength for Char Admin
+	/setstats Admin 1 65000 -- 为角色 Admin 增加 65,000 点力量
 ]]--	
 
 VKSETSTATS_COMMAND = "/setstats"

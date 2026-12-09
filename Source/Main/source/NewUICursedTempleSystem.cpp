@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "EventCaption.h"
 #include "NewUICursedTempleSystem.h"
 #include "NewUICommonMessageBox.h"
 #include "NewUICustomMessageBox.h"
@@ -1021,7 +1022,8 @@ void SEASON3B::CNewUICursedTempleSystem::RenderScore()
 
 
 	RenderBitmap( IMAGE_CURSEDTEMPLESYSTEM_SCORE_ALLIED_GAAIL, 232.f, 115.f, 40.0f, 36.0f ,0.f,0.f, 40.f/64.f, 36.f/64.f );
-	RenderBitmap( IMAGE_CURSEDTEMPLESYSTEM_SCORE_VS0, 292.f, 123.f, 49.0f, 27.0f ,0.f,0.f, 49.f/64.f, 27.f/32.f );
+	DrawEventCaption(292, 123, 49, 27, u8"\u5bf9\u6218", g_hFontBold, m_ScoreEffectAlph);
+    glColor4f(1.f, 1.f, 1.f, m_ScoreEffectAlph);
 	RenderBitmap( IMAGE_CURSEDTEMPLESYSTEM_SCORE_ILLUSION_GAAIL, 367.f, 115.f, 40.0f, 36.0f ,0.f,0.f, 40.f/64.f, 36.f/64.f );
 
 	RenderBitmap( IMAGE_CURSEDTEMPLESYSTEM_SCORE_LEFT, 133.f, 115.f, 67.0f, 125.0f ,0.f,0.f, 67.f/128.f, 125.f/128.f );

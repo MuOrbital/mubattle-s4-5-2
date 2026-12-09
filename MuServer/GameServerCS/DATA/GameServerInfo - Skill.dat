@@ -1,6 +1,6 @@
 [GameServerInfo]
 ;==================================================
-; Mana Shield Skill Settings
+; 守护之魂
 ;==================================================
 ManaShieldConstA = 10
 ManaShieldConstB = 50
@@ -16,19 +16,19 @@ ManaShieldTimeConstB = 40
 ManaShieldMaxRate = 30
 
 ;==================================================
-; Defense Skill Settings
+; 防御技能
 ;==================================================
 DefenseConstA = 50
 DefenseTimeConstA = 4
 
 ;==================================================
-; Heal Skill Settings
+; 治疗术
 ;==================================================
 HealConstA = 5
 HealConstB = 5
 
 ;==================================================
-; Greater Defense Skill Settings
+; 守护之光
 ;==================================================
 GreaterDefenseConstA = 2
 GreaterDefenseConstB = 20
@@ -41,7 +41,7 @@ GreaterDefenseRateSU = 100
 GreaterDefenseTimeConstA = 1800
 
 ;==================================================
-; Greater Damage Skill Settings
+; 战神之力
 ;==================================================
 GreaterDamageConstA = 3
 GreaterDamageConstB = 15
@@ -54,7 +54,7 @@ GreaterDamageRateSU = 100
 GreaterDamageTimeConstA = 1800
 
 ;==================================================
-; Summon Monster Skill Settings
+; 召唤怪物
 ;==================================================
 SummonMonster1 = 26
 SummonMonster2 = 32
@@ -65,7 +65,7 @@ SummonMonster6 = 150
 SummonMonster7 = 151
 
 ;==================================================
-; Greater Life Skill Settings
+; 生命之光技能设置
 ;==================================================
 GreaterLifeConstA = 12
 GreaterLifeConstB = 100
@@ -81,7 +81,7 @@ GreaterLifeTimeConstB = 10
 GreaterLifeMaxRate = 40
 
 ;==================================================
-; Fire Slash Skill Settings
+; 玄月斩技能设置
 ;==================================================
 FireSlashConstA = 10
 FireSlashConstB = 50
@@ -89,7 +89,7 @@ FireSlashTimeConstA = 10
 FireSlashMaxRate = 30
 
 ;==================================================
-; Greater Critical Damage Skill Settings
+; 致命圣印技能设置
 ;==================================================
 GreaterCriticalDamageConstA = 55
 GreaterCriticalDamageConstB = 65
@@ -97,49 +97,49 @@ GreaterCriticalDamageTimeConstA = 60
 GreaterCriticalDamageTimeConstB = 10
 
 ;==================================================
-; Stern Skill Settings
+; 束缚术技能设置
 ;==================================================
 SternTimeConstA = 10
 
 ;==================================================
-; Greater Mana Skill Settings
+; 增益魔法技能设置
 ;==================================================
 GreaterManaConstA = 50
 GreaterManaTimeConstA = 60
 
 ;==================================================
-; Invisibility Skill Settings
+; 透明术技能设置
 ;==================================================
 InvisibilityTimeConstA = 60
 
 ;==================================================
-; Brand Skill Settings
+; 烙印技能设置
 ;==================================================
 BrandTimeConstA = 10
 
 ;==================================================
-; Infinity Arrow Skill Settings
+; 无影箭技能设置
 ;==================================================
 InfinityArrowTimeConstA = 86400
 
 ;==================================================
-; Magic Damage Immunity Skill Settings
+; 魔法攻击免疫技能设置
 ;==================================================
 MagicDamageImmunityTimeConstA = 10
 
 ;==================================================
-; Physi Damage Immunity Skill Settings
+; 物理攻击免疫技能设置
 ;==================================================
 PhysiDamageImmunityTimeConstA = 10
 
 ;==================================================
-; Drain Life Skill Settings
+; 摄魂咒技能设置
 ;==================================================
 DrainLifeConstA = 10
 DrainLifeConstB = 23
 
 ;==================================================
-; Reflect Damage Skill Settings
+; 伤害反射技能设置
 ;==================================================
 ReflectDamageConstA = 30		
 ReflectDamageConstB = 42
@@ -154,7 +154,7 @@ ReflectDamageTimeConstB = 25
 ReflectDamageMaxRate = 50
 
 ;==================================================
-; Sword Power Skill Settings
+; 狂暴术技能设置
 ;==================================================
 SwordPowerConstA = 30
 SwordPowerConstB = 60
@@ -163,7 +163,7 @@ SwordPowerTimeConstB = 20
 SwordPowerMaxRate = 100
 
 ;==================================================
-; Sleep Skill Settings
+; 昏睡术技能设置
 ;==================================================
 SleepConstA = 15
 SleepConstB = 37
@@ -172,7 +172,7 @@ SleepTimeConstB = 250
 SleepMaxTime = 1
 
 ;==================================================
-; Lesser Defense Skill Settings
+; 破御阵技能设置
 ;==================================================
 LesserDefenseConstA = 32
 LesserDefenseConstB = 50
@@ -183,7 +183,7 @@ LesserDefenseTimeConstB = 300
 LesserDefenseMaxRate = 40
 
 ;==================================================
-; Lesser Damage Skill Settings
+; 虚弱阵技能设置
 ;==================================================
 LesserDamageConstA = 32
 LesserDamageConstB = 50
@@ -194,29 +194,29 @@ LesserDamageTimeConstB = 300
 LesserDamageMaxRate = 40
 
 ;==================================================
-; Sahamutt Skill Settings
+; 爆裂击技能设置
 ;==================================================
 SahamuttConstA = 60
 
 ;==================================================
-; Neil Skill Settings
+; 安魂弥撒技能设置
 ;==================================================
 NeilConstA = 60
 
 ;==================================================
-; Magic Circle Skill Settings
+; 法神附体技能设置
 ;==================================================
 MagicCircleConstA = 20
 MagicCircleTimeConstA = 1800
 
 ;==================================================
-; Shield Recover Skill Settings
+; 防护值恢复技能设置
 ;==================================================
 ShieldRecoverConstA = 2
 ShieldRecoverConstB = 6
 
 ;==================================================
-; Dragon Slayer Skill Settings
+; 屠龙技能设置
 ;==================================================
 DragonSlayerConstA = 10
 DragonSlayerConstB = 100
@@ -225,7 +225,7 @@ DragonSlayerConstD = 30
 DragonSlayerMaxRate = 50
 
 ;==================================================
-; Greater Ignore Defense Rate Skill Settings
+; 提高无视防御概率技能设置
 ;==================================================
 GreaterIgnoreDefenseRateConstA = 0
 GreaterIgnoreDefenseRateConstB = 100
@@ -233,7 +233,7 @@ GreaterIgnoreDefenseRateTimeConstA = 60
 GreaterIgnoreDefenseRateTimeConstB = 10
 
 ;==================================================
-; Fitness Skill Settings
+; 强身技能设置
 ;==================================================
 FitnessConstA = 16
 FitnessConstB = 10
@@ -241,7 +241,7 @@ FitnessTimeConstA = 60
 FitnessTimeConstB = 10
 
 ;==================================================
-; Greater Defense Success Rate Skill Settings
+; 提高防御成功率技能设置
 ;==================================================
 GreaterDefenseSuccessRateConstA = 2
 GreaterDefenseSuccessRateConstB = 10

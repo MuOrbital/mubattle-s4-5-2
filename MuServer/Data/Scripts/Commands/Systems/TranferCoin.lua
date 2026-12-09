@@ -44,7 +44,7 @@ function TransferCoin.TransferCommand(aIndex, Arguments)
     
     if TRANSFER_COIN_SWITCH == 0 then return end
     
-    -- Verifica o nível VIP do jogador
+    -- 检查玩家的 VIP 等级
     if player:getVip() < TRANSFER_COIN_COMMAND_VIP then
         SendMessage(TRANSFER_COIN_MESSAGES[Language][18], aIndex, 1)
         return

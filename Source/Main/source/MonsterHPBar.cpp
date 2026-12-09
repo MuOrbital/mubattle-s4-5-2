@@ -1,4 +1,5 @@
 #include "stdafx.h"
+#include "EventCaption.h"
 #include "MonsterHPBar.h"
 #include "ZzzCharacter.h"
 #include "ZzzInterface.h"
@@ -468,6 +469,7 @@ void CMonsterBar::RenderHPBar()
 
             RenderBitmap(IMAGE_TOP_HIT_BOSS, bgX + 320, bgY - 10, bgW, bgH,
                          0.0f, 0.0f, 200.0f / 256.0f, 200.0f / 256.0f);
+            DrawEventCaption(bgX + 335, bgY + 6, bgW - 30, 15, u8"\u9996\u9886\u4f24\u5bb3\u6392\u884c", g_hFontBold);
             glDisable(GL_BLEND);
 
             g_pRenderText->SetFont(g_hFont);

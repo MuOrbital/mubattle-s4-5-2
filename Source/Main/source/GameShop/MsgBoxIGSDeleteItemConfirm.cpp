@@ -215,11 +215,11 @@ void CMsgBoxIGSDeleteItemConfirm::RenderTexts()
 #ifdef FOR_WORK
 	unicode::t_char szText[256] = { 0, };
 	g_pRenderText->SetTextColor(255, 0, 0, 255);
-	sprintf(szText, "m_iStorageSeq : %d", m_iStorageSeq);
+	sprintf(szText, u8"\u4ed3\u5e93\u7f16\u53f7\uff1a%d", m_iStorageSeq);
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+10, szText, 150, 0, RT3_SORT_LEFT);
-	sprintf(szText, "m_iStorageItemSeq : %d", m_iStorageItemSeq);
+	sprintf(szText, u8"\u4ed3\u5e93\u7269\u54c1\u7f16\u53f7\uff1a%d", m_iStorageItemSeq);
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+20, szText, 150, 0, RT3_SORT_LEFT);
-	sprintf(szText, "m_szItemType : %c", m_szItemType);
+	sprintf(szText, u8"\u7269\u54c1\u7c7b\u578b\uff1a%c", m_szItemType);
 	g_pRenderText->RenderText(GetPos().x+IMAGE_IGS_FRAME_WIDTH, GetPos().y+30, szText, 150, 0, RT3_SORT_LEFT);
 #endif // FOR_WORK
 }

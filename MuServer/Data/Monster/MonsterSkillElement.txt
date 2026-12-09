@@ -1,5 +1,5 @@
 0
-//Index   Name                                 Type   SuccessRate   ContinuanceTime   IncAndDecType   IncAndDecValue   NullifiedMagic   CharacterClass   CharacterLevel
+//编号   名称                                 类型   成功率   持续时间   增减类型   增减量   失效魔法   角色职业   角色等级
 1         "Monster Skill Element"              0      50            3                 *               *                *                0                0
 3         "Monster Skill Element"              3      50            10                2               50               *                0                0
 4         "Monster Skill Element"              4      50            10                2               50               *                0                0

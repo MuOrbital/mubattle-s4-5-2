@@ -1,21 +1,21 @@
 //=======================================================
-// GameServer Ver: 2b.1.0.0
+// GameServer 版本：2b.1.0.0
 // ------------------------------------------------------
-// Description: BOT_BUFFER Settings eX803
+// 说明：BOT_BUFFER 配置（eX803）
 // -  ---------------------------------------------------
-// -  Revision: 	17:37 04.07.2016
+// - 修订时间：17:37 04.07.2016
 // -
-// - Add : PerfectionMu ( Callejero )
+// - 添加者：PerfectionMu ( Callejero )
 // - ====================================================
-// - ColorName Max: 7
-// - AL  = This bot is only for VIP users
-// - Class    = 0,1,2	DW,SM,GM  = 16,17,18	DK,BK,BM  = 32,33,34	Elf,ME,HE
-// -	      = 48,49,50 MG,DM    = 64,65,66	DL,LE     = 80,81,82	SU,BS,DS
+// - ColorName 最大值：7
+// - AL：此机器人仅供 VIP 用户使用
+// - 职业编号：0,1,2 DW,SM,GM；16,17,18 DK,BK,BM；32,33,34 Elf,ME,HE
+// -           48,49,50 MG,DM；64,65,66 DL,LE；80,81,82 SU,BS,DS
 // -
-// - GensFamily (1 Vanert, 2 Duprian)
-// - Attention: if or if put 10 letters in the names of the Bot
+// - GensFamily：1 为 Vanert，2 为 Duprian
+// - 注意：机器人名称的长度要求为 10 个字母。
 //======================================================================================
-//BotIndex	Class	Enabled	 ColorName	Zen	  PCPoint	MaxLvl	   Name		     Map	X	  Y	    Dir
+//机器人编号	职业	启用	 名称颜色	金币	  PC积分	最高等级	   名称		     地图	X	  Y	    朝向
 1
 0		16	1	 1		100	  0	        400	   "Buff SM"	     0	        162	  129	    2
 1		17	1	 1		100	  0	        400	   "Buff BM"	     0	        165	  129	    2
@@ -55,15 +55,15 @@
 35		18	1	 1		100	  0	        400	   "Buff ELF"	     4	        199	  078	    2
 end
 
-// -   Bot	Only	Active!		GensReq		Gens
-// -   Index	_AL		ReqGens		Contribution	Family
+// -   机器人    仅限    启用    家族要求    家族
+// -   编号	_AL		家族要求		贡献度	家族
 2
 end
 
-// - 0 = Sword	1 = Shield	2 = Helm	3 = Armor	
-// - 4 = Pants	5 = Gloves	6 = Boots	7 = Wings	8 = Pet
+// - 0 = 剑，1 = 盾，2 = 头盔，3 = 铠甲
+// - 4 = 护腿，5 = 护手，6 = 靴子，7 = 翅膀，8 = 宠物
 
-// - BotIndex	Slot	Type	Index	Level	Opt
+// - 机器人编号    栏位    类型    编号    等级    追加属性
 3
 0		2	7	2	13	0
 0		3	8	2	13	0
@@ -284,11 +284,11 @@ end
 
 end
 
-// - 28	(Greater Damage), 27 (Greater Defense),  16 (Greater Mana Shield),  64 (Critical Damage)
-// - 48	(Greater Life), 217 (Reflect), 82 (Magic Circle), 129 (Greater Ignore Defense Rate), 130 (Fitness)
+// - 28 攻击力提升，27 防御力提升，16 强化守护之魂，64 卓越一击伤害
+// - 48 生命上限提升，217 反射，82 魔法阵，129 提高无视防御概率，130 强身
 // -
-// - MAX SKILLS PER BOT = 5
-// - BotIndex	Skill		MinusTime	% Power Skill(Aumento %)
+// - 每个机器人最多可配置 5 个技能
+// - 机器人编号    技能    持续分钟数    技能强度（加成百分比）
 4
      0		16		180		10
      0		82		180		10 

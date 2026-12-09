@@ -1,0 +1,50 @@
+﻿文件	行	原文	中文	依据
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	188	Bad Item index	物品编号无效	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	192	ItemCode : %d (%d, %d)	物品编号：%d (%d, %d)	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	195	Package Seq : %d	商品包编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	197	Display Seq : %d	展示编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	199	Price Seq : %d	价格编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyConfirm.cpp	201	CashType : %d	货币类型：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	191	아이템코드가 없습니다.	物品编号无效	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	195	ItemCode : %d (%d, %d)	物品编号：%d (%d, %d)	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	198	Package Seq : %d	商品包编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	200	Display Seq : %d	展示编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	202	Price Seq : 0	价格编号：0	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuyPackageItem.cpp	204	CashType : %d	货币类型：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	158	Bad item index.	物品编号无效	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	162	ItemCode : %d (%d, %d)	物品编号：%d (%d, %d)	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	165	Package Seq : %d	商品包编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	167	Display Seq : %d	展示编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	169	Price Seq : %d	价格编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSBuySelectItem.cpp	171	Cash Type : %d	货币类型：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSDeleteItemConfirm.cpp	218	m_iStorageSeq : %d	仓库编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSDeleteItemConfirm.cpp	220	m_iStorageItemSeq : %d	仓库物品编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSDeleteItemConfirm.cpp	222	m_szItemType : %c	物品类型：%c	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	279	아이템코드가 없습니다.	物品编号无效	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	283	ItemCode : %d (%d, %d)	物品编号：%d (%d, %d)	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	286	Storage Seq : %d	仓库编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSGiftStorageItemInfo.cpp	288	Storage ItemSeq : %d	仓库物品编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	253	Package Seq : %d	商品包编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	255	Display Seq : %d	展示编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	257	Price Seq : %d	价格编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	259	ItemCode : %d	物品编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSSendGift.cpp	261	CashType : %d	货币类型：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	201	Package Seq : %d	商品包编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	203	Display Seq : %d	展示编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	205	Price Seq : %d	价格编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	207	ItemCode : %d	物品编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSSendGiftConfirm.cpp	209	CashType : %d	货币类型：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	194	Bad Item Index	物品编号无效	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	198	ItemCode : %d (%d, %d)	物品编号：%d (%d, %d)	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	201	Storage Seq : %d	仓库编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSStorageItemInfo.cpp	203	Storage ItemSeq : %d	仓库物品编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	185	m_iStorageSeq : %d	仓库编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	187	m_iStorageItemSeq : %d	仓库物品编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	189	m_wItemCode : %d	物品编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSUseBuffConfirm.cpp	191	m_szItemType : %c	物品类型：%c	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	251	m_iStorageSeq : %d	仓库编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	253	m_iStorageItemSeq : %d	仓库物品编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	255	m_wItemCode : %d	物品编号：%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/MsgBoxIGSUseItemConfirm.cpp	257	m_szItemType : %c	物品类型：%c	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/NewUIInGameShop.cpp	203	Script Ver. %d.%d.%d	脚本版本 %d.%d.%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。
+Source/Main/source/GameShop/NewUIInGameShop.cpp	207	Banner Ver. %d.%d.%d	公告图版本 %d.%d.%d	FOR_WORK 在 Winmain.h 定义；当前源码 RenderText 直接消费。依对应实参命名，保留格式占位。

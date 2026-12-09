@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "EventCaption.h"
 #include "NewUICursedTempleResult.h"
 #include "NewUICommonMessageBox.h"
 #include "UIBaseDef.h"
@@ -190,18 +191,9 @@ void SEASON3B::CNewUICursedTempleResult::RenderResultPanel()
 	if( m_WinState == 0 ) 
 		return;
 
-	::glColor4f(1.0f, 1.0f, 1.0f, m_ResultEffectAlph);
-
-	if( m_WinState == 1 )
-	{
-		RenderImage(IMAGE_CURSEDTEMPLERESULT_SUCCESS, setPosCenterX(351.f), m_Pos.y-110, 351.f, 115.f);
-	}
-	else
-	{
-		RenderImage(IMAGE_CURSEDTEMPLERESULT_FAILURE, setPosCenterX(351.f), m_Pos.y-110, 351.f, 115.f);
-	}
-
-	glColor4f(1.f, 1.f, 1.f, 1.f);
+    const char* label = m_WinState == 1 ? u8"\u5e7b\u5f71\u5bfa\u9662\u80dc\u5229" : u8"\u5e7b\u5f71\u5bfa\u9662\u5931\u8d25";
+    DrawEventBanner(m_WinState == 1 ? IMAGE_CURSEDTEMPLERESULT_SUCCESS : IMAGE_CURSEDTEMPLERESULT_FAILURE,
+                    setPosCenterX(351.f), m_Pos.y - 110, 351, 115, 97, 39, 325, 103, label, m_ResultEffectAlph);
 }
 
 void SEASON3B::CNewUICursedTempleResult::RenderFrame()

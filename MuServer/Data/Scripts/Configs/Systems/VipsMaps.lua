@@ -1,15 +1,15 @@
---Creado por Striker
+--作者：Striker
 -- VIPS_MAPS
 
 Vip_Map_System = {}
 
 
 local VIP_MAPS_SWITCH = 0
---Gate de onde se mandara al jugador que no tenga el VIP requerido
+--玩家未达到所需 VIP 等级时使用的传送门
 local GATE_TARGET = 17
---cada cuantos segundos se revisara a los usuarios
+--玩家资格检查间隔，单位为秒
 local CHECK_USERS_TIME = 60
---Mapas donde se eliminara a los players
+--需要移出不符合条件玩家的地图
 local VIPS_MAPS = {}
 --VIPS_MAPS[MapNumber]
 VIPS_MAPS[85] = {Vip = 1}

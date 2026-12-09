@@ -4,6 +4,7 @@
 #pragma once
 
 std::wstring DecodeDisplayText(const char* text);
+void ShowResourceFileError(HWND owner, const wchar_t* reason, const char* filename);
 
 class CMultiLanguage
 {

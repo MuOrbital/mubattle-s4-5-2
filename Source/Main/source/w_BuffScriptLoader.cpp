@@ -3,6 +3,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "MultiLanguage.h"
 #include "ReadScript.h"
 #include "UIManager.h"
 #include "ItemAddOptioninfo.h"
@@ -124,9 +125,9 @@ bool BuffScriptLoader::Load(const std::string& pchFileName)
 		if ( dwCheckSum != GenerateCheckSum2( Buffer, structsize*listsize, 0xE2F1))
 		{
 			char Text[256];
-    		sprintf( Text, "%s - File corrupted.", pchFileName );
+			sprintf( Text, "%s - File corrupted.", pchFileName.c_str() );
 			g_ErrorReport.Write( Text );
-			MessageBox(g_hWnd,Text,NULL,MB_OK);
+			ShowResourceFileError(g_hWnd, L"\u6587\u4ef6\u5df2\u635f\u574f\uff1a", pchFileName.c_str());
 			SendMessage(g_hWnd,WM_DESTROY,0,0);
 		}
 		else
@@ -161,9 +162,9 @@ bool BuffScriptLoader::Load(const std::string& pchFileName)
 	else
 	{
 		char Text[256];
-    	sprintf( Text, "%s - File not exist.", pchFileName );
+		sprintf( Text, "%s - File not exist.", pchFileName.c_str() );
 		g_ErrorReport.Write( Text );
-		MessageBox(g_hWnd,Text,NULL,MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u627e\u4e0d\u5230\u6587\u4ef6\uff1a", pchFileName.c_str());
 		SendMessage(g_hWnd,WM_DESTROY,0,0);
 	}
 

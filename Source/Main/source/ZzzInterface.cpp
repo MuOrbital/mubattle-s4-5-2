@@ -8638,14 +8638,9 @@ void RenderTournamentInterface()
 	g_pRenderText->SetFont(g_hFont);
 
 	Width = 70; Height = 20; x = (640 - Width) / 2; y = (480 - Height) / 2 + 50;
-	if (MouseX >= x && MouseX < x + Width && MouseY >= y && MouseY < y + Height)
-	{
-		RenderBitmap(BITMAP_INTERFACE + 12, (float)x, (float)y, (float)Width, (float)Height, 0.f, 0.f, Width / 128.f, Height / 32.f);
-	}
-	else
-	{
-		RenderBitmap(BITMAP_INTERFACE + 11, (float)x, (float)y, (float)Width, (float)Height, 0.f, 0.f, Width / 128.f, Height / 32.f);
-	}
+    const bool hovered = MouseX >= x && MouseX < x + Width && MouseY >= y && MouseY < y + Height;
+    RenderBitmap(BITMAP_BUTTON, (float)x, (float)y, (float)Width, (float)Height,
+                 0.f, hovered ? 30.f / 128.f : 0.f, 54.f / 64.f, 30.f / 128.f);
 
 	glColor3f(1.f, 1.f, 1.f);
 	DisableAlphaBlend();
@@ -8676,7 +8671,7 @@ void RenderPartyHP()
 
 		if ((MouseX >= ScreenX && MouseX < ScreenX + Width && MouseY >= ScreenY - 2 && MouseY < ScreenY + 6))
 		{
-			sprintf(Text, "HP : %d0%%", p->stepHP);
+			sprintf(Text, u8"\u751f\u547d\uff1a%d0%%", p->stepHP);
 			g_pRenderText->SetTextColor(255, 230, 210, 255);
 			g_pRenderText->RenderText(ScreenX, ScreenY - 6, Text);
 		}
@@ -9252,7 +9247,7 @@ void RenderDebugWindow()
 			g_pRenderText->RenderText(640 - 100, sy, "Background");
 		else
 			g_pRenderText->RenderText(640 - 100, sy, "Layer1");
-		sprintf(Text, "Brush Size: %d", BrushSize * 2 + 1);
+		sprintf(Text, u8"\u7b14\u5237\u5927\u5c0f\uff1a%d", BrushSize * 2 + 1);
 		g_pRenderText->RenderText(640 - 100, sy + 11, Text);
 	}
 	glColor3f(1.f, 1.f, 1.f);

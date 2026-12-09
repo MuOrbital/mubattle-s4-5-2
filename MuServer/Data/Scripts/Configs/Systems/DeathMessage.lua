@@ -1,11 +1,11 @@
--- SISTEMA DE ENVIO DE NOTIFICAÇÃO DE KILL DE PLAYERS E DE MONSTROS
+-- 玩家和怪物击杀通报系统
 DeathMessage = {}
 local NO_DEATH_MESSAGE_MAPS = {}
---Desativar Mensagem de Kills nos mapas Abaixo
--- Todos os outros mapas que não estiver listados abaixo irão exibir
--- mensagem informando que o Jogador X matou o Jogador Y
+--在下列地图中关闭击杀消息
+-- 其他地图均会显示
+-- 玩家 X 击杀玩家 Y 的消息
 
---Mapas do Chaos Castle
+--赤色要塞地图
 NO_DEATH_MESSAGE_MAPS[18] = false
 NO_DEATH_MESSAGE_MAPS[19] = false
 NO_DEATH_MESSAGE_MAPS[20] = false

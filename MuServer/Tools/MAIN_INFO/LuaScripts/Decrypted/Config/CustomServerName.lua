@@ -1,6 +1,6 @@
 CUSTOM_SERVER_NAME = 
 {
-	{ ServerID = 1, ServerName = "Sala - Easy Principal" },
+	{ ServerID = 1, ServerName = "主线（简单）" },
 }
 
 function StartLoadCustomServerName()

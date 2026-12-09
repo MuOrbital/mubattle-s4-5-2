@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "EventCaption.h"
 #include "NewUICryWolf.h"
 #include "NewUISystem.h"
 #include "NewUICommonMessageBox.h"
@@ -502,7 +503,25 @@ bool SEASON3B::CNewUICryWolf::Render(int Posx,int Posy,int nPosx,int nPosy,float
 {
 	glColor4f(1.f, 1.f, 1.f, Alpha);
 
-	RenderImage(IMAGE_MVP_INTERFACE + Index, Posx, Posy, nPosx, nPosy,u,v,su, sv);
+    switch (Index)
+    {
+    case 10:
+    case 11:
+        DrawEventBanner(IMAGE_MVP_INTERFACE + Index, Posx, Posy, nPosx, nPosy, 81, 22, 313, 90,
+                         Index == 11 ? u8"\u72fc\u9b42\u8981\u585e\u5b88\u62a4\u6210\u529f" : u8"\u72fc\u9b42\u8981\u585e\u5b88\u62a4\u5931\u8d25", Alpha);
+        break;
+    case 44:
+        RenderImage(IMAGE_MVP_INTERFACE + Index, Posx, Posy, nPosx, nPosy, u, v, su, sv);
+        DrawEventCaption(Posx + 57, Posy + 17, 138, 18, u8"\u72fc\u9b42\u8981\u585e\u6392\u884c", g_hFontBold, Alpha);
+        break;
+    case 27:
+    case 43:
+        DrawEventCaption(Posx, Posy, nPosx, nPosy, Index == 27 ? u8"\u8bc4\u4ef7" : u8"\u7ecf\u9a8c\u503c", g_hFontBold, Alpha);
+        break;
+    default:
+        RenderImage(IMAGE_MVP_INTERFACE + Index, Posx, Posy, nPosx, nPosy, u, v, su, sv);
+        break;
+    }
 
 	return true;
 }

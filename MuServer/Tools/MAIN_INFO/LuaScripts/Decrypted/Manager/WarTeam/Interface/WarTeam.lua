@@ -60,8 +60,8 @@ function WarTeam.MouseOver(id)
 end
 
 function WarTeam.BaseNumberToTeam(v)
-    if v == 1 then return "Blue"
-    elseif v == 2 then return "Red"
+    if v == 1 then return "蓝队"
+    elseif v == 2 then return "红队"
     end
     return "?"
 end
@@ -287,7 +287,7 @@ function WarTeam.DrawCaptureBar()
 
         local attacker = WarTeam.BaseNumberToTeam(WarTeam.CapturingBaseBlue)
         local defender = WarTeam.BaseNumberToTeam(WarTeam.TargetBaseBlue)
-        local text = (attacker == defender) and ("Time " .. attacker .. " Recuperando Base") or ("Time " .. attacker .. " Capturando Base " .. defender .. "!")
+        local text = (attacker == defender) and (attacker .. "正在夺回据点") or (attacker .. "正在占领" .. defender .. "据点")
 
         SetBlend()
         glColor4f(0.16, 0.45, 0.95, 1.0)
@@ -312,7 +312,7 @@ function WarTeam.DrawCaptureBar()
 
         local attacker = WarTeam.BaseNumberToTeam(WarTeam.CapturingBaseRed)
         local defender = WarTeam.BaseNumberToTeam(WarTeam.TargetBaseRed)
-        local text = (attacker == defender) and ("Time " .. attacker .. " Recuperando Base") or ("Time " .. attacker .. " Capturando Base " .. defender .. "!")
+        local text = (attacker == defender) and (attacker .. "正在夺回据点") or (attacker .. "正在占领" .. defender .. "据点")
 
         SetBlend()
         glColor4f(0.16, 0.45, 0.95, 1.0)

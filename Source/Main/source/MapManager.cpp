@@ -2,6 +2,7 @@
 //////////////////////////////////////////////////////////////////////
 
 #include "stdafx.h"
+#include "MultiLanguage.h"
 #include "MapManager.h"
 #include "CameraMove.h"
 #include "CDirection.h"
@@ -1353,7 +1354,7 @@ void CMapManager::LoadWorld(int Map)
 		sprintf(Text, "%s file corrupted.", FileName);
 		g_ErrorReport.Write(Text);
 		g_ErrorReport.Write("\r\n");
-		MessageBox(g_hWnd, Text, NULL, MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u6587\u4ef6\u5df2\u635f\u574f\uff1a", FileName);
 		SendMessage(g_hWnd, WM_DESTROY, 0, 0);
 		return;
 	}
@@ -1421,7 +1422,7 @@ void CMapManager::LoadWorld(int Map)
 		sprintf(Text, "%s file corrupted.", FileName);
 		g_ErrorReport.Write(Text);
 		g_ErrorReport.Write("\r\n");
-		MessageBox(g_hWnd, Text, NULL, MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u6587\u4ef6\u5df2\u635f\u574f\uff1a", FileName);
 		SendMessage(g_hWnd, WM_DESTROY, 0, 0);
 		return;
 	}
@@ -1436,7 +1437,7 @@ void CMapManager::LoadWorld(int Map)
 		sprintf(Text, "%s file corrupted.", FileName);
 		g_ErrorReport.Write(Text);
 		g_ErrorReport.Write("\r\n");
-		MessageBox(g_hWnd, Text, NULL, MB_OK);
+		ShowResourceFileError(g_hWnd, L"\u6587\u4ef6\u5df2\u635f\u574f\uff1a", FileName);
 		SendMessage(g_hWnd, WM_DESTROY, 0, 0);
 		return;
 	}

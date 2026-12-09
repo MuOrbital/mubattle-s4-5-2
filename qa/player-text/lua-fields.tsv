@@ -1,0 +1,796 @@
+﻿文件	当前行	表或分类	键或槽	值	来源或入口	处置
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	157	1	1	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	158	1	2	杀戮之剑	MuOnline/Data/lang/kor/item(Kor).txt L71	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	159	1	3	双子之剑	MuOnline/Data/lang/kor/item(Kor).txt L72	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	160	1	4	独裁权杖	MuOnline/Data/lang/kor/item(Kor).txt L211	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	161	1	5	神羽之弓	MuOnline/Data/lang/kor/item(Kor).txt L331	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	162	1	6	致命魔杖	MuOnline/Data/lang/kor/item(Kor).txt L398	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	163	1	7	魔狱之杖	MuOnline/Data/lang/kor/item(Kor).txt L399	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	164	1	8	圣灵之杖	MuOnline/Data/lang/kor/item(Kor).txt L400	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	165	1	9	火蛇之盾	MuOnline/Data/lang/kor/item(Kor).txt L478	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	166	1	10	亡魂之盾	MuOnline/Data/lang/kor/item(Kor).txt L480	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	167	1	11	圣灵之杖	MuOnline/Data/lang/kor/item(Kor).txt L400	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	168	1	12	火蛇之盾	MuOnline/Data/lang/kor/item(Kor).txt L478	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	172	2	1	泰坦之盔	MuOnline/Data/lang/kor/item(Kor).txt L593	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	173	2	2	勇气之盔	MuOnline/Data/lang/kor/item(Kor).txt L594	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	174	2	3	恐惧之盔	MuOnline/Data/lang/kor/item(Kor).txt L595	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	175	2	4	灵光之盔	MuOnline/Data/lang/kor/item(Kor).txt L596	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	176	2	5	霸王之盔	MuOnline/Data/lang/kor/item(Kor).txt L597	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	177	2	6	冥王之盔	MuOnline/Data/lang/kor/item(Kor).txt L598	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	178	2	7	女妖之盔	MuOnline/Data/lang/kor/item(Kor).txt L600	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	179	2	8	勇气之盔	MuOnline/Data/lang/kor/item(Kor).txt L594	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	180	2	9	灵光之盔	MuOnline/Data/lang/kor/item(Kor).txt L596	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	181	2	10	霸王之盔	MuOnline/Data/lang/kor/item(Kor).txt L597	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	182	2	11	冥王之盔	MuOnline/Data/lang/kor/item(Kor).txt L598	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	183	2	12	女妖之盔	MuOnline/Data/lang/kor/item(Kor).txt L600	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	187	3	1	泰坦之铠	MuOnline/Data/lang/kor/item(Kor).txt L766	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	188	3	2	勇气之铠	MuOnline/Data/lang/kor/item(Kor).txt L767	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	189	3	3	巨石之铠	MuOnline/Data/lang/kor/item(Kor).txt L768	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	190	3	4	破灭之铠	MuOnline/Data/lang/kor/item(Kor).txt L769	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	191	3	5	恐惧之铠	MuOnline/Data/lang/kor/item(Kor).txt L770	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	192	3	6	灵光之铠	MuOnline/Data/lang/kor/item(Kor).txt L771	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	193	3	7	霸王之铠	MuOnline/Data/lang/kor/item(Kor).txt L772	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	194	3	8	冥王之铠	MuOnline/Data/lang/kor/item(Kor).txt L773	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	195	3	9	女妖之铠	MuOnline/Data/lang/kor/item(Kor).txt L775	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	196	3	10	破灭之铠	MuOnline/Data/lang/kor/item(Kor).txt L769	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	197	3	11	灵光之铠	MuOnline/Data/lang/kor/item(Kor).txt L771	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	198	3	12	女妖之铠	MuOnline/Data/lang/kor/item(Kor).txt L775	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	202	4	1	泰坦之护腿	MuOnline/Data/lang/kor/item(Kor).txt L953	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	203	4	2	勇气之护腿	MuOnline/Data/lang/kor/item(Kor).txt L954	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	204	4	3	巨石之护腿	MuOnline/Data/lang/kor/item(Kor).txt L955	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	205	4	4	破灭之护腿	MuOnline/Data/lang/kor/item(Kor).txt L956	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	206	4	5	恐惧之护腿	MuOnline/Data/lang/kor/item(Kor).txt L957	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	207	4	6	灵光之护腿	MuOnline/Data/lang/kor/item(Kor).txt L958	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	208	4	7	霸王之护腿	MuOnline/Data/lang/kor/item(Kor).txt L959	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	209	4	8	冥王之护腿	MuOnline/Data/lang/kor/item(Kor).txt L960	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	210	4	9	女妖之护腿	MuOnline/Data/lang/kor/item(Kor).txt L962	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	211	4	10	破灭之护腿	MuOnline/Data/lang/kor/item(Kor).txt L956	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	212	4	11	灵光之护腿	MuOnline/Data/lang/kor/item(Kor).txt L958	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	213	4	12	女妖之护腿	MuOnline/Data/lang/kor/item(Kor).txt L962	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	217	5	1	泰坦之护手	MuOnline/Data/lang/kor/item(Kor).txt L1139	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	218	5	2	勇气之护手	MuOnline/Data/lang/kor/item(Kor).txt L1140	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	219	5	3	巨石之护手	MuOnline/Data/lang/kor/item(Kor).txt L1141	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	220	5	4	破灭之护手	MuOnline/Data/lang/kor/item(Kor).txt L1142	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	221	5	5	恐惧之护手	MuOnline/Data/lang/kor/item(Kor).txt L1143	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	222	5	6	灵光之护手	MuOnline/Data/lang/kor/item(Kor).txt L1144	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	223	5	7	霸王之护手	MuOnline/Data/lang/kor/item(Kor).txt L1145	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	224	5	8	冥王之护手	MuOnline/Data/lang/kor/item(Kor).txt L1146	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	225	5	9	女妖之护手	MuOnline/Data/lang/kor/item(Kor).txt L1148	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	226	5	10	破灭之护手	MuOnline/Data/lang/kor/item(Kor).txt L1142	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	227	5	11	灵光之护手	MuOnline/Data/lang/kor/item(Kor).txt L1144	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	228	5	12	女妖之护手	MuOnline/Data/lang/kor/item(Kor).txt L1148	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	232	6	1	泰坦之靴	MuOnline/Data/lang/kor/item(Kor).txt L1312	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	233	6	2	勇气之靴	MuOnline/Data/lang/kor/item(Kor).txt L1313	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	234	6	3	巨石之靴	MuOnline/Data/lang/kor/item(Kor).txt L1314	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	235	6	4	破灭之靴	MuOnline/Data/lang/kor/item(Kor).txt L1315	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	236	6	5	恐惧之靴	MuOnline/Data/lang/kor/item(Kor).txt L1316	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	237	6	6	灵光之靴	MuOnline/Data/lang/kor/item(Kor).txt L1317	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	238	6	7	霸王之靴	MuOnline/Data/lang/kor/item(Kor).txt L1318	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	239	6	8	冥王之靴	MuOnline/Data/lang/kor/item(Kor).txt L1319	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	240	6	9	女妖之靴	MuOnline/Data/lang/kor/item(Kor).txt L1321	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	241	6	10	破灭之靴	MuOnline/Data/lang/kor/item(Kor).txt L1315	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	242	6	11	灵光之靴	MuOnline/Data/lang/kor/item(Kor).txt L1317	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	243	6	12	女妖之靴	MuOnline/Data/lang/kor/item(Kor).txt L1321	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	247	7	1	冰之指环	MuOnline/Data/lang/kor/item(Kor).txt L1461	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	248	7	2	毒之指环	MuOnline/Data/lang/kor/item(Kor).txt L1462	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	249	7	3	火之指环	MuOnline/Data/lang/kor/item(Kor).txt L1474	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	250	7	4	地之指环	MuOnline/Data/lang/kor/item(Kor).txt L1475	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	251	7	5	风之指环	MuOnline/Data/lang/kor/item(Kor).txt L1476	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	252	7	6	魔之指环	MuOnline/Data/lang/kor/item(Kor).txt L1477	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	253	7	7	雷之项链	MuOnline/Data/lang/kor/item(Kor).txt L1465	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	254	7	8	火之项链	MuOnline/Data/lang/kor/item(Kor).txt L1466	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	255	7	9	冰之项链	MuOnline/Data/lang/kor/item(Kor).txt L1478	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	256	7	10	风之项链	MuOnline/Data/lang/kor/item(Kor).txt L1479	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	257	7	11	水之项链	MuOnline/Data/lang/kor/item(Kor).txt L1480	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	258	7	12	紫晶项链	MuOnline/Data/lang/kor/item(Kor).txt L1481	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	261	8	1	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	262	8	2	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	263	8	3	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	264	8	4	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	265	8	5	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	266	8	6	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	267	8	7	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	268	8	8	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	269	8	9	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	270	8	10	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	271	8	11	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	272	8	12	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	275	9	1	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	276	9	2	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	277	9	3	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	278	9	4	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	279	9	5	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	280	9	6	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	281	9	7	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	282	9	8	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	283	9	9	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	284	9	10	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	285	9	11	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	286	9	12	虚伪之剑	MuOnline/Data/lang/kor/item(Kor).txt L70	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	289	10	1	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	290	10	2	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	291	10	3	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	292	10	4	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	293	10	5	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	294	10	6	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	295	10	7	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	296	10	8	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	297	10	9	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	298	10	10	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	299	10	11	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	300	10	12	炎狼兽之角	MuOnline/Data/lang/kor/item(Kor).txt L1490	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	303	11	1	暴风之翼	MuOnline/Data/lang/kor/item(Kor).txt L1915	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	304	11	2	时空之翼	MuOnline/Data/lang/kor/item(Kor).txt L1916	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	305	11	3	幻影之翼	MuOnline/Data/lang/kor/item(Kor).txt L1917	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	306	11	4	破灭之翼	MuOnline/Data/lang/kor/item(Kor).txt L1918	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	307	11	5	帝王披风	MuOnline/Data/lang/kor/item(Kor).txt L1919	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	308	11	6	次元之翼	MuOnline/Data/lang/kor/item(Kor).txt L1922	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	309	11	7	暴风之翼	MuOnline/Data/lang/kor/item(Kor).txt L1915	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	310	11	8	时空之翼	MuOnline/Data/lang/kor/item(Kor).txt L1916	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	311	11	9	幻影之翼	MuOnline/Data/lang/kor/item(Kor).txt L1917	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	312	11	10	破灭之翼	MuOnline/Data/lang/kor/item(Kor).txt L1918	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	313	11	11	帝王披风	MuOnline/Data/lang/kor/item(Kor).txt L1919	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	314	11	12	次元之翼	MuOnline/Data/lang/kor/item(Kor).txt L1922	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	319	12	1	龙骨巨晶剑	MuOnline/Data/lang/kor/item(Kor).txt L66	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	320	12	2	傲天魔剑	MuOnline/Data/lang/kor/item(Kor).txt L67	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	321	12	3	圣尊天使权杖	MuOnline/Data/lang/kor/item(Kor).txt L208	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	322	12	4	紫焰之弓	MuOnline/Data/lang/kor/item(Kor).txt L329	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	323	12	5	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	324	12	6	死神之杖	MuOnline/Data/lang/kor/item(Kor).txt L386	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	325	12	7	死神之杖	MuOnline/Data/lang/kor/item(Kor).txt L386	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	326	12	8	龙骨巨晶剑	MuOnline/Data/lang/kor/item(Kor).txt L66	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	327	12	9	圣尊天使权杖	MuOnline/Data/lang/kor/item(Kor).txt L208	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	328	12	10	紫焰之弓	MuOnline/Data/lang/kor/item(Kor).txt L329	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	329	12	11	死神之杖	MuOnline/Data/lang/kor/item(Kor).txt L386	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	330	12	12	死神之杖	MuOnline/Data/lang/kor/item(Kor).txt L386	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	333	13	1	法魂玄灵之盔	MuOnline/Data/lang/kor/item(Kor).txt L578	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	334	13	2	法魂玄灵之铠	MuOnline/Data/lang/kor/item(Kor).txt L751	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	335	13	3	法魂玄灵护腿	MuOnline/Data/lang/kor/item(Kor).txt L938	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	336	13	4	法魂玄灵护手	MuOnline/Data/lang/kor/item(Kor).txt L1124	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	337	13	5	法魂玄灵之靴	MuOnline/Data/lang/kor/item(Kor).txt L1297	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	338	13	6	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	339	13	7	法魂玄灵之盔	MuOnline/Data/lang/kor/item(Kor).txt L578	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	340	13	8	法魂玄灵之铠	MuOnline/Data/lang/kor/item(Kor).txt L751	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	341	13	9	法魂玄灵护腿	MuOnline/Data/lang/kor/item(Kor).txt L938	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	342	13	10	法魂玄灵护手	MuOnline/Data/lang/kor/item(Kor).txt L1124	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	343	13	11	法魂玄灵之靴	MuOnline/Data/lang/kor/item(Kor).txt L1297	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	344	13	12	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	347	14	1	暗黑斗神之盔	MuOnline/Data/lang/kor/item(Kor).txt L577	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	348	14	2	暗黑斗神之铠	MuOnline/Data/lang/kor/item(Kor).txt L750	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	349	14	3	暗黑斗神护腿	MuOnline/Data/lang/kor/item(Kor).txt L937	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	350	14	4	暗黑斗神护手	MuOnline/Data/lang/kor/item(Kor).txt L1123	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	351	14	5	暗黑斗神之靴	MuOnline/Data/lang/kor/item(Kor).txt L1296	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	352	14	6	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	353	14	7	暗黑斗神之盔	MuOnline/Data/lang/kor/item(Kor).txt L577	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	354	14	8	暗黑斗神之铠	MuOnline/Data/lang/kor/item(Kor).txt L750	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	355	14	9	暗黑斗神护腿	MuOnline/Data/lang/kor/item(Kor).txt L937	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	356	14	10	暗黑斗神护手	MuOnline/Data/lang/kor/item(Kor).txt L1123	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	357	14	11	暗黑斗神之靴	MuOnline/Data/lang/kor/item(Kor).txt L1296	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	358	14	12	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	361	15	1	宙斯之盔	MuOnline/Data/lang/kor/item(Kor).txt L581	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	362	15	2	宙斯之铠	MuOnline/Data/lang/kor/item(Kor).txt L754	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	363	15	3	宙斯护腿	MuOnline/Data/lang/kor/item(Kor).txt L941	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	364	15	4	宙斯护手	MuOnline/Data/lang/kor/item(Kor).txt L1127	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	365	15	5	宙斯之靴	MuOnline/Data/lang/kor/item(Kor).txt L1300	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	366	15	6	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	367	15	7	宙斯之盔	MuOnline/Data/lang/kor/item(Kor).txt L581	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	368	15	8	宙斯之铠	MuOnline/Data/lang/kor/item(Kor).txt L754	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	369	15	9	宙斯护腿	MuOnline/Data/lang/kor/item(Kor).txt L941	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	370	15	10	宙斯护手	MuOnline/Data/lang/kor/item(Kor).txt L1127	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	371	15	11	宙斯之靴	MuOnline/Data/lang/kor/item(Kor).txt L1300	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	372	15	12	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	375	16	1	紫灵之盔	MuOnline/Data/lang/kor/item(Kor).txt L579	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	376	16	2	紫灵之铠	MuOnline/Data/lang/kor/item(Kor).txt L752	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	377	16	3	紫灵护腿	MuOnline/Data/lang/kor/item(Kor).txt L939	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	378	16	4	紫灵护手	MuOnline/Data/lang/kor/item(Kor).txt L1125	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	379	16	5	紫灵之靴	MuOnline/Data/lang/kor/item(Kor).txt L1298	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	380	16	6	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	381	16	7	紫灵之盔	MuOnline/Data/lang/kor/item(Kor).txt L579	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	382	16	8	紫灵之铠	MuOnline/Data/lang/kor/item(Kor).txt L752	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	383	16	9	紫灵护腿	MuOnline/Data/lang/kor/item(Kor).txt L939	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	384	16	10	紫灵护手	MuOnline/Data/lang/kor/item(Kor).txt L1125	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	385	16	11	紫灵之靴	MuOnline/Data/lang/kor/item(Kor).txt L1298	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	386	16	12	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	389	17	1	风影之盔	MuOnline/Data/lang/kor/item(Kor).txt L591	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	390	17	2	风影之铠	MuOnline/Data/lang/kor/item(Kor).txt L764	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	391	17	3	风影护腿	MuOnline/Data/lang/kor/item(Kor).txt L951	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	392	17	4	风影护手	MuOnline/Data/lang/kor/item(Kor).txt L1137	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	393	17	5	风影之靴	MuOnline/Data/lang/kor/item(Kor).txt L1310	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	394	17	6	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	395	17	7	风影之盔	MuOnline/Data/lang/kor/item(Kor).txt L591	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	396	17	8	风影之铠	MuOnline/Data/lang/kor/item(Kor).txt L764	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	397	17	9	风影护腿	MuOnline/Data/lang/kor/item(Kor).txt L951	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	398	17	10	风影护手	MuOnline/Data/lang/kor/item(Kor).txt L1137	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	399	17	11	风影之靴	MuOnline/Data/lang/kor/item(Kor).txt L1310	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	400	17	12	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	403	18	1	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	404	18	2	天魔斗神之铠	MuOnline/Data/lang/kor/item(Kor).txt L753	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	405	18	3	天魔斗神护腿	MuOnline/Data/lang/kor/item(Kor).txt L940	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	406	18	4	天魔斗神护手	MuOnline/Data/lang/kor/item(Kor).txt L1126	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	407	18	5	天魔斗神之靴	MuOnline/Data/lang/kor/item(Kor).txt L1299	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	408	18	6	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	409	18	7	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	410	18	8	天魔斗神之铠	MuOnline/Data/lang/kor/item(Kor).txt L753	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	411	18	9	天魔斗神护腿	MuOnline/Data/lang/kor/item(Kor).txt L940	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	412	18	10	天魔斗神护手	MuOnline/Data/lang/kor/item(Kor).txt L1126	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	413	18	11	天魔斗神之靴	MuOnline/Data/lang/kor/item(Kor).txt L1299	已回读
+MuServer/Data/Scripts/Configs/Configs/LuckyWheel_Config.lua	414	18	12	紫色玛雅宝箱	MuOnline/Data/lang/kor/item(Kor).txt L1702	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	7	1	1	虚伪之剑	MuEx/Data/Local/item.bmd #27 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	8	1	2	杀戮之剑	MuEx/Data/Local/item.bmd #28 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	9	1	3	双子之剑	MuEx/Data/Local/item.bmd #29 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	10	1	4	独裁权杖	MuEx/Data/Local/item.bmd #157 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	11	1	5	神羽之弓	MuEx/Data/Local/item.bmd #261 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	12	1	6	致命魔杖	MuEx/Data/Local/item.bmd #319 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	13	1	7	魔狱之杖	MuEx/Data/Local/item.bmd #320 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	14	1	8	圣灵之杖	MuEx/Data/Local/item.bmd #321 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	15	1	9	火蛇之盾	MuEx/Data/Local/item.bmd #390 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	16	1	10	亡魂之盾	MuEx/Data/Local/item.bmd #392 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	17	1	11	圣灵之杖	MuEx/Data/Local/item.bmd #321 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	18	1	12	火蛇之盾	MuEx/Data/Local/item.bmd #390 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	21	2	1	泰坦之盔	MuEx/Data/Local/item.bmd #489 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	22	2	2	勇气之盔	MuEx/Data/Local/item.bmd #490 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	23	2	3	恐惧之盔	MuEx/Data/Local/item.bmd #491 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	24	2	4	灵光之盔	MuEx/Data/Local/item.bmd #492 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	25	2	5	霸王之盔	MuEx/Data/Local/item.bmd #493 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	26	2	6	冥王之盔	MuEx/Data/Local/item.bmd #494 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	27	2	7	女妖之盔	MuEx/Data/Local/item.bmd #495 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	28	2	8	勇气之盔	MuEx/Data/Local/item.bmd #490 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	29	2	9	灵光之盔	MuEx/Data/Local/item.bmd #492 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	30	2	10	霸王之盔	MuEx/Data/Local/item.bmd #493 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	31	2	11	冥王之盔	MuEx/Data/Local/item.bmd #494 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	32	2	12	女妖之盔	MuEx/Data/Local/item.bmd #495 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	35	3	1	泰坦之铠	MuEx/Data/Local/item.bmd #644 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	36	3	2	勇气之铠	MuEx/Data/Local/item.bmd #645 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	37	3	3	巨石之铠	MuEx/Data/Local/item.bmd #646 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	38	3	4	破灭之铠	MuEx/Data/Local/item.bmd #647 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	39	3	5	恐惧之铠	MuEx/Data/Local/item.bmd #648 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	40	3	6	灵光之铠	MuEx/Data/Local/item.bmd #649 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	41	3	7	霸王之铠	MuEx/Data/Local/item.bmd #650 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	42	3	8	冥王之铠	MuEx/Data/Local/item.bmd #651 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	43	3	9	女妖之铠	MuEx/Data/Local/item.bmd #652 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	44	3	10	破灭之铠	MuEx/Data/Local/item.bmd #647 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	45	3	11	灵光之铠	MuEx/Data/Local/item.bmd #649 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	46	3	12	女妖之铠	MuEx/Data/Local/item.bmd #652 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	49	4	1	泰坦之护腿	MuEx/Data/Local/item.bmd #816 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	50	4	2	勇气之护腿	MuEx/Data/Local/item.bmd #817 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	51	4	3	巨石之护腿	MuEx/Data/Local/item.bmd #818 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	52	4	4	破灭之护腿	MuEx/Data/Local/item.bmd #819 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	53	4	5	恐惧之护腿	MuEx/Data/Local/item.bmd #820 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	54	4	6	灵光之护腿	MuEx/Data/Local/item.bmd #821 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	55	4	7	霸王之护腿	MuEx/Data/Local/item.bmd #822 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	56	4	8	冥王之护腿	MuEx/Data/Local/item.bmd #823 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	57	4	9	女妖之护腿	MuEx/Data/Local/item.bmd #824 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	58	4	10	破灭之护腿	MuEx/Data/Local/item.bmd #819 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	59	4	11	灵光之护腿	MuEx/Data/Local/item.bmd #821 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	60	4	12	女妖之护腿	MuEx/Data/Local/item.bmd #824 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	63	5	1	泰坦之护手	MuEx/Data/Local/item.bmd #988 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	64	5	2	勇气之护手	MuEx/Data/Local/item.bmd #989 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	65	5	3	巨石之护手	MuEx/Data/Local/item.bmd #990 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	66	5	4	破灭之护手	MuEx/Data/Local/item.bmd #991 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	67	5	5	恐惧之护手	MuEx/Data/Local/item.bmd #992 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	68	5	6	灵光之护手	MuEx/Data/Local/item.bmd #993 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	69	5	7	霸王之护手	MuEx/Data/Local/item.bmd #994 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	70	5	8	冥王之护手	MuEx/Data/Local/item.bmd #995 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	71	5	9	女妖之护手	MuEx/Data/Local/item.bmd #996 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	72	5	10	破灭之护手	MuEx/Data/Local/item.bmd #991 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	73	5	11	灵光之护手	MuEx/Data/Local/item.bmd #993 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	74	5	12	女妖之护手	MuEx/Data/Local/item.bmd #996 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	77	6	1	泰坦之靴	MuEx/Data/Local/item.bmd #1139 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	78	6	2	勇气之靴	MuEx/Data/Local/item.bmd #1140 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	79	6	3	巨石之靴	MuEx/Data/Local/item.bmd #1141 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	80	6	4	破灭之靴	MuEx/Data/Local/item.bmd #1142 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	81	6	5	恐惧之靴	MuEx/Data/Local/item.bmd #1143 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	82	6	6	灵光之靴	MuEx/Data/Local/item.bmd #1144 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	83	6	7	霸王之靴	MuEx/Data/Local/item.bmd #1145 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	84	6	8	冥王之靴	MuEx/Data/Local/item.bmd #1146 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	85	6	9	女妖之靴	MuEx/Data/Local/item.bmd #1147 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	86	6	10	破灭之靴	MuEx/Data/Local/item.bmd #1142 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	87	6	11	灵光之靴	MuEx/Data/Local/item.bmd #1144 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	88	6	12	女妖之靴	MuEx/Data/Local/item.bmd #1147 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	91	7	1	冰之指环	MuEx/Data/Local/item.bmd #1436 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	92	7	2	毒之指环	MuEx/Data/Local/item.bmd #1437 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	93	7	3	火之指环	MuEx/Data/Local/item.bmd #1449 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	94	7	4	地之指环	MuEx/Data/Local/item.bmd #1450 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	95	7	5	风之指环	MuEx/Data/Local/item.bmd #1451 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	96	7	6	魔之指环	MuEx/Data/Local/item.bmd #1452 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	97	7	7	雷之项链	MuEx/Data/Local/item.bmd #1440 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	98	7	8	火之项链	MuEx/Data/Local/item.bmd #1441 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	99	7	9	冰之项链	MuEx/Data/Local/item.bmd #1453 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	100	7	10	风之项链	MuEx/Data/Local/item.bmd #1454 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	101	7	11	水之项链	MuEx/Data/Local/item.bmd #1455 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	102	7	12	紫晶项链	MuEx/Data/Local/item.bmd #1456 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	105	8	1	Sword Archangel	本版客户端预览0/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	106	8	2	Scepter Archangel	本版客户端预览2/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	107	8	3	Bow Archangel	本版客户端预览4/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	108	8	4	Staff Archangel	本版客户端预览5/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	109	8	5	Shield Archangel	本版客户端预览6/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	110	8	6	Pack 100 Harmonys	本版客户端预览12/140，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	111	8	7	Sword Archangel	本版客户端预览0/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	112	8	8	Scepter Archangel	本版客户端预览2/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	113	8	9	Bow Archangel	本版客户端预览4/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	114	8	10	Staff Archangel	本版客户端预览5/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	115	8	11	Shield Archangel	本版客户端预览6/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	116	8	12	Pack 100 Harmonys	本版客户端预览12/140，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	119	9	1	Helm Archangel [M]	本版客户端预览7/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	120	9	2	Armor Archangel [M]	本版客户端预览8/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	121	9	3	Pants Archangel [M]	本版客户端预览9/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	122	9	4	Gloves Archangel [M]	本版客户端预览10/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	123	9	5	Boots Archangel [M]	本版客户端预览11/104，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	124	9	6	Pack 100 Harmonys	本版客户端预览12/140，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	125	9	7	Helm Archangel [F]	本版客户端预览7/105，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	126	9	8	Armor Archangel [F]	本版客户端预览8/105，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	127	9	9	Pants Archangel [F]	本版客户端预览9/105，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	128	9	10	Gloves Archangel [F]	本版客户端预览10/105，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	129	9	11	Boots Archangel [F]	本版客户端预览11/105，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	130	9	12	Pack 100 Harmonys	本版客户端预览12/140，服务端同盘同槽0/26，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	133	10	1	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	134	10	2	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	135	10	3	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	136	10	4	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	137	10	5	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	138	10	6	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	139	10	7	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	140	10	8	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	141	10	9	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	142	10	10	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	143	10	11	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	144	10	12	炎狼兽之角	MuEx/Data/Local/item.bmd #1465 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	147	11	1	暴风之翼	MuEx/Data/Local/item.bmd #1297 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	148	11	2	时空之翼	MuEx/Data/Local/item.bmd #1298 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	149	11	3	幻影之翼	MuEx/Data/Local/item.bmd #1299 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	150	11	4	破灭之翼	MuEx/Data/Local/item.bmd #1300 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	151	11	5	帝王披风	MuEx/Data/Local/item.bmd #1301 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	152	11	6	次元之翼	MuEx/Data/Local/item.bmd #1304 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	153	11	7	暴风之翼	MuEx/Data/Local/item.bmd #1297 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	154	11	8	时空之翼	MuEx/Data/Local/item.bmd #1298 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	155	11	9	幻影之翼	MuEx/Data/Local/item.bmd #1299 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	156	11	10	破灭之翼	MuEx/Data/Local/item.bmd #1300 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	157	11	11	帝王披风	MuEx/Data/Local/item.bmd #1301 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	158	11	12	次元之翼	MuEx/Data/Local/item.bmd #1304 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	162	12	1	龙骨巨晶剑	MuEx/Data/Local/item.bmd #23 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	163	12	2	傲天魔剑	MuEx/Data/Local/item.bmd #24 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	164	12	3	圣尊天使权杖	MuEx/Data/Local/item.bmd #154 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	165	12	4	紫焰之弓	MuEx/Data/Local/item.bmd #259 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	166	12	5	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	167	12	6	死神之杖	MuEx/Data/Local/item.bmd #307 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	168	12	7	Storm Blitz Stick	本版客户端预览5/19，服务端同盘同槽5/12，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	169	12	8	龙骨巨晶剑	MuEx/Data/Local/item.bmd #23 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	170	12	9	圣尊天使权杖	MuEx/Data/Local/item.bmd #154 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	171	12	10	紫焰之弓	MuEx/Data/Local/item.bmd #259 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	172	12	11	死神之杖	MuEx/Data/Local/item.bmd #307 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	173	12	12	Storm Blitz Stick	本版客户端预览5/19，服务端同盘同槽5/12，须取得一致的奖池定义。	预览与发奖定义不一致
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	176	13	1	法魂玄灵之盔	MuEx/Data/Local/item.bmd #476 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	177	13	2	法魂玄灵之铠	MuEx/Data/Local/item.bmd #629 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	178	13	3	法魂玄灵护腿	MuEx/Data/Local/item.bmd #801 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	179	13	4	法魂玄灵护手	MuEx/Data/Local/item.bmd #973 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	180	13	5	法魂玄灵之靴	MuEx/Data/Local/item.bmd #1124 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	181	13	6	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	182	13	7	法魂玄灵之盔	MuEx/Data/Local/item.bmd #476 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	183	13	8	法魂玄灵之铠	MuEx/Data/Local/item.bmd #629 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	184	13	9	法魂玄灵护腿	MuEx/Data/Local/item.bmd #801 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	185	13	10	法魂玄灵护手	MuEx/Data/Local/item.bmd #973 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	186	13	11	法魂玄灵之靴	MuEx/Data/Local/item.bmd #1124 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	187	13	12	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	190	14	1	暗黑斗神之盔	MuEx/Data/Local/item.bmd #475 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	191	14	2	暗黑斗神之铠	MuEx/Data/Local/item.bmd #628 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	192	14	3	暗黑斗神护腿	MuEx/Data/Local/item.bmd #800 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	193	14	4	暗黑斗神护手	MuEx/Data/Local/item.bmd #972 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	194	14	5	暗黑斗神之靴	MuEx/Data/Local/item.bmd #1123 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	195	14	6	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	196	14	7	暗黑斗神之盔	MuEx/Data/Local/item.bmd #475 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	197	14	8	暗黑斗神之铠	MuEx/Data/Local/item.bmd #628 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	198	14	9	暗黑斗神护腿	MuEx/Data/Local/item.bmd #800 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	199	14	10	暗黑斗神护手	MuEx/Data/Local/item.bmd #972 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	200	14	11	暗黑斗神之靴	MuEx/Data/Local/item.bmd #1123 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	201	14	12	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	204	15	1	宙斯之盔	MuEx/Data/Local/item.bmd #478 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	205	15	2	宙斯之铠	MuEx/Data/Local/item.bmd #632 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	206	15	3	宙斯护腿	MuEx/Data/Local/item.bmd #804 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	207	15	4	宙斯护手	MuEx/Data/Local/item.bmd #976 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	208	15	5	宙斯之靴	MuEx/Data/Local/item.bmd #1127 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	209	15	6	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	210	15	7	宙斯之盔	MuEx/Data/Local/item.bmd #478 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	211	15	8	宙斯之铠	MuEx/Data/Local/item.bmd #632 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	212	15	9	宙斯护腿	MuEx/Data/Local/item.bmd #804 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	213	15	10	宙斯护手	MuEx/Data/Local/item.bmd #976 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	214	15	11	宙斯之靴	MuEx/Data/Local/item.bmd #1127 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	215	15	12	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	218	16	1	紫灵之盔	MuEx/Data/Local/item.bmd #477 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	219	16	2	紫灵之铠	MuEx/Data/Local/item.bmd #630 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	220	16	3	紫灵护腿	MuEx/Data/Local/item.bmd #802 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	221	16	4	紫灵护手	MuEx/Data/Local/item.bmd #974 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	222	16	5	紫灵之靴	MuEx/Data/Local/item.bmd #1125 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	223	16	6	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	224	16	7	紫灵之盔	MuEx/Data/Local/item.bmd #477 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	225	16	8	紫灵之铠	MuEx/Data/Local/item.bmd #630 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	226	16	9	紫灵护腿	MuEx/Data/Local/item.bmd #802 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	227	16	10	紫灵护手	MuEx/Data/Local/item.bmd #974 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	228	16	11	紫灵之靴	MuEx/Data/Local/item.bmd #1125 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	229	16	12	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	232	17	1	风影之盔	MuEx/Data/Local/item.bmd #487 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	233	17	2	风影之铠	MuEx/Data/Local/item.bmd #642 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	234	17	3	风影护腿	MuEx/Data/Local/item.bmd #814 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	235	17	4	风影护手	MuEx/Data/Local/item.bmd #986 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	236	17	5	风影之靴	MuEx/Data/Local/item.bmd #1137 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	237	17	6	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	238	17	7	风影之盔	MuEx/Data/Local/item.bmd #487 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	239	17	8	风影之铠	MuEx/Data/Local/item.bmd #642 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	240	17	9	风影护腿	MuEx/Data/Local/item.bmd #814 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	241	17	10	风影护手	MuEx/Data/Local/item.bmd #986 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	242	17	11	风影之靴	MuEx/Data/Local/item.bmd #1137 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	243	17	12	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	246	18	1	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	247	18	2	天魔斗神之铠	MuEx/Data/Local/item.bmd #631 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	248	18	3	天魔斗神护腿	MuEx/Data/Local/item.bmd #803 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	249	18	4	天魔斗神护手	MuEx/Data/Local/item.bmd #975 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	250	18	5	天魔斗神之靴	MuEx/Data/Local/item.bmd #1126 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	251	18	6	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	252	18	7	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	253	18	8	天魔斗神之铠	MuEx/Data/Local/item.bmd #631 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	254	18	9	天魔斗神护腿	MuEx/Data/Local/item.bmd #803 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	255	18	10	天魔斗神护手	MuEx/Data/Local/item.bmd #975 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	256	18	11	天魔斗神之靴	MuEx/Data/Local/item.bmd #1126 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	257	18	12	紫色玛雅宝箱	MuEx/Data/Local/item.bmd #1660 +528	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	35	1		血色城堡	MuEx/Data/Local/Text.bmd ID 56	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	39	2		恶魔广场	MuEx/Data/Local/Text.bmd ID 39	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	43	3		赤色要塞	MuEx/Data/Local/Text.bmd ID 57	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	47	4		幻影寺院	MuEx/Data/Local/Text.bmd ID 2369	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	51	5		骷髅王入侵	客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	55	6		红龙入侵	客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	59	7		黄金军团入侵	客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	63	8		白巫师入侵	客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	67	9		新年活动	客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	71	10		兔子入侵	客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	75	11		夏日活动	客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	79	12		圣诞活动	客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	83	13		矿石采集	客户端参考Text及NpcName(chs)没有唯一对应的同一活动标题，怪物名与活动标题字段不同。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	16	窗口	1	活动时间	TimerEvents.RenderText 的窗口标题、超过一天、已开启、刷新四个分支，MuEx Text无相同事件面板字段。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	17	窗口	2	%d 天以上	TimerEvents.RenderText 的窗口标题、超过一天、已开启、刷新四个分支，MuEx Text无相同事件面板字段。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	18	窗口	3	活动已开启	TimerEvents.RenderText 的窗口标题、超过一天、已开启、刷新四个分支，MuEx Text无相同事件面板字段。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Interfaces/TimerEvents.lua	19	窗口	4	刷新页面	TimerEvents.RenderText 的窗口标题、超过一天、已开启、刷新四个分支，MuEx Text无相同事件面板字段。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	11	兑换码	1	礼品守护者	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	12	兑换码	2	欢迎来领取礼品！	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	13	兑换码	3	收到的礼包和奖励，	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	14	兑换码	4	都可以凭兑换码	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	15	兑换码	5	在这里查看和领取。	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	16	兑换码	6	请输入16位兑换码，	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	17	兑换码	7	或查看我的礼包。	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	18	兑换码	8	查询兑换码	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	19	兑换码	9	我的礼包	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	20	兑换码	11	请选择一个礼包	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	21	兑换码	12	查看物品	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	22	兑换码	13	兑换码	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	23	兑换码	14	有效期至	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	24	兑换码	15	领取物品	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	25	兑换码	16	请选择要领取的物品	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	26	兑换码	17	物品领取成功。	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	27	兑换码	18	这件物品已无法领取。	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	28	兑换码	19	请输入16位兑换码。	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	29	兑换码	20	此兑换码下	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	30	兑换码	21	没有可领取的物品。	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	31	兑换码	22	已无可领取的物品。	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	32	兑换码	23	你目前没有可领取的礼包。	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Guardiao/Configs/Guardiao de Brindes.lua	33	兑换码	24	物品栏空间不足。	见 guardian-keys.tsv	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	263	界面按钮	1	幸运转盘	LuckyWheel.Draw使用Por表。未见参考客户端的同一自定义转盘按钮/货币布局。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	264	界面按钮	2	旋转	LuckyWheel.Draw使用Por表。未见参考客户端的同一自定义转盘按钮/货币布局。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	265	界面按钮	3	关闭	MuEx/Data/Local/Text.bmd ID 1002	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	266	界面按钮	4	领奖	LuckyWheel.Draw使用Por表。未见参考客户端的同一自定义转盘按钮/货币布局。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	267	界面按钮	5	花费：	LuckyWheel.Draw使用Por表。未见参考客户端的同一自定义转盘按钮/货币布局。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/LuckyWheel/Configs/LuckyWheel_Config.lua	268	界面按钮	6	可用余额	LuckyWheel.Draw使用Por表。未见参考客户端的同一自定义转盘按钮/货币布局。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	27	日历	1	每日奖励	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	28	日历	2	记得每天领取奖励！	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	29	日历	3	领取	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	30	日历	4	关闭	MuEx/Data/Local/Text.bmd ID 1002	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	31	日历	5	本月奖励	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	32	日历	6	日	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	33	日历	7	已领取	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	34	日历	8	已错过	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	35	日历	9	可领取！	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	36	日历	10	今天的奖励已领取！	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	37	日历	11	奖励领取成功！	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	38	日历	12	本月奖励已领取！	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	39	日历	13	背包已满，请腾出空间后重试。	DailyReward.T及DR_State/Calendar/NoSpace。MuEx未见该日历的同键原句。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	41	月份	1	1月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	41	月份	2	2月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	41	月份	3	3月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	41	月份	4	4月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	42	月份	5	5月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	42	月份	6	6月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	42	月份	7	7月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	42	月份	8	8月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	43	月份	9	9月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	43	月份	10	10月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	43	月份	11	11月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/DailyReward/Configs/DailReward_Config.lua	43	月份	12	12月	DR_State.month选中MonthNames；MuEx未找到独立月份标签。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	52	市场	1	交易市场	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	53	市场	2	关闭	MuEx/Data/Local/Text.bmd ID 1002	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	54	市场	3	请选择一件物品	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	55	市场	4	购买	MuEx/Data/Local/Text.bmd ID 1124	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	56	市场	5	撤下	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	57	市场	6	卖家：%s	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	58	市场	7	价格：%d %s	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	59	市场	8	强化等级：+%d	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	60	市场	9	幸运：%s	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	61	市场	10	技能：%s	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	62	市场	11	卓越：%s	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	63	市场	12	你的商品，点击可撤下	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	64	市场	13	是	MuEx/Data/Local/Text.bmd ID 1037	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	65	市场	14	否	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	66	市场	15	请输入价格：	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	67	市场	16	货币或宝石：	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	68	市场	17	上架物品	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	69	市场	18	撤下商品	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	70	市场	19	请选择支付方式：	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	71	市场	20	货币	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Marketplace/Configs/MarketPlace_Config.lua	72	市场	21	宝石	Marketplace读取Eng语言并按物品、卖家和货币格式化。缺该市场下发参数及同一参考控件。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	9	账号锁	9	账号锁	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	10	账号锁	10	设置数字密码	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	11	账号锁	11	密码：	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	12	账号锁	12	再次输入密码：	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	13	账号锁	13	设置密码	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	14	账号锁	14	请输入密码	MuEx/Data/Local/Text.bmd ID 404	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	15	账号锁	15	密码：	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	16	账号锁	16	解锁	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	17	账号锁	17	锁定设置（测试版）	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	18	账号锁	18	保存	MuEx/Data/Local/Text.bmd ID 8299	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	19	账号锁	19	按 Esc 关闭，放弃本次修改	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	21	账号锁	21	锁定交易	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	22	账号锁	22	锁定 NPC 和仓库	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	23	账号锁	23	锁定传送	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	24	账号锁	24	锁定 PvP	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	25	账号锁	25	锁定个人商店	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	26	账号锁	26	锁定物品操作	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	27	账号锁	27	锁定丢弃	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	28	账号锁	28	锁定拾取	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	29	账号锁	29	锁定组队	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Tools/MAIN_INFO/LuaScripts/Decrypted/Manager/Central/Configs/AccountLock_Config.lua	30	账号锁	30	锁定命令	AccountLock.lua:153–279以注册/解锁/锁定选项绘制；参考没有相同选项集。	已回读
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua	32	AUTO_POST_MESSAGES	1	[系统] 自动喊话已关闭。	Commands/Systems/AutoPost.lua:19 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua	33	AUTO_POST_MESSAGES	2	[系统] 你已经在使用命令 %s	Commands/Systems/AutoPost.lua:27 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua	34	AUTO_POST_MESSAGES	3	[系统] 使用自动喊话需要等级高于 %d	Commands/Systems/AutoPost.lua:33 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua	35	AUTO_POST_MESSAGES	4	[系统] 使用自动喊话需要 %d 金币	Commands/Systems/AutoPost.lua:41 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua	36	AUTO_POST_MESSAGES	5	[系统] 只有会员可以使用此命令！	Commands/Systems/AutoPost.lua:47 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua	37	AUTO_POST_MESSAGES	6	[系统] 使用自动喊话需要 %d 次重置	Commands/Systems/AutoPost.lua:53 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/AutoPostConfig.lua	38	AUTO_POST_MESSAGES	7	[系统] 使用自动喊话需要 %d 次大师重置	Commands/Systems/AutoPost.lua:59 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	46	CHANGE_CLASS_MESSAGES	1	[系统] 请先关闭其他窗口。	Commands/Systems/ChangeClass.lua:13 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	47	CHANGE_CLASS_MESSAGES	2	[系统] 等级需要高于 %d。	Commands/Systems/ChangeClass.lua:18 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	48	CHANGE_CLASS_MESSAGES	3	[系统] 需要 %d 金币。	Commands/Systems/ChangeClass.lua:24 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	49	CHANGE_CLASS_MESSAGES	4	[系统] 只有会员可以使用此命令！	Commands/Systems/ChangeClass.lua:29 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	50	CHANGE_CLASS_MESSAGES	5	[系统] 需要 %d 次重置。	Commands/Systems/ChangeClass.lua:34 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	51	CHANGE_CLASS_MESSAGES	6	[系统] 需要 %d 次大师重置。	Commands/Systems/ChangeClass.lua:39 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	52	CHANGE_CLASS_MESSAGES	7	[系统] 请先卸下装备！	Commands/Systems/ChangeClass.lua:46 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	53	CHANGE_CLASS_MESSAGES	8	你需要先卸下已装备的物品，才能使用此命令。	Commands/Systems/ChangeClass.lua:47 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	54	CHANGE_CLASS_MESSAGES	9	[系统] 你已经是魔法师	Commands/Systems/ChangeClass.lua:58 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	55	CHANGE_CLASS_MESSAGES	10	[系统] 你已转职为 [ 魔法师 ]！	Commands/Systems/ChangeClass.lua:64 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	56	CHANGE_CLASS_MESSAGES	11	[系统] 你已经是剑士	Commands/Systems/ChangeClass.lua:68 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	57	CHANGE_CLASS_MESSAGES	12	[系统] 你已转职为 [ 骑士 ]！	Commands/Systems/ChangeClass.lua:74 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	58	CHANGE_CLASS_MESSAGES	13	[系统] 你已经是弓箭手	Commands/Systems/ChangeClass.lua:78 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	59	CHANGE_CLASS_MESSAGES	14	[系统] 你已转职为 [ 弓箭手 ]！	Commands/Systems/ChangeClass.lua:84 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	60	CHANGE_CLASS_MESSAGES	15	[系统] 你已经是魔剑士	Commands/Systems/ChangeClass.lua:88 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	61	CHANGE_CLASS_MESSAGES	16	[系统] 你已转职为 [ 魔剑士 ]！	Commands/Systems/ChangeClass.lua:94 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	62	CHANGE_CLASS_MESSAGES	17	[系统] 你已经是圣导师	Commands/Systems/ChangeClass.lua:98 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	63	CHANGE_CLASS_MESSAGES	18	[系统] 你已转职为 [ 圣导师 ]！	Commands/Systems/ChangeClass.lua:104 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	64	CHANGE_CLASS_MESSAGES	19	[系统] 你已经是召唤师	Commands/Systems/ChangeClass.lua:108 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeClassConfig.lua	65	CHANGE_CLASS_MESSAGES	20	[系统] 你已转职为 [ 召唤师 ]！	Commands/Systems/ChangeClass.lua:114 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	32	CHANGE_NICK_MESSAGE	1	使用此命令需要等级高于 %d	Commands/Systems/ChangeNick.lua:158 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	33	CHANGE_NICK_MESSAGE	2	使用此命令需要 %d 金币	Commands/Systems/ChangeNick.lua:166 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	34	CHANGE_NICK_MESSAGE	3	此命令仅限会员使用	Commands/Systems/ChangeNick.lua:172 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	35	CHANGE_NICK_MESSAGE	4	使用此命令需要 %d 次重置	Commands/Systems/ChangeNick.lua:186 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	36	CHANGE_NICK_MESSAGE	5	使用此命令需要 %d 次大师重置	Commands/Systems/ChangeNick.lua:192 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	37	CHANGE_NICK_MESSAGE	6	请输入有效的角色名	Commands/Systems/ChangeNick.lua:206 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	38	CHANGE_NICK_MESSAGE	7	修改角色名至少需要 %d 个字符	Commands/Systems/ChangeNick.lua:212 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	39	CHANGE_NICK_MESSAGE	8	角色名包含不允许的字符！	Commands/Systems/ChangeNick.lua:218 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	40	CHANGE_NICK_MESSAGE	9	你要更换的角色名已经存在！	Commands/Systems/ChangeNick.lua:224 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	41	CHANGE_NICK_MESSAGE	10	角色名修改成功，正在重新登录角色	Commands/Systems/ChangeNick.lua:244 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	42	CHANGE_NICK_MESSAGE	11	修改角色名时出现问题！	Commands/Systems/ChangeNick.lua:232 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	43	CHANGE_NICK_MESSAGE	12	更换角色名前请先退出战盟！	Commands/Systems/ChangeNick.lua:178 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/ChangeNickConfig.lua	44	CHANGE_NICK_MESSAGE	13	你在交易市场还有在售物品！请先取回再更换角色名。	Commands/Systems/ChangeNick.lua:198 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua	38	CUSTOM_MOVE_MESSAGES	1	你没有权限使用此命令。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua	39	CUSTOM_MOVE_MESSAGES	2	你的等级（%d）不能使用此传送（%s ~ %s）。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua	40	CUSTOM_MOVE_MESSAGES	3	此传送需要会员或账号等级 %d 以上。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua	41	CUSTOM_MOVE_MESSAGES	4	PK 等级 6 及以上的玩家不能使用此传送。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua	42	CUSTOM_MOVE_MESSAGES	5	自定义传送已关闭。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua	43	CUSTOM_MOVE_MESSAGES	6	已传送到 %s（%d，%d）	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/CustomMoveConfig.lua	44	CUSTOM_MOVE_MESSAGES	8	命令无效或尚未配置。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua	31	EVO_MESSAGE	1	[系统] 请先关闭其他窗口。	Commands/Systems/Evo.lua:17 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua	32	EVO_MESSAGE	2	[系统] 等级需要高于 %d。	Commands/Systems/Evo.lua:23 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua	33	EVO_MESSAGE	3	[系统] 需要 %d 金币。	Commands/Systems/Evo.lua:31 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua	34	EVO_MESSAGE	4	[系统] 只有会员可以使用此命令！	Commands/Systems/Evo.lua:37 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua	35	EVO_MESSAGE	5	[系统] 需要 %d 次重置。	Commands/Systems/Evo.lua:45 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua	36	EVO_MESSAGE	6	[系统] 需要 %d 次大师重置。	Commands/Systems/Evo.lua:51 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua	37	EVO_MESSAGE	7	[系统] 你已经完成转生！	Commands/Systems/Evo.lua:64 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/EvoConfig.lua	38	EVO_MESSAGE	8	祝贺您晋级.	Commands/Systems/Evo.lua:99 存在逐字相同参考	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua	20	SETPK_MESSAGES	1	你没有权限使用此命令。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua	21	SETPK_MESSAGES	2	正确用法：/setpk 角色名 pk	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua	22	SETPK_MESSAGES	3	找不到该玩家。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua	23	SETPK_MESSAGES	4	已成功修改 %s 的 PK（PK：%d）。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/SetPKConfig.lua	24	SETPK_MESSAGES	5	管理员已将你的 PK 等级改为 %d。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua	73	PT_TRACE_MESSAGES	1	你不是队伍队长。	Commands/Systems/TraceParty.lua:23 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua	74	PT_TRACE_MESSAGES	2	你的会员等级不足，不能使用此命令。	Commands/Systems/TraceParty.lua:12 | Commands/Systems/TraceParty.lua:58 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua	75	PT_TRACE_MESSAGES	3	正在召集队伍成员。	Commands/Systems/TraceParty.lua:34 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua	76	PT_TRACE_MESSAGES	4	正在把你传送到队长身边。	Commands/Systems/TraceParty.lua:88 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua	77	PT_TRACE_MESSAGES	5	你不在任何队伍中。	Commands/Systems/TraceParty.lua:18 | Commands/Systems/TraceParty.lua:64 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua	78	PT_TRACE_MESSAGES	6	你是队伍队长。	Commands/Systems/TraceParty.lua:69 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua	79	PT_TRACE_MESSAGES	7	你不能前往该地图。	Commands/Systems/TraceParty.lua:80 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TracePartyConfig.lua	80	PT_TRACE_MESSAGES	8	不能把队员召集到该地图。	Commands/Systems/TraceParty.lua:30 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	68	TRANSFER_COIN_MESSAGES	1	[系统] 正在把 %d - %s 发送给 %s。	Commands/Systems/TranferCoin.lua:63 | Commands/Systems/TranferCoin.lua:112 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	69	TRANSFER_COIN_MESSAGES	2	[系统] 正在把 %d - %s 发送给 %s，手续费：%d - %s。	Commands/Systems/TranferCoin.lua:110 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	70	TRANSFER_COIN_MESSAGES	3	[系统] 输入 %s 确认，或输入 %s 取消。	Commands/Systems/TranferCoin.lua:114 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	71	TRANSFER_COIN_MESSAGES	4	[系统] 错误：角色 %s 不在线。	Commands/Systems/TranferCoin.lua:80 | Commands/Systems/TranferCoin.lua:129 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	72	TRANSFER_COIN_MESSAGES	5	[系统] 找不到收款人资料。	Commands/Systems/TranferCoin.lua:87 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	73	TRANSFER_COIN_MESSAGES	6	[系统] 角色 %s 已收到你发送的 %d %s。	Commands/Systems/TranferCoin.lua:155 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	74	TRANSFER_COIN_MESSAGES	7	[系统] 已从你的账户扣除 %s - %d……	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	75	TRANSFER_COIN_MESSAGES	8	[系统] 已扣除转账手续费 %s - %d……	Commands/Systems/TranferCoin.lua:151 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	76	TRANSFER_COIN_MESSAGES	9	[系统] 你收到了 %d %s，来自 %s。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	77	TRANSFER_COIN_MESSAGES	10	[系统] 正在重新登录角色……	Commands/Systems/TranferCoin.lua:159 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	78	TRANSFER_COIN_MESSAGES	11	[系统] 最低转账数量为 %d。	Commands/Systems/TranferCoin.lua:68 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	79	TRANSFER_COIN_MESSAGES	12	[系统] 货币无效或未启用。	Commands/Systems/TranferCoin.lua:74 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	80	TRANSFER_COIN_MESSAGES	13	[系统] 余额不足，无法转账。	Commands/Systems/TranferCoin.lua:92 | Commands/Systems/TranferCoin.lua:135 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	81	TRANSFER_COIN_MESSAGES	14	[系统] 余额不足，无法支付手续费。	Commands/Systems/TranferCoin.lua:97 | Commands/Systems/TranferCoin.lua:141 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	82	TRANSFER_COIN_MESSAGES	15	[系统] 转账已取消。	Commands/Systems/TranferCoin.lua:172 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	83	TRANSFER_COIN_MESSAGES	16	[系统] 因断线，转账已取消。	Commands/Systems/TranferCoin.lua:181 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	84	TRANSFER_COIN_MESSAGES	17	[系统] 你还有一笔未完成的转账。请先确认或取消，再发起新的转账。	Commands/Systems/TranferCoin.lua:54 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/TranferCoinConfig.lua	85	TRANSFER_COIN_MESSAGES	18	[系统] 只有会员可以使用此命令。	Commands/Systems/TranferCoin.lua:49 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	41	VKSETSTATS_COMMAND_MESSAGES	1	[系统] 你没有权限使用此命令。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	42	VKSETSTATS_COMMAND_MESSAGES	2	[系统] 此命令未开启。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	43	VKSETSTATS_COMMAND_MESSAGES	3	[系统] 请输入玩家名字	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	44	VKSETSTATS_COMMAND_MESSAGES	4	[系统] 玩家 %s 离线或不存在。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	45	VKSETSTATS_COMMAND_MESSAGES	5	[系统] 请输入有效的数值！	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	46	VKSETSTATS_COMMAND_MESSAGES	6	[系统] 你的力量已更新。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	47	VKSETSTATS_COMMAND_MESSAGES	7	[系统] 你的敏捷已更新。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	48	VKSETSTATS_COMMAND_MESSAGES	8	[系统] 你的体力已更新。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	49	VKSETSTATS_COMMAND_MESSAGES	9	[系统] 你的智力已更新。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	50	VKSETSTATS_COMMAND_MESSAGES	10	[系统] 你的统率已更新。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	51	VKSETSTATS_COMMAND_MESSAGES	11	[系统] 该角色不是圣导师。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	52	VKSETSTATS_COMMAND_MESSAGES	12	[系统] 你的全部属性已更新。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	53	VKSETSTATS_COMMAND_MESSAGES	13	[系统] 请输入有效的属性。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Commands/Configs/vkSetStatsConfig.lua	54	VKSETSTATS_COMMAND_MESSAGES	14	[系统] 已成功更新 %s 属性。	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua	36	CUSTOM_RANKING_TEXTS	1	排行	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua	37	CUSTOM_RANKING_TEXTS	2	名次	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua	38	CUSTOM_RANKING_TEXTS	3	角色	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua	39	CUSTOM_RANKING_TEXTS	4	等级	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua	40	CUSTOM_RANKING_TEXTS	5	职业	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua	41	CUSTOM_RANKING_TEXTS	6	在线	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua	42	CUSTOM_RANKING_TEXTS	7	分数	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Configs/Configs/CustomRanking_Confg.lua	43	CUSTOM_RANKING_TEXTS	8	系统未开启	按变量选键或间接取表，静态索引未定位 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua	45	JewelBank_Messages	1	%s余额不足。	Configs/Systems/JewelBank.lua:191 本版自定义系统或命令；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Configs/Systems/JewelBank.lua	46	JewelBank_Messages	2	库存空间不足	Configs/Systems/JewelBank.lua:196 物品实际入包检查失败，Withdraw/L194–197	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	24	ABRIREVENTO_MESSAGES	1	你没有权限开启活动。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	25	ABRIREVENTO_MESSAGES	2	已经有活动开启！剩余时间：%d 秒。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	26	ABRIREVENTO_MESSAGES	3	%s 开启了活动！输入 /participar 参加。将在 %d 秒后关闭。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	27	ABRIREVENTO_MESSAGES	4	活动已关闭！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	28	ABRIREVENTO_MESSAGES	5	你已被传送到管理员身边，PK 已清除。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	29	ABRIREVENTO_MESSAGES	6	你已经参加过这次活动。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	30	ABRIREVENTO_MESSAGES	7	当前没有开启的活动。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	31	ABRIREVENTO_MESSAGES	8	/participar - 活动将在 %d 秒后关闭	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	32	ABRIREVENTO_MESSAGES	9	活动已由管理员结束。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	33	ABRIREVENTO_MESSAGES	10	/participar - 活动已关闭！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/AbrirEventoConfig.lua	34	ABRIREVENTO_MESSAGES	11	玩家 %s 已加入活动！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua	25	ESCESC_MESSAGES	1	[捉迷藏] 已有活动进行中！剩余时间：%d 分钟。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua	26	ESCESC_MESSAGES	2	[捉迷藏] %s 开启了捉迷藏！找到管理员并交易即可获胜！剩余时间：%d 分钟。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua	27	ESCESC_MESSAGES	3	[捉迷藏] 管理员已藏好！找到管理员并交易！剩余时间：%d 分钟。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua	28	ESCESC_MESSAGES	4	[捉迷藏] 恭喜！%s 找到了管理员并获胜！坐标：X:%d Y:%d	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua	29	ESCESC_MESSAGES	5	你找到了管理员！交易已接受，你获胜了！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua	30	ESCESC_MESSAGES	6	[捉迷藏] 活动已取消！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua	31	ESCESC_MESSAGES	7	捉迷藏已经结束，或当前没有进行。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EscEscConfig.lua	32	ESCESC_MESSAGES	8	[捉迷藏] 时间到！没有人找到管理员。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	38	EVENTVELOZ_MESSAGES	1	[极速活动] 活动仍在进行！到 %s 的 %s 寻找（X:%d Y:%d）	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	39	EVENTVELOZ_MESSAGES	2	[极速活动] 活动结束，没有获胜者。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	40	EVENTVELOZ_MESSAGES	3	[极速活动] 恭喜！%s 是最快找到宝藏的人！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	41	EVENTVELOZ_MESSAGES	4	你找到了极速活动！正在传送到管理员身边……	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	42	EVENTVELOZ_MESSAGES	5	[极速活动] 当前已有极速活动在进行！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	43	EVENTVELOZ_MESSAGES	6	[极速活动] 已由管理员手动开启。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	44	EVENTVELOZ_MESSAGES	7	[极速活动] 极速活动将在 %d 分钟后开始！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	45	EVENTVELOZ_MESSAGES	8	极速活动已经结束，或当前没有进行。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	46	EVENTVELOZ_MESSAGES	9	[极速活动] 时间到！没有人找到宝藏。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	47	EVENTVELOZ_MESSAGES	10	[极速活动] 获胜者 %s 已被传送到管理员身边。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/EventVelozConfig.lua	48	EVENTVELOZ_MESSAGES	11	[极速活动] 极速活动已由管理员结束。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	74	MININGSTONE_MESSAGES	1	[挖矿] 活动已在 %s 开始！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	75	MININGSTONE_MESSAGES	2	[挖矿] 活动结束了！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	76	MININGSTONE_MESSAGES	3	[挖矿] %s 正在挖一块矿石！（%s - X:%d Y:%d）	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	77	MININGSTONE_MESSAGES	4	[挖矿] 玩家 %s 成功挖到了矿石！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	78	MININGSTONE_MESSAGES	5	你正在尝试挖矿……	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	79	MININGSTONE_MESSAGES	6	你成功挖到了矿石！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	80	MININGSTONE_MESSAGES	7	这块矿石已经被挖过了。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	81	MININGSTONE_MESSAGES	8	挖矿已取消！你死亡了。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	82	MININGSTONE_MESSAGES	9	挖矿已中断！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	83	MININGSTONE_MESSAGES	10	挖矿已取消！你离矿石太远了。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	84	MININGSTONE_MESSAGES	11	[挖矿] 挖矿活动将在 %d 分钟后开始！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	85	MININGSTONE_MESSAGES	12	[挖矿] 挖矿活动将在 1 分钟后开始！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	86	MININGSTONE_MESSAGES	13	[挖矿] 挖矿活动开始了！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	87	MININGSTONE_MESSAGES	14	[挖矿] 当前已有挖矿活动在进行！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/MiningStone_Config.lua	88	MININGSTONE_MESSAGES	15	[挖矿] 还剩 %d / %d 块矿石！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	68	CATCH_MESSAGE	1	传送 %s 已关闭！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	69	CATCH_MESSAGE	2	传送 %s 将在 %d 秒后关闭	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	70	CATCH_MESSAGE	3	[系统] %s 离开了游戏。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	71	CATCH_MESSAGE	4	[系统] %s 离开了抓人活动。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	72	CATCH_MESSAGE	5	[系统] %s 因携带不允许的物品离开了抓人活动！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	73	CATCH_MESSAGE	6	[系统] 你携带了本活动不允许的物品。	Events/Systems/PegaPega.lua:78 | Events/Systems/PegaPega.lua:91 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	74	CATCH_MESSAGE	7	抓人活动开始了！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	75	CATCH_MESSAGE	8	快跑！！！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	76	CATCH_MESSAGE	9	抓人活动将在 %d 秒后开始	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	77	CATCH_MESSAGE	10	[系统] 已经有抓人活动在进行！	Events/Systems/PegaPega.lua:138 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	78	CATCH_MESSAGE	11	[系统] 用法 %s <时间>	Events/Systems/PegaPega.lua:167 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	79	CATCH_MESSAGE	12	[系统] %s 开启了 %s	Events/Systems/PegaPega.lua:181 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	80	CATCH_MESSAGE	13	抓人活动结果：	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	81	CATCH_MESSAGE	14	第一名：%s	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	82	CATCH_MESSAGE	15	第二名：%s	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	83	CATCH_MESSAGE	16	第三名：%s	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	84	CATCH_MESSAGE	17	抓人活动结束！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	85	CATCH_MESSAGE	18	[系统] 当前没有开启的 %s！	Events/Systems/PegaPega.lua:242 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	86	CATCH_MESSAGE	19	[系统] 等级需要高于 %d。	Events/Systems/PegaPega.lua:248 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	87	CATCH_MESSAGE	20	[系统] 只有会员可以使用此命令！	Events/Systems/PegaPega.lua:254 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	88	CATCH_MESSAGE	21	[系统] 需要 %d 次重置。	Events/Systems/PegaPega.lua:262 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	89	CATCH_MESSAGE	22	[系统] 需要 %d 次大师重置。	Events/Systems/PegaPega.lua:268 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	90	CATCH_MESSAGE	23	[系统] 请先卸下装备！	Events/Systems/PegaPega.lua:279 | Events/Systems/PegaPega.lua:289 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	91	CATCH_MESSAGE	24	只允许靴子、戒指和项链。	Events/Systems/PegaPega.lua:280 | Events/Systems/PegaPega.lua:290 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	92	CATCH_MESSAGE	25	[系统] 你将在几秒后被传送……	Events/Systems/PegaPega.lua:305 | Events/Systems/PegaPega.lua:308 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	93	CATCH_MESSAGE	26	不要重新登录，也不要移动，否则会被淘汰	Events/Systems/PegaPega.lua:306 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	94	CATCH_MESSAGE	27	[系统] 你不在活动区域，已被传送！	Events/Systems/PegaPega.lua:328 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	95	CATCH_MESSAGE	28	[系统] 你被 %s 抓住了	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	96	CATCH_MESSAGE	29	[系统] 你抓住了 %s	Events/Systems/PegaPega.lua:374 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	97	CATCH_MESSAGE	30	%s 被 %s 抓住	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	98	CATCH_MESSAGE	31	（第三名）	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	99	CATCH_MESSAGE	32	%s 被 %s 抓住	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	100	CATCH_MESSAGE	33	（第二名）	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	101	CATCH_MESSAGE	34	%s 被 %s 抓住	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/PegaPegaConfig.lua	102	CATCH_MESSAGE	35	%s 获胜！！！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	49	RoletaRussa_Messages	1	==== 俄罗斯轮盘 ====	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	50	RoletaRussa_Messages	2	参加命令：%s	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	51	RoletaRussa_Messages	3	玩家 [%d] %s 已加入！（%d/%d）	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	52	RoletaRussa_Messages	4	报名结束！共有 %d 名玩家参加。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	53	RoletaRussa_Messages	5	玩家人数不足。活动取消。（最少 %d 人）	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	54	RoletaRussa_Messages	6	玩家 [%d] %s 被选中了！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	55	RoletaRussa_Messages	7	正在把子弹装进弹巢……	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	56	RoletaRussa_Messages	8	正在转动弹巢……	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	57	RoletaRussa_Messages	9	正在扣下扳机……	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	58	RoletaRussa_Messages	10	砰！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	59	RoletaRussa_Messages	11	玩家 [%d] %s 毫发无伤！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	60	RoletaRussa_Messages	12	玩家 [%d] %s 死亡！淘汰！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	61	RoletaRussa_Messages	13	恭喜！%s 是俄罗斯轮盘冠军！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	62	RoletaRussa_Messages	14	俄罗斯轮盘已开启！报名时间 %d 秒。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	63	RoletaRussa_Messages	15	入场剩余时间：%d 秒……	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	64	RoletaRussa_Messages	16	你已经在参加了！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	65	RoletaRussa_Messages	17	活动已经开始，或报名已关闭。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/RoletaRussaConfig.lua	66	RoletaRussa_Messages	18	欢迎来到俄罗斯轮盘！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	36	SOBRE_MESSAGES	1	传送 %s 已关闭！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	37	SOBRE_MESSAGES	2	传送 %s 将在 %d 秒后关闭	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	38	SOBRE_MESSAGES	3	[系统] 用法 %s 时间	Events/Systems/Sobre.lua:56 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	39	SOBRE_MESSAGES	4	[系统] %s 开启了 %s	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	40	SOBRE_MESSAGES	5	[系统] 当前没有开启的 %s！	Events/Systems/Sobre.lua:75 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	41	SOBRE_MESSAGES	6	[系统] 等级需要高于 %d。	Events/Systems/Sobre.lua:81 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	42	SOBRE_MESSAGES	7	[系统] 只有会员可以使用此命令！	Events/Systems/Sobre.lua:87 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	43	SOBRE_MESSAGES	8	[系统] 需要 %d 次重置。	Events/Systems/Sobre.lua:95 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	44	SOBRE_MESSAGES	9	[系统] 需要 %d 次大师重置。	Events/Systems/Sobre.lua:101 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	45	SOBRE_MESSAGES	10	[系统] 你将在几秒后被传送……	Events/Systems/Sobre.lua:111 | Events/Systems/Sobre.lua:114 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/SobreConfig.lua	46	SOBRE_MESSAGES	11	不要重新登录，也不要移动，否则会被淘汰	Events/Systems/Sobre.lua:112 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	115	WarTeam_Messages	1	[团队战] 报名开始！请前往报名员处报名。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	116	WarTeam_Messages	2	[团队战] 报名结束，正在分队	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	117	WarTeam_Messages	3	[团队战] %s 击杀了一名敌人！+%d 分，队伍 %s。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	118	WarTeam_Messages	4	[团队战] 活动开始了！祝你好运！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	119	WarTeam_Messages	5	[团队战] 队伍 %s 以 %d 分赢得活动！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	120	WarTeam_Messages	6	报名成功！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	121	WarTeam_Messages	7	团队战结束！获胜者：队伍 %s。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	122	WarTeam_Messages	8	你已经报名，不能退出活动。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	123	WarTeam_Messages	9	没有达到最少人数（%d/%d）。活动取消。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	124	WarTeam_Messages	10	你已经有一个角色报名了这次活动。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	125	WarTeam_Messages	11	这个账号已经有角色报名。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	126	WarTeam_Messages	12	活动已达到人数上限。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	127	WarTeam_Messages	13	你没有参加这次活动。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	128	WarTeam_Messages	14	[团队战] 已经有团队战在进行！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	129	WarTeam_Messages	15	你不能攻击队友！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	130	WarTeam_Messages	16	你的基地已被占领。请先夺回自己的基地，再攻击敌方基地。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	131	WarTeam_Messages	17	你的基地是安全的。你应该去攻击敌方基地。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	132	WarTeam_Messages	18	这座基地已经属于你的队伍。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	133	WarTeam_Messages	19	[团队战] %s 分已加给队伍 %s，因为占据了敌方基地。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	134	WarTeam_Messages	20	[团队战] 队伍 %s 正在占领基地 %s……	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	135	WarTeam_Messages	21	占领基地已取消！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	136	WarTeam_Messages	22	[团队战] 队伍 %s 成功占领了基地 %s！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	137	WarTeam_Messages	23	你的基地被队伍 %s 占领了！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	138	WarTeam_Messages	24	你已经在占领一座基地！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	139	WarTeam_Messages	25	你离基地太远，占领中断。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	140	WarTeam_Messages	26	你死亡了，占领已取消。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	141	WarTeam_Messages	27	夺回完成！基地 %s 回到了队伍 %s。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	142	WarTeam_Messages	28	活动结束，占领已中断。	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	143	WarTeam_Messages	29	[团队战] 基地 %s 正在夺回……	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	144	WarTeam_Messages	30	[团队战] 蓝队 %d 人 / 红队 %d 人	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读
+MuServer/Data/Scripts/Events/Configs/WarTeamConfig.lua	145	WarTeam_Messages	31	团队战期间不能使用 /pk 命令！	按变量选键或间接取表，静态索引未定位 本版自定义活动；MuOnline/Data/lang/Message.txt、DataCommand.txt 未找到已证实的同触发原文	实际语言配置回读

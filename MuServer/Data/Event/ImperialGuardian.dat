@@ -1,15 +1,15 @@
 0
-//NotifyTime   EventTime   CloseTime
+//通知时间   活动时间   关闭时间
 1              5           360         
 end
 
 1
-//DefaultMonsterAIUnitNumber   SupportMonsterAIUnitNumber
+//默认怪物 AI 单元编号    支援怪物 AI 单元编号
 72                             73
 end
 
 2
-//Index   Level   MaxLife   DamageMin   DamageMax   Defense   AttackRate   DefenseRate
+//编号   等级   最大生命值   最小伤害   最大伤害   防御   攻击成功率   防御成功率
 0         45      10.00     3.00        3.00        3.00      5.00         5.00
 1         46      10.00     4.00        4.00        4.00      6.00         6.00
 2         47      20.00     5.00        5.00        4.00      6.00         6.00

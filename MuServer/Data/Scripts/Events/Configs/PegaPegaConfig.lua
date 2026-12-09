@@ -1,5 +1,5 @@
 --[[
-Command Configs
+命令配置
 ]]--
 CATCH_COMMAND_OPEN = "/abrirpegapega"
 CATCH_COMMAND_GO = "/pegapega"
@@ -21,7 +21,7 @@ CATCH_CHECK_COORDY2 = 146
 CATCH_TIME_INIT = 5
 
 --[[
-Message Configs
+消息配置
 ]]--
 
 CATCH_MESSAGE = { }
