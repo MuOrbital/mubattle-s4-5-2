@@ -124,9 +124,22 @@ void CGMShaderBMD::Render(OGL330MODEL::RenderMeshVAO& r)
 
 	OGL330MODEL::SendBonePalette(r.m_Shader, r.m_BonePalette);
 
+	// The selected elf's wing is a textured quad even during the two additive outline passes.
+	const bool elfWingOutline = r.m_FlagRender == RENDER_BRIGHT
+		&& rModel.m_iBMDSeqID == MODEL_ELF_WIZARD && r.m_IndexMesh == 1;
+	GLint previousTexture = 0;
+	if (elfWingOutline)
+	{
+		glGetIntegerv(GL_TEXTURE_BINDING_2D, &previousTexture);
+		BindTexture(r.m_TextureID);
+	}
+
 	glBindVertexArray(rNewMesh.VAO);
 	glDrawRangeElements(GL_TRIANGLES, 0, rNewMesh.IndexCount - 1, rNewMesh.IndexCount, GL_UNSIGNED_INT, NULL);
 	glBindVertexArray(0);
+
+	if (elfWingOutline)
+		glBindTexture(GL_TEXTURE_2D, previousTexture);
 
 }
 
