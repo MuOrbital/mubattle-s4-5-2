@@ -1,6 +1,7 @@
 """Run from the repository root. The checks use Git, Python and Pillow."""
 import csv
 import hashlib
+import sys
 import struct
 import subprocess
 from pathlib import Path
@@ -110,8 +111,11 @@ def check_inventory():
     assert len(decisions) == 7
     assert {int(r[0]) for r in decisions if r[-1] == "保留"} == {544, 883, 1274}
     assert {int(r[0]) for r in decisions if r[-1] == "已改"} == {19048, 19824, 20806, 20816}
+    expected_release = "fc637f4661ffef892ad5ef4a0498b511bb4a6a7cf5acfcfe1a739c2a15e85033"
+    if "--integrated" in sys.argv[1:]:
+        expected_release = "296780cf21dd1c1bb44329e9810bc6a1b903f9c7eec5a0b9e945cd1ec3e586bb"
     release = (CLIENT / "Main.exe").read_bytes()
-    assert digest(release) == "fc637f4661ffef892ad5ef4a0498b511bb4a6a7cf5acfcfe1a739c2a15e85033"
+    assert digest(release) == expected_release
     assert all(marker not in release for marker in (b"CombatFixture05a662", b"capture/replay.tsv"))
     assert "音乐音量".encode() in release and "生命：%d0%%".encode() in release
     assert "找不到文件：".encode("utf-16-le") in release

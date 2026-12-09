@@ -17,8 +17,11 @@ def original(path):
     return subprocess.check_output(["git", "show", "ebb3cdd2:" + path])
 
 def main():
+    expected_release = "fc637f4661ffef892ad5ef4a0498b511bb4a6a7cf5acfcfe1a739c2a15e85033"
+    if "--integrated" in sys.argv[1:]:
+        expected_release = "296780cf21dd1c1bb44329e9810bc6a1b903f9c7eec5a0b9e945cd1ec3e586bb"
     exe = Path("Cliente/Main.exe").read_bytes()
-    assert hashlib.sha256(exe).hexdigest() == "fc637f4661ffef892ad5ef4a0498b511bb4a6a7cf5acfcfe1a739c2a15e85033"
+    assert hashlib.sha256(exe).hexdigest() == expected_release
     assert not any(marker in exe for marker in (b"GiftGuardianFixtureLimit8306", b"GiftFixtureFrame", b"fixture.lua"))
     frames = rows("frames.tsv")
     assert len(frames) == len({r[0] for r in frames}) == 39
