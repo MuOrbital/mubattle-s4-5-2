@@ -3,6 +3,7 @@
 --]]
 
 local CUSTOM_MONSTER_CONFIG = { 
+	{ MonsterID = 329, MonsterType = 0, Size = 1.00, Map = -1, PosX = -1, PosY = -1, MonsterName = "矿石", MonsterFolder = "Object1\\", MonsterModel = "Stone04"},
 	{ MonsterID = 600, MonsterType = 1, Size = 1.50, Map = -1, PosX = -1, PosY = -1, MonsterName = "Hell Maine V.2", MonsterFolder = "Monster\\", MonsterModel = "monster106"},
 }
 

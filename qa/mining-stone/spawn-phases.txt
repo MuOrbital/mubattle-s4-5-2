@@ -1,0 +1,32 @@
+﻿00:50:42 [MineQA42] init index=4035 class=708 returned=nil name=[] HP=0
+00:50:42 [MiningStone] Stone - Map: 0 (勇者大陆) X: 132 Y: 125
+00:50:42 [MineQA42] spawn tracked=1 allocated=1 online=1 deleted=0 rewardCalls=0
+00:50:42 [MineQA42] end tracked=0 allocated=1 online=0 deleted=1 rewardCalls=0
+00:50:42 [MineQA42] init index=4036 class=997 returned=nil name=[] HP=0
+00:50:42 [MiningStone] Stone - Map: 0 (勇者大陆) X: 132 Y: 125
+00:50:42 [MineQA42] spawn tracked=1 allocated=1 online=1 deleted=0 rewardCalls=0
+00:50:42 [MineQA42] invalid tracked=1 allocated=1 online=1 deleted=0 rewardCalls=0
+00:56:36 [MineQA42] init index=4035 class=708 returned=nil name=[] HP=0
+00:56:36 [MiningStone] Stone - Map: 0 (勇者大陆) X: 132 Y: 125
+00:56:36 [MineQA42] spawn tracked=1 allocated=1 online=1 deleted=0 rewardCalls=0
+00:56:36 [MineQA42] end tracked=0 allocated=1 online=0 deleted=1 rewardCalls=0
+00:56:36 [MineQA42] init index=4036 class=997 returned=nil name=[] HP=0
+00:56:36 [MiningStone] Stone - Map: 0 (勇者大陆) X: 132 Y: 125
+00:56:36 [MineQA42] spawn tracked=1 allocated=1 online=1 deleted=0 rewardCalls=0
+00:56:36 [MineQA42] invalid tracked=1 allocated=1 online=1 deleted=0 rewardCalls=0
+01:03:58 [MineQA42] init index=4035 class=708 returned=nil name=[矿石] HP=10
+01:03:58 [MiningStone] Stone - Map: 0 (勇者大陆) X: 132 Y: 125
+01:03:58 [MineQA42] spawn tracked=1 allocated=1 online=1 deleted=0 rewardCalls=0
+01:03:58 [MineQA42] end tracked=0 allocated=1 online=0 deleted=1 rewardCalls=0
+01:03:58 [MineQA42] init index=4036 class=997 returned=nil name=[] HP=0
+01:03:58 [MiningStone] Stone - Map: 0 (勇者大陆) X: 132 Y: 125
+01:03:58 [MineQA42] spawn tracked=1 allocated=1 online=1 deleted=0 rewardCalls=0
+01:03:58 [MineQA42] invalid tracked=1 allocated=1 online=1 deleted=0 rewardCalls=0
+01:04:40 [MineQA42] init index=4035 class=329 returned=nil name=[矿石] HP=10
+01:04:40 [MiningStone] Stone - Map: 0 (勇者大陆) X: 132 Y: 125
+01:04:40 [MineQA42] spawn tracked=1 allocated=1 online=1 deleted=0 rewardCalls=0
+01:04:40 [MineQA42] end tracked=0 allocated=1 online=0 deleted=1 rewardCalls=0
+01:04:40 [MineQA42] init index=4036 class=997 returned=nil name=[] HP=0
+01:04:40 [MiningStone] Failed to initialize class 997 on map 0
+01:04:40 [MineQA42] spawn tracked=0 allocated=1 online=0 deleted=1 rewardCalls=0
+01:04:40 [MineQA42] invalid tracked=0 allocated=1 online=0 deleted=1 rewardCalls=0

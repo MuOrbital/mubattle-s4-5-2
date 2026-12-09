@@ -44,7 +44,7 @@ end
 function MiningStone.Spawn()
     MiningStone.NPC = {}
     local activeMapNumbers = GetActiveMaps()
-    TotalStones = #activeMapNumbers * (MiningStone_Config.StonesPerMap or 0)
+    TotalStones = 0
     RemainingStones = 0
 
     for _, map in ipairs(activeMapNumbers) do
@@ -54,6 +54,12 @@ function MiningStone.Spawn()
             SetPositionMonster(index, map)
             SetMonster(index, MiningStone_Config.MonsterClass)
             local mob = User.new(index)
+            -- SetMonster returns no values. A new slot has no name until its class loads.
+            if mob:getName() == "" then
+                gObjDel(index)
+                LogAdd(string.format("[MiningStone] Failed to initialize class %d on map %d", MiningStone_Config.MonsterClass, map), 0)
+                goto continue
+            end
             mob:setType(3)
             mob:setDir(2)
             MiningStone.NPC[index] = {
@@ -87,6 +93,10 @@ function MiningStone.Start()
     EndTime = os.time() + (MiningStone_Config.Duration * 60)
     
     MiningStone.Spawn()
+    if TotalStones == 0 then
+        Active = false
+        return
+    end
     
     local detectedMaps = {}
     for _, stone in pairs(MiningStone.NPC) do
@@ -374,7 +384,11 @@ function MiningStone.Command(aIndex)
         SendMessage("挖矿活动已手动结束。", aIndex, 1)
     else
         MiningStone.Start()
-        SendMessage("挖矿活动已手动开启。", aIndex, 1)
+        if Active then
+            SendMessage("挖矿活动已手动开启。", aIndex, 1)
+        else
+            SendMessage("没有生成矿石，挖矿活动未能开启。", aIndex, 1)
+        end
     end
 end
 
