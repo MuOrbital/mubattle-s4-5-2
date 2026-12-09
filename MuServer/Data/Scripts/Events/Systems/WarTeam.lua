@@ -16,6 +16,7 @@ WarTeam.BaseOwnerB = "Red"
 WarTeam.BaseClickers = { Blue = {}, Red = {} }
 WarTeam.BaseCaptureStart = { Blue = 0, Red = 0 }
 WarTeam.HoldTimerRunning = false
+local TeamText = { Blue = "蓝队", Red = "红队" }
 local function GetLang(aIndex)
     return "Por"
 end
@@ -425,12 +426,12 @@ function WarTeam.StartHoldPointsTimer()
         local added = false
         if WarTeam.BaseOwnerB == "Blue" then
             WarTeam.PointsBlue = WarTeam.PointsBlue + WarTeam_Config.HoldPoints
-            if WarTeam_Config.ShowHoldPointsMessage then MsgGlobal(19, WarTeam_Config.HoldPoints, "Blue") end
+            if WarTeam_Config.ShowHoldPointsMessage then MsgGlobal(19, WarTeam_Config.HoldPoints, TeamText["Blue"]) end
             added = true
         end
         if WarTeam.BaseOwnerA == "Red" then
             WarTeam.PointsRed = WarTeam.PointsRed + WarTeam_Config.HoldPoints
-            if WarTeam_Config.ShowHoldPointsMessage then MsgGlobal(19, WarTeam_Config.HoldPoints, "Red") end
+            if WarTeam_Config.ShowHoldPointsMessage then MsgGlobal(19, WarTeam_Config.HoldPoints, TeamText["Red"]) end
             added = true
         end
         if added then WarTeam.SendScoreUpdate() end
@@ -449,8 +450,8 @@ function WarTeam.EndEvent()
         winner = "Red"
         pts = WarTeam.PointsRed
     end
-    MsgGlobal(5, winner, pts)
-    MsgGlobal(7, winner)
+    MsgGlobal(5, TeamText[winner], pts)
+    MsgGlobal(7, TeamText[winner])
     CreatePacket("AC_END", WarTeam_Config.PacketEventEnd)
     SetCharPacket("AC_END", winner)
     SetDwordPacket("AC_END", pts)
@@ -512,9 +513,9 @@ function WarTeam.BaseNpcTalk(npc, aIndex)
     if WarTeam.BaseCaptureStart[baseLetter] == 0 then
         WarTeam.BaseCaptureStart[baseLetter] = os.time()
         if playerTeam == baseLetter then
-            MsgGlobal(29, playerTeam)
+            MsgGlobal(29, TeamText[playerTeam])
         else
-            MsgGlobal(20, playerTeam, baseLetter)
+            MsgGlobal(20, TeamText[playerTeam], TeamText[baseLetter])
         end
         WarTeam.SendCaptureBar(playerTeam, baseLetter, true)
     end
@@ -562,16 +563,16 @@ function WarTeam.FinishCapture(baseLetter)
     -- ====================================================================
 
     if isRecovery then
-        MsgGlobal(27, baseLetter, attacker)
+        MsgGlobal(27, TeamText[baseLetter], TeamText[attacker])
         WarTeam.TeleportTeamToBase(attacker, attacker)
         local enemyTeam = attacker == "Blue" and "Red" or "Blue"
         WarTeam.TeleportTeamToBase(enemyTeam, enemyTeam)
     else
-        MsgGlobal(22, attacker, baseLetter)
+        MsgGlobal(22, TeamText[attacker], TeamText[baseLetter])
         local defeatedTeam = baseLetter
         local list = defeatedTeam == "Blue" and WarTeam.TeamBlue or WarTeam.TeamRed
         for _, idx in ipairs(list) do
-            if WarTeam.Players[idx] then Msg(idx, 23, attacker) end
+            if WarTeam.Players[idx] then Msg(idx, 23, TeamText[attacker]) end
         end
         WarTeam.TeleportDefeatedTeam(defeatedTeam)
         WarTeam.TeleportTeamToBase(attacker, baseLetter)
@@ -704,7 +705,7 @@ function WarTeam.OnPlayerDie(aIndex, TargetIndex)
         else
             WarTeam.PointsRed = WarTeam.PointsRed + WarTeam_Config.PointsPerKill
         end
-        MsgGlobal(3, User.new(aIndex):getName(), WarTeam_Config.PointsPerKill, killerTeam)
+        MsgGlobal(3, User.new(aIndex):getName(), WarTeam_Config.PointsPerKill, TeamText[killerTeam])
         WarTeam.SendScoreUpdate()
     end
     if deadTeam == "Blue" then

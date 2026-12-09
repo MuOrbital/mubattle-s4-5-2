@@ -58,7 +58,7 @@ function MiningClient.Draw()
     SetFontType(2)
     SetTextColor(255, 0, 0, 255)
     SetTextBg(0, 0, 0, 0)
-    RenderText3(barX + 50, barY + 4, string.format("Minerando... %d%%", math.floor(percent * 100)), 150, 3)
+    RenderText3(barX + 50, barY + 4, string.format("正在采矿… %d%%", math.floor(percent * 100)), 150, 3)
 end
 
 InterfaceController.MainProc(MiningClient.Draw)

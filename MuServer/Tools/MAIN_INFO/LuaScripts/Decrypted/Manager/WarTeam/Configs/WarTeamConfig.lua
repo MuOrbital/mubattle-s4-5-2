@@ -6,9 +6,9 @@ WarTeam_Config = {
     PacketEventEnd = 104,
     PacketCaptureBar = 105,
     PacketCaptureState = 106,
-    Title = "WARTEAM",
-    RegisterButton = "REGISTER",
-    CloseButton = "CLOSE",
-    ScoreTitle = "PLACAR",
+    Title = "战队对抗",
+    RegisterButton = "报名",
+    CloseButton = "关闭",
+    ScoreTitle = "比分",
     CaptureTime = 10,
 }
