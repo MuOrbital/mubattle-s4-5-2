@@ -160,6 +160,11 @@ end
 
 function MiningStone.Init()
     if not MiningStone_Config.Enabled then return end
+    Timer.Interval(1, function()
+        for aIndex, info in pairs(MiningStone.Player) do
+            MiningStone.CheckPlayerPosition(aIndex, info)
+        end
+    end)
     GameServerFunctions.NpcTalk(MiningStone.NpcTalk)
     GameServerFunctions.GameServerProtocol(MiningStone.Protocol)
     GameServerFunctions.PlayerMove(MiningStone.OnPlayerMove)
@@ -194,28 +199,25 @@ function MiningStone.Init()
     end
 end
 
-function MiningStone.OnPlayerMove(aIndex, map, x, y, sx, sy)
+function MiningStone.OnPlayerMove(aIndex, map, x, y)
     local info = MiningStone.Player[aIndex]
     if not info then return end
     local stone = MiningStone.NPC[info.npc]
     if not stone then return end
     local dist = math.sqrt((x - stone.x)^2 + (y - stone.y)^2)
     local range = MiningStone_Config.MiningRange or 6
-    if dist > range then
+    if dist > range or map ~= stone.map then
         MiningStone.CancelMining(aIndex)
     end
 end
 
-function MiningStone.OnCharacterMove(aIndex, map, x, y)
-    local info = MiningStone.Player[aIndex]
-    if not info then return end
-    local stone = MiningStone.NPC[info.npc]
-    if not stone then return end
-    local dist = math.sqrt((x - stone.x)^2 + (y - stone.y)^2)
-    local range = MiningStone_Config.MiningRange or 6
-    if dist > range or map ~= info.map then
-        MiningStone.CancelMining(aIndex)
-    end
+MiningStone.OnCharacterMove = MiningStone.OnPlayerMove
+
+-- Walking reports the start of a path before the server advances the player.
+function MiningStone.CheckPlayerPosition(aIndex, info)
+    local player = User.new(aIndex)
+    MiningStone.OnPlayerMove(aIndex, player:getMapNumber(), player:getX(), player:getY())
+    return MiningStone.Player[aIndex] == info
 end
 
 function MiningStone.CancelMining(aIndex)
@@ -294,6 +296,7 @@ function MiningStone.Protocol(aIndex, Packet, PacketName)
     if os.time() - info.start < MiningStone_Config.MiningTime then return false end
     local stone = MiningStone.NPC[info.npc]
     if not stone then return false end
+    if not MiningStone.CheckPlayerPosition(aIndex, info) then return false end
     local totalRate = 0
     for _, drop in ipairs(MiningStone_Config.Drops) do
         totalRate = totalRate + (drop.Rate or 0)
