@@ -6,10 +6,10 @@ TIMER_EVENTS_KEY_OPEN = Keys.H
 TIMER_EVENTS_TEXTS = {}
 
 TIMER_EVENTS_TEXTS['Por'] = {
-[1] = 'Hor�rio dos eventos',
-[2] = '%d dia(s)+',
-[3] = 'Evento aberto',
-[4] = 'Atualizar pagina',
+[1] = '活动时间',
+[2] = '%d 天以上',
+[3] = '活动已开启',
+[4] = '刷新页面',
 }
 
 TIMER_EVENTS_TEXTS['Eng'] = {
@@ -20,10 +20,10 @@ TIMER_EVENTS_TEXTS['Eng'] = {
 }
 
 TIMER_EVENTS_TEXTS['Spn'] = {
-[1] = 'Hora de los eventos',
-[2] = '%d dia(s)+',
-[3] = 'Evento abierto',
-[4] = 'Actualizar p�gina',
+[1] = '活动时间',
+[2] = '%d 天以上',
+[3] = '活动已开启',
+[4] = '刷新页面',
 }
 
 --增加活动时请同步调大此值
@@ -32,55 +32,55 @@ TIMER_EVENTS_COUNT = 21
 TIMER_EVENTS_INFO = {}
 
 TIMER_EVENTS_INFO[1] = {
-    eventNameEng = '血色城堡', eventNamePor = '[Event] Blood Castle', eventNameSpn = '[Event] Blood Castle'
+    eventNameEng = '血色城堡', eventNamePor = '血色城堡', eventNameSpn = '血色城堡'
 }
 
 TIMER_EVENTS_INFO[2] = {
-    eventNameEng = '恶魔广场', eventNamePor = '[Event] Devil Square', eventNameSpn = '[Event] Devil Square'
+    eventNameEng = '恶魔广场', eventNamePor = '恶魔广场', eventNameSpn = '恶魔广场'
 }
 
 TIMER_EVENTS_INFO[3] = {
-    eventNameEng = '赤色要塞', eventNamePor = '[Event] Chaos Castle', eventNameSpn = '[Event] Chaos Castle'
+    eventNameEng = '赤色要塞', eventNamePor = '赤色要塞', eventNameSpn = '赤色要塞'
 }
 
 TIMER_EVENTS_INFO[4] = {
-    eventNameEng = '幻影寺院', eventNamePor = '[Event] Illusion Temple', eventNameSpn = '[Event] Illusion Temple'
+    eventNameEng = '幻影寺院', eventNamePor = '幻影寺院', eventNameSpn = '幻影寺院'
 }
 
 TIMER_EVENTS_INFO[5] = {
-    eventNameEng = '骷髅王入侵', eventNamePor = '[Invasão] Esqueleto King', eventNameSpn = '[Invasão] Esqueleto King'
+    eventNameEng = '骷髅王入侵', eventNamePor = '骷髅王入侵', eventNameSpn = '骷髅王入侵'
 }
 
 TIMER_EVENTS_INFO[6] = {
-    eventNameEng = '红龙入侵', eventNamePor = '[Invasão] Red Dragon', eventNameSpn = '[Invasão] Red Dragon'
+    eventNameEng = '红龙入侵', eventNamePor = '红龙入侵', eventNameSpn = '红龙入侵'
 }
 
 TIMER_EVENTS_INFO[7] = {
-    eventNameEng = '黄金军团入侵', eventNamePor = '[Invasão] Dourados', eventNameSpn = '[Invasão] Dourados'
+    eventNameEng = '黄金军团入侵', eventNamePor = '黄金军团入侵', eventNameSpn = '黄金军团入侵'
 }
 
 TIMER_EVENTS_INFO[8] = {
-    eventNameEng = '白巫师入侵', eventNamePor = '[Invasão] White Wizard', eventNameSpn = '[Invasão] White Wizard'
+    eventNameEng = '白巫师入侵', eventNamePor = '白巫师入侵', eventNameSpn = '白巫师入侵'
 }
 
 TIMER_EVENTS_INFO[9] = {
-    eventNameEng = '新年活动', eventNamePor = '[Invasão] New Year', eventNameSpn = '[Invasão] New Year'
+    eventNameEng = '新年活动', eventNamePor = '新年活动', eventNameSpn = '新年活动'
 }
 
 TIMER_EVENTS_INFO[10] = {
-    eventNameEng = '兔子入侵', eventNamePor = '[Invasão] Rabbits', eventNameSpn = '[Invasão] Rabbits'
+    eventNameEng = '兔子入侵', eventNamePor = '兔子入侵', eventNameSpn = '兔子入侵'
 }
 
 TIMER_EVENTS_INFO[11] = {
-    eventNameEng = '夏日活动', eventNamePor = '[Invasão] Summer', eventNameSpn = '[Invasão] Summer'
+    eventNameEng = '夏日活动', eventNamePor = '夏日活动', eventNameSpn = '夏日活动'
 }
 
 TIMER_EVENTS_INFO[12] = {
-    eventNameEng = '圣诞活动', eventNamePor = '[Invasão] Christmas', eventNameSpn = '[Invasão] Christmas'
+    eventNameEng = '圣诞活动', eventNamePor = '圣诞活动', eventNameSpn = '圣诞活动'
 }
 
 TIMER_EVENTS_INFO[13] = {
-    eventNameEng = '矿石采集', eventNamePor = '[Special] Mining Stones', eventNameSpn = '[Special] Mining Stones'
+    eventNameEng = '矿石采集', eventNamePor = '矿石采集', eventNameSpn = '矿石采集'
 }
 
 TimerEvents = {}

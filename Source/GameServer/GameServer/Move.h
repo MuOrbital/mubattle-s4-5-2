@@ -51,6 +51,7 @@ struct MOVE_INFO
 {
 	int Index;
 	char Name[32];
+	char Alias[32];
 	int Money;
 	int MinLevel;
 	int MaxLevel;

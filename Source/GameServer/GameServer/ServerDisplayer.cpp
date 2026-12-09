@@ -6,6 +6,7 @@
 #include "../../Util/ServerDisplayText.h"
 #include "ServerDisplayer.h"
 #include "CustomArena.h"
+#include "InvasionManager.h"
 #include "GameMain.h"
 #include "Log.h"
 #include "Protect.h"
@@ -610,7 +611,7 @@ void CServerDisplayer::PaintEvents(HDC dc, RECT bounds)
 	DrawHeading(dc, headingFont, bounds, L"\u6d3b\u52a8");
 	const wchar_t* const names[] =
 	{
-		L"\u8840\u8272\u57ce\u5821", L"\u6076\u9b54\u5e7f\u573a", L"\u6df7\u6c8c\u57ce\u5821", L"\u5e7b\u5f71\u5bfa\u9662",
+		L"\u8840\u8272\u57ce\u5821", L"\u6076\u9b54\u5e7f\u573a", L"\u8d64\u8272\u8981\u585e", L"\u5e7b\u5f71\u5bfa\u9662",
 		L"\u81ea\u5b9a\u4e49\u5956\u52b1", L"\u81ea\u5b9a\u4e49\u6389\u843d", L"\u574e\u7279\u9c81"
 	};
 	const int times[] =
@@ -630,16 +631,12 @@ void CServerDisplayer::PaintEvents(HDC dc, RECT bounds)
 	Fill(dc, {bounds.left, y, bounds.right, (std::min)(y + 1, bounds.bottom)}, Divider);
 	DrawHeading(dc, headingFont, {bounds.left, y + 1, bounds.right, bounds.bottom}, L"\u602a\u7269\u5165\u4fb5");
 	y += HeadingHeight + 1;
-	static const wchar_t* const invasionNames[] =
+	const int invasionCount = 14; // Dashboard slots 0 through 13, matching the operator menu.
+	const int invasionRows = (invasionCount + 1) / 2;
+	for (int i = 0; i < invasionCount; ++i)
 	{
-		L"0 \u9ab7\u9ac5\u738b", L"1 \u7ea2\u9f99", L"2 \u9ec4\u91d1\u9f99", L"3 \u767d\u5deb\u5e08", L"4 \u65b0\u5e74\u6d3b\u52a8", L"5 \u5154\u5b50\u5165\u4fb5", L"6 \u590f\u65e5\u6d3b\u52a8",
-		L"7 \u8bc5\u5492\u5723\u8bde\u8001\u4eba", L"8 \u81ea\u5b9a\u4e49 1", L"9 \u81ea\u5b9a\u4e49 2", L"10 \u81ea\u5b9a\u4e49 3",
-		L"11 \u81ea\u5b9a\u4e49 4", L"12 \u81ea\u5b9a\u4e49 5", L"13 \u81ea\u5b9a\u4e49 6"
-	};
-	const int invasionRows = _countof(invasionNames) / 2;
-	for (int i = 0; i < static_cast<int>(_countof(invasionNames)); ++i)
-	{
-		DrawEventCell(dc, timeFont, bounds, y, i / invasionRows, i % invasionRows, invasionNames[i], this->EventInvasion[i]);
+		const std::wstring name = std::to_wstring(i) + L" " + DecodeServerDisplayText(gInvasionManager.GetInvasionName(i));
+		DrawEventCell(dc, timeFont, bounds, y, i / invasionRows, i % invasionRows, name.c_str(), this->EventInvasion[i]);
 	}
 
 #if(GAMESERVER_TYPE==0)

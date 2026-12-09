@@ -18,13 +18,13 @@ local initMessage = nil
 
 function MuFC.GetClassName(classId)
     local classes = {
-        [0] = "魔导师",
-        [1] = "骑士",
-        [2] = "圣射手",
-        [3] = "决斗大师",
-        [4] = "帝王",
-        [5] = "次元导师",
-        [6] = "格斗大师"
+        [0] = "魔法师",
+        [1] = "剑士",
+        [2] = "弓箭手",
+        [3] = "魔剑士",
+        [4] = "圣导师",
+        [5] = "召唤师",
+        [6] = "格斗家"
     }
     return classes[classId] or "全职业"
 end
@@ -43,7 +43,7 @@ end
 
 function MuFC.GiveReward(aIndex)
     local config = MUFC_CONFIG
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
     
     if currentEventIndex and config.REWARDS_BY_INDEX and config.REWARDS_BY_INDEX[currentEventIndex] then
         local rewards = config.REWARDS_BY_INDEX[currentEventIndex]
@@ -263,7 +263,7 @@ function MuFC.JoinCommand(aIndex, args)
     end
     
     if not eventOpen then
-        local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+        local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
         SendMessage(string.format(config.MESSAGES.COMMAND_CLOSED, eventData.NAME), aIndex, 1)
         return
     end
@@ -354,7 +354,7 @@ function MuFC.CancelCommand(aIndex)
         return
     end
 
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
     SendMessageGlobal(string.format(config.MESSAGES.EVENT_CANCELED, eventData.NAME), 0)
     
     for index, _ in pairs(participants) do
@@ -421,7 +421,7 @@ function MuFC.MonitorInventory()
         return
     end
 
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
 
     for aIndex, participant in pairs(participants) do
         local player = User.new(aIndex)
@@ -527,7 +527,7 @@ function MuFC.BeginEvent()
     local count = 0
     for _ in pairs(participants) do count = count + 1 end
     
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
     
     if count < config.MIN_USERS then
         for index, _ in pairs(participants) do
@@ -552,7 +552,7 @@ end
 
 function MuFC.StartNextPhase()
     currentPhase = currentPhase + 1
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
     
     participants = {}
     for index, participant in pairs(phaseParticipants) do
@@ -573,7 +573,7 @@ function MuFC.StartNextFight()
     local count = 0
     for _ in pairs(participants) do count = count + 1 end
     
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
     
     if count < 2 then
         if count == 1 then
@@ -641,7 +641,7 @@ function MuFC.StartNextRound()
     end
     
     currentRound = currentRound + 1
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
     
     pvpOn = false
     
@@ -659,7 +659,7 @@ function MuFC.StartCountdown()
         return
     end
     
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
     
     if countdownTimer then
         Timer.Cancel(countdownTimer)
@@ -701,7 +701,7 @@ function MuFC.StartFight()
         return
     end
     
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
     
     if not next(currentFighters) then
         return
@@ -727,7 +727,7 @@ function MuFC.EndFight(winnerIndex, loserIndex)
     if fightTimer then Timer.Cancel(fightTimer) end
     pvpOn = false
     
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
     local winner = currentFighters[loserIndex]
     local loser = currentFighters[winnerIndex]
     
@@ -825,7 +825,7 @@ function MuFC.EndEvent()
     end
     
     local winner = nil
-    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+    local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
     
     for _, participant in pairs(phaseParticipants) do
         winner = participant
@@ -908,14 +908,14 @@ function MuFC.OnPlayerLogout(aIndex)
     pL:setPKLevel(3)
     
     if participants[aIndex] then
-        local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+        local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
         SendMessageGlobal(string.format("[活动] %s 因退出游戏被取消资格。", participants[aIndex].name), 0)
         participants[aIndex] = nil
         defeatedOpponents[aIndex] = nil
     end
     
     if currentFighters[aIndex] then
-        local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "MuFC"}
+        local eventData = MuFC.GetEventData(currentEventIndex) or {NAME = "竞技场"}
         local remainingFighter = nil
         local remainingFighterData = nil
         

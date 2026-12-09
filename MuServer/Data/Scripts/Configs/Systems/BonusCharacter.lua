@@ -11,15 +11,15 @@ CharacterReward.Config = {
 
     Stats = {
         [0] = {Str = 18, Agi = 18, Vit = 15, Ene = 30},  -- 魔法师
-        [1] = {Str = 28, Agi = 20, Vit = 25, Ene = 10},  -- 暗黑骑士
+        [1] = {Str = 28, Agi = 20, Vit = 25, Ene = 10},  -- 剑士
         [2] = {Str = 22, Agi = 25, Vit = 20, Ene = 15},  -- 弓箭手
         [3] = {Str = 26, Agi = 26, Vit = 26, Ene = 26},  -- 魔剑士
         [4] = {Str = 26, Agi = 20, Vit = 20, Ene = 15},  -- 圣导师
-        [5] = {Str = 21, Agi = 21, Vit = 18, Ene = 23},  -- 召唤术师
+        [5] = {Str = 21, Agi = 21, Vit = 18, Ene = 23},  -- 召唤师
     },
 
     Items = {
-        [0] = { -- DW
+        [0] = { -- 魔法师
             {Section = 7, Index = 2, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 8, Index = 2, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 9, Index = 2, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
@@ -31,7 +31,7 @@ CharacterReward.Config = {
             {Section = 13, Index = 76, Level = 0, Luck = 0, Skill = 0, Option = 0, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 13, Index = 80, Level = 0, Luck = 0, Skill = 0, Option = 0, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
         },
-        [1] = { -- DK
+        [1] = { -- 剑士
             {Section = 7, Index = 0, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 8, Index = 0, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 9, Index = 0, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
@@ -43,7 +43,7 @@ CharacterReward.Config = {
             {Section = 13, Index = 76, Level = 0, Luck = 0, Skill = 0, Option = 0, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 13, Index = 80, Level = 0, Luck = 0, Skill = 0, Option = 0, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
         },
-        [2] = { -- ELF
+        [2] = { -- 弓箭手
             {Section = 7, Index = 10, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 8, Index = 10, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 9, Index = 10, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
@@ -54,7 +54,7 @@ CharacterReward.Config = {
             {Section = 13, Index = 76, Level = 0, Luck = 0, Skill = 0, Option = 0, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 13, Index = 80, Level = 0, Luck = 0, Skill = 0, Option = 0, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
         },
-        [3] = { -- MG
+        [3] = { -- 魔剑士
             {Section = 8, Index = 15, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 9, Index = 15, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 10, Index = 15, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
@@ -65,7 +65,7 @@ CharacterReward.Config = {
             {Section = 13, Index = 76, Level = 0, Luck = 0, Skill = 0, Option = 0, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 13, Index = 80, Level = 0, Luck = 0, Skill = 0, Option = 0, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
         },
-        [4] = { -- DL
+        [4] = { -- 圣导师
             {Section = 7, Index = 25, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 8, Index = 25, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 9, Index = 25, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
@@ -77,7 +77,7 @@ CharacterReward.Config = {
             {Section = 13, Index = 76, Level = 0, Luck = 0, Skill = 0, Option = 0, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 13, Index = 80, Level = 0, Luck = 0, Skill = 0, Option = 0, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
         },
-        [5] = { -- SUM
+        [5] = { -- 召唤师
             {Section = 7, Index = 39, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 8, Index = 39, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },
             {Section = 9, Index = 39, Level = 9, Luck = 1, Skill = 0, Option = 7, Dur = 255, Time = 259200, Exc = 0, Ancient = 0, JoL = 0, Socket = {0, 0, 0, 0, 0, 0 } },

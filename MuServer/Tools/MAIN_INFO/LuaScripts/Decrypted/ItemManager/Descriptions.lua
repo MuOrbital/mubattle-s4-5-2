@@ -5,18 +5,18 @@ CUSTOM_DESCRIPTIONS_INFO = {}
 
 CUSTOM_DESCRIPTIONS_INFO[GET_ITEM(14, 511)] = 
 {
-	{ Description = ' NPC MALUCO BOX ', Level = -1, Bold = 1, Color = 5 },
-	{ Description = ' Caixa exclusiva obtida no evento NPC Maluco ', Level = -1, Bold = 0, Color = 13 },
+	{ Description = ' 疯狂 NPC 宝箱 ', Level = -1, Bold = 1, Color = 5 },
+	{ Description = ' 疯狂 NPC 活动专属宝箱 ', Level = -1, Bold = 0, Color = 13 },
 	{ Description = '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━', Level = -1, Bold = 0, Color = 1 },
-	{ Description = ' DROP PADRÃO ', Level = -1, Bold = 1, Color = 7 },
-	{ Description = ' 77%% • Joias Clássicas ', Level = -1, Bold = 0, Color = 1 },
-	{ Description = ' 17%% • Joias Customs ', Level = -1, Bold = 0, Color = 1 },
+	{ Description = ' 常规掉落 ', Level = -1, Bold = 1, Color = 7 },
+	{ Description = ' 77%% • 常规宝石 ', Level = -1, Bold = 0, Color = 1 },
+	{ Description = ' 17%% • 自定义宝石 ', Level = -1, Bold = 0, Color = 1 },
 	{ Description = '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━', Level = -1, Bold = 0, Color = 1 },
-	{ Description = ' CHANCE DE DROP DE ITENS RUINED GREEN ', Level = -1, Bold = 1, Color = 5 },
-	{ Description = ' FREE : 2%% de chance ', Level = -1, Bold = 1, Color = 2 },
-	{ Description = ' VIP   : 6%% de chance ', Level = -1, Bold = 1, Color = 13 },
+	{ Description = ' Ruined Green 系列物品掉落概率 ', Level = -1, Bold = 1, Color = 5 },
+	{ Description = ' 普通账户：2%% ', Level = -1, Bold = 1, Color = 2 },
+	{ Description = ' 会员账户：6%% ', Level = -1, Bold = 1, Color = 13 },
 	{ Description = '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━', Level = -1, Bold = 0, Color = 1 },
-	{ Description = ' Jogadores VIP possuem Chances maiores de Drop ', Level = -1, Bold = 0, Color = 3 },
+	{ Description = ' 会员账户的掉落概率更高 ', Level = -1, Bold = 0, Color = 3 },
 }
 
 CUSTOM_COLOR_DESCRIPTION = 

@@ -96,7 +96,7 @@
 			   end
 		   end)
 	   else
-		   LogAddC(2, "[WarDevias - Cron] Já existe um evento em andamento.")
+		   LogAddC(2, "[冰风谷攻城] 定时开启时已有活动在进行。")
 	   end
 	end
 
@@ -108,7 +108,7 @@
 				ret = db:exec(Query)
 
 				if ret == 0 then
-					LogAddC(2, string.format("[WarDevias] Não foi possível executar a query: %s", Query))
+					LogAddC(2, string.format("[冰风谷攻城] 查询执行失败：%s", Query))
 					SendMessageGlobal("[冰风谷攻城]", 0)
 					SendMessageGlobal("活动已取消，请联系管理员。", 0)
 					db:clear()
@@ -274,7 +274,7 @@
 			CreateMonster = AddMonster(WarDevias_Config.MapEventNumber)
 		
 			if CreateMonster == -1 then
-				LogAdd(string.format("Erro ao criar o NPC WarDevias"))
+				LogAdd(string.format("[冰风谷攻城] 活动 NPC 创建失败"))
 				WarDevias.FinishEvent()
 				return
 			end
@@ -560,7 +560,7 @@
 			local ret = db:exec(Query)
 		
 			if ret == 0 then
-				LogAddC(2, string.format("[WarDevias] Não foi possível executar a query: %s", Query))
+				LogAddC(2, string.format("[冰风谷攻城] 查询执行失败：%s", Query))
 				db:clear()
 			else
 				db:clear()
@@ -819,7 +819,7 @@
 
 		if ret == 0 then
 			WarDevias.Info._GuildChampionName = "暂无城主"
-			LogAddC(2, string.format("Falha ao executar a consulta: %s", query))
+			LogAddC(2, string.format("[冰风谷攻城] 查询执行失败：%s", query))
 			db:clear()
 			return
 		end
@@ -827,7 +827,7 @@
 		local nRet = db:fetch()
 		if nRet == SQL_NO_DATA then
 			WarDevias.Info._GuildChampionName = "暂无城主"
-			LogAddC(2, string.format("Nenhum dado retornado pela consulta: %s", query))
+			LogAddC(2, string.format("[冰风谷攻城] 查询未返回数据：%s", query))
 			db:clear()
 			return
 		end

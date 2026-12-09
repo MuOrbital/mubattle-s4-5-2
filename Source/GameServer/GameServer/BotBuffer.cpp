@@ -21,6 +21,21 @@ ObjBotBuffer ObjBotBuff;
 
 CMemScript objScript;
 
+namespace
+{
+	bool ReadBotName(const char* text, char (&wireName)[11])
+	{
+		// Character names use ten CP936 bytes on the wire. Older files may already use CP936.
+		wchar_t wide[11];
+		if (MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, text, -1, wide, _countof(wide)) == 0)
+		{
+			return GetLastError() == ERROR_NO_UNICODE_TRANSLATION && strlen(text) < sizeof(wireName) && strcpy_s(wireName, sizeof(wireName), text) == 0;
+		}
+		BOOL substituted = FALSE;
+		return WideCharToMultiByte(936, WC_NO_BEST_FIT_CHARS, wide, -1, wireName, sizeof(wireName), nullptr, &substituted) != 0 && !substituted;
+	}
+}
+
 void ObjBotBuffer::Read(char* FilePath)
 {
 	if (this->Enabled == 1)
@@ -98,7 +113,11 @@ void ObjBotBuffer::Read(char* FilePath)
 					this->bot[BotNum].Zen = lpMemScript->GetAsNumber();
 					this->bot[BotNum].PCPoints = lpMemScript->GetAsNumber();
 					this->bot[BotNum].MaxLevel = lpMemScript->GetAsNumber();
-					strncpy_s(this->bot[BotNum].Name, lpMemScript->GetAsString(), sizeof(this->bot[BotNum].Name));
+					if (!ReadBotName(lpMemScript->GetAsString(), this->bot[BotNum].Name))
+					{
+						this->bot[BotNum].Enabled = 0;
+						LogAdd(LOG_RED, "[BotBuffer] Invalid character name for bot %d", BotNum);
+					}
 					this->bot[BotNum].Map = lpMemScript->GetAsNumber();
 					this->bot[BotNum].X = lpMemScript->GetAsNumber();
 					this->bot[BotNum].Y = lpMemScript->GetAsNumber();

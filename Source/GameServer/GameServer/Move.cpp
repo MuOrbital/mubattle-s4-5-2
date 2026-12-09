@@ -57,7 +57,7 @@ void CMove::Load(char* path) // OK
 		return;
 	}
 
-	this->m_MoveInfo.clear();
+	std::map<int,MOVE_INFO> entries;
 
 	try
 	{
@@ -73,13 +73,25 @@ void CMove::Load(char* path) // OK
 				break;
 			}
 
-			MOVE_INFO info;
+			MOVE_INFO info = {};
 
 			info.Index = lpMemScript->GetNumber();
 
-			strcpy_s(info.Name,lpMemScript->GetAsString());
+			const char* name = lpMemScript->GetAsString();
+			if(strlen(name) >= sizeof(info.Name)) throw 1;
+			strcpy_s(info.Name,name);
 
-			info.Money = lpMemScript->GetAsNumber();
+			// Older files put the fee immediately after the name.
+			eTokenResult token = lpMemScript->GetToken();
+			if(token == TOKEN_STRING)
+			{
+				const char* alias = lpMemScript->GetString();
+				if(strlen(alias) >= sizeof(info.Alias)) throw 1;
+				strcpy_s(info.Alias,alias);
+				token = lpMemScript->GetToken();
+			}
+			if(token != TOKEN_NUMBER) throw 1;
+			info.Money = lpMemScript->GetNumber();
 
 			info.MinLevel = lpMemScript->GetAsNumber();
 
@@ -93,8 +105,9 @@ void CMove::Load(char* path) // OK
 
 			info.Gate = lpMemScript->GetAsNumber();
 
-			this->m_MoveInfo.insert(std::pair<int,MOVE_INFO>(info.Index,info));
+			entries.insert(std::make_pair(info.Index,info));
 		}
+		this->m_MoveInfo.swap(entries);
 	}
 	catch(...)
 	{
@@ -123,7 +136,7 @@ bool CMove::GetInfoByName(char* name,MOVE_INFO* lpInfo) // OK
 {
 	for(std::map<int,MOVE_INFO>::iterator it=this->m_MoveInfo.begin();it != this->m_MoveInfo.end();it++)
 	{
-		if(_stricmp(it->second.Name,name) == 0)
+		if(_stricmp(it->second.Name,name) == 0 || (it->second.Alias[0] && _stricmp(it->second.Alias,name) == 0))
 		{
 			(*lpInfo) = it->second;
 			return 1;

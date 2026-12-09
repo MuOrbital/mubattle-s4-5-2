@@ -53,7 +53,7 @@ function ChangeClass.Command(aIndex, Arguments, Type)
     local class    = 0
     local dbclass  = 0
 
-    if Type == 1 then -- SM
+    if Type == 1 then -- 魔法师
         if player:getClass() == CLASS_DW then
             SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][9]), aIndex, 0)
             return
@@ -63,7 +63,7 @@ function ChangeClass.Command(aIndex, Arguments, Type)
         refresh = 1
         SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][10]), aIndex, 1)
 
-    elseif Type == 2 then -- BK
+    elseif Type == 2 then -- 剑士
         if player:getClass() == CLASS_DK then
             SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][11]), aIndex, 1)
             return
@@ -73,7 +73,7 @@ function ChangeClass.Command(aIndex, Arguments, Type)
         refresh = 1
         SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][12]), aIndex, 1)
 
-    elseif Type == 3 then -- ELF
+    elseif Type == 3 then -- 弓箭手
         if player:getClass() == CLASS_FE then
             SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][13]), aIndex, 1)
             return
@@ -83,7 +83,7 @@ function ChangeClass.Command(aIndex, Arguments, Type)
         refresh = 1
         SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][14]), aIndex, 1)
 
-    elseif Type == 4 then -- MG
+    elseif Type == 4 then -- 魔剑士
         if player:getClass() == CLASS_MG then
             SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][15]), aIndex, 1)
             return
@@ -93,7 +93,7 @@ function ChangeClass.Command(aIndex, Arguments, Type)
         refresh = 1
         SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][16]), aIndex, 1)
 
-    elseif Type == 5 then -- DL
+    elseif Type == 5 then -- 圣导师
         if player:getClass() == CLASS_DL then
             SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][17]), aIndex, 1)
             return
@@ -103,7 +103,7 @@ function ChangeClass.Command(aIndex, Arguments, Type)
         refresh = 1
         SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][18]), aIndex, 1)
 
-    elseif Type == 6 then -- SUM
+    elseif Type == 6 then -- 召唤师
         if player:getClass() == CLASS_SU then
             SendMessage(string.format(CHANGE_CLASS_MESSAGES[Language][19]), aIndex, 1)
             return

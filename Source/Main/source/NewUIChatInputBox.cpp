@@ -507,6 +507,7 @@ bool SEASON3B::CNewUIChatInputBox::UpdateKeyEvent()
 
 		delete [] szReceivedChat;
 
+		const std::wstring movePrefix = DecodeDisplayText(GlobalText[260]) + L" ";
 		std::string strText;
 
 		g_pMultiLanguage->ConvertWideCharToStr(strText, wstrText.c_str(), g_pMultiLanguage->GetCodePage());
@@ -530,17 +531,24 @@ bool SEASON3B::CNewUIChatInputBox::UpdateKeyEvent()
 						g_pChatListBox->AddText(Hero->ID, szChatText, SEASON3B::TYPE_WHISPER_MESSAGE);
 						AddWhsprIDHistory(szWhisperID);
 					}
-					else if (strncmp(szChatText, GlobalText[260], strlen(GlobalText[260])) == 0)
+					else if (wstrText.compare(0, movePrefix.size(), movePrefix) == 0)
 					{
-						char* pszMapName = szChatText + strlen(GlobalText[260])+1;
-						int iMapIndex = g_pMoveCommandWindow->GetMapIndexFromMovereq(pszMapName);
+						std::string mapName;
+						g_pMultiLanguage->ConvertWideCharToStr(mapName, wstrText.c_str() + movePrefix.size(), CP_UTF8);
+						int iMapIndex = g_pMoveCommandWindow->GetMapIndexFromMovereq(mapName.c_str());
 
-						if (g_pMoveCommandWindow->IsTheMapInDifferentServer(gMapManager.WorldActive, iMapIndex))
+						if (iMapIndex >= 0)
 						{
-							SaveOptions();
+							if (g_pMoveCommandWindow->IsTheMapInDifferentServer(gMapManager.WorldActive, iMapIndex))
+								SaveOptions();
+							SendRequestMoveMap(g_pMoveCommandWindow->GetMoveCommandKey(), iMapIndex);
 						}
-						
-						SendRequestMoveMap(g_pMoveCommandWindow->GetMoveCommandKey(), iMapIndex);
+						else if (!mapName.empty() && mapName.size() + 6 < sizeof(szChatText))
+						{
+							// The server can resolve configured aliases outside the client list.
+							sprintf_s(szChatText, "/move %s", mapName.c_str());
+							SendChat(szChatText);
+						}
 					}
 					else
 					{	

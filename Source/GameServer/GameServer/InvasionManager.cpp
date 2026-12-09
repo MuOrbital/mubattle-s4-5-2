@@ -748,7 +748,7 @@ const char* CInvasionManager::GetInvasionName(int index)
 {
 	if (index < 0 || index >= MAX_INVASION || strlen(this->m_InvasionInfo[index].AlertMessage) == 0)
 	{
-		return "Custom";
+		return u8"\u81ea\u5b9a\u4e49\u5165\u4fb5";
 	}
 	return this->m_InvasionInfo[index].AlertMessage;
 }

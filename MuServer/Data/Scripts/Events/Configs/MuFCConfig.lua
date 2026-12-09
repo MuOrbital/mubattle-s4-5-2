@@ -1,6 +1,6 @@
 --[[
     ╔════════════════════════════════════════════════════════════════════╗
-    MuOrbital 第四赛季 MuFC 活动脚本
+    MuOrbital 第四赛季竞技场活动脚本
     ║════════════════════════════════════════════════════════════════════║
     ║ Criado por: Mineiro MuOnline                                       ║
     ║ Site: https://youtube.com/@mineiromuonline                         ║
@@ -11,14 +11,14 @@
     服务器：MuOrbital 第四赛季
     ║ Site: https://orbital-muonline.net                                 ║
     ║                                                                    ║
-    MuFC 是玩家对战锦标赛，支持多种职业、
+    竞技场是玩家对战锦标赛，支持多种职业、
     自动开启活动和分配奖励。
     ╚════════════════════════════════════════════════════════════════════╝
 --]]
 
 MUFC_CONFIG = {
 MUFC_SWITCH = 1,                    		-- 活动开关：0 禁用，1 启用
-COMMAND_OPEN = "/abrirpvp",       		-- 手动开启活动的命令 /abrirmufc index（1、2、3……）
+COMMAND_OPEN = "/abrirpvp",       		-- 手动开启活动的命令 /abrirpvp index（1、2、3……）
 COMMAND_CANCEL = "/cancelarpvp",  		-- 取消活动的命令
 COMMAND_JOIN = "/irpvp",       			-- 玩家报名参加活动的命令
 JOIN_TIME = 120,                  		-- 报名命令开放时长（秒）
@@ -28,14 +28,14 @@ BATTLE_AREA = { MAP = 6, X = 18, Y = 165}, 	-- 一对一战斗区（建议选择
 MIN_USERS = 2,  				-- 举办活动所需的最少玩家数
 ROUNDS = 3,  					-- 每场一对一对决的回合数
 MINIMUM_LEVEL = 400,				-- 参加活动所需的最低等级
-BK_DISABLED_SHIELD = 1, 	   	        -- 限制 BK 携带盾牌：1 表示携盾者不可入场，入场后装备盾牌会被取消资格
+BK_DISABLED_SHIELD = 1, 	   	        -- 限制剑士携带盾牌：1 表示携盾者不可入场，入场后装备盾牌会被取消资格
 BLOCK_ITEM_VISUAL = 0, --仅适用于 Rox 与 OgocX。外观装备限制：1 表示穿戴外观装备者不可入场，入场后穿戴会被取消资格
 REMOVE_BUFFS = 1,              			-- 入场时清除增益效果
 
 -- 活动配置
 -- 活动编号
---	活动从小到大连续编号，通过编号执行命令。例如 /abrirmufc 1 开启 1 号活动。
--- DAY_OF_MONTH 为每月几号，DAY_OF_WEEK 为星期（1 周一、2 周二……），HOUR 为时，MINUTE 为分，ANNOUNCE_TIME 为提前公告的分钟数（例如提前 5 分钟公告 MuFC SM 对 SM）。
+--	活动从小到大连续编号，通过编号执行命令。例如 /abrirpvp 1 开启 1 号活动。
+-- DAY_OF_MONTH 为每月几号，DAY_OF_WEEK 为星期（1 周一、2 周二……），HOUR 为时，MINUTE 为分，ANNOUNCE_TIME 为提前公告的分钟数（例如提前 5 分钟公告 魔法师对决）。
 -- 职业
 --     -1 = 所有职业
 --	0 = 魔法师（DW）
@@ -43,21 +43,21 @@ REMOVE_BUFFS = 1,              			-- 入场时清除增益效果
 --	2 = 弓箭手（FE）
 --	3 = 魔剑士（MG）
 --	4 = 圣导师（DL）
---	5 = 召唤术师（SU）
+--	5 = 召唤师（SU）
 --	6 = 格斗家（RF）
 AUTO_START = {
-    {INDEX = 1, NAME = "竞技场 弓箭手 vs 弓箭手", 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 1, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 2},
-    {INDEX = 2, NAME = "竞技场 魔剑士 vs 魔剑士", 	 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 2, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 3},
-    {INDEX = 3, NAME = "竞技场 召唤师 vs 召唤师", 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 3, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 5},
-    {INDEX = 4, NAME = "竞技场 圣导师 vs 圣导师", 	 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 4, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 4},
-    {INDEX = 5, NAME = "竞技场 魔导师 vs 魔导师", 	 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 5, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 0},
-    {INDEX = 6, NAME = "竞技场 剑圣 vs 剑圣", 	 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 6, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 1},
+    {INDEX = 1, NAME = "竞技场 弓箭手对决", 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 1, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 2},
+    {INDEX = 2, NAME = "竞技场 魔剑士对决", 	 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 2, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 3},
+    {INDEX = 3, NAME = "竞技场 召唤师对决", 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 3, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 5},
+    {INDEX = 4, NAME = "竞技场 圣导师对决", 	 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 4, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 4},
+    {INDEX = 5, NAME = "竞技场 魔法师对决", 	 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 5, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 0},
+    {INDEX = 6, NAME = "竞技场 剑士对决", 	 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 6, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = 1},
     {INDEX = 7, NAME = "竞技场 全职业", 	DAY_OF_MONTH = -1, DAY_OF_WEEK = 7, HOUR = 20, MINUTE = 30, ANNOUNCE_TIME = 5, CLASS = -1},
 },
 
 -- 奖励配置
 REWARDS_BY_INDEX = {
--- MuFC - ELF
+-- 竞技场 · 弓箭手
     [1] = {
         {Section = 4, ID = 100, Quantity = 1, ItemName = "风灵之弓·二代"},
         {Section = 7, ID = 111, Quantity = 1, ItemName = "风灵头盔·二代"},
@@ -66,7 +66,7 @@ REWARDS_BY_INDEX = {
         {Section = 10, ID = 111, Quantity = 1, ItemName = "风灵护手·二代"},
         {Section = 11, ID = 111, Quantity = 1, ItemName = "风灵靴子·二代"},
     },
--- MuFC - MG
+-- 竞技场 · 魔剑士
     [2] = {
         {Section = 0, ID = 110, Quantity = 1, ItemName = "爆裂之剑·二代"},
         {Section = 8, ID = 112, Quantity = 1, ItemName = "火山铠甲·二代"},
@@ -74,7 +74,7 @@ REWARDS_BY_INDEX = {
         {Section = 10, ID = 112, Quantity = 1, ItemName = "火山护手·二代"},
         {Section = 11, ID = 112, Quantity = 1, ItemName = "火山靴子·二代"},
     },
--- MuFC - SUM
+-- 竞技场 · 召唤师
     [3] = {
         {Section = 5, ID = 110, Quantity = 1, ItemName = "暴风杖·二代"},
         {Section = 6, ID = 110, Quantity = 1, ItemName = "毒蛇之盾·二代"},
@@ -84,7 +84,7 @@ REWARDS_BY_INDEX = {
         {Section = 10, ID = 114, Quantity = 1, ItemName = "暴风护手·二代"},
         {Section = 11, ID = 114, Quantity = 1, ItemName = "暴风靴子·二代"},
     },
--- MuFC - DL
+-- 竞技场 · 圣导师
     [4] = {
         {Section = 2, ID = 109, Quantity = 1, ItemName = "太阳权杖·二代"},
         {Section = 6, ID = 110, Quantity = 1, ItemName = "毒蛇之盾·二代"},
@@ -94,7 +94,7 @@ REWARDS_BY_INDEX = {
         {Section = 10, ID = 113, Quantity = 1, ItemName = "阳光护手·二代"},
         {Section = 11, ID = 113, Quantity = 1, ItemName = "阳光靴子·二代"},
     },
--- MuFC - SM
+-- 竞技场 · 魔法师
     [5] = {
         {Section = 5, ID = 109, Quantity = 1, ItemName = "巨蝰法杖·二代"},
         {Section = 6, ID = 109, Quantity = 1, ItemName = "巨魂之盾·二代"},
@@ -104,7 +104,7 @@ REWARDS_BY_INDEX = {
         {Section = 10, ID = 110, Quantity = 1, ItemName = "毒雾护手·二代"},
         {Section = 11, ID = 110, Quantity = 1, ItemName = "毒雾靴子·二代"},
     },
--- MuFC - BM
+-- 竞技场 · 剑士
     [6] = {
         {Section = 0, ID = 109, Quantity = 1, ItemName = "骨刃·二代"},
         {Section = 7, ID = 109, Quantity = 1, ItemName = "龙骑士头盔·二代"},

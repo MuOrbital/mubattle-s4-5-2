@@ -1,0 +1,43 @@
+legacy	ok
+lookup	1	竞技场	Arena	50	2000
+lookup	2	勇者大陆	Lorencia	17	2000
+lookup	3	仙踪林	Noria	27	2000
+lookup	4	冰风谷	Devias	22	2000
+lookup	5	冰风谷2	Devias2	72	2500
+lookup	6	冰风谷3	Devias3	73	3000
+lookup	7	冰风谷4	Devias4	74	3500
+lookup	8	地下城	Dungeon	2	3000
+lookup	9	地下城2	Dungeon2	6	3500
+lookup	10	地下城3	Dungeon3	10	4000
+lookup	11	亚特兰蒂斯	Atlans	49	4000
+lookup	12	亚特兰蒂斯2	Atlans2	75	4500
+lookup	13	亚特兰蒂斯3	Atlans3	76	5000
+lookup	14	失落之塔	LostTower	42	5000
+lookup	15	失落之塔2	LostTower2	31	5500
+lookup	16	失落之塔3	LostTower3	33	6000
+lookup	17	失落之塔4	LostTower4	35	6500
+lookup	18	失落之塔5	LostTower5	37	7000
+lookup	19	失落之塔6	LostTower6	39	7500
+lookup	20	失落之塔7	LostTower7	41	8000
+lookup	21	死亡沙漠	Tarkan	57	8000
+lookup	22	死亡沙漠2	Tarkan2	77	8500
+lookup	23	天空之城	Icarus	63	10000
+lookup	25	幽暗森林1	Aida1	119	8500
+lookup	26	狼魂要塞	Crywolf	118	0
+lookup	27	幽暗森林2	Aida2	140	8500
+lookup	28	坎特鲁废墟1	Kanturu1	138	9000
+lookup	29	坎特鲁废墟2	Kanturu2	141	9000
+lookup	30	坎特鲁遗址	KanturuRelic	139	12000
+lookup	31	幻术园	Elbeland	267	2000
+lookup	32	幻术园2	Elbeland2	268	2500
+lookup	33	安宁池	SwampofCalmness	273	15000
+lookup	34	冰霜之城	Raklion	287	15000
+lookup	43	幻术园3	Elbeland3	269	3000
+lookup	45	坎特鲁废墟3	Kanturu_ruin_island	334	15000
+lookup	46	卡伦特1	Karutan1	335	13000
+lookup	47	卡伦特2	Karutan2	344	14000
+bots	36	CP936	10
+arena	自定义竞技场
+move	2	0	143	118	12000	10000	1
+move	4	2	201	37	10000	8000	1
+move	3	3	173	108	8000	6000	1
