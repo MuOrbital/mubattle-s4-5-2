@@ -342,7 +342,7 @@ bool SEASON3B::CNewUIHotKey::UpdateKeyEvent()
 		PlayBuffer(SOUND_CLICK01);
 		return false;
 	}
-#ifndef PBG_ADD_INGAMESHOP_UI_MAINFRAME
+#ifdef KJH_ADD_INGAMESHOP_UI_SYSTEM
 	else if(SEASON3B::IsPress('X') == true)
 	{
 		g_ConsoleDebug->Write(MCD_NORMAL,"InGameShopStatue.Txt CallStack - CNewUIHotKey.UpdateKeyEvent()");
@@ -368,9 +368,9 @@ bool SEASON3B::CNewUIHotKey::UpdateKeyEvent()
 		{
 			if( g_InGameShopSystem->GetIsRequestShopOpenning() == false )		
 			{
-				SendRequestIGS_CashShopOpen(0);''
+				SendRequestIGS_CashShopOpen(0);
 				g_InGameShopSystem->SetIsRequestShopOpenning(true);
-#ifdef KJH_MOD_SHOP_SCRIPT_DOWNLOAD
+#if defined(KJH_MOD_SHOP_SCRIPT_DOWNLOAD) && !defined(PBG_ADD_INGAMESHOP_UI_MAINFRAME)
 				g_pMainFrame->SetBtnState(MAINFRAME_BTN_PARTCHARGE, true);
 #endif // KJH_MOD_SHOP_SCRIPT_DOWNLOAD
 			}
@@ -383,6 +383,8 @@ bool SEASON3B::CNewUIHotKey::UpdateKeyEvent()
 
 		return false;
 	}
+#endif // KJH_ADD_INGAMESHOP_UI_SYSTEM
+#ifndef PBG_ADD_INGAMESHOP_UI_MAINFRAME
 	else if(SEASON3B::IsPress('B'))
 	{
 		if(!g_pNewUIGensRanking->SetGensInfo())
