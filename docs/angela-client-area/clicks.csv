@@ -1,0 +1,112 @@
+﻿case,label,x,y,inputX,inputY,width,height,layoutW,layoutH,vw,vh,templateMAE,expected,result,state
+after-1-bordered,login-cancel,473,428,473,428,800,600,800,600,800,600,0.0,login,True,-1/0/0/0/0/0
+after-1-bordered,credit-close,760,501,760,501,800,600,800,600,800,600,0.0,credit,True,-1/0/0/0/0/0
+after-1-bordered,create,49,540,49,540,800,600,800,600,800,600,0.0,create,True,0/1/0/0/0/0
+after-1-bordered,create-cancel,600,436,600,436,800,600,800,600,800,600,0.0,create,True,0/0/0/0/0/0
+after-1-bordered,menu,104,540,104,540,800,600,800,600,800,600,0.0,menu,True,0/0/1/0/0/0
+after-1-bordered,delete,751,540,751,540,800,600,800,600,800,600,0.0,delete,True,0/0/0/1/0/0
+after-1-bordered,delete-cancel,451,329,451,329,800,600,800,600,800,600,0.0,delete,True,0/0/0/0/0/0
+after-1-bordered,enter,696,540,696,540,800,600,800,600,800,600,0.0,loading,True,UiReview LOADING
+after-10-bordered,login-cancel,1353,976,1353,976,2560,1421,2560,1421,2560,1421,0.0,login,True,-1/0/0/0/0/0
+after-10-bordered,credit-close,2520,1222,2520,1222,2560,1421,2560,1421,2560,1421,0.0,credit,True,-1/0/0/0/0/0
+after-10-bordered,create,49,1315,49,1315,2560,1421,2560,1421,2560,1421,0.0,create,True,0/1/0/0/0/0
+after-10-bordered,create-cancel,1480,846,1480,846,2560,1421,2560,1421,2560,1421,0.0,create,True,0/0/0/0/0/0
+after-10-bordered,menu,104,1315,104,1315,2560,1421,2560,1421,2560,1421,0.0,menu,True,0/0/1/0/0/0
+after-10-bordered,delete,2511,1315,2511,1315,2560,1421,2560,1421,2560,1421,0.0,delete,True,0/0/0/1/0/0
+after-10-bordered,delete-cancel,1331,740,1331,740,2560,1421,2560,1421,2560,1421,0.0,delete,True,0/0/0/0/0/0
+after-10-bordered,enter,2456,1315,2456,1315,2560,1421,2560,1421,2560,1421,0.0,loading,True,UiReview LOADING
+after-10-borderless,login-cancel,1353,988,1353,988,2560,1440,2560,1440,2560,1440,0.0,login,True,-1/0/0/0/0/0
+after-10-borderless,credit-close,2520,1238,2520,1238,2560,1440,2560,1440,2560,1440,0.0,credit,True,-1/0/0/0/0/0
+after-10-borderless,create,49,1333,49,1333,2560,1440,2560,1440,2560,1440,0.0,create,True,0/1/0/0/0/0
+after-10-borderless,create-cancel,1480,856,1480,856,2560,1440,2560,1440,2560,1440,0.0,create,True,0/0/0/0/0/0
+after-10-borderless,menu,104,1333,104,1333,2560,1440,2560,1440,2560,1440,0.0,menu,True,0/0/1/0/0/0
+after-10-borderless,delete,2511,1333,2511,1333,2560,1440,2560,1440,2560,1440,0.0,delete,True,0/0/0/1/0/0
+after-10-borderless,delete-cancel,1331,749,1331,749,2560,1440,2560,1440,2560,1440,0.0,delete,True,0/0/0/0/0/0
+after-10-borderless,enter,2456,1333,2456,1333,2560,1440,2560,1440,2560,1440,0.0,loading,True,UiReview LOADING
+after-10-dialogs,login-ok,1292,976,1292,976,2560,1421,2560,1421,2560,1421,0.0,login,True,-1/0/0/0/1/0
+after-10-dialogs,login-cancel,1353,976,1353,976,2560,1421,2560,1421,2560,1421,0.0,login,True,-1/0/0/0/0/0
+after-10-dialogs,credit-close,2520,1222,2520,1222,2560,1421,2560,1421,2560,1421,0.0,credit,True,-1/0/0/0/0/0
+after-10-dialogs,create,49,1315,49,1315,2560,1421,2560,1421,2560,1421,0.0,create,True,0/1/0/0/0/0
+after-10-dialogs,create-ok,1426,846,1426,846,2560,1421,2560,1421,2560,1421,0.0,create,True,0/1/0/0/0/0
+after-10-dialogs,create-cancel,1480,846,1480,846,2560,1421,2560,1421,2560,1421,0.0,create,True,0/0/0/0/0/0
+after-10-dialogs,menu,104,1315,104,1315,2560,1421,2560,1421,2560,1421,0.0,menu,True,0/0/1/0/0/0
+after-10-dialogs,delete,2511,1315,2511,1315,2560,1421,2560,1421,2560,1421,0.0,delete,True,0/0/0/1/0/0
+after-10-dialogs,delete-ok,1229,740,1229,740,2560,1421,2560,1421,2560,1421,0.0,delete,True,0/0/0/1/0/0
+after-10-dialogs,delete-cancel,1331,740,1331,740,2560,1421,2560,1421,2560,1421,0.0,delete,True,0/0/0/0/0/0
+after-10-dialogs,enter,2456,1315,2456,1315,2560,1421,2560,1421,2560,1421,0.0,loading,True,UiReview LOADING
+after-10-resize,login-cancel,1353,976,1353,976,2560,1421,2560,1421,2560,1421,0.0,login,True,-1/0/0/0/0/0
+after-10-resize,credit-close,2520,1222,2520,1222,2560,1421,2560,1421,2560,1421,0.0,credit,True,-1/0/0/0/0/0
+after-10-resize,create,29,836,49,1315,1511,903,2560,1421,1511,903,8.57,create,True,0/1/0/0/0/0
+after-10-resize,create-cancel,873,538,1479,846,1511,903,2560,1421,1511,903,20.37,create,True,0/0/0/0/0/0
+after-10-resize,menu,61,836,103,1315,1511,903,2560,1421,1511,903,17.1,menu,True,0/0/1/0/0/0
+after-10-resize,delete,1482,836,2510,1315,1511,903,2560,1421,1511,903,15.29,delete,True,0/0/0/1/0/0
+after-10-resize,delete-cancel,785,470,1329,739,1511,903,2560,1421,1511,903,23.52,delete,True,0/0/0/0/0/0
+after-10-resize,enter,1765,937,2455,1314,1840,1013,2560,1421,1840,1013,17.95,loading,True,UiReview LOADING
+after-2-bordered,login-cancel,585,540,585,540,1024,768,1024,768,1024,768,0.0,login,True,-1/0/0/0/0/0
+after-2-bordered,credit-close,984,648,984,648,1024,768,1024,768,1024,768,0.0,credit,True,-1/0/0/0/0/0
+after-2-bordered,create,49,698,49,698,1024,768,1024,768,1024,768,0.0,create,True,0/1/0/0/0/0
+after-2-bordered,create-cancel,712,520,712,520,1024,768,1024,768,1024,768,0.0,create,True,0/0/0/0/0/0
+after-2-bordered,menu,104,698,104,698,1024,768,1024,768,1024,768,0.0,menu,True,0/0/1/0/0/0
+after-2-bordered,delete,975,698,975,698,1024,768,1024,768,1024,768,0.0,delete,True,0/0/0/1/0/0
+after-2-bordered,delete-cancel,563,413,563,413,1024,768,1024,768,1024,768,0.0,delete,True,0/0/0/0/0/0
+after-2-bordered,enter,920,698,920,698,1024,768,1024,768,1024,768,0.0,loading,True,UiReview LOADING
+after-3-bordered,login-cancel,713,668,713,668,1280,960,1280,960,1280,960,0.0,login,True,-1/0/0/0/0/0
+after-3-bordered,credit-close,1240,817,1240,817,1280,960,1280,960,1280,960,0.0,credit,True,-1/0/0/0/0/0
+after-3-bordered,create,49,880,49,880,1280,960,1280,960,1280,960,0.0,create,True,0/1/0/0/0/0
+after-3-bordered,create-cancel,840,616,840,616,1280,960,1280,960,1280,960,0.0,create,True,0/0/0/0/0/0
+after-3-bordered,menu,104,880,104,880,1280,960,1280,960,1280,960,0.0,menu,True,0/0/1/0/0/0
+after-3-bordered,delete,1231,880,1231,880,1280,960,1280,960,1280,960,0.0,delete,True,0/0/0/1/0/0
+after-3-bordered,delete-cancel,691,509,691,509,1280,960,1280,960,1280,960,0.0,delete,True,0/0/0/0/0/0
+after-3-bordered,enter,1176,880,1176,880,1280,960,1280,960,1280,960,0.0,loading,True,UiReview LOADING
+after-4-bordered,login-cancel,756,540,756,540,1366,768,1366,768,1366,768,0.0,login,True,-1/0/0/0/0/0
+after-4-bordered,credit-close,1326,648,1326,648,1366,768,1366,768,1366,768,0.0,credit,True,-1/0/0/0/0/0
+after-4-bordered,create,49,698,49,698,1366,768,1366,768,1366,768,0.0,create,True,0/1/0/0/0/0
+after-4-bordered,create-cancel,883,520,883,520,1366,768,1366,768,1366,768,0.0,create,True,0/0/0/0/0/0
+after-4-bordered,menu,104,698,104,698,1366,768,1366,768,1366,768,0.0,menu,True,0/0/1/0/0/0
+after-4-bordered,delete,1317,698,1317,698,1366,768,1366,768,1366,768,0.0,delete,True,0/0/0/1/0/0
+after-4-bordered,delete-cancel,734,413,734,413,1366,768,1366,768,1366,768,0.0,delete,True,0/0/0/0/0/0
+after-4-bordered,enter,1262,698,1262,698,1366,768,1366,768,1366,768,0.0,loading,True,UiReview LOADING
+after-5-bordered,login-cancel,793,628,793,628,1440,900,1440,900,1440,900,0.0,login,True,-1/0/0/0/0/0
+after-5-bordered,credit-close,1400,764,1400,764,1440,900,1440,900,1440,900,0.0,credit,True,-1/0/0/0/0/0
+after-5-bordered,create,49,823,49,823,1440,900,1440,900,1440,900,0.0,create,True,0/1/0/0/0/0
+after-5-bordered,create-cancel,920,586,920,586,1440,900,1440,900,1440,900,0.0,create,True,0/0/0/0/0/0
+after-5-bordered,menu,104,823,104,823,1440,900,1440,900,1440,900,0.0,menu,True,0/0/1/0/0/0
+after-5-bordered,delete,1391,823,1391,823,1440,900,1440,900,1440,900,0.0,delete,True,0/0/0/1/0/0
+after-5-bordered,delete-cancel,771,479,771,479,1440,900,1440,900,1440,900,0.0,delete,True,0/0/0/0/0/0
+after-5-bordered,enter,1336,823,1336,823,1440,900,1440,900,1440,900,0.0,loading,True,UiReview LOADING
+after-6-bordered,login-cancel,873,628,873,628,1600,900,1600,900,1600,900,0.0,login,True,-1/0/0/0/0/0
+after-6-bordered,credit-close,1560,764,1560,764,1600,900,1600,900,1600,900,0.0,credit,True,-1/0/0/0/0/0
+after-6-bordered,create,49,823,49,823,1600,900,1600,900,1600,900,0.0,create,True,0/1/0/0/0/0
+after-6-bordered,create-cancel,1000,586,1000,586,1600,900,1600,900,1600,900,0.0,create,True,0/0/0/0/0/0
+after-6-bordered,menu,104,823,104,823,1600,900,1600,900,1600,900,0.0,menu,True,0/0/1/0/0/0
+after-6-bordered,delete,1551,823,1551,823,1600,900,1600,900,1600,900,0.0,delete,True,0/0/0/1/0/0
+after-6-bordered,delete-cancel,851,479,851,479,1600,900,1600,900,1600,900,0.0,delete,True,0/0/0/0/0/0
+after-6-bordered,enter,1496,823,1496,823,1600,900,1600,900,1600,900,0.0,loading,True,UiReview LOADING
+after-7-bordered,login-cancel,913,728,913,728,1680,1050,1680,1050,1680,1050,0.0,login,True,-1/0/0/0/0/0
+after-7-bordered,credit-close,1640,896,1640,896,1680,1050,1680,1050,1680,1050,0.0,credit,True,-1/0/0/0/0/0
+after-7-bordered,create,49,965,49,965,1680,1050,1680,1050,1680,1050,0.0,create,True,0/1/0/0/0/0
+after-7-bordered,create-cancel,1040,661,1040,661,1680,1050,1680,1050,1680,1050,0.0,create,True,0/0/0/0/0/0
+after-7-bordered,menu,104,965,104,965,1680,1050,1680,1050,1680,1050,0.0,menu,True,0/0/1/0/0/0
+after-7-bordered,delete,1631,965,1631,965,1680,1050,1680,1050,1680,1050,0.0,delete,True,0/0/0/1/0/0
+after-7-bordered,delete-cancel,891,554,891,554,1680,1050,1680,1050,1680,1050,0.0,delete,True,0/0/0/0/0/0
+after-7-bordered,enter,1576,965,1576,965,1680,1050,1680,1050,1680,1050,0.0,loading,True,UiReview LOADING
+after-8-bordered,login-cancel,1028,675,1028,675,1910,970,1910,970,1910,970,0.0,login,True,-1/0/0/0/0/0
+after-8-bordered,credit-close,1870,825,1870,825,1910,970,1910,970,1910,970,0.0,credit,True,-1/0/0/0/0/0
+after-8-bordered,create,49,889,49,889,1910,970,1910,970,1910,970,0.0,create,True,0/1/0/0/0/0
+after-8-bordered,create-cancel,1155,621,1155,621,1910,970,1910,970,1910,970,0.0,create,True,0/0/0/0/0/0
+after-8-bordered,menu,104,889,104,889,1910,970,1910,970,1910,970,0.0,menu,True,0/0/1/0/0/0
+after-8-bordered,delete,1861,889,1861,889,1910,970,1910,970,1910,970,0.0,delete,True,0/0/0/1/0/0
+after-8-bordered,delete-cancel,1006,514,1006,514,1910,970,1910,970,1910,970,0.0,delete,True,0/0/0/0/0/0
+after-8-bordered,enter,1806,889,1806,889,1910,970,1910,970,1910,970,0.0,loading,True,UiReview LOADING
+after-9-bordered,login-cancel,1033,748,1033,748,1920,1080,1920,1080,1920,1080,0.0,login,True,-1/0/0/0/0/0
+after-9-bordered,credit-close,1880,922,1880,922,1920,1080,1920,1080,1920,1080,0.0,credit,True,-1/0/0/0/0/0
+after-9-bordered,create,49,993,49,993,1920,1080,1920,1080,1920,1080,0.0,create,True,0/1/0/0/0/0
+after-9-bordered,create-cancel,1160,676,1160,676,1920,1080,1920,1080,1920,1080,0.0,create,True,0/0/0/0/0/0
+after-9-bordered,menu,104,993,104,993,1920,1080,1920,1080,1920,1080,0.0,menu,True,0/0/1/0/0/0
+after-9-bordered,delete,1871,993,1871,993,1920,1080,1920,1080,1920,1080,0.0,delete,True,0/0/0/1/0/0
+after-9-bordered,delete-cancel,1011,569,1011,569,1920,1080,1920,1080,1920,1080,0.0,delete,True,0/0/0/0/0/0
+after-9-bordered,enter,1816,993,1816,993,1920,1080,1920,1080,1920,1080,0.0,loading,True,UiReview LOADING
+before-10-bordered,create,49,1314,49,1314,2560,1421,2560,1440,2560,1440,0.0,create,False,-1/0/0/0/0/0
+before-10-bordered,menu,104,1314,104,1314,2560,1421,2560,1440,2560,1440,0.0,menu,False,-1/0/0/0/0/0
+before-10-bordered,delete,2511,1314,2511,1314,2560,1421,2560,1440,2560,1440,0.0,delete,False,-1/0/0/0/0/0
+before-10-bordered,enter,2456,1314,2456,1314,2560,1421,2560,1440,2560,1440,0.0,loading,False,-1/0/0/0/0/0
