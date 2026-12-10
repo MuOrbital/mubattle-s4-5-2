@@ -194,8 +194,17 @@ void SEASON3B::CNewUIWindowMenu::RenderFrame()
 
 	RenderBitmap(IMAGE_WINDOW_MENU_BACK, x, y, width, height, 0.f, 0.f, width/256.f, height/512.f);
 
-	y = m_Pos.y;
-	RenderImage(CNewUIMessageBoxMng::IMAGE_MSGBOX_TOP_TITLEBAR, x, y, width, height);
+	const GLuint titleImage = CNewUIMessageBoxMng::IMAGE_MSGBOX_TOP_TITLEBAR;
+	const BITMAP_t& title = Bitmaps[titleImage];
+	const float sourceWidth = (std::min)(width, title.RealWidth) - 1.f;
+	const float sourceHeight = (std::min)(height, title.RealHeight) - 1.f;
+	if (sourceWidth > 0.f && sourceHeight > 0.f)
+	{
+		// Clip at the last real texel center on the original RenderImage scale.
+		const float drawWidth = width * sourceWidth / (width - 1.f);
+		const float drawHeight = height * sourceHeight / (height - 1.f);
+		RenderImageScale(titleImage, x, y, drawWidth, drawHeight, 0.5f, 0.5f, sourceWidth, sourceHeight, 0.f);
+	}
 
 	RenderImage(IMAGE_WINDOW_MENU_FRAME_UP, m_Pos.x, y, 112.f, 45.f);
 	y += 45.f;
