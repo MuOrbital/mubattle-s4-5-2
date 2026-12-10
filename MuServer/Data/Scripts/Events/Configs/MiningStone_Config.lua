@@ -23,7 +23,7 @@ MiningStone_Config = {
     MiningTime = 50, 				-- 完成采矿所需的秒数，须与客户端一致
     MiningRange = 4, 				-- 玩家可离开矿石的最远距离
     StonesPerMap = 20, 				-- 每张地图的矿石数量
-    MonsterClass = 708, 			-- 矿石的怪物类别 ID
+    MonsterClass = 329, 			-- 矿石的怪物类别 ID
     MapType = 1, 				-- 0 在上述所有地图生成，1 仅在列表中随机选一张地图生成
     ShowMapInStartMessage = 0,      		-- 0 开始消息中隐藏地图名，1 显示地图名（仅在 MapType = 1 时适用）
     ShowLocationInMiningMessage = 3,		-- 0 隐藏位置，1 仅显示地图，2 显示地图和 X（Y=***），3 显示地图和完整 X、Y 坐标

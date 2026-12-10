@@ -44,7 +44,7 @@ end
 function MiningStone.Spawn()
     MiningStone.NPC = {}
     local activeMapNumbers = GetActiveMaps()
-    TotalStones = #activeMapNumbers * (MiningStone_Config.StonesPerMap or 0)
+    TotalStones = 0
     RemainingStones = 0
 
     for _, map in ipairs(activeMapNumbers) do
@@ -54,6 +54,12 @@ function MiningStone.Spawn()
             SetPositionMonster(index, map)
             SetMonster(index, MiningStone_Config.MonsterClass)
             local mob = User.new(index)
+            -- SetMonster returns no values. A new slot has no name until its class loads.
+            if mob:getName() == "" then
+                gObjDel(index)
+                LogAdd(string.format("[MiningStone] Failed to initialize class %d on map %d", MiningStone_Config.MonsterClass, map), 0)
+                goto continue
+            end
             mob:setType(3)
             mob:setDir(2)
             MiningStone.NPC[index] = {
@@ -87,6 +93,10 @@ function MiningStone.Start()
     EndTime = os.time() + (MiningStone_Config.Duration * 60)
     
     MiningStone.Spawn()
+    if TotalStones == 0 then
+        Active = false
+        return
+    end
     
     local detectedMaps = {}
     for _, stone in pairs(MiningStone.NPC) do
@@ -150,6 +160,11 @@ end
 
 function MiningStone.Init()
     if not MiningStone_Config.Enabled then return end
+    Timer.Interval(1, function()
+        for aIndex, info in pairs(MiningStone.Player) do
+            MiningStone.CheckPlayerPosition(aIndex, info)
+        end
+    end)
     GameServerFunctions.NpcTalk(MiningStone.NpcTalk)
     GameServerFunctions.GameServerProtocol(MiningStone.Protocol)
     GameServerFunctions.PlayerMove(MiningStone.OnPlayerMove)
@@ -184,28 +199,25 @@ function MiningStone.Init()
     end
 end
 
-function MiningStone.OnPlayerMove(aIndex, map, x, y, sx, sy)
+function MiningStone.OnPlayerMove(aIndex, map, x, y)
     local info = MiningStone.Player[aIndex]
     if not info then return end
     local stone = MiningStone.NPC[info.npc]
     if not stone then return end
     local dist = math.sqrt((x - stone.x)^2 + (y - stone.y)^2)
     local range = MiningStone_Config.MiningRange or 6
-    if dist > range then
+    if dist > range or map ~= stone.map then
         MiningStone.CancelMining(aIndex)
     end
 end
 
-function MiningStone.OnCharacterMove(aIndex, map, x, y)
-    local info = MiningStone.Player[aIndex]
-    if not info then return end
-    local stone = MiningStone.NPC[info.npc]
-    if not stone then return end
-    local dist = math.sqrt((x - stone.x)^2 + (y - stone.y)^2)
-    local range = MiningStone_Config.MiningRange or 6
-    if dist > range or map ~= info.map then
-        MiningStone.CancelMining(aIndex)
-    end
+MiningStone.OnCharacterMove = MiningStone.OnPlayerMove
+
+-- Walking reports the start of a path before the server advances the player.
+function MiningStone.CheckPlayerPosition(aIndex, info)
+    local player = User.new(aIndex)
+    MiningStone.OnPlayerMove(aIndex, player:getMapNumber(), player:getX(), player:getY())
+    return MiningStone.Player[aIndex] == info
 end
 
 function MiningStone.CancelMining(aIndex)
@@ -284,6 +296,7 @@ function MiningStone.Protocol(aIndex, Packet, PacketName)
     if os.time() - info.start < MiningStone_Config.MiningTime then return false end
     local stone = MiningStone.NPC[info.npc]
     if not stone then return false end
+    if not MiningStone.CheckPlayerPosition(aIndex, info) then return false end
     local totalRate = 0
     for _, drop in ipairs(MiningStone_Config.Drops) do
         totalRate = totalRate + (drop.Rate or 0)
@@ -374,7 +387,11 @@ function MiningStone.Command(aIndex)
         SendMessage("挖矿活动已手动结束。", aIndex, 1)
     else
         MiningStone.Start()
-        SendMessage("挖矿活动已手动开启。", aIndex, 1)
+        if Active then
+            SendMessage("挖矿活动已手动开启。", aIndex, 1)
+        else
+            SendMessage("没有生成矿石，挖矿活动未能开启。", aIndex, 1)
+        end
     end
 end
 
