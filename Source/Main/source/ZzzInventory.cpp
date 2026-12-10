@@ -486,7 +486,7 @@ static void RenderItemTipBorder(float left, float top, float w, float h, float r
 	glEnd();
 }
 
-static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG, bool itemTip, int equipmentNameLine, float inventoryBottom = 0.f)
+static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG, bool itemTip, int equipmentNameLine, int itemType, float inventoryBottom = 0.f)
 {
 	// An explicit line break in a translated equipment name belongs to the title.
 	char name[sizeof(TextList[0])];
@@ -629,9 +629,9 @@ static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int
 			bool useAdvancedEffect = true;
 
 			// Check for Fire Dragon items using item type
-			if ((CurrentItemType == ITEM_STAFF + 21) ||   // 火龙兽之书
-			    (CurrentItemType == ITEM_SHIELD + 13) ||  // 火龙之盾
-			    (CurrentItemType == ITEM_ETC + 4))        // 火龙术
+			if ((itemType == ITEM_STAFF + 21) ||   // 火龙兽之书
+			    (itemType == ITEM_SHIELD + 13) ||  // 火龙之盾
+			    (itemType == ITEM_ETC + 4))        // 火龙术
 			{
 				r = 1.0f; g = 0.4f; b = 0.0f;  // 红橙色
 			}
@@ -801,14 +801,14 @@ static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int
 	DisableAlphaBlend();
 }
 
-void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG)
+void RenderTipTextList(const int sx, const int sy, int TextNum, int Tab, int iSort, int iRenderPoint, BOOL bUseBG, int itemType = -1)
 {
-	DrawTipTextList(sx, sy, TextNum, Tab, iSort, iRenderPoint, bUseBG, false, -1);
+	DrawTipTextList(sx, sy, TextNum, Tab, iSort, iRenderPoint, bUseBG, false, -1, itemType);
 }
 
-void RenderItemTipTextList(int sx, int sy, int textNum, int renderPoint, int equipmentNameLine)
+void RenderItemTipTextList(int sx, int sy, int textNum, int renderPoint, int equipmentNameLine, int itemType)
 {
-	DrawTipTextList(sx, sy, textNum, 0, RT3_SORT_CENTER, renderPoint, TRUE, true, equipmentNameLine);
+	DrawTipTextList(sx, sy, textNum, 0, RT3_SORT_CENTER, renderPoint, TRUE, true, equipmentNameLine, itemType);
 }
 
 bool IsCanUseItem()
@@ -834,7 +834,6 @@ bool IsCanTrade()
 
 int TextNum = 0;
 int SkipNum = 0;
-int CurrentItemType = -1;
 
 bool IsRequireClassRenderItem(const short sType)
 {
@@ -6211,7 +6210,7 @@ void RenderItemInfo(int sx, int sy, ITEM* ip, bool Sell, int Inventype, bool bIt
 		if (equipmentNameLine >= 0)
 		{
 			// Keep the inventory HUD clear using the final height, including wrapped names and label padding.
-			DrawTipTextList(sx, sy + INVENTORY_SCALE, TextNum, 0, RT3_SORT_CENTER, STRP_NONE, TRUE, true, equipmentNameLine, 420.f);
+			DrawTipTextList(sx, sy + INVENTORY_SCALE, TextNum, 0, RT3_SORT_CENTER, STRP_NONE, TRUE, true, equipmentNameLine, ip->Type, 420.f);
 			return;
 		}
 
@@ -6250,8 +6249,7 @@ void RenderItemInfo(int sx, int sy, ITEM* ip, bool Sell, int Inventype, bool bIt
 		}
 	}
 
-	CurrentItemType = ip->Type;
-	RenderItemTipTextList(sx, sy, TextNum, bItemTextListBoxUse ? STRP_BOTTOMCENTER : STRP_NONE, equipmentNameLine);
+	RenderItemTipTextList(sx, sy, TextNum, bItemTextListBoxUse ? STRP_BOTTOMCENTER : STRP_NONE, equipmentNameLine, ip->Type);
 }
 
 void RenderRepairInfo(int sx, int sy, ITEM* ip, bool Sell)
@@ -6553,7 +6551,7 @@ void RenderRepairInfo(int sx, int sy, ITEM* ip, bool Sell)
 	else
 		sy += p->Height * INVENTORY_SCALE;
 
-	RenderItemTipTextList(sx, sy, TextNum);
+	RenderItemTipTextList(sx, sy, TextNum, STRP_NONE, -1, ip->Type);
 }
 
 bool GetAttackDamage(int* iMinDamage, int* iMaxDamage)
