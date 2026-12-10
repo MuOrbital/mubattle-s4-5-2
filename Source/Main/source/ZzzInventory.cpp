@@ -626,7 +626,7 @@ static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int
 			glEnable(GL_TEXTURE_2D);
 
 			float r = 1.0f, g = 1.0f, b = 1.0f;
-			bool useAdvancedEffect = false;
+			bool useAdvancedEffect = true;
 
 			const char* itemName = nullptr;
 
@@ -664,7 +664,6 @@ static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int
 				else if (strstr(itemName, "火龙") || strstr(itemName, "Fire Dragon"))
 				{
 					r = 1.0f; g = 0.4f; b = 0.0f;  // 红橙色
-					useAdvancedEffect = true;
 				}
 			}
 
