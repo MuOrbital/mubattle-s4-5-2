@@ -628,42 +628,48 @@ static void DrawTipTextList(int sx, int sy, int TextNum, int Tab, int iSort, int
 			float r = 1.0f, g = 1.0f, b = 1.0f;
 			bool useAdvancedEffect = true;
 
-			const char* itemName = nullptr;
-
-			for (int i = 0; i < TextNum; i++)
+			// Check for Fire Dragon items using item type
+			if ((CurrentItemType == ITEM_STAFF + 21) ||   // 火龙兽之书
+			    (CurrentItemType == ITEM_SHIELD + 13) ||  // 火龙之盾
+			    (CurrentItemType == ITEM_ETC + 4))        // 火龙术
 			{
-				if (TextList[i][0] != '\0' && TextList[i][0] != '\n')
-				{
-					itemName = TextList[i];
-					break;
-				}
+				r = 1.0f; g = 0.4f; b = 0.0f;  // 红橙色
 			}
-
-			if (itemName != nullptr)
+			else
 			{
-				if (strstr(itemName, "Horn of Fenrir"))
+				const char* itemName = nullptr;
+
+				for (int i = 0; i < TextNum; i++)
 				{
-					r = 1.0f; g = 0.2f; b = 0.2f;
+					if (TextList[i][0] != '\0' && TextList[i][0] != '\n')
+					{
+						itemName = TextList[i];
+						break;
+					}
 				}
-				else if (strstr(itemName, "Jewel"))
+
+				if (itemName != nullptr)
 				{
-					r = 0.3f; g = 0.9f; b = 1.0f;
-				}
-				else if (strstr(itemName, "Excellent"))
-				{
-					r = 0.1f; g = 1.0f; b = 0.4f;
-				}
-				else if (strstr(itemName, "Divine"))
-				{
-					r = 0.7f; g = 0.2f; b = 1.0f;
-				}
-				else if (strstr(itemName, "Wing"))
-				{
-					r = 1.0f, g = 0.8f, b = 0.2f;
-				}
-				else if (strstr(itemName, "火龙") || strstr(itemName, "Fire Dragon"))
-				{
-					r = 1.0f; g = 0.4f; b = 0.0f;  // 红橙色
+					if (strstr(itemName, "Horn of Fenrir"))
+					{
+						r = 1.0f; g = 0.2f; b = 0.2f;
+					}
+					else if (strstr(itemName, "Jewel"))
+					{
+						r = 0.3f; g = 0.9f; b = 1.0f;
+					}
+					else if (strstr(itemName, "Excellent"))
+					{
+						r = 0.1f; g = 1.0f; b = 0.4f;
+					}
+					else if (strstr(itemName, "Divine"))
+					{
+						r = 0.7f; g = 0.2f; b = 1.0f;
+					}
+					else if (strstr(itemName, "Wing"))
+					{
+						r = 1.0f, g = 0.8f, b = 0.2f;
+					}
 				}
 			}
 
@@ -828,6 +834,7 @@ bool IsCanTrade()
 
 int TextNum = 0;
 int SkipNum = 0;
+int CurrentItemType = -1;
 
 bool IsRequireClassRenderItem(const short sType)
 {
@@ -6243,6 +6250,7 @@ void RenderItemInfo(int sx, int sy, ITEM* ip, bool Sell, int Inventype, bool bIt
 		}
 	}
 
+	CurrentItemType = ip->Type;
 	RenderItemTipTextList(sx, sy, TextNum, bItemTextListBoxUse ? STRP_BOTTOMCENTER : STRP_NONE, equipmentNameLine);
 }
 
